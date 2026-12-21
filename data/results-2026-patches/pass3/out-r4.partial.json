@@ -1,0 +1,549 @@
+[
+ {
+  "id": "house-fl-13",
+  "searched": true,
+  "speech": {
+   "kind": "written statement",
+   "url": "https://floridianpress.com/2026/11/anna-paulina-luna-secures-re-election-bid-against-leela-gray/",
+   "date": "2026-11-04",
+   "quote": "In politics there is no participation trophy. There are only winners and losers.",
+   "quote_source": "https://floridianpress.com/2026/11/anna-paulina-luna-secures-re-election-bid-against-leela-gray/"
+  },
+  "proposals": [
+   {
+    "text": "Said at her election-night watch party that she will push for term limits for members of Congress.",
+    "source": "https://wusf.org/text/politics-issues/2026-11-03/2026-pinellas-election-results-anna-paulina-luna-wins-florida-congressional-district-13"
+   },
+   {
+    "text": "Said she will keep refusing corporate PAC money.",
+    "source": "https://wusf.org/text/politics-issues/2026-11-03/2026-pinellas-election-results-anna-paulina-luna-wins-florida-congressional-district-13"
+   },
+   {
+    "text": "Introduced the bipartisan Foreign Propaganda Disclosure Act, which would require paid social media influencers working for foreign governments to register under the Foreign Agents Registration Act.",
+    "source": "https://luna.house.gov/news/documentsingle.aspx?DocumentID=682"
+   },
+   {
+    "text": "Her campaign platform calls for a ban on stock trading by members of Congress (insider trading).",
+    "source": "https://wusf.org/text/politics-issues/2026-11-03/2026-pinellas-election-results-anna-paulina-luna-wins-florida-congressional-district-13"
+   }
+  ],
+  "themes": [
+   "corruption",
+   "tech"
+  ],
+  "add_sources": [
+   "https://floridianpress.com/2026/11/anna-paulina-luna-secures-re-election-bid-against-leela-gray/",
+   "https://wusf.org/text/politics-issues/2026-11-03/2026-pinellas-election-results-anna-paulina-luna-wins-florida-congressional-district-13",
+   "https://luna.house.gov/news/documentsingle.aspx?DocumentID=682"
+  ],
+  "note": "Victory post on X (Nov 4) quoted in Floridian Press; WUSF covered her watch party remarks (her 17-word 'win by one vote' quote was too long to use). WGCU source read: no quote. Proposals from WUSF and her House site."
+ },
+ {
+  "id": "house-fl-21",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Added an amendment to the 2026 Water Resources Development Act requiring the Army Corps of Engineers to explain its Lake Okeechobee release operations, including why gates were opened and where the water went.",
+    "source": "https://mast.house.gov/wrda2026/"
+   },
+   {
+    "text": "Added an amendment stating in law that the 17,000-acre EAA Reservoir exists to send water south and end harmful discharges to the coasts.",
+    "source": "https://mast.house.gov/wrda2026/"
+   },
+   {
+    "text": "Backed the GRACE for Military Survivors Act (H.R. 9489), which would give Gold Star families three years instead of one to move death benefits into a Roth IRA or education savings account.",
+    "source": "https://mast.house.gov/2026/12/11/more-time-for-gold-star-families/"
+   }
+  ],
+  "themes": [
+   "health"
+  ],
+  "add_sources": [
+   "https://mast.house.gov/wrda2026/",
+   "https://mast.house.gov/2026/12/11/more-time-for-gold-star-families/"
+  ],
+  "note": "Existing WLRN statement kept (also pledged to stop toxic discharges). Proposals from his House site; his Legislation page only points to Congress.gov. Page does not say he sponsored the GRACE Act, so worded as backed. 'health' theme is weak (water quality); drop if not fitting."
+ },
+ {
+  "id": "house-ga-02",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Co-introduced the Ocmulgee Mounds National Park and Preserve Establishment Act with Rep. Austin Scott and Georgia's senators, which would make the Ocmulgee Mounds in Middle Georgia the state's first national park and preserve.",
+    "source": "https://austinscott.house.gov/press-releases?id=C2292F4B-A751-4997-BBF0-C611A78952C7"
+   },
+   {
+    "text": "Supported H.R. 9416, the Ocmulgee Mounds National Park Redesignation Act, which passed the House by voice vote in December 2026 and went to the Senate.",
+    "source": "https://bishop.house.gov/media-center/press-releases/reps-sanford-bishop-austin-scott-praise-house-passage-of-ocmulgee-mounds-national-park-redesignation-act"
+   }
+  ],
+  "add_sources": [
+   "https://www.atlantanewsfirst.com/2026/11/04/dean-georgia-delegation-sanford-bishop-wins-18th-term/",
+   "https://bishop.house.gov/media-center"
+  ],
+  "note": "Searched Georgia winners' statements; Atlanta News First (Nov 3, 2026) has no Bishop quotes. AJC and Georgia Democrats pages found were 2022, not used. House media center has no post-election statement on its first page. Atlanta News First reports this is his 18th term."
+ },
+ {
+  "id": "house-ga-08",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Co-introduced the Ocmulgee Mounds National Park and Preserve Establishment Act with Rep. Sanford Bishop and Georgia's senators, which would make the Ocmulgee Mounds the state's first national park and preserve.",
+    "source": "https://austinscott.house.gov/press-releases?id=C2292F4B-A751-4997-BBF0-C611A78952C7"
+   },
+   {
+    "text": "Spoke for H.R. 9416, the Ocmulgee Mounds National Park Redesignation Act, which passed the House by voice vote in December 2026.",
+    "source": "https://bishop.house.gov/media-center/press-releases/reps-sanford-bishop-austin-scott-praise-house-passage-of-ocmulgee-mounds-national-park-redesignation-act"
+   }
+  ],
+  "add_sources": [
+   "https://www.atlantanewsfirst.com/2026/11/04/austin-scott-wins-reelection-georgias-8th-district/",
+   "https://austinscott.house.gov/press-releases?id=C2292F4B-A751-4997-BBF0-C611A78952C7"
+  ],
+  "note": "Atlanta News First (Nov 3, 2026) reports his ninth-term win with no quotes. His House site home page shows no post-election statement (he posted one after 2022, not found for 2026). Only one bill found."
+ },
+ {
+  "id": "house-id-01",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Sponsored the Making National Parks Safer Act (H.R. 7031), which passed the House in December 2026 and would have the Interior Department evaluate Next Generation 911 so park call centers can receive texts, photos and video.",
+    "source": "https://fulcher.house.gov/2026/12/10/fulcher-announces-house-passage-of-making-national-parks-safer-act/"
+   }
+  ],
+  "themes": [
+   "tech"
+  ],
+  "add_sources": [
+   "https://idahonews.com/news/local/idaho-rep-russ-fulcher-wins-reelection",
+   "https://fulcher.house.gov/2026/12/10/fulcher-announces-house-passage-of-making-national-parks-safer-act/"
+  ],
+  "note": "Idaho News 6/KIVI and idahonews.com (Nov 4, 2026) report the win with no Fulcher quote; the KIVI result was a 2020 story. House site shows no post-election statement; December posts mention permitting and cybersecurity but name no bill of his. Only one sponsored bill found."
+ },
+ {
+  "id": "house-il-10",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the Data Center Tax Accountability and Disclosure Act, which would deny federal bonus depreciation to AI data centers without LEED Gold or Platinum certification and require public reporting of their energy and water use.",
+    "source": "https://schneider.house.gov/media/press-releases/schneider-introduces-bill-protect-local-resources-abuse-large-data-centers"
+   },
+   {
+    "text": "Introduced, with Reps. Veasey and Castor, the Protecting Medicare Beneficiaries with Pre-Existing Conditions Act, which would bar Medigap insurers from denying or pricing coverage based on a pre-existing condition.",
+    "source": "https://schneider.house.gov/"
+   },
+   {
+    "text": "Introduced the Keep Healthcare Affordable Act, which would extend enhanced ACA premium tax credits through 2029.",
+    "source": "https://schneider.house.gov/"
+   },
+   {
+    "text": "Co-introduced the Repealing Outdated and Unilateral Tariff Authorities Act, which would repeal Section 338 of the Tariff Act of 1930.",
+    "source": "https://schneider.house.gov/"
+   }
+  ],
+  "themes": [
+   "tech",
+   "health",
+   "cost"
+  ],
+  "add_sources": [
+   "https://schneider.house.gov/media/press-releases/schneider-introduces-bill-protect-local-resources-abuse-large-data-centers"
+  ],
+  "note": "Searched Illinois winners' statements: CBS Chicago and Patch results were 2024 stories, so no 2026 victory statement or quote found. Proposals from his House site (December 2026 releases)."
+ },
+ {
+  "id": "house-il-16",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://www.nprillinois.org/illinois/2026-11-03/u-s-rep-lahood-beats-democratic-challenger-paul-nolley-in-illinois-16th-district",
+   "date": "2026-11-03",
+   "quote": "I tell my staff all the time I have 750,000 bosses.",
+   "quote_source": "https://www.nprillinois.org/illinois/2026-11-03/u-s-rep-lahood-beats-democratic-challenger-paul-nolley-in-illinois-16th-district"
+  },
+  "proposals": [
+   {
+    "text": "Introduced the bipartisan Route 66 National Historic Trail Designation Act (H.R. 5470); the House passed the Senate companion, S. 2887, on December 9, 2026.",
+    "source": "https://lahood.house.gov/news?id=81B0059F-B00F-4EFB-9364-B255C23B9C79"
+   },
+   {
+    "text": "Said on election night that local governments, not Washington, should set policy on data centers.",
+    "source": "https://www.nprillinois.org/illinois/2026-11-03/u-s-rep-lahood-beats-democratic-challenger-paul-nolley-in-illinois-16th-district"
+   }
+  ],
+  "themes": [
+   "tech",
+   "federalism"
+  ],
+  "add_sources": [
+   "https://www.nprillinois.org/illinois/2026-11-03/u-s-rep-lahood-beats-democratic-challenger-paul-nolley-in-illinois-16th-district",
+   "https://lahood.house.gov/news?id=81B0059F-B00F-4EFB-9364-B255C23B9C79"
+  ],
+  "note": "Election-night remarks to supporters in Peoria reported by NPR Illinois. He was named the Leader's designee on the House Republican Steering Committee (House site, Dec 3, 2026)."
+ },
+ {
+  "id": "house-in-06",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the Freight Rail Cybersecurity Enhancement Act (H.R. 11119), which would create a federal grant program to help short line and regional railroads protect systems used to move military equipment and hazardous materials.",
+    "source": "https://shreve.house.gov/media/press-releases/shreve-introduces-bill-protect-freight-rail-cyberattacks"
+   },
+   {
+    "text": "Sponsored the Dismantle Foreign Scam Syndicates Act (H.R. 5490), which would have the State Department lead a federal task force against overseas fraud networks; the House passed it unanimously on November 20, 2026.",
+    "source": "https://shreve.house.gov/media/press-releases/house-unanimously-passes-shreve-bill-shut-down-foreign-scam-syndicates"
+   }
+  ],
+  "themes": [
+   "tech"
+  ],
+  "add_sources": [
+   "https://shreve.house.gov/media/press-releases/shreve-introduces-bill-protect-freight-rail-cyberattacks",
+   "https://shreve.house.gov/media/press-releases/house-unanimously-passes-shreve-bill-shut-down-foreign-scam-syndicates"
+  ],
+  "note": "Searched for a 2026 victory statement; Indiana Capital Chronicle (Nov 4) has no Shreve quote, and the WISH-TV 'after Pence retires' story found is from 2024. House site home page shows no post-election statement. Proposals from his House site, described there (not read on the individual release pages)."
+ },
+ {
+  "id": "house-ks-03",
+  "searched": true,
+  "speech": {
+   "kind": "written statement",
+   "url": "https://www.kshb.com/news/local-news/us-rep-sharice-davids-wins-reelection-in-kansas-3rd-district",
+   "date": "2026-11-03",
+   "quote": "It remains the absolute honor of my life to serve the Third District",
+   "quote_source": "https://www.kshb.com/news/local-news/us-rep-sharice-davids-wins-reelection-in-kansas-3rd-district"
+  },
+  "proposals": [
+   {
+    "text": "Introduced the Delivering Americans Affordable Homes Act, which would let the Postal Service lease underused property for housing, with at least 20 percent of units affordable.",
+    "source": "https://davids.house.gov/media/press-releases/davids-introduces-three-bills-lower-housing-costs-back-main-street"
+   },
+   {
+    "text": "Introduced the Entrepreneurship Corps for National Service Act, which would create an AmeriCorps-style SBA program placing fellows in small businesses in distressed areas.",
+    "source": "https://davids.house.gov/media/press-releases/davids-introduces-three-bills-lower-housing-costs-back-main-street"
+   },
+   {
+    "text": "Introduced the Teaching with Technology Act, which would set up an office at NIST to research and share proven methods for using new classroom technology.",
+    "source": "https://davids.house.gov/media/press-releases/davids-introduces-three-bills-lower-housing-costs-back-main-street"
+   }
+  ],
+  "themes": [
+   "cost",
+   "corruption",
+   "schools",
+   "tech"
+  ],
+  "firsts": [
+   {
+    "text": "First Native American woman to chair a full congressional committee (House Small Business Committee, 120th Congress), as stated in her office's release",
+    "source": "https://davids.house.gov/media/press-releases/us-rep-sharice-davids-elected-chair-us-house-committee-small-business-120th"
+   }
+  ],
+  "add_sources": [
+   "https://www.kshb.com/news/local-news/us-rep-sharice-davids-wins-reelection-in-kansas-3rd-district",
+   "https://www.kcur.org/politics-elections-and-government/2026-11-03/kansas-election-results-3rd-district-sharice-davids",
+   "https://davids.house.gov/media/press-releases/davids-introduces-three-bills-lower-housing-costs-back-main-street",
+   "https://davids.house.gov/media/press-releases/us-rep-sharice-davids-elected-chair-us-house-committee-small-business-120th"
+  ],
+  "note": "Election-night statement quoted by KSHB and KCUR (Nov 3, 2026), focused on fighting corruption and lowering costs. Elected chair of the House Small Business Committee for the 120th Congress (Dec 10, 2026 release); the 'first' claim is her office's own wording."
+ },
+ {
+  "id": "house-la-01",
+  "searched": true,
+  "speech": {
+   "kind": "written statement",
+   "url": "https://www.wafb.com/2026/11/04/scalise-seek-gops-house-leadership-position-help-ward-off-socialists/?outputType=amp",
+   "date": "2026-11-04",
+   "quote": "I am ready to lead on day one and chart our path back to the majority.",
+   "quote_source": "https://www.wafb.com/2026/11/04/scalise-seek-gops-house-leadership-position-help-ward-off-socialists/?outputType=amp"
+  },
+  "proposals": [
+   {
+    "text": "Announced on November 4 that he would run for Republican Leader in the new Congress with the goal of winning back the House majority.",
+    "source": "https://www.wafb.com/2026/11/04/scalise-seek-gops-house-leadership-position-help-ward-off-socialists/?outputType=amp"
+   },
+   {
+    "text": "Urged Congress in December 2026 to pass permitting reform that he says would cut approval times for housing, power lines and energy projects from about five years to three or four.",
+    "source": "https://scalise.house.gov/press-releases/scalise-permitting-reform-will-lower-costs-for-families"
+   }
+  ],
+  "themes": [
+   "cost",
+   "process"
+  ],
+  "add_sources": [
+   "https://www.wafb.com/2026/11/04/scalise-seek-gops-house-leadership-position-help-ward-off-socialists/?outputType=amp",
+   "https://www.wwno.org/politics/2026-11-03/rep-steve-scalise-reelected-to-u-s-house-for-10th-full-term",
+   "https://scalise.house.gov/press-releases/scalise-permitting-reform-will-lower-costs-for-families"
+  ],
+  "note": "Statement of Nov 4 (WAFB) called the election 'far worse than any of us expected' and announced his run for Republican Leader; WWNO (Nov 3) reports election-night remarks and a 10th full term. Rep. LaHood's House site has a Nov 10, 2026 statement on the election of Jim Jordan as Republican Leader, which suggests Scalise did not win that post; not confirmed directly. No bill he introduced found on the first page of his press releases."
+ },
+ {
+  "id": "house-ma-03",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the CLAIM Act with Rep. Balint and Sens. Blumenthal and Schiff, which would hold AI developers liable for harm caused by their autonomous AI agents.",
+    "source": "https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3878"
+   },
+   {
+    "text": "Released a discussion draft of FRONTIER Act 2.0, building on a bill that would require leading AI labs to open their systems to independent evaluators and report critical safety incidents to the Commerce Department.",
+    "source": "https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3886"
+   },
+   {
+    "text": "Introduced, with Rep. Neal Dunn, a reauthorization of the Pandemic and All-Hazards Preparedness Act to strengthen biodefense and disaster readiness.",
+    "source": "https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3872"
+   },
+   {
+    "text": "Her Youth Poisoning Protection Act, which would ban consumer sales of high-concentration sodium nitrite, passed the House on December 9, 2026 and went to the President.",
+    "source": "https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3879"
+   }
+  ],
+  "themes": [
+   "tech",
+   "health"
+  ],
+  "add_sources": [
+   "https://trahan.house.gov/news"
+  ],
+  "note": "Searched for a 2026 victory statement; none found in results (the Yahoo 'rejected extremism' story appears to be from 2022 and was not used). Her House news page has no election-night statement. Proposals from her House news page summaries (Nov-Dec 2026); individual releases not opened."
+ },
+ {
+  "id": "house-md-01",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://marylandmatters.org/2026/11/07/andy-harris-survived-another-blue-wave-but-what-now/",
+   "date": "2026-11-03",
+   "quote": "The blue wave did not hit the 1st Congressional District",
+   "quote_source": "https://marylandmatters.org/2026/11/07/andy-harris-survived-another-blue-wave-but-what-now/"
+  },
+  "add_sources": [
+   "https://marylandmatters.org/2026/11/07/andy-harris-survived-another-blue-wave-but-what-now/",
+   "https://marylandmatters.org/2026/11/04/harris-holds-on-against-spirited-challenge-from-schwartz-other-house-members-cruise-to-wins/",
+   "https://harris.house.gov/"
+  ],
+  "note": "Remarks to reporters at his Cambridge watch party, reported by Maryland Matters (Nov 7, 2026). He told Capital News Service the Freedom Caucus 'will come back probably bigger than ever' and said he is not backing a successor as its chair. No specific bills or agenda found: the article says he named none, and his House site home page lists no bill he sponsored (only applause releases on H-2B visas, Honga River dredging and USDA relief)."
+ },
+ {
+  "id": "house-md-08",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Co-introduced with Rep. Young Kim the BARK Act, which would encourage pet suppliers to donate usable leftover food and supplies to animal shelters with liability protection; it passed the House on December 16, 2026.",
+    "source": "https://raskin.house.gov/press-releases?id=9F3DA7A7-B9F8-4E0E-B695-6FC1457F3EC5"
+   },
+   {
+    "text": "Co-introduced with Rep. Houlahan the Stop Censoring Military Families Act, which would restore books removed from Defense Department schools.",
+    "source": "https://raskin.house.gov/press-releases?id=C22AB964-EB02-43DC-B4AC-0221EA9ACA75"
+   },
+   {
+    "text": "In December 2026 demanded, with Rep. Houlahan, records on a $5.7 million no-bid Pentagon schools contract awarded to a firm with no prior federal contracting experience.",
+    "source": "https://raskin.house.gov/press-releases?id=C22AB964-EB02-43DC-B4AC-0221EA9ACA75"
+   }
+  ],
+  "themes": [
+   "schools",
+   "corruption"
+  ],
+  "add_sources": [
+   "https://raskin.house.gov/press-releases?id=9F3DA7A7-B9F8-4E0E-B695-6FC1457F3EC5",
+   "https://raskin.house.gov/press-releases?id=C22AB964-EB02-43DC-B4AC-0221EA9ACA75"
+  ],
+  "note": "Searched Maryland winners' statements: Maryland Matters (Nov 4) reports him heading for a sixth term with 83% but quotes him nowhere. His House site has no November 2026 or post-election statement. Proposals from his House site."
+ },
+ {
+  "id": "house-mi-06",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Sponsored with Rep. John Moolenaar the Connected Vehicle Security Act (H.R. 8730), which would ban the import and sale of vehicles and connected car technology tied to China or other foreign adversaries; it passed both chambers and went to the President in December 2026.",
+    "source": "https://debbiedingell.house.gov/news/documentsingle.aspx?DocumentID=7699"
+   },
+   {
+    "text": "Introduced the Stop Medical Deepfakes Act, which would ban sharing AI-generated content that poses as doctors or other medical professionals and let the FTC penalize violations.",
+    "source": "https://debbiedingell.house.gov/news/documentsingle.aspx?DocumentID=7671"
+   },
+   {
+    "text": "Introduced with Rep. Kathy Castor legislation to strengthen American solar manufacturing (December 15, 2026).",
+    "source": "https://debbiedingell.house.gov/news/documentsingle.aspx?DocumentID=7694"
+   }
+  ],
+  "themes": [
+   "tech",
+   "health"
+  ],
+  "add_sources": [
+   "https://debbiedingell.house.gov/news/documentsingle.aspx?DocumentID=7699",
+   "https://debbiedingell.house.gov/news/documentsingle.aspx?DocumentID=7671"
+  ],
+  "note": "Searched for a 2026 victory statement; results were AP race-call reposts and 2022/2024 stories (FOX 2 'sixth straight term' piece is from Nov 2024), so no 2026 quote found. Her House site has no November 2026 statement. Solar bill described from its headline only."
+ },
+ {
+  "id": "house-mn-05",
+  "searched": true,
+  "speech": {
+   "kind": "written statement",
+   "url": "https://en.royanews.tv/news/75695",
+   "date": "2026-11-04",
+   "quote": "We will not allow Trump to silence us.",
+   "quote_source": "https://en.royanews.tv/news/75695"
+  },
+  "proposals": [
+   {
+    "text": "Introduced with Rep. Adam Smith the Somalia TPS Act, which would extend temporary protected status for Somali nationals by 18 months, retroactive to March 17, 2026.",
+    "source": "https://omar.house.gov/media/press-releases/representatives-ilhan-omar-adam-smith-introduce-bill-extend-temporary"
+   },
+   {
+    "text": "Reintroduced with Sen. Bernie Sanders and more than 100 colleagues a bill to end child hunger.",
+    "source": "https://omar.house.gov/media/press-releases/news-sanders-omar-more-100-colleagues-introduce-legislation-end-child-hunger"
+   },
+   {
+    "text": "Introduced a resolution to mark December 16 as a national day of awareness for missing and murdered Black women and girls.",
+    "source": "https://omar.house.gov/media/press-releases/rep-ilhan-omar-introduces-resolution-mark-december-16-missing-and-murdered"
+   }
+  ],
+  "themes": [
+   "immigration",
+   "left"
+  ],
+  "add_sources": [
+   "https://en.royanews.tv/news/75695",
+   "https://omar.house.gov/"
+  ],
+  "note": "Victory post on X quoted by Roya News (Nov 4, 2026); her post also said 'Thank you, Minnesota!' Several outlets in results (Fox News, Daily Beast) report she won a fifth term while under federal investigation; not read. Valley News Live (Nov 4) had no post-result quote. Proposals from her House site home page; child hunger bill provisions not described there."
+ },
+ {
+  "id": "house-mo-04",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the PATHS Act (November 19, 2026), which would require a three-year Pentagon pilot offering tutoring, credit recovery and counseling to K-12 students from military families whose schooling was disrupted by moves, deployments or a parent's injury or death.",
+    "source": "https://alford.house.gov/news/documentsingle.aspx?DocumentID=1965"
+   },
+   {
+    "text": "Introduced legislation to strengthen the Small Business Administration's outreach to rural and faith-based communities.",
+    "source": "https://alford.house.gov/news/documentsingle.aspx?DocumentID=1849"
+   },
+   {
+    "text": "Elected Secretary of the House Republican Conference for the 120th Congress, pledging to expand the conference's mentorship programs for new members and chiefs of staff.",
+    "source": "https://alford.house.gov/news/documentsingle.aspx?DocumentID=1951"
+   }
+  ],
+  "themes": [
+   "schools"
+  ],
+  "add_sources": [
+   "https://www.kshb.com/news/local-news/us-rep-mark-alford-to-represent-missouris-4th-district-after-defeating-jordan-herrera",
+   "https://alford.house.gov/news/documentsingle.aspx?DocumentID=1965",
+   "https://alford.house.gov/news/documentsingle.aspx?DocumentID=1951"
+  ],
+  "note": "Searched for a victory statement; KSHB (Nov 3, 2026) reports the win with no Alford quote. No election-night statement on his House site. Elected House Republican Conference Secretary for the 120th Congress (release dated Nov 10, 2026). SBA outreach bill described from its headline only."
+ },
+ {
+  "id": "house-ms-02",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced with Reps. Clyburn and Carter the Working Families Living Wage Act, which would raise the federal minimum wage to $25 an hour within two years, with the tipped minimum at $7.34 and the youth minimum at $14.66.",
+    "source": "https://benniethompson.house.gov/media/press-releases/congressmen-thompson-clyburn-carter-introduce-working-families-living-wage-act"
+   },
+   {
+    "text": "Elected chairman of the House Homeland Security Committee for the new Congress (December 9, 2026).",
+    "source": "https://benniethompson.house.gov/media/press-releases/ranking-member-thompson-statement-being-elected-homeland-security-committee"
+   }
+  ],
+  "themes": [
+   "cost",
+   "left"
+  ],
+  "add_sources": [
+   "https://www.wlox.com/2026/11/04/incumbent-bennie-thompson-wins-2nd-congressional-district-race/",
+   "https://mississippitoday.org/2026/11/03/mississippi-us-house-incumbents-all-reelected/",
+   "https://benniethompson.house.gov/media/press-releases/congressmen-thompson-clyburn-carter-introduce-working-families-living-wage-act"
+  ],
+  "note": "Winner confirmed by WLOX (Nov 4, 2026) and Mississippi Today (Nov 3, 2026): Thompson defeated Republican Ron Eller and independent Bennie Foster. Neither article quotes him or gives vote figures. His House site shows no post-election statement."
+ },
+ {
+  "id": "house-nc-04",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the American Tariff Rebate Act, which would give working households refundable tax credits as relief from tariff costs.",
+    "source": "https://foushee.house.gov/media/press-releases"
+   },
+   {
+    "text": "Sponsored with Rep. James Moylan the SAFE Platforms Act (H.R. 10433), which would require online platforms to build in safety features and answer for fraudulent content such as scams aimed at seniors.",
+    "source": "https://foushee.house.gov/media/press-releases"
+   },
+   {
+    "text": "Introduced the Stealth Bot Prohibition Act with Reps. Laurel Lee and Gus Bilirakis, which would set transparency rules for automated web crawlers and crack down on bots that hide their identity while scraping content.",
+    "source": "https://foushee.house.gov/media/press-releases"
+   },
+   {
+    "text": "Introduced the Stop Prison Price Gouging Act of 2026, which would bar federal prison commissaries from charging above fair market value.",
+    "source": "https://foushee.house.gov/media/press-releases"
+   }
+  ],
+  "themes": [
+   "cost",
+   "tech"
+  ],
+  "add_sources": [
+   "https://foushee.house.gov/media/press-releases",
+   "https://ncnewsline.com/2026/11/10/meet-north-carolinas-us-house-members-for-the-120th-congress/"
+  ],
+  "note": "NC Newsline (Nov 10, 2026) profile has no Foushee quote; it reports she won nearly 80% against Republican Max Ganorkar and is an original cosponsor of Medicare for All. Her House press page has no post-election statement; she is ranking member at a Science Committee space weather hearing (Nov 19). Bills are from 2026 releases (July to October) on her press page."
+ },
+ {
+  "id": "house-ne-01",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Led the House introduction of a national violent offender registry, named for Karly Rain Wood, which would list people convicted of two or more violent crimes on a public registry.",
+    "source": "https://flood.house.gov/media/press-releases/congressman-flood-leads-house-introduction-national-violent-offender-registry"
+   },
+   {
+    "text": "Wrote the HOME Reform Act, enacted in a bipartisan 2026 housing law, which exempts HOME program projects from NEPA review and raises income eligibility.",
+    "source": "https://flood.house.gov/media/press-releases/housing-insurance-chairman-flood-new-housing-law-legislation-american-people"
+   },
+   {
+    "text": "Wrote the Housing Supply Frameworks Act, also in that law, which requires HUD to publish zoning best practices that support housing at every income level.",
+    "source": "https://flood.house.gov/media/press-releases/housing-insurance-chairman-flood-new-housing-law-legislation-american-people"
+   }
+  ],
+  "themes": [
+   "cost"
+  ],
+  "add_sources": [
+   "https://nebraskaexaminer.com/2026/11/04/us-rep-mike-flood-narrowly-wins-reelection-in-1st-district-house-race/",
+   "https://flood.house.gov/media/press-releases/housing-insurance-chairman-flood-new-housing-law-legislation-american-people"
+  ],
+  "note": "Existing election-night quote confirmed on Nebraska Examiner (Nov 4, 2026); he also told opponents' voters 'I'll do my best to earn your trust.' He named no new policies after the result. Proposals are bills from his House site; the housing law release is dated July 11, 2026. Picked by Leader-Elect Jim Jordan to chair the House Republican Conference's Elected Leadership Committee for the 120th Congress (Dec 2, 2026 release)."
+ },
+ {
+  "id": "house-nj-05",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced with Rep. Erin Houchin the bipartisan Task Force to End Financial Abuse Act, aimed at helping domestic violence survivors trapped in debt that abusers took out in their names.",
+    "source": "https://gottheimer.house.gov/"
+   },
+   {
+    "text": "Introduced with Rep. Jen Kiggans the bipartisan Keep Kids Safe Gun Storage Act to promote safe firearm storage and keep guns away from children (December 14, 2026).",
+    "source": "https://gottheimer.house.gov/"
+   },
+   {
+    "text": "Has pushed legislation to require the U.S. Holocaust Memorial Museum to develop a school curriculum on the October 7 attacks and antisemitism.",
+    "source": "https://www.jns.org/news/u-s-news/gottheimer-reelected-in-new-jersey"
+   }
+  ],
+  "add_sources": [
+   "https://www.newsfromthestates.com/article/voters-reelect-rep-josh-gottheimer-sixth-term",
+   "https://www.jns.org/news/u-s-news/gottheimer-reelected-in-new-jersey",
+   "https://newjerseymonitor.com/2026/11/06/nj-democrats-election-day-2026/",
+   "https://gottheimer.house.gov/"
+  ],
+  "note": "Searched for a victory statement: New Jersey Monitor (Nov 6), NJ Monitor via News From the States (Nov 3) and JNS (Nov 3) report his sixth-term win but carry no post-result quote (JNS quotes are from 2025). NJ Monitor gives 62% to 35% over Republican Sean Kirrane. House site shows no November 2026 statement."
+ }
+]

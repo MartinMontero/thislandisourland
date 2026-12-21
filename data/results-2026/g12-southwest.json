@@ -167,8 +167,23 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Sponsored the North Rim Restoration Act (H.R. 5729), which would speed rebuilding of the Grand Canyon's North Rim by streamlining federal contracting; the Senate passed it on Dec. 17, 2026, sending it to the President.",
+     "source": "https://crane.house.gov/2026/12/17/rep-cranes-north-rim-restoration-act-passes-senate-heads-to-presidents-desk/"
+    },
+    {
+     "text": "Introduced the American Made Voting Act of 2026, which would amend the Help America Vote Act to require that voting machines used in federal elections be made in the United States.",
+     "source": "https://crane.house.gov/2026/12/15/rep-crane-introduces-bill-to-require-american-made-american-owned-voting-machines/"
+    },
+    {
+     "text": "Sponsored the USCP Empowerment Act of 2026 (H.R. 3334), which would let the Capitol Police detect and disable drones that threaten the Capitol; the House passed it unanimously.",
+     "source": "https://crane.house.gov/2026/12/16/rep-cranes-bill-empowering-capitol-police-to-counter-drone-threats-unanimously-passes-house/"
+    }
+   ],
+   "themes": [
+    "process"
+   ],
    "fit": "A Republican incumbent held a rural northern Arizona seat by about one point against the national swing.",
    "firsts": [],
    "tier": 2,
@@ -177,9 +192,11 @@
    "sources": [
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Arizona",
     "https://ktar.com/arizona-politics-news/election/arizona-elections-2026-congressional-results",
-    "https://kjzz.org/elections/2026-11-23/arizonas-leaders-certify-midterm-results-counties-dont-claim-fraud"
+    "https://kjzz.org/elections/2026-11-23/arizonas-leaders-certify-midterm-results-counties-dont-claim-fraud",
+    "https://crane.house.gov/"
    ],
-   "notes": "Vote counts from the Wikipedia district page (stored copy retrieved 2026-12-14), which does not cite the official canvass for its tables. Arizona's state canvass was certified Nov 23, 2026 (KJZZ). Percentages match KTAR's AP-based final tally (as of Nov 9, 11:15 a.m. MST, page updated Nov 11) to within 0.1 point. The official Arizona canvass PDF could not be fetched, so these are marked unofficial. Margin about 3,446 votes (1.05 points). No recount reported in sources retrieved. Runner-up Jonathan Nez (D) is a former Navajo Nation president (background not checked this pass)."
+   "notes": "Vote counts from the Wikipedia district page (stored copy retrieved 2026-12-14), which does not cite the official canvass for its tables. Arizona's state canvass was certified Nov 23, 2026 (KJZZ). Percentages match KTAR's AP-based final tally (as of Nov 9, 11:15 a.m. MST, page updated Nov 11) to within 0.1 point. The official Arizona canvass PDF could not be fetched, so these are marked unofficial. Margin about 3,446 votes (1.05 points). No recount reported in sources retrieved. Runner-up Jonathan Nez (D) is a former Navajo Nation president (background not checked this pass). Dec 21 pass: No victory statement found: his House site shows no November 2026 releases or re-election statement. Proposals read from his House site's December 2026 release list (summaries on the home page, individual releases not opened). He also backed the House-passed Stop Insider Trading Act (H.R. 11235); sponsorship not stated.",
+   "searched": true
   },
   {
    "id": "house-az-03",
@@ -410,14 +427,30 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://www.abc15.com/news/community-inspired-journalism/south-tucson/rep-adelita-grijalva-wins-reelection-to-arizonas-7th-congressional-district",
+    "date": "2026-11-04",
+    "quote": "Democrats are not only competitive, but are winning,",
+    "quote_source": "https://www.abc15.com/news/community-inspired-journalism/south-tucson/rep-adelita-grijalva-wins-reelection-to-arizonas-7th-congressional-district"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Named restoring SNAP food assistance and Medicaid for Arizona residents who lost them as a top priority for the new term.",
+     "source": "https://www.abc15.com/news/community-inspired-journalism/south-tucson/rep-adelita-grijalva-wins-reelection-to-arizonas-7th-congressional-district"
+    },
+    {
+     "text": "Introduced America's College Promise Act with Rep. Bobby Scott, which would expand access to tuition-free community college.",
+     "source": "https://grijalva.house.gov/media/press-releases/rep-grijalva-introduces-america-s-college-promise-act-to-expand-access-to-tuition-free-community-college"
+    },
+    {
+     "text": "Introduced the Direct CARE Opportunity Act with Reps. Scott and Lee, which would help meet demand for direct care workers and improve their working conditions.",
+     "source": "https://grijalva.house.gov/media/press-releases/grijalva-scott-lee-introduce-bill-to-invest-in-direct-care-workers"
+    }
+   ],
+   "themes": [
+    "cost",
+    "health"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -426,9 +459,12 @@
    "sources": [
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Arizona",
     "https://ktar.com/arizona-politics-news/election/arizona-elections-2026-congressional-results",
-    "https://kjzz.org/elections/2026-11-23/arizonas-leaders-certify-midterm-results-counties-dont-claim-fraud"
+    "https://kjzz.org/elections/2026-11-23/arizonas-leaders-certify-midterm-results-counties-dont-claim-fraud",
+    "https://www.abc15.com/news/community-inspired-journalism/south-tucson/rep-adelita-grijalva-wins-reelection-to-arizonas-7th-congressional-district",
+    "https://grijalva.house.gov/taxonomy/term/4"
    ],
-   "notes": "Vote counts from the Wikipedia district page (stored copy retrieved 2026-12-14), which does not cite the official canvass for its tables. Arizona's state canvass was certified Nov 23, 2026 (KJZZ). Percentages match KTAR's AP-based final tally (as of Nov 9, 11:15 a.m. MST, page updated Nov 11) to within 0.1 point. The official Arizona canvass PDF could not be fetched, so these are marked unofficial."
+   "notes": "Vote counts from the Wikipedia district page (stored copy retrieved 2026-12-14), which does not cite the official canvass for its tables. Arizona's state canvass was certified Nov 23, 2026 (KJZZ). Percentages match KTAR's AP-based final tally (as of Nov 9, 11:15 a.m. MST, page updated Nov 11) to within 0.1 point. The official Arizona canvass PDF could not be fetched, so these are marked unofficial. Dec 21 pass: KGUN 9/ABC15 (Nov 4, 2026) quotes her election-night remarks on SNAP and Medicaid cuts and Democratic gains. Bills taken from her House press releases (first page, Sept 29 to Oct 22, 2026). Bill details are from release titles and summaries only; the full release texts were not opened.",
+   "searched": true
   },
   {
    "id": "house-az-08",
@@ -459,7 +495,20 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Sponsored Kayleigh's Law, which would give victims of sexual and violent crimes lasting protection from their convicted abusers; the Senate passed it in December 2026.",
+     "source": "https://hamadeh.house.gov/media/press-releases"
+    },
+    {
+     "text": "Introduced the Protecting Vulnerable Patients, Seniors, and Families Act, which would bar federal funds from hospitals and medical providers that facilitate euthanasia.",
+     "source": "https://hamadeh.house.gov/media/press-releases"
+    },
+    {
+     "text": "Sponsored the Improving Emerging Tech Opportunities for Veterans Act (H.R. 7103), aimed at high-tech career opportunities for veterans; it was folded into a veterans package sent to the President in December 2026.",
+     "source": "https://hamadeh.house.gov/media/press-releases"
+    }
+   ],
    "themes": [],
    "fit": "A Republican incumbent held a West Valley seat by about two points.",
    "firsts": [],
@@ -469,9 +518,12 @@
    "sources": [
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Arizona",
     "https://ktar.com/arizona-politics-news/election/arizona-elections-2026-congressional-results",
-    "https://kjzz.org/elections/2026-11-23/arizonas-leaders-certify-midterm-results-counties-dont-claim-fraud"
+    "https://kjzz.org/elections/2026-11-23/arizonas-leaders-certify-midterm-results-counties-dont-claim-fraud",
+    "https://www.kold.com/2026/11/06/republican-incumbent-abe-hamadeh-wins-reelection-bid-us-house-seat/",
+    "https://hamadeh.house.gov/media/press-releases"
    ],
-   "notes": "Vote counts from the Wikipedia district page (stored copy retrieved 2026-12-14), which does not cite the official canvass for its tables. Arizona's state canvass was certified Nov 23, 2026 (KJZZ). Percentages match KTAR's AP-based final tally (as of Nov 9, 11:15 a.m. MST, page updated Nov 11) to within 0.1 point. The official Arizona canvass PDF could not be fetched, so these are marked unofficial. Close: margin about 6,820 votes (2.4 points)."
+   "notes": "Vote counts from the Wikipedia district page (stored copy retrieved 2026-12-14), which does not cite the official canvass for its tables. Arizona's state canvass was certified Nov 23, 2026 (KJZZ). Percentages match KTAR's AP-based final tally (as of Nov 9, 11:15 a.m. MST, page updated Nov 11) to within 0.1 point. The official Arizona canvass PDF could not be fetched, so these are marked unofficial. Close: margin about 6,820 votes (2.4 points). Dec 21 pass: Searched for a victory statement: KOLD/AZFamily (Nov 6, 2026) report the 51.3% win but carry no quote from him. Proposals from the hamadeh.house.gov press-release list.",
+   "searched": true
   },
   {
    "id": "house-az-09",
@@ -721,25 +773,58 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://www.newsfromthestates.com/article/colorados-joe-neguse-elected-assistant-speaker-us-house",
+    "date": "2026-11-18",
+    "quote": "I'm deeply grateful to my colleagues for electing me to serve in this role",
+    "quote_source": "https://www.newsfromthestates.com/article/colorados-joe-neguse-elected-assistant-speaker-us-house"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the MediKids Act (November 2026), which would automatically enroll every child and young adult under 26 in Medicaid's full preventive-care benefit regardless of income or immigration status.",
+     "source": "https://neguse.house.gov/media/press-releases/rep-neguse-introduces-medikids-bill-guaranteeing-healthcare-every-child"
+    },
+    {
+     "text": "Announced a plan to eliminate the Interior Deputy Secretary's salary after the Bureau of Land Management sold oil and gas leases on Colorado's Roan Plateau.",
+     "source": "https://neguse.house.gov/media/press-releases/rep-neguse-announces-plan-eliminate-interior-deputy-secretarys-salary-after"
+    },
+    {
+     "text": "Pushed four Colorado-led bills into the final bipartisan Farm Bill, including reauthorizations of the Joint Chiefs forest partnership and the Collaborative Forest Landscape Restoration Program.",
+     "source": "https://neguse.house.gov/media/press-releases/rep-neguse-secures-final-passage-four-colorado-led-bills-bipartisan-farm-bill"
+    },
+    {
+     "text": "Was named chair of House Democrats' Task Force on Corruption, Accountability, and Litigation.",
+     "source": "https://neguse.house.gov/media/press-releases/assistant-speaker-elect-neguse-chair-house-democrats-task-force-corruption"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "health"
+   ],
    "fit": null,
-   "firsts": [],
+   "firsts": [
+    {
+     "text": "Will be the youngest member of Congress to ever hold the role of assistant speaker (as reported by Colorado Newsline).",
+     "source": "https://www.newsfromthestates.com/article/colorados-joe-neguse-elected-assistant-speaker-us-house"
+    },
+    {
+     "text": "Described as Colorado's highest-ranking lawmaker in modern history (as reported by theGrio).",
+     "source": "https://thegrio.com/2026/11/19/joe-neguse-assistant-speaker-house/"
+    }
+   ],
    "tier": 2,
    "profiled_on_site": false,
    "verification": "reported",
    "sources": [
     "https://www.bhfs.com/wp-content/uploads/2026/11/Updated-Colorado-2026-Election-Results-and-Analysis_FINAL.pdf",
     "https://www.kunc.org/news/2026-11-30/colorado-certifies-november-election-results-nearly-2-74-million-ballots-cast",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Colorado"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Colorado",
+    "https://neguse.house.gov/media",
+    "https://neguse.house.gov/media/press-releases/joe-neguse-elected-assistant-speaker-us-house-representatives",
+    "https://thegrio.com/2026/11/19/joe-neguse-assistant-speaker-house/"
    ],
-   "notes": "Colorado certified its Nov 3 results on Nov 27, 2026 (KUNC), but the official certified tables could not be fetched in this pass; figures are preliminary percentages from the Brownstein Hyatt Farber Schreck client alert dated Nov 4, 2026 (no vote counts given)."
+   "notes": "Colorado certified its Nov 3 results on Nov 27, 2026 (KUNC), but the official certified tables could not be fetched in this pass; figures are preliminary percentages from the Brownstein Hyatt Farber Schreck client alert dated Nov 4, 2026 (no vote counts given). Dec 21 pass: No election-night statement on his own House race found (official media page from Nov 18 on, one search). House Democrats unanimously elected him assistant speaker on Nov 18, 2026, the No. 4 post in the incoming Democratic majority (Colorado Newsline); the quote is from that day, not a victory statement on the Nov 3 race.",
+   "searched": true
   },
   {
    "id": "house-co-03",
@@ -980,8 +1065,19 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Reintroduced a bipartisan bill to bring faster internet to Colorado's mountain towns.",
+     "source": "https://pettersen.house.gov/news/documentsingle.aspx?DocumentID=2037"
+    },
+    {
+     "text": "Introduced a bill to give local lenders tools to protect customers from scams and cyberattacks.",
+     "source": "https://pettersen.house.gov/news/documentsingle.aspx?DocumentID=2030"
+    }
+   ],
+   "themes": [
+    "tech"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -990,9 +1086,11 @@
    "sources": [
     "https://www.bhfs.com/wp-content/uploads/2026/11/Updated-Colorado-2026-Election-Results-and-Analysis_FINAL.pdf",
     "https://www.kunc.org/news/2026-11-30/colorado-certifies-november-election-results-nearly-2-74-million-ballots-cast",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Colorado"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Colorado",
+    "https://pettersen.house.gov/"
    ],
-   "notes": "Colorado certified its Nov 3 results on Nov 27, 2026 (KUNC), but the official certified tables could not be fetched in this pass; figures are preliminary percentages from the Brownstein Hyatt Farber Schreck client alert dated Nov 4, 2026 (no vote counts given)."
+   "notes": "Colorado certified its Nov 3 results on Nov 27, 2026 (KUNC), but the official certified tables could not be fetched in this pass; figures are preliminary percentages from the Brownstein Hyatt Farber Schreck client alert dated Nov 4, 2026 (no vote counts given). Dec 21 pass: No victory statement found: one targeted search returned only 2024 stories (Denver7's piece is from 2024 and has no Pettersen quote); her House home page (read now) shows no election statement. Proposals are from House release titles dated Dec 9 and Dec 16, 2026 (the page shows no year, retrieved Dec 16, 2026); no bill numbers or details given. Her press releases listing page failed to load.",
+   "searched": true
   },
   {
    "id": "house-co-08",
@@ -1220,14 +1318,21 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "written statement",
+    "url": "https://susielee.house.gov/media/press-releases/house-democrats-pass-lees-amendment-enact-committee-chair-term-limits-first",
+    "date": "2026-12-09",
+    "quote": "the status quo is not working",
+    "quote_source": "https://susielee.house.gov/media/press-releases/house-democrats-pass-lees-amendment-enact-committee-chair-term-limits-first"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Won adoption on Dec. 9, 2026 of her House Democratic Caucus rule limiting committee chairs and ranking members to four terms (eight years), with a 60% caucus vote needed for a waiver.",
+     "source": "https://susielee.house.gov/media/press-releases/house-democrats-pass-lees-amendment-enact-committee-chair-term-limits-first"
+    }
+   ],
+   "themes": [
+    "process"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -1236,9 +1341,11 @@
    "sources": [
     "https://thenevadaindependent.com/elections/2026/general/results/key-races",
     "https://www.bhfs.com/wp-content/uploads/2026/11/SG-FINAL-Nevada-2026-Election-Results-and-Analysis.pdf",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Nevada"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Nevada",
+    "https://susielee.house.gov/media/press-releases/house-democrats-pass-lees-amendment-enact-committee-chair-term-limits-first"
    ],
-   "notes": "Vote counts from The Nevada Independent's results pages, which label the data as Nevada Secretary of State results but give no as-of time and do not say whether they are certified; percentages computed here from those counts over all listed candidates (including 'None of These Candidates' where shown). Early figures in the Brownstein Hyatt Farber Schreck alert of Nov 4 differ somewhat. Certified statewide canvass not fetched in this pass. Jon Kamerath (Independent American) 6,344."
+   "notes": "Vote counts from The Nevada Independent's results pages, which label the data as Nevada Secretary of State results but give no as-of time and do not say whether they are certified; percentages computed here from those counts over all listed candidates (including 'None of These Candidates' where shown). Early figures in the Brownstein Hyatt Farber Schreck alert of Nov 4 differ somewhat. Certified statewide canvass not fetched in this pass. Jon Kamerath (Independent American) 6,344. Dec 21 pass: Not an election-night statement: the quote is from her Dec. 9, 2026 House release, where she says voters 'sent a clear message' after the election; full sentence is 15 words, so a fragment is used. No election-night remarks found on her House site. The release calls this the first change to committee leader term limits since 2007; it is a caucus rule, not a bill.",
+   "searched": true
   },
   {
    "id": "house-nv-04",

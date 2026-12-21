@@ -413,14 +413,30 @@
    },
    "special_circumstances": "Held under the 2022 district lines after a Sept 25, 2026 U.S. Supreme Court ruling; primaries had used the 2025 map.",
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "written statement",
+    "url": "https://stlpr.org/government-politics-issues/2026-11-03/missouri-congressional-races",
+    "date": "2026-11-03",
+    "quote": "Over the last two years, we've delivered better, more accountable representation,",
+    "quote_source": "https://stlpr.org/government-politics-issues/2026-11-03/missouri-congressional-races"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Led the Gateway Partnership Act, signed into law in December 2026, which gives the Arch Park Foundation a formal role in private events at Gateway Arch park to raise revenue for it.",
+     "source": "https://bell.house.gov/media/press-releases/congressman-bell-delivers-gateway-partnership-act-signed-law-unlocking-new"
+    },
+    {
+     "text": "Introduced a bill with Rep. Josh Riley to fund labs and greenhouses by pairing nonprofit research institutes with land-grant universities.",
+     "source": "https://bell.house.gov/media/press-releases/representatives-bell-and-riley-introduce-legislation-strengthen-agricultural"
+    },
+    {
+     "text": "Introduced a bill with Reps. Keating and McBride requiring quarterly reports on covert Russian attacks on NATO allies.",
+     "source": "https://bell.house.gov/media/press-releases/representatives-bell-keating-mcbride-introduce-bill-track-covert-russian"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "health"
+   ],
    "fit": "Incumbent party held the seat.",
    "firsts": [],
    "tier": 2,
@@ -429,9 +445,12 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/MO",
     "https://www.newstribune.com/news/2026/nov/03/nov-3-election-results-missouri-state-federal-and-circuit-court-offices/",
-    "https://news.ballotpedia.org/2026/09/28/supreme-court-rules-missouri-must-use-old-maps-for-nov-3-elections-not-maps-used-in-congressional-primaries/"
+    "https://news.ballotpedia.org/2026/09/28/supreme-court-rules-missouri-must-use-old-maps-for-nov-3-elections-not-maps-used-in-congressional-primaries/",
+    "https://stlpr.org/government-politics-issues/2026-11-03/missouri-congressional-races",
+    "https://bell.house.gov/media/press-releases"
    ],
-   "notes": "Missouri SOS certified 4 Dec 2026 per Green Papers; News Tribune election-night/SOS feed shows slightly lower, earlier totals. Missouri SOS results page not read directly. Bell beat former Rep. Cori Bush in the Aug 4 primary. Map: the U.S. Supreme Court ruled Sept 25, 2026 that Missouri must use its 2022 districts for the Nov 3 general election, not the 2025 mid-decade map used in the Aug 4 primaries (Ballotpedia News). Missouri Independent reports the GOP effort to redraw the 5th District to flip it was defeated; referendum vote totals not read. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches."
+   "notes": "Missouri SOS certified 4 Dec 2026 per Green Papers; News Tribune election-night/SOS feed shows slightly lower, earlier totals. Missouri SOS results page not read directly. Bell beat former Rep. Cori Bush in the Aug 4 primary. Map: the U.S. Supreme Court ruled Sept 25, 2026 that Missouri must use its 2022 districts for the Nov 3 general election, not the 2025 mid-decade map used in the Aug 4 primaries (Ballotpedia News). Missouri Independent reports the GOP effort to redraw the 5th District to flip it was defeated; referendum vote totals not read. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches. Dec 21 pass: St. Louis Public Radio (Nov 3, 2026) quotes his election-night statement, which also accuses the administration of attacking health care and voting rights and enriching itself; no pledges named. Proposals are from his House releases (Nov 13 to Dec 15, 2026).",
+   "searched": true
   },
   {
    "id": "house-mo-02",
@@ -568,8 +587,23 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the PATHS Act (November 19, 2026), which would require a three-year Pentagon pilot offering tutoring, credit recovery and counseling to K-12 students from military families whose schooling was disrupted by moves, deployments or a parent's injury or death.",
+     "source": "https://alford.house.gov/news/documentsingle.aspx?DocumentID=1965"
+    },
+    {
+     "text": "Introduced legislation to strengthen the Small Business Administration's outreach to rural and faith-based communities.",
+     "source": "https://alford.house.gov/news/documentsingle.aspx?DocumentID=1849"
+    },
+    {
+     "text": "Elected Secretary of the House Republican Conference for the 120th Congress, pledging to expand the conference's mentorship programs for new members and chiefs of staff.",
+     "source": "https://alford.house.gov/news/documentsingle.aspx?DocumentID=1951"
+    }
+   ],
+   "themes": [
+    "schools"
+   ],
    "fit": "Incumbent party held the seat.",
    "firsts": [],
    "tier": 2,
@@ -578,9 +612,13 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/MO",
     "https://www.newstribune.com/news/2026/nov/03/nov-3-election-results-missouri-state-federal-and-circuit-court-offices/",
-    "https://news.ballotpedia.org/2026/09/28/supreme-court-rules-missouri-must-use-old-maps-for-nov-3-elections-not-maps-used-in-congressional-primaries/"
+    "https://news.ballotpedia.org/2026/09/28/supreme-court-rules-missouri-must-use-old-maps-for-nov-3-elections-not-maps-used-in-congressional-primaries/",
+    "https://www.kshb.com/news/local-news/us-rep-mark-alford-to-represent-missouris-4th-district-after-defeating-jordan-herrera",
+    "https://alford.house.gov/news/documentsingle.aspx?DocumentID=1965",
+    "https://alford.house.gov/news/documentsingle.aspx?DocumentID=1951"
    ],
-   "notes": "Missouri SOS certified 4 Dec 2026 per Green Papers; News Tribune election-night/SOS feed shows slightly lower, earlier totals. Missouri SOS results page not read directly. Map: the U.S. Supreme Court ruled Sept 25, 2026 that Missouri must use its 2022 districts for the Nov 3 general election, not the 2025 mid-decade map used in the Aug 4 primaries (Ballotpedia News). Missouri Independent reports the GOP effort to redraw the 5th District to flip it was defeated; referendum vote totals not read. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches."
+   "notes": "Missouri SOS certified 4 Dec 2026 per Green Papers; News Tribune election-night/SOS feed shows slightly lower, earlier totals. Missouri SOS results page not read directly. Map: the U.S. Supreme Court ruled Sept 25, 2026 that Missouri must use its 2022 districts for the Nov 3 general election, not the 2025 mid-decade map used in the Aug 4 primaries (Ballotpedia News). Missouri Independent reports the GOP effort to redraw the 5th District to flip it was defeated; referendum vote totals not read. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches. Dec 21 pass: Searched for a victory statement; KSHB (Nov 3, 2026) reports the win with no Alford quote. No election-night statement on his House site. Elected House Republican Conference Secretary for the 120th Congress (release dated Nov 10, 2026). SBA outreach bill described from its headline only.",
+   "searched": true
   },
   {
    "id": "house-mo-05",
@@ -611,8 +649,19 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Reintroduced, with Rep. Sydney Kamlager-Dove and Sen. Cory Booker, a three-bill package (Nov. 20, 2026) that would authorize $210 million for federal prison job training, bar discrimination and retaliation against incarcerated workers, and extend workplace safety law to them.",
+     "source": "https://cleaver.house.gov/media-center/press-releases/cleaver-booker-kamlager-dove-reintroduce-bill-package-end-exploitation"
+    },
+    {
+     "text": "Backs the Quindaro Townsite National Historic Landmark Act, with Reps. Sharice Davids and Derek Schmidt, which would make the Quindaro Townsite in Kansas City, Kansas a National Historic Landmark; it cleared the Natural Resources Committee on Nov. 18, 2026.",
+     "source": "https://cleaver.house.gov/media-center/press-releases/quindaro-townsite-national-historic-landmark-act-passes-out-natural"
+    }
+   ],
+   "themes": [
+    "left"
+   ],
    "fit": "Democratic hold of the Kansas City seat that the blocked 2025 map had been drawn to flip; held under the 2022 lines.",
    "firsts": [],
    "tier": 2,
@@ -623,9 +672,12 @@
     "https://www.newstribune.com/news/2026/nov/03/nov-3-election-results-missouri-state-federal-and-circuit-court-offices/",
     "https://www.kshb.com/news/local-news/us-rep-emanuel-cleaver-defeats-rick-brattin-for-missouris-5th-district",
     "https://news.ballotpedia.org/2026/09/28/supreme-court-rules-missouri-must-use-old-maps-for-nov-3-elections-not-maps-used-in-congressional-primaries/",
-    "https://missouriindependent.com/2026/11/03/democrat-fred-wellman-ousts-republican-ann-wagner-in-missouri-congressional-upset/"
+    "https://missouriindependent.com/2026/11/03/democrat-fred-wellman-ousts-republican-ann-wagner-in-missouri-congressional-upset/",
+    "https://www.kctv5.com/2026/11/04/emanuel-cleaver-wins-us-house-district-5-race-missouri/",
+    "https://cleaver.house.gov/media-center/press-releases/cleaver-booker-kamlager-dove-reintroduce-bill-package-end-exploitation"
    ],
-   "notes": "Missouri SOS certified 4 Dec 2026 per Green Papers; News Tribune election-night/SOS feed shows slightly lower, earlier totals. Missouri SOS results page not read directly. Map: the U.S. Supreme Court ruled Sept 25, 2026 that Missouri must use its 2022 districts for the Nov 3 general election, not the 2025 mid-decade map used in the Aug 4 primaries (Ballotpedia News). Missouri Independent reports the GOP effort to redraw the 5th District to flip it was defeated; referendum vote totals not read. Missouri Independent: the 2025 map had been drawn to flip this seat; under the 2022 lines Cleaver won by more than in 2024, and Brattin made only a token effort. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches."
+   "notes": "Missouri SOS certified 4 Dec 2026 per Green Papers; News Tribune election-night/SOS feed shows slightly lower, earlier totals. Missouri SOS results page not read directly. Map: the U.S. Supreme Court ruled Sept 25, 2026 that Missouri must use its 2022 districts for the Nov 3 general election, not the 2025 mid-decade map used in the Aug 4 primaries (Ballotpedia News). Missouri Independent reports the GOP effort to redraw the 5th District to flip it was defeated; referendum vote totals not read. Missouri Independent: the 2025 map had been drawn to flip this seat; under the 2022 lines Cleaver won by more than in 2024, and Brattin made only a token effort. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches. Dec 21 pass: No victory statement found: KSHB and KCTV5 election-night stories carry no quotes from him (KCTV5 paraphrases his campaign focus on grocery and fuel costs and Social Security and Medicare), and his House home page has no re-election statement. Lead House sponsorship of the prison-labor bills and the Quindaro bill was not stated.",
+   "searched": true
   },
   {
    "id": "house-mo-06",
@@ -797,7 +849,12 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Introduced the Modern Skies Act, which would invest in updating air traffic control, rebuilding aging aviation infrastructure and improving airports.",
+     "source": "https://mann.house.gov/media/press-releases/rep-mann-introduces-modern-skies-act-update-americas-aviation-system"
+    }
+   ],
    "themes": [],
    "fit": "Incumbent party held the seat.",
    "firsts": [],
@@ -806,9 +863,12 @@
    "verification": "confirmed",
    "sources": [
     "https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf",
-    "https://www.thegreenpapers.com/G26/KS"
+    "https://www.thegreenpapers.com/G26/KS",
+    "https://www.newsfromthestates.com/node/436371",
+    "https://mann.house.gov/media/press-releases"
    ],
-   "notes": "Kansas SOS official vote totals PDF read; Green Papers gives certification as 1 Dec 2026. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches."
+   "notes": "Kansas SOS official vote totals PDF read; Green Papers gives certification as 1 Dec 2026. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches. Dec 21 pass: No victory statement found: Kansas Reflector (via News From The States, Nov 3, 2026) quotes the other three Kansas winners but has only a pre-election rally quote from Mann; one targeted search found mostly 2024 items. His House releases (May 20 to Dec 8, 2026) show one bill he introduced and none on the election.",
+   "searched": true
   },
   {
    "id": "house-ks-02",
@@ -839,7 +899,24 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Sponsored the Criminal History Access Act, which helps state agencies run fuller background checks on police officers; the President signed it on Nov 23, 2026.",
+     "source": "https://schmidt.house.gov/media/press-releases"
+    },
+    {
+     "text": "Led a bill to designate the Quindaro Townsite in Kansas City, Kansas, as a National Historic Landmark; it cleared the House Natural Resources Committee in November 2026.",
+     "source": "https://schmidt.house.gov/media/press-releases"
+    },
+    {
+     "text": "Introduced, with Rep. Julie Johnson, the Senator Robert J. Dole Greatest Generation Education Program bill (Jul 2026), a World War II education initiative.",
+     "source": "https://schmidt.house.gov/media/press-releases"
+    },
+    {
+     "text": "Co-led the ABLE MATCH Act with Rep. Debbie Dingell (Jul 2026) to help more people with disabilities build savings in ABLE accounts.",
+     "source": "https://schmidt.house.gov/media/press-releases"
+    }
+   ],
    "themes": [],
    "fit": "Republican hold; Schmidt won by about 6 points, closer than the other Kansas Republican seats.",
    "firsts": [],
@@ -848,9 +925,11 @@
    "verification": "confirmed",
    "sources": [
     "https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf",
-    "https://www.thegreenpapers.com/G26/KS"
+    "https://www.thegreenpapers.com/G26/KS",
+    "https://schmidt.house.gov/media/press-releases"
    ],
-   "notes": "Kansas SOS official vote totals PDF read; Green Papers gives certification as 1 Dec 2026. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches."
+   "notes": "Kansas SOS official vote totals PDF read; Green Papers gives certification as 1 Dec 2026. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches. Dec 21 pass: Searched for a victory statement (House press list Jun-Nov 2026): none found; no Kansas news search was spent.",
+   "searched": true
   },
   {
    "id": "house-ks-03",
@@ -875,24 +954,52 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "written statement",
+    "url": "https://www.kshb.com/news/local-news/us-rep-sharice-davids-wins-reelection-in-kansas-3rd-district",
+    "date": "2026-11-03",
+    "quote": "It remains the absolute honor of my life to serve the Third District",
+    "quote_source": "https://www.kshb.com/news/local-news/us-rep-sharice-davids-wins-reelection-in-kansas-3rd-district"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the Delivering Americans Affordable Homes Act, which would let the Postal Service lease underused property for housing, with at least 20 percent of units affordable.",
+     "source": "https://davids.house.gov/media/press-releases/davids-introduces-three-bills-lower-housing-costs-back-main-street"
+    },
+    {
+     "text": "Introduced the Entrepreneurship Corps for National Service Act, which would create an AmeriCorps-style SBA program placing fellows in small businesses in distressed areas.",
+     "source": "https://davids.house.gov/media/press-releases/davids-introduces-three-bills-lower-housing-costs-back-main-street"
+    },
+    {
+     "text": "Introduced the Teaching with Technology Act, which would set up an office at NIST to research and share proven methods for using new classroom technology.",
+     "source": "https://davids.house.gov/media/press-releases/davids-introduces-three-bills-lower-housing-costs-back-main-street"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "cost",
+    "schools",
+    "tech"
+   ],
    "fit": "Incumbent party held the seat.",
-   "firsts": [],
+   "firsts": [
+    {
+     "text": "First Native American woman to chair a full congressional committee (House Small Business Committee, 120th Congress), as stated in her office's release",
+     "source": "https://davids.house.gov/media/press-releases/us-rep-sharice-davids-elected-chair-us-house-committee-small-business-120th"
+    }
+   ],
    "tier": 2,
    "profiled_on_site": false,
    "verification": "confirmed",
    "sources": [
     "https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf",
-    "https://www.thegreenpapers.com/G26/KS"
+    "https://www.thegreenpapers.com/G26/KS",
+    "https://www.kshb.com/news/local-news/us-rep-sharice-davids-wins-reelection-in-kansas-3rd-district",
+    "https://www.kcur.org/politics-elections-and-government/2026-11-03/kansas-election-results-3rd-district-sharice-davids",
+    "https://davids.house.gov/media/press-releases/davids-introduces-three-bills-lower-housing-costs-back-main-street",
+    "https://davids.house.gov/media/press-releases/us-rep-sharice-davids-elected-chair-us-house-committee-small-business-120th"
    ],
-   "notes": "Kansas SOS official vote totals PDF read; Green Papers gives certification as 1 Dec 2026. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches."
+   "notes": "Kansas SOS official vote totals PDF read; Green Papers gives certification as 1 Dec 2026. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches. Dec 21 pass: Election-night statement quoted by KSHB and KCUR (Nov 3, 2026), focused on fighting corruption and lowering costs. Elected chair of the House Small Business Committee for the 120th Congress (Dec 10, 2026 release); the 'first' claim is her office's own wording.",
+   "searched": true
   },
   {
    "id": "house-ks-04",
@@ -923,8 +1030,19 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Sponsored, with Rep. Jimmy Panetta, the EFIN Verification Act, which would require a real-time IRS check that a tax preparer's electronic filing number is active before a return can be e-filed, to stop fraudulent returns; it passed the House 355-9 in December 2026 inside the tax administration package H.R. 11373.",
+     "source": "https://estes.house.gov/news/documentsingle.aspx?DocumentID=7714"
+    },
+    {
+     "text": "Led a bipartisan letter with Reps. Suzan DelBene and Adrian Smith urging the European Union to drop a proposed digital services tax (Dec. 10, 2026).",
+     "source": "https://estes.house.gov/news/documentsingle.aspx?DocumentID=7711"
+    }
+   ],
+   "themes": [
+    "tech"
+   ],
    "fit": "Incumbent party held the seat.",
    "firsts": [],
    "tier": 2,
@@ -932,9 +1050,11 @@
    "verification": "confirmed",
    "sources": [
     "https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf",
-    "https://www.thegreenpapers.com/G26/KS"
+    "https://www.thegreenpapers.com/G26/KS",
+    "https://estes.house.gov/news/documentsingle.aspx?DocumentID=7714"
    ],
-   "notes": "Kansas SOS official vote totals PDF read; Green Papers gives certification as 1 Dec 2026. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches."
+   "notes": "Kansas SOS official vote totals PDF read; Green Papers gives certification as 1 Dec 2026. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches. Dec 21 pass: No victory statement found: his House home page (December 2026 releases) has none and no November items. He also demanded a briefing on a Kansas unemployment system outage (Dec. 14, 2026).",
+   "searched": true
   },
   {
    "id": "senate-ks",
@@ -1079,8 +1199,23 @@
     "quote": "This seat belongs to the people that live here",
     "quote_source": "https://www.newsfromthestates.com/node/436817"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Led the House introduction of a national violent offender registry, named for Karly Rain Wood, which would list people convicted of two or more violent crimes on a public registry.",
+     "source": "https://flood.house.gov/media/press-releases/congressman-flood-leads-house-introduction-national-violent-offender-registry"
+    },
+    {
+     "text": "Wrote the HOME Reform Act, enacted in a bipartisan 2026 housing law, which exempts HOME program projects from NEPA review and raises income eligibility.",
+     "source": "https://flood.house.gov/media/press-releases/housing-insurance-chairman-flood-new-housing-law-legislation-american-people"
+    },
+    {
+     "text": "Wrote the Housing Supply Frameworks Act, also in that law, which requires HUD to publish zoning best practices that support housing at every income level.",
+     "source": "https://flood.house.gov/media/press-releases/housing-insurance-chairman-flood-new-housing-law-legislation-american-people"
+    }
+   ],
+   "themes": [
+    "cost"
+   ],
    "fit": "Republican hold with a plurality (49.7%) and a margin of about 3 points; the Nebraska Examiner called it a narrow win.",
    "firsts": [],
    "tier": 2,
@@ -1089,9 +1224,11 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/NE",
     "https://www.newsfromthestates.com/node/436817",
-    "https://nebraskaexaminer.com/2026/11/04/us-rep-mike-flood-narrowly-wins-reelection-in-1st-district-house-race/"
+    "https://nebraskaexaminer.com/2026/11/04/us-rep-mike-flood-narrowly-wins-reelection-in-1st-district-house-race/",
+    "https://flood.house.gov/media/press-releases/housing-insurance-chairman-flood-new-housing-law-legislation-american-people"
    ],
-   "notes": "Green Papers lists Nebraska SOS returns certified 1 Dec 2026. Won with a plurality, under 50%. The Nebraska SOS district page did not load for this agent. Nebraska Examiner: Flood attributed the narrower margin to voter frustration over affordability. A Dec 1 WOWT piece asked whether the district is becoming a battleground."
+   "notes": "Green Papers lists Nebraska SOS returns certified 1 Dec 2026. Won with a plurality, under 50%. The Nebraska SOS district page did not load for this agent. Nebraska Examiner: Flood attributed the narrower margin to voter frustration over affordability. A Dec 1 WOWT piece asked whether the district is becoming a battleground. Dec 21 pass: Existing election-night quote confirmed on Nebraska Examiner (Nov 4, 2026); he also told opponents' voters 'I'll do my best to earn your trust.' He named no new policies after the result. Proposals are bills from his House site; the housing law release is dated July 11, 2026. Picked by Leader-Elect Jim Jordan to chair the House Republican Conference's Elected Leadership Committee for the 120th Congress (Dec 2, 2026 release).",
+   "searched": true
   },
   {
    "id": "house-ne-02",
@@ -1164,17 +1301,30 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Sponsored the Main Street Pharmacy Access Act, which would let Medicare pay pharmacists to test and treat common illnesses such as respiratory infections, leaving scope of practice to the states; it was folded into the Health Care Extenders and Improvement Act, which passed the House on Dec. 14, 2026.",
+     "source": "https://adriansmith.house.gov/media/press-releases/smith-praises-house-passage-health-care-extenders-and-improvement-act"
+    },
+    {
+     "text": "Joined Reps. Ron Estes and Suzan DelBene in a bipartisan letter urging the European Union to drop a proposed digital services tax (Dec. 10, 2026).",
+     "source": "https://estes.house.gov/news/documentsingle.aspx?DocumentID=7711"
+    }
+   ],
+   "themes": [
+    "health"
+   ],
    "fit": "Incumbent party held the seat.",
    "firsts": [],
    "tier": 2,
    "profiled_on_site": false,
    "verification": "reported",
    "sources": [
-    "https://www.thegreenpapers.com/G26/NE"
+    "https://www.thegreenpapers.com/G26/NE",
+    "https://adriansmith.house.gov/media/press-releases/smith-praises-house-passage-health-care-extenders-and-improvement-act"
    ],
-   "notes": "Green Papers lists Nebraska SOS returns certified 1 Dec 2026. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches."
+   "notes": "Green Papers lists Nebraska SOS returns certified 1 Dec 2026. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches. Dec 21 pass: No victory statement found: his House home page (December 2026 releases) has none. The EU letter is known from the Estes home page listing (which names 'Estes, DelBene, Smith'); the release itself was not opened.",
+   "searched": true
   },
   {
    "id": "senate-ne",
@@ -1654,17 +1804,31 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Co-led, with Rep. Josh Harder, a bipartisan bill to amend the BAAJA permitting law over concerns about its effect on tribal sovereignty; it passed the House on Dec. 10, 2026 and went to the President (provisions not listed).",
+     "source": "https://cole.house.gov/media/press-releases/cole-harder-bill-strengthen-baaja-heads-president-trumps-desk"
+    },
+    {
+     "text": "Sponsored the House-passed bill (Dec. 9, 2026) to keep the government open and enact the Military Construction-Veterans Affairs and Legislative Branch spending bills.",
+     "source": "https://cole.house.gov/media/press-releases/coles-bill-keep-government-open-and-enact-military-construction-and-veterans"
+    }
+   ],
+   "themes": [
+    "federalism",
+    "process"
+   ],
    "fit": "Incumbent party held the seat.",
    "firsts": [],
    "tier": 2,
    "profiled_on_site": false,
    "verification": "reported",
    "sources": [
-    "https://www.thegreenpapers.com/G26/OK"
+    "https://www.thegreenpapers.com/G26/OK",
+    "https://cole.house.gov/media/press-releases/cole-harder-bill-strengthen-baaja-heads-president-trumps-desk"
    ],
-   "notes": "Green Papers cites State Election Board returns certified circa 1 Dec 2026. Oklahoma Election Board results page did not list figures in a readable form. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches."
+   "notes": "Green Papers cites State Election Board returns certified circa 1 Dec 2026. Oklahoma Election Board results page did not list figures in a readable form. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches. Dec 21 pass: No victory statement found: his House home page (December 2026 releases) has none and no November items. The second item is from a release title only.",
+   "searched": true
   },
   {
    "id": "house-ok-05",

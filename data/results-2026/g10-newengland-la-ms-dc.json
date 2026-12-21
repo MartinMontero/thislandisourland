@@ -35,14 +35,35 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://www.wamc.org/news/2026-11-05/fresh-off-re-election-win-mass-congressman-neal-weighs-in-on-early-priorities-for-upcoming-term",
+    "date": "2026-11-05",
+    "quote": "The breadth of this victory was most extraordinary",
+    "quote_source": "https://www.wamc.org/news/2026-11-05/fresh-off-re-election-win-mass-congressman-neal-weighs-in-on-early-priorities-for-upcoming-term"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Said he wants to extend the Affordable Care Act premium tax credits.",
+     "source": "https://www.wamc.org/news/2026-11-05/fresh-off-re-election-win-mass-congressman-neal-weighs-in-on-early-priorities-for-upcoming-term"
+    },
+    {
+     "text": "Said he wants to reverse the president's cuts to hospitals.",
+     "source": "https://www.wamc.org/news/2026-11-05/fresh-off-re-election-win-mass-congressman-neal-weighs-in-on-early-priorities-for-upcoming-term"
+    },
+    {
+     "text": "Said he wants to make sure Social Security stays solvent and pensions are secure.",
+     "source": "https://www.wamc.org/news/2026-11-05/fresh-off-re-election-win-mass-congressman-neal-weighs-in-on-early-priorities-for-upcoming-term"
+    },
+    {
+     "text": "Said that, through the Ways and Means Committee, he wants to examine what DOGE did.",
+     "source": "https://www.wamc.org/news/2026-11-05/fresh-off-re-election-win-mass-congressman-neal-weighs-in-on-early-priorities-for-upcoming-term"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "cost",
+    "health"
+   ],
    "fit": "Safe Democratic seat held by the incumbent; all nine Massachusetts seats stayed Democratic.",
    "firsts": [],
    "tier": 2,
@@ -50,9 +71,13 @@
    "verification": "reported",
    "sources": [
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Massachusetts",
-    "https://www.foxnews.com/elections/2026/midterm-results/state/massachusetts"
+    "https://www.foxnews.com/elections/2026/midterm-results/state/massachusetts",
+    "https://www.wamc.org/news/2026-11-05/fresh-off-re-election-win-mass-congressman-neal-weighs-in-on-early-priorities-for-upcoming-term",
+    "https://www.wamc.org/news/2026-11-03/election-2026-massachusetts-richard-neal-wins-reelection-congress",
+    "https://www.wbur.org/news/2026/11/04/richard-neal-wins-reelection-western-massachusetts"
    ],
-   "notes": "Figures from the Wikipedia results table (stored copy retrieved 2026-12-14); the page does not say whether they are certified. The AP call for this seat is confirmed on the Fox News/AP results page. Official Massachusetts results (electionstats.state.ma.us) could not be read in this session. Neal beat Jeromie Whalen in the Sept. 1 Democratic primary, 54.0% to 45.9%. The page's 'total votes' cell (219,664) does not match the candidate counts; percentages match the candidate counts."
+   "notes": "Figures from the Wikipedia results table (stored copy retrieved 2026-12-14); the page does not say whether they are certified. The AP call for this seat is confirmed on the Fox News/AP results page. Official Massachusetts results (electionstats.state.ma.us) could not be read in this session. Neal beat Jeromie Whalen in the Sept. 1 Democratic primary, 54.0% to 45.9%. The page's 'total votes' cell (219,664) does not match the candidate counts; percentages match the candidate counts. Dec 21 pass: WAMC interview published Nov 5, 2026. It says Neal is primed to retake the Ways and Means Committee gavel in the Democratic majority. He named no bill numbers. The WAMC Nov 3 and WBUR Nov 4 stories were found in search but not read.",
+   "searched": true
   },
   {
    "id": "house-ma-02",
@@ -77,14 +102,27 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "written statement",
+    "url": "https://mcgovern.house.gov/news/documentsingle.aspx?DocumentID=400475",
+    "date": "2026-12-09",
+    "quote": "We will send big, bold bills to the House Floor.",
+    "quote_source": "https://mcgovern.house.gov/news/documentsingle.aspx?DocumentID=400475"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Co-leads, with Rep. Nicole Malliotakis, the Medically Tailored Home-Delivered Meals Program Pilot Act (H.R. 5439), a six-year Medicare pilot at 40 hospitals delivering nutritionist-designed meals to patients with diet-related disease after discharge; it cleared Ways and Means in Sep 2026.",
+     "source": "https://mcgovern.house.gov/news/documentsingle.aspx?DocumentID=400458"
+    },
+    {
+     "text": "As incoming Rules Committee chairman (elected by House Democrats Dec 9, 2026), pledged to allow open debate and bring bills to the floor on lowering health care and living costs and ending tariffs.",
+     "source": "https://mcgovern.house.gov/news/documentsingle.aspx?DocumentID=400475"
+    }
+   ],
+   "themes": [
+    "cost",
+    "health",
+    "process"
+   ],
    "fit": "Safe Democratic seat held by the incumbent; all nine Massachusetts seats stayed Democratic.",
    "firsts": [],
    "tier": 2,
@@ -92,9 +130,13 @@
    "verification": "reported",
    "sources": [
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Massachusetts",
-    "https://www.foxnews.com/elections/2026/midterm-results/state/massachusetts"
+    "https://www.foxnews.com/elections/2026/midterm-results/state/massachusetts",
+    "https://mcgovern.house.gov/news/documentquery.aspx?DocumentTypeID=2472",
+    "https://mcgovern.house.gov/news/documentsingle.aspx?DocumentID=400475",
+    "https://mcgovern.house.gov/news/documentsingle.aspx?DocumentID=400458"
    ],
-   "notes": "Figures from the Wikipedia results table (stored copy retrieved 2026-12-14); the page does not say whether they are certified. The AP call for this seat is confirmed on the Fox News/AP results page. Official Massachusetts results (electionstats.state.ma.us) could not be read in this session. No major-party opponent; the only other entry was write-ins (5,409, 2.26%). The Wikipedia results table mislabels the winner as 'Richard Neal (incumbent)'; the district text names McGovern as the incumbent and nominee. Treat the vote count as unverified."
+   "notes": "Figures from the Wikipedia results table (stored copy retrieved 2026-12-14); the page does not say whether they are certified. The AP call for this seat is confirmed on the Fox News/AP results page. Official Massachusetts results (electionstats.state.ma.us) could not be read in this session. No major-party opponent; the only other entry was write-ins (5,409, 2.26%). The Wikipedia results table mislabels the winner as 'Richard Neal (incumbent)'; the district text names McGovern as the incumbent and nominee. Treat the vote count as unverified. Dec 21 pass: No election-night statement found on his House site. The statement used is his Dec 9, 2026 release after House Democrats elected him chairman of the Rules Committee for the 120th Congress; it does not mention the November election. Its stated aims are general (no named bills).",
+   "searched": true
   },
   {
    "id": "house-ma-03",
@@ -125,8 +167,28 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the CLAIM Act with Rep. Balint and Sens. Blumenthal and Schiff, which would hold AI developers liable for harm caused by their autonomous AI agents.",
+     "source": "https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3878"
+    },
+    {
+     "text": "Released a discussion draft of FRONTIER Act 2.0, building on a bill that would require leading AI labs to open their systems to independent evaluators and report critical safety incidents to the Commerce Department.",
+     "source": "https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3886"
+    },
+    {
+     "text": "Introduced, with Rep. Neal Dunn, a reauthorization of the Pandemic and All-Hazards Preparedness Act to strengthen biodefense and disaster readiness.",
+     "source": "https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3872"
+    },
+    {
+     "text": "Her Youth Poisoning Protection Act, which would ban consumer sales of high-concentration sodium nitrite, passed the House on December 9, 2026 and went to the President.",
+     "source": "https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3879"
+    }
+   ],
+   "themes": [
+    "health",
+    "tech"
+   ],
    "fit": "Safe Democratic seat held by the incumbent; all nine Massachusetts seats stayed Democratic.",
    "firsts": [],
    "tier": 2,
@@ -134,9 +196,11 @@
    "verification": "reported",
    "sources": [
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Massachusetts",
-    "https://www.foxnews.com/elections/2026/midterm-results/state/massachusetts"
+    "https://www.foxnews.com/elections/2026/midterm-results/state/massachusetts",
+    "https://trahan.house.gov/news"
    ],
-   "notes": "Figures from the Wikipedia results table (stored copy retrieved 2026-12-14); the page does not say whether they are certified. The AP call for this seat is confirmed on the Fox News/AP results page. Official Massachusetts results (electionstats.state.ma.us) could not be read in this session. Independent Dennis R. Conlon 6,727 (2.51%). The page's 'total votes' cell (219,664) does not match the candidate counts."
+   "notes": "Figures from the Wikipedia results table (stored copy retrieved 2026-12-14); the page does not say whether they are certified. The AP call for this seat is confirmed on the Fox News/AP results page. Official Massachusetts results (electionstats.state.ma.us) could not be read in this session. Independent Dennis R. Conlon 6,727 (2.51%). The page's 'total votes' cell (219,664) does not match the candidate counts. Dec 21 pass: Searched for a 2026 victory statement; none found in results (the Yahoo 'rejected extremism' story appears to be from 2022 and was not used). Her House news page has no election-night statement. Proposals from her House news page summaries (Nov-Dec 2026); individual releases not opened.",
+   "searched": true
   },
   {
    "id": "house-ma-04",
@@ -167,8 +231,28 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced, with Rep. Jay Obernolte, the Doctors Decide Act (Dec. 11, 2026), which would require Medicare Part D, Medicaid and CHIP insurers to rule on drug prior-authorization requests within 72 hours (24 if urgent), have doctors make those calls and make approvals last at least a year.",
+     "source": "https://auchincloss.house.gov/media/press-releases/rep-auchincloss-obernolte-introduce-doctors-decide-act"
+    },
+    {
+     "text": "Introduced the BIOSIM Act (Dec. 2, 2026), which would bar insurer and drugmaker rebate deals that keep lower-cost biosimilar drugs off formularies.",
+     "source": "https://auchincloss.house.gov/media/press-releases/auchincloss-bipartisan-prescription-drug-bills"
+    },
+    {
+     "text": "Introduced the Making Chronic Care Medications Affordable Act, which would let high-deductible plans paired with Health Savings Accounts cover drugs for conditions like asthma and diabetes before the deductible is met.",
+     "source": "https://auchincloss.house.gov/media/press-releases/auchincloss-bipartisan-prescription-drug-bills"
+    },
+    {
+     "text": "Introduced the Supporting American Generic Drug Manufacturing Act, which would let eligible domestic generic drug makers file FDA applications 30 days before foreign competitors.",
+     "source": "https://auchincloss.house.gov/media/press-releases/auchincloss-bipartisan-prescription-drug-bills"
+    }
+   ],
+   "themes": [
+    "cost",
+    "health"
+   ],
    "fit": "Safe Democratic seat held by the incumbent; all nine Massachusetts seats stayed Democratic.",
    "firsts": [],
    "tier": 2,
@@ -176,9 +260,12 @@
    "verification": "reported",
    "sources": [
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Massachusetts",
-    "https://www.foxnews.com/elections/2026/midterm-results/state/massachusetts"
+    "https://www.foxnews.com/elections/2026/midterm-results/state/massachusetts",
+    "https://auchincloss.house.gov/media/press-releases/rep-auchincloss-obernolte-introduce-doctors-decide-act",
+    "https://auchincloss.house.gov/media/press-releases/auchincloss-bipartisan-prescription-drug-bills"
    ],
-   "notes": "Figures from the Wikipedia results table (stored copy retrieved 2026-12-14); the page does not say whether they are certified. The AP call for this seat is confirmed on the Fox News/AP results page. Official Massachusetts results (electionstats.state.ma.us) could not be read in this session. Auchincloss beat Jason Poulos in the Democratic primary, 73.1% to 26.8%."
+   "notes": "Figures from the Wikipedia results table (stored copy retrieved 2026-12-14); the page does not say whether they are certified. The AP call for this seat is confirmed on the Fox News/AP results page. Official Massachusetts results (electionstats.state.ma.us) could not be read in this session. Auchincloss beat Jason Poulos in the Democratic primary, 73.1% to 26.8%. Dec 21 pass: No victory statement found: his House home page (December 2026) has no re-election statement. The Dec. 2 bills were introduced with bipartisan colleagues; lead sponsorship of each was not stated. He held a town hall where union members backed the BAAJA permitting bill (Dec. 7, 2026).",
+   "searched": true
   },
   {
    "id": "house-ma-05",
@@ -303,9 +390,11 @@
    "verification": "reported",
    "sources": [
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Massachusetts",
-    "https://www.foxnews.com/elections/2026/midterm-results/state/massachusetts"
+    "https://www.foxnews.com/elections/2026/midterm-results/state/massachusetts",
+    "https://lynch.house.gov/press-releases"
    ],
-   "notes": "Figures from the Wikipedia results table (stored copy retrieved 2026-12-14); the page does not say whether they are certified. The AP call for this seat is confirmed on the Fox News/AP results page. Official Massachusetts results (electionstats.state.ma.us) could not be read in this session. Independent Rasheed Nicholas Walters 11,030 (3.76%). Lynch beat Patrick Roath in the Democratic primary, 55.6% to 44.2%, the closest House primary in the state."
+   "notes": "Figures from the Wikipedia results table (stored copy retrieved 2026-12-14); the page does not say whether they are certified. The AP call for this seat is confirmed on the Fox News/AP results page. Official Massachusetts results (electionstats.state.ma.us) could not be read in this session. Independent Rasheed Nicholas Walters 11,030 (3.76%). Lynch beat Patrick Roath in the Democratic primary, 55.6% to 44.2%, the closest House primary in the state. Dec 21 pass: Searched, none found. One combined Massachusetts search returned Neal stories and primary coverage only. His House press releases page served only Sept 2023 to May 2024 items (118th Congress), so no 119th Congress bills could be confirmed there.",
+   "searched": true
   },
   {
    "id": "house-ma-09",
@@ -336,7 +425,20 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Introduced, with Rep. Brian Fitzpatrick, the Designating the Russian Federation as a State Sponsor of Terrorism Act (Oct 2025), which would require the Secretary of State to designate Russia a state sponsor of terrorism unless abducted Ukrainian children are returned.",
+     "source": "https://keating.house.gov/media/press-releases"
+    },
+    {
+     "text": "Reintroduced the Ukraine War Risk Insurance Act of 2025 with Reps. McGovern and Quigley, which would provide war-risk insurance to commercial ships trading with Ukraine.",
+     "source": "https://keating.house.gov/media/press-releases"
+    },
+    {
+     "text": "Joined Rep. Jim Costa in leading a Dec 2, 2026 letter, signed by 38 members, calling for special envoy Steve Witkoff's removal from Ukraine peace talks.",
+     "source": "https://costa.house.gov/media/press-releases"
+    }
+   ],
    "themes": [],
    "fit": "Safe Democratic seat held by the incumbent; all nine Massachusetts seats stayed Democratic.",
    "firsts": [],
@@ -345,9 +447,11 @@
    "verification": "reported",
    "sources": [
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Massachusetts",
-    "https://www.foxnews.com/elections/2026/midterm-results/state/massachusetts"
+    "https://www.foxnews.com/elections/2026/midterm-results/state/massachusetts",
+    "https://keating.house.gov/media/press-releases"
    ],
-   "notes": "Figures from the Wikipedia results table (stored copy retrieved 2026-12-14); the page does not say whether they are certified. The AP call for this seat is confirmed on the Fox News/AP results page. Official Massachusetts results (electionstats.state.ma.us) could not be read in this session. Keating beat Craig Swallow in the Democratic primary, 77.5% to 22.4%."
+   "notes": "Figures from the Wikipedia results table (stored copy retrieved 2026-12-14); the page does not say whether they are certified. The AP call for this seat is confirmed on the Fox News/AP results page. Official Massachusetts results (electionstats.state.ma.us) could not be read in this session. Keating beat Craig Swallow in the Democratic primary, 77.5% to 22.4%. Dec 21 pass: Searched for a victory statement (House press list, latest item Sep 15, 2026): none found; no Massachusetts news search was spent. His House site posts few releases; the most recent bills found are from 2025 (119th Congress).",
+   "searched": true
   },
   {
    "id": "house-ma-06",
@@ -880,23 +984,38 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://www.newsfromthestates.com/article/pingree-sails-victory-maines-1st-district",
+    "date": "2026-11-03",
+    "quote": "to end the war, to get rid of the tariffs",
+    "quote_source": "https://www.newsfromthestates.com/article/pingree-sails-victory-maines-1st-district"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Said on election night that, with Democrats in the House majority, her priorities are to end the war with Iran, remove the tariffs and cut funding for ICE.",
+     "source": "https://www.newsfromthestates.com/article/pingree-sails-victory-maines-1st-district"
+    },
+    {
+     "text": "Sponsored the Asylum Seeker Work Authorization Act (2023 version), which would let asylum seekers get a work permit 30 days after applying and end two-year permit renewals.",
+     "source": "https://pingree.house.gov/legislation/asylum-seeker-work-authorization-act.htm"
+    }
+   ],
+   "themes": [
+    "cost",
+    "immigration"
+   ],
    "fit": "Safe Democratic seat held by the incumbent.",
    "firsts": [],
    "tier": 2,
    "profiled_on_site": false,
    "verification": "reported",
    "sources": [
-    "https://www.newsfromthestates.com/node/439653"
+    "https://www.newsfromthestates.com/node/439653",
+    "https://www.newsfromthestates.com/article/pingree-sails-victory-maines-1st-district",
+    "https://www.nhpr.org/2026-11-03/chellie-pingree-wins-10th-term-in-maines-1st-congressional-district"
    ],
-   "notes": "Totals are the certified figures as reported by Maine Morning Star (republished by News From The States, Nov. 23, 2026). The Secretary of State's result files could not be opened in this session. Percentages computed here from the reported candidate totals."
+   "notes": "Totals are the certified figures as reported by Maine Morning Star (republished by News From The States, Nov. 23, 2026). The Secretary of State's result files could not be opened in this session. Percentages computed here from the reported candidate totals. Dec 21 pass: Election-night remarks in Portland quoted by Maine Morning Star (via News From The States, Nov. 3, 2026) and Maine Public (Nicole Ogrysko, via NHPR). She won a 10th term. Her House site's asylum bill page refers to the 2023 bill; a 119th Congress version was not confirmed. Her daughter Hannah Pingree won the governor's race the same night (WBUR).",
+   "searched": true
   },
   {
    "id": "house-me-02",
@@ -1319,14 +1438,26 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "written statement",
+    "url": "https://www.wafb.com/2026/11/04/scalise-seek-gops-house-leadership-position-help-ward-off-socialists/?outputType=amp",
+    "date": "2026-11-04",
+    "quote": "ready to lead on day one and chart our path back to the majority",
+    "quote_source": "https://www.wafb.com/2026/11/04/scalise-seek-gops-house-leadership-position-help-ward-off-socialists/?outputType=amp"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Announced on November 4 that he would run for Republican Leader in the new Congress with the goal of winning back the House majority.",
+     "source": "https://www.wafb.com/2026/11/04/scalise-seek-gops-house-leadership-position-help-ward-off-socialists/?outputType=amp"
+    },
+    {
+     "text": "Urged Congress in December 2026 to pass permitting reform that he says would cut approval times for housing, power lines and energy projects from about five years to three or four.",
+     "source": "https://scalise.house.gov/press-releases/scalise-permitting-reform-will-lower-costs-for-families"
+    }
+   ],
+   "themes": [
+    "cost",
+    "process"
+   ],
    "fit": "Safe Republican seat held by the House Majority Leader under the map redrawn in May 2026; won outright in the Nov. 3 open primary.",
    "firsts": [],
    "tier": 2,
@@ -1334,9 +1465,13 @@
    "verification": "reported",
    "sources": [
     "https://www.foxnews.com/elections/2026/midterm-results/state/louisiana",
-    "https://lailluminator.com/2026/12/12/firment-miguez/"
+    "https://lailluminator.com/2026/12/12/firment-miguez/",
+    "https://www.wafb.com/2026/11/04/scalise-seek-gops-house-leadership-position-help-ward-off-socialists/?outputType=amp",
+    "https://www.wwno.org/politics/2026-11-03/rep-steve-scalise-reelected-to-u-s-house-for-10th-full-term",
+    "https://scalise.house.gov/press-releases/scalise-permitting-reform-will-lower-costs-for-families"
    ],
-   "notes": "AP figures at 100% reporting on the Fox News results page; not certified. Republican Randall Arrington 9,776 (3.71%) and E. Liddy Glass 4,279 (1.62%) also ran on the single open-primary ballot. Victory statement and priorities: not searched (budget)."
+   "notes": "AP figures at 100% reporting on the Fox News results page; not certified. Republican Randall Arrington 9,776 (3.71%) and E. Liddy Glass 4,279 (1.62%) also ran on the single open-primary ballot. Victory statement and priorities: not searched (budget). Dec 21 pass: Statement of Nov 4 (WAFB) called the election 'far worse than any of us expected' and announced his run for Republican Leader; WWNO (Nov 3) reports election-night remarks and a 10th full term. Rep. LaHood's House site has a Nov 10, 2026 statement on the election of Jim Jordan as Republican Leader, which suggests Scalise did not win that post; not confirmed directly. No bill he introduced found on the first page of his press releases.",
+   "searched": true
   },
   {
    "id": "house-la-03",
@@ -1367,8 +1502,15 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Asked Speaker Mike Johnson and Senate Leader John Thune in a Dec. 7, 2026 letter to let House members offer amendments to the Senate's Protect College Sports Act instead of passing it under a closed rule.",
+     "source": "https://clayhiggins.house.gov/2026/12/07/higgins-calls-on-speaker-johnson-and-leader-thune-to-preserve-house-input-on-protect-college-sports-act/"
+    }
+   ],
+   "themes": [
+    "process"
+   ],
    "fit": "Safe Republican seat held by the incumbent under the map redrawn in May 2026.",
    "firsts": [],
    "tier": 2,
@@ -1376,9 +1518,11 @@
    "verification": "reported",
    "sources": [
     "https://www.foxnews.com/elections/2026/midterm-results/state/louisiana",
-    "https://lailluminator.com/2026/12/12/firment-miguez/"
+    "https://lailluminator.com/2026/12/12/firment-miguez/",
+    "https://clayhiggins.house.gov/2026/12/07/higgins-calls-on-speaker-johnson-and-leader-thune-to-preserve-house-input-on-protect-college-sports-act/"
    ],
-   "notes": "Louisiana held open ('jungle') House primaries on Nov. 3 after Gov. Jeff Landry postponed the spring party primaries following Louisiana v. Callais; a majority wins outright. The Louisiana Illuminator reports the incumbent 'easily retained' the seat on Nov. 3; vote totals not obtained before the fetch budget ran out. AP called the seat for the incumbent (Fox News results page), but vote totals were not shown there."
+   "notes": "Louisiana held open ('jungle') House primaries on Nov. 3 after Gov. Jeff Landry postponed the spring party primaries following Louisiana v. Callais; a majority wins outright. The Louisiana Illuminator reports the incumbent 'easily retained' the seat on Nov. 3; vote totals not obtained before the fetch budget ran out. AP called the seat for the incumbent (Fox News results page), but vote totals were not shown there. Dec 21 pass: No victory statement found: his House home page (December 2026 releases) has none and names no bill he sponsored. The one item is a letter, not a bill. The stored page's metadata date (Sept. 2025) conflicts with its December 2026 releases.",
+   "searched": true
   },
   {
    "id": "house-la-04",
@@ -1403,14 +1547,26 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://www.euronews.com/2026/11/04/we-will-take-back-the-house-in-2028-us-house-speaker-johnson-promises-republican-comeback",
+    "date": "2026-11-04",
+    "quote": "come 2028, we will take back the House and we will finish this job",
+    "quote_source": "https://www.euronews.com/2026/11/04/we-will-take-back-the-house-in-2028-us-house-speaker-johnson-promises-republican-comeback"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "As outgoing Speaker, brought the Bipartisan American Affordability and Jobs Act of 2026, a permitting overhaul for energy, transmission and infrastructure projects, to passage in the House on December 1, 2026.",
+     "source": "https://mikejohnson.house.gov/news/documentsingle.aspx?DocumentID=2957"
+    },
+    {
+     "text": "Said on December 9, 2026 that the House would keep the government open and avoid a shutdown while finishing the 119th Congress's remaining business.",
+     "source": "https://mikejohnson.house.gov/news/documentsingle.aspx?DocumentID=2959"
+    }
+   ],
+   "themes": [
+    "cost",
+    "process"
+   ],
    "fit": "Safe Republican seat held by the incumbent under the map redrawn in May 2026.",
    "firsts": [],
    "tier": 2,
@@ -1418,9 +1574,13 @@
    "verification": "reported",
    "sources": [
     "https://www.foxnews.com/elections/2026/midterm-results/state/louisiana",
-    "https://lailluminator.com/2026/12/12/firment-miguez/"
+    "https://lailluminator.com/2026/12/12/firment-miguez/",
+    "https://www.gpb.org/news/2026/11/04/mike-johnson-will-step-aside-top-house-republican-next-congress",
+    "https://www.euronews.com/2026/11/04/we-will-take-back-the-house-in-2028-us-house-speaker-johnson-promises-republican-comeback",
+    "https://mikejohnson.house.gov/media/videos"
    ],
-   "notes": "Louisiana held open ('jungle') House primaries on Nov. 3 after Gov. Jeff Landry postponed the spring party primaries following Louisiana v. Callais; a majority wins outright. The Louisiana Illuminator reports the incumbent 'easily retained' the seat on Nov. 3; vote totals not obtained before the fetch budget ran out. AP called the seat for the incumbent (Fox News results page), but vote totals were not shown there."
+   "notes": "Louisiana held open ('jungle') House primaries on Nov. 3 after Gov. Jeff Landry postponed the spring party primaries following Louisiana v. Callais; a majority wins outright. The Louisiana Illuminator reports the incumbent 'easily retained' the seat on Nov. 3; vote totals not obtained before the fetch budget ran out. AP called the seat for the incumbent (Fox News results page), but vote totals were not shown there. Dec 21 pass: Election-night remarks to supporters in Shreveport (Euronews, Nov 4, 2026), given as Republicans lost the House; he also said 'it looks like history will be kept tonight' (GPB/NPR, Nov 4). GPB reports he would not seek to stay on as House Republican leader in the new Congress. Neither story covers his own LA-4 result in detail. His official news list (Oct 29 to Dec 16, 2026) includes a Dec 15 farewell address as Speaker; no bills he introduced are listed.",
+   "searched": true
   },
   {
    "id": "house-la-02",
@@ -1771,8 +1931,20 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced with Reps. Clyburn and Carter the Working Families Living Wage Act, which would raise the federal minimum wage to $25 an hour within two years, with the tipped minimum at $7.34 and the youth minimum at $14.66.",
+     "source": "https://benniethompson.house.gov/media/press-releases/congressmen-thompson-clyburn-carter-introduce-working-families-living-wage-act"
+    },
+    {
+     "text": "Elected chairman of the House Homeland Security Committee for the new Congress (December 9, 2026).",
+     "source": "https://benniethompson.house.gov/media/press-releases/ranking-member-thompson-statement-being-elected-homeland-security-committee"
+    }
+   ],
+   "themes": [
+    "cost",
+    "left"
+   ],
    "fit": "Seat held by the incumbent's party.",
    "firsts": [],
    "tier": 2,
@@ -1780,9 +1952,13 @@
    "verification": "reported",
    "sources": [
     "https://www.foxnews.com/elections/2026/midterm-results/state/mississippi",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Mississippi"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Mississippi",
+    "https://www.wlox.com/2026/11/04/incumbent-bennie-thompson-wins-2nd-congressional-district-race/",
+    "https://mississippitoday.org/2026/11/03/mississippi-us-house-incumbents-all-reelected/",
+    "https://benniethompson.house.gov/media/press-releases/congressmen-thompson-clyburn-carter-introduce-working-families-living-wage-act"
    ],
-   "notes": "Winner's name inferred from two fetched sources, not read directly: the Fox News/AP results page's seat breakdown lists this seat as a D win, and Wikipedia (stored copy 2026-12-07) lists Bennie Thompson as the only D nominee. Vote totals were not shown on the Fox page and were not obtained. Check before publishing. Runner-up is the other major-party nominee per Wikipedia; not confirmed as second place."
+   "notes": "Winner's name inferred from two fetched sources, not read directly: the Fox News/AP results page's seat breakdown lists this seat as a D win, and Wikipedia (stored copy 2026-12-07) lists Bennie Thompson as the only D nominee. Vote totals were not shown on the Fox page and were not obtained. Check before publishing. Runner-up is the other major-party nominee per Wikipedia; not confirmed as second place. Dec 21 pass: Winner confirmed by WLOX (Nov 4, 2026) and Mississippi Today (Nov 3, 2026): Thompson defeated Republican Ron Eller and independent Bennie Foster. Neither article quotes him or gives vote figures. His House site shows no post-election statement.",
+   "searched": true
   },
   {
    "id": "house-ms-03",
@@ -1813,7 +1989,12 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Introduced a resolution honoring veterans on Veterans Day 2026 (Nov. 10, 2026; no other details given).",
+     "source": "https://guest.house.gov/media/press-releases/press-release-congressman-michael-guest-introduces-resolution-honor-veterans"
+    }
+   ],
    "themes": [],
    "fit": "Seat held by the incumbent's party.",
    "firsts": [],
@@ -1822,9 +2003,11 @@
    "verification": "reported",
    "sources": [
     "https://www.foxnews.com/elections/2026/midterm-results/state/mississippi",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Mississippi"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Mississippi",
+    "https://guest.house.gov/"
    ],
-   "notes": "Winner's name inferred from two fetched sources, not read directly: the Fox News/AP results page's seat breakdown lists this seat as a R win, and Wikipedia (stored copy 2026-12-07) lists Michael Guest as the only R nominee. Vote totals were not shown on the Fox page and were not obtained. Check before publishing. Runner-up is the other major-party nominee per Wikipedia; not confirmed as second place."
+   "notes": "Winner's name inferred from two fetched sources, not read directly: the Fox News/AP results page's seat breakdown lists this seat as a R win, and Wikipedia (stored copy 2026-12-07) lists Michael Guest as the only R nominee. Vote totals were not shown on the Fox page and were not obtained. Check before publishing. Runner-up is the other major-party nominee per Wikipedia; not confirmed as second place. Dec 21 pass: No victory statement found and no substantive bill found: his House home page lists only a Nov. 10, 2026 Veterans Day resolution and an Oct. 30 rail-bridge grant release. The home page confirms he is the sitting member; the earlier note's caution about his name being inferred still applies to the race result.",
+   "searched": true
   },
   {
    "id": "house-ms-04",

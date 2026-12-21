@@ -817,8 +817,28 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the Federal Land Data Center Safeguards and Community Protection Act (Dec. 10, 2026), which would require data centers on Defense and Energy Department land to run on solar, wind or geothermal power, sign community benefit agreements and stay three miles from homes.",
+     "source": "https://escobar.house.gov/news/documentsingle.aspx?DocumentID=3440"
+    },
+    {
+     "text": "Introduced the Data Center Tax Abuse Prevention Act, which would fine companies 100% of any research tax credit improperly claimed for data centers over 50 megawatts and require disclosure to the IRS.",
+     "source": "https://escobar.house.gov/news/documentsingle.aspx?DocumentID=3440"
+    },
+    {
+     "text": "Introduced the Ducks and Geese Protection Act (Nov. 12, 2026), which would make it illegal to knowingly force-feed ducks or geese to produce foie gras.",
+     "source": "https://escobar.house.gov/news/documentsingle.aspx?DocumentID=3409"
+    },
+    {
+     "text": "Backs the bipartisan Dignity Act immigration overhaul, which she said had more than 50 House supporters as of Nov. 18, 2026.",
+     "source": "https://escobar.house.gov/news/documentsingle.aspx?DocumentID=3418"
+    }
+   ],
+   "themes": [
+    "immigration",
+    "tech"
+   ],
    "fit": "",
    "firsts": [],
    "tier": 2,
@@ -826,9 +846,11 @@
    "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/TX",
-    "https://electionresults.sos.state.tx.us/results.html"
+    "https://electionresults.sos.state.tx.us/results.html",
+    "https://escobar.house.gov/news/documentsingle.aspx?DocumentID=3440"
    ],
-   "notes": "Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out."
+   "notes": "Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Dec 21 pass: No victory statement found: her House home page (Nov-Dec 2026 releases) has no re-election statement. The foie gras and Dignity Act items are from home-page summaries; those releases were not opened.",
+   "searched": true
   },
   {
    "id": "house-tx-17",
@@ -1292,8 +1314,15 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced Barron's Law on Sept. 28, 2026, which would bar people in the country illegally from obtaining commercial trucking licenses.",
+     "source": "https://gill.house.gov/media/press-releases/rep-gill-introduces-barrons-law"
+    }
+   ],
+   "themes": [
+    "immigration"
+   ],
    "fit": "",
    "firsts": [],
    "tier": 2,
@@ -1301,9 +1330,11 @@
    "verification": "confirmed",
    "sources": [
     "https://m.thegreenpapers.com/G26/TX",
-    "https://electionresults.sos.state.tx.us/results.html"
+    "https://electionresults.sos.state.tx.us/results.html",
+    "https://gill.house.gov/media/press-releases/rep-gill-serve-house-oversight-committee-ranking-member-120th-congress"
    ],
-   "notes": "Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out."
+   "notes": "Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Dec 21 pass: No victory statement found: his House home page has no November 2026 releases or re-election statement. A Dec. 8, 2026 release says he will serve as ranking member of the House Oversight Committee in the 120th Congress. Barron's Law is described from the home-page summary; the release was not opened.",
+   "searched": true
   },
   {
    "id": "house-tx-27",
@@ -1774,8 +1805,19 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Sponsored the ORTHO Act (H.R. 9829, July 23, 2026), which would require an in-person dental exam before most teledentistry treatment and an in-person check with X-ray review before orthodontic treatment, enforced by the FTC and state attorneys general.",
+     "source": "https://babin.house.gov/news/documentsingle.aspx?DocumentID=14380"
+    },
+    {
+     "text": "Led the Texas delegation, as House Science Committee chairman, in pressing to locate the planned U.S. Space Academy in Texas (Sept. 2026).",
+     "source": "https://babin.house.gov/news/documentsingle.aspx?DocumentID=14406"
+    }
+   ],
+   "themes": [
+    "health"
+   ],
    "fit": "",
    "firsts": [],
    "tier": 2,
@@ -1783,9 +1825,11 @@
    "verification": "confirmed",
    "sources": [
     "https://m.thegreenpapers.com/G26/TX",
-    "https://electionresults.sos.state.tx.us/results.html"
+    "https://electionresults.sos.state.tx.us/results.html",
+    "https://babin.house.gov/news/documentsingle.aspx?DocumentID=14380"
    ],
-   "notes": "Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out."
+   "notes": "Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Dec 21 pass: No victory statement found: his House home page's newest release is Sept. 29, 2026 and there is no re-election statement. He also published an op-ed urging Congress to act on birthright citizenship (July 2026).",
+   "searched": true
   },
   {
    "id": "house-tx-37",

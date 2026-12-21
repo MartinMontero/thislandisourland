@@ -1,0 +1,600 @@
+[
+ {
+  "id": "house-al-05",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://www.alreporter.com/2026/11/04/incumbent-representatives-command-victories-in-u-s-house-races",
+   "date": "2026-11-03",
+   "quote": "We're going to continue to tell our story of North Alabama",
+   "quote_source": "https://www.alreporter.com/2026/11/04/incumbent-representatives-command-victories-in-u-s-house-races"
+  },
+  "proposals": [
+   {
+    "text": "Sponsored the PERFORM Act (H.R. 9936), which would tie the Postmaster General's pay to the Postal Service's mail delivery and financial performance.",
+    "source": "https://strong.house.gov/media/press-releases"
+   },
+   {
+    "text": "Sponsored the Civil Preparedness for Agroterrorism Exercise Act of 2026 (H.R. 9394), which would strengthen national preparation for and response to agroterrorism; the House passed it unanimously in September 2026.",
+    "source": "https://strong.house.gov/media/press-releases"
+   }
+  ],
+  "add_sources": [
+   "https://www.alreporter.com/2026/11/04/incumbent-representatives-command-victories-in-u-s-house-races",
+   "https://strong.house.gov/media/press-releases"
+  ],
+  "note": "Election-night remarks to WHNT News 19 as reported by Alabama Reporter (Nov 4, 2026); quote is a shortened exact excerpt. Proposals read from the press-release list on strong.house.gov (stored copy Dec 15, 2026). No victory statement on the House site."
+ },
+ {
+  "id": "house-ar-04",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the Fair Care Act of 2026, a health plan combining more than 75 bipartisan proposals meant to lower costs, reduce the uninsured and protect people with preexisting conditions.",
+    "source": "https://westerman.house.gov/media-center/press-releases"
+   },
+   {
+    "text": "Introduced the Strong American Wood (SAW) Act with Rep. Marie Gluesenkamp Perez to build demand for U.S.-grown wood and support domestic pulp, paper and wood-product markets.",
+    "source": "https://westerman.house.gov/media-center/press-releases"
+   },
+   {
+    "text": "Sponsored the Crossett Experimental Forest Act of 2026, which would transfer the forest in Ashley County from federal to Arkansas ownership; it passed the House in November 2026.",
+    "source": "https://westerman.house.gov/media-center/press-releases"
+   },
+   {
+    "text": "Introduced the Veterans Owner-Builders' Rights Act, which would create a five-year VA pilot of direct home loans for rural veterans building their own homes.",
+    "source": "https://westerman.house.gov/media-center/press-releases"
+   }
+  ],
+  "add_sources": [
+   "https://katv.com/news/bruce-westerman-wins-arkansas-4th-congressional-district-race",
+   "https://talkbusiness.net/2026/11/hill-holds-narrow-lead-over-jones-other-arkansas-congressional-incumbents-win-reelection/",
+   "https://westerman.house.gov/media-center/press-releases"
+  ],
+  "note": "Searched for an election-night statement: KATV (Nov 3) and Talk Business & Politics (Nov 4) report his seventh-term win over Rus Russell but carry no quote from him. Proposals from the westerman.house.gov press-release list (stored copy Dec 5, 2026)."
+ },
+ {
+  "id": "house-az-08",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Sponsored Kayleigh's Law, which would give victims of sexual and violent crimes lasting protection from their convicted abusers; the Senate passed it in December 2026.",
+    "source": "https://hamadeh.house.gov/media/press-releases"
+   },
+   {
+    "text": "Introduced the Protecting Vulnerable Patients, Seniors, and Families Act, which would bar federal funds from hospitals and medical providers that facilitate euthanasia.",
+    "source": "https://hamadeh.house.gov/media/press-releases"
+   },
+   {
+    "text": "Sponsored the Improving Emerging Tech Opportunities for Veterans Act (H.R. 7103), aimed at high-tech career opportunities for veterans; it was folded into a veterans package sent to the President in December 2026.",
+    "source": "https://hamadeh.house.gov/media/press-releases"
+   }
+  ],
+  "add_sources": [
+   "https://www.kold.com/2026/11/06/republican-incumbent-abe-hamadeh-wins-reelection-bid-us-house-seat/",
+   "https://hamadeh.house.gov/media/press-releases"
+  ],
+  "note": "Searched for a victory statement: KOLD/AZFamily (Nov 6, 2026) report the 51.3% win but carry no quote from him. Proposals from the hamadeh.house.gov press-release list."
+ },
+ {
+  "id": "house-ca-08",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the Protect Our Neighbors Act with Rep. Simon (Nov 2026), which would let final removal orders expire after 10 years for long-present immigrants with no criminal conviction and open a path to a green card.",
+    "source": "https://garamendi.house.gov/2026/11/19/garamendi-and-simon-introduce-legislation-to-protect-our-long-term-immigrant-neighbors/"
+   },
+   {
+    "text": "Introduced a bipartisan bill with Rep. Aumua Amata Radewagen (Nov 2026) to allow the Peace Corps emblem on grave markers, plaques and obituaries of former volunteers.",
+    "source": "https://garamendi.house.gov/"
+   }
+  ],
+  "themes": [
+   "immigration"
+  ],
+  "add_sources": [
+   "https://garamendi.house.gov/2026/11/19/garamendi-and-simon-introduce-legislation-to-protect-our-long-term-immigrant-neighbors/",
+   "https://garamendi.house.gov/"
+  ],
+  "note": "Searched for a 2026 victory statement: one search; campaign site garamendi.org (stored copy Dec 19, 2026) has no 2026 result post; the 're-elected' post found there is from Nov 13, 2022 and was not used. House site has no election statement. Proposals from garamendi.house.gov (Nov 2026 releases). The Peace Corps bill's name comes from a social post on the home page and is not confirmed as the same bill, so it is described without a name."
+ },
+ {
+  "id": "house-ca-15",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the Consumer Advocacy and Protection (CAP) Act with Rep. Jan Schakowsky (Nov 2026), which would lift the cap on total consumer-product safety penalties and raise the per-violation maximum from $100,000 to $250,000.",
+    "source": "https://kevinmullin.house.gov/2026/11/23/lawmakers-introduce-legislation-to-hold-mega-corporations-accountable-for-consumer-safety-violations/"
+   },
+   {
+    "text": "Co-authored the bipartisan WIPPES Act with Rep. Lisa McClain, which sets one national rule for clear 'Do Not Flush' labels on disposable wipes; it passed Congress in December 2026.",
+    "source": "https://kevinmullin.house.gov/2026/12/15/reps-mullin-and-mcclains-bipartisan-wippes-act-passes-congress-slated-for-presidents-signature/"
+   }
+  ],
+  "themes": [
+   "cost"
+  ],
+  "add_sources": [
+   "https://kevinmullin.house.gov/",
+   "https://kevinmullin.house.gov/2026/11/23/lawmakers-introduce-legislation-to-hold-mega-corporations-accountable-for-consumer-safety-violations/",
+   "https://kevinmullin.house.gov/2026/12/15/reps-mullin-and-mcclains-bipartisan-wippes-act-passes-congress-slated-for-presidents-signature/"
+  ],
+  "note": "Searched for a victory statement (one California-wide search; House site news list Nov-Dec 2026): none found. Note that mullin.house.gov is Markwayne Mullin's old page; Kevin Mullin's site is kevinmullin.house.gov. Proposals from his Nov-Dec 2026 releases."
+ },
+ {
+  "id": "house-ca-21",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Pledged, in his October 2026 bid to lead House Agriculture Committee Democrats, to restore SNAP food-assistance funding; he withdrew from the chair race on Dec 8, 2026.",
+    "source": "https://costa.house.gov/media/press-releases/rep-jim-costa-seeks-lead-house-agriculture-committee-democrats-120th-congress"
+   },
+   {
+    "text": "Co-led the bipartisan National Plan for Epilepsy Act with Rep. Greg Murphy, which passed the House and went to the President in December 2026.",
+    "source": "https://costa.house.gov/media/press-releases"
+   }
+  ],
+  "add_sources": [
+   "https://costa.house.gov/media/press-releases",
+   "https://costa.house.gov/media/press-releases/rep-jim-costa-seeks-lead-house-agriculture-committee-democrats-120th-congress"
+  ],
+  "note": "Searched for a victory statement (one California-wide search; House press list Oct-Dec 2026): none found. Proposals from costa.house.gov; the epilepsy release excerpt did not describe the bill's contents."
+ },
+ {
+  "id": "house-ca-29",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the Community Health Center Clinical Trial Grant Program Act (H.R. 11227, Dec 2026), which would create an HHS grant program to help community health centers take part in clinical trials, with priority for rural centers.",
+    "source": "https://rivas.house.gov/media/press-releases/congresswoman-luz-rivas-introduces-bill-help-community-health-centers"
+   }
+  ],
+  "themes": [
+   "health"
+  ],
+  "add_sources": [
+   "https://rivas.house.gov/",
+   "https://rivas.house.gov/media/press-releases",
+   "https://rivas.house.gov/media/press-releases/congresswoman-luz-rivas-introduces-bill-help-community-health-centers"
+  ],
+  "note": "Searched for a victory statement (one California-wide search; House press list Oct-Dec 2026): none found. Only one bill introduction appeared in her Oct-Dec 2026 releases; the rest are statements, letters and oversight visits on ICE raids and L.A. Metro."
+ },
+ {
+  "id": "house-ca-36",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the EMPOWER Act with Rep. Valerie Foushee (Dec 2026), which would modernize presidential public financing so publicly funded candidates can compete.",
+    "source": "https://lieu.house.gov/media-center/press-releases"
+   },
+   {
+    "text": "Introduced the Restoring Integrity to America's Elections Act (Dec 2026), which would restructure Federal Election Commission leadership to end deadlocks and speed up enforcement.",
+    "source": "https://lieu.house.gov/media-center/press-releases"
+   },
+   {
+    "text": "Introduced the Policing Insider Trading in Prediction Markets Act of 2026 with Rep. Sean Casten, which would reward whistleblowers who report insider trading on prediction-market platforms.",
+    "source": "https://lieu.house.gov/media-center/press-releases"
+   }
+  ],
+  "themes": [
+   "corruption",
+   "process"
+  ],
+  "add_sources": [
+   "https://lieu.house.gov/media-center/press-releases"
+  ],
+  "note": "Searched for a victory statement (one California-wide search; House press list Nov-Dec 2026): none found. His December 2026 releases describe him as Chairman-elect of the House Democratic Caucus. A Nov 30 release calls Tyler's Law (fentanyl overdoses) his bill but the list excerpt did not describe it, so it is not counted."
+ },
+ {
+  "id": "house-ca-43",
+  "searched": true,
+  "speech": {
+   "kind": "written statement",
+   "url": "https://waters.house.gov/media-center/press-releases/democratic-caucus-elect-congresswoman-maxine-waters-to-return-as-chair-of-the-house-financial-services-committee-for-the-120th-congress",
+   "date": "2026-12-10",
+   "quote": "I am honored, I am energized, and I am ready to get to work.",
+   "quote_source": "https://waters.house.gov/media-center/press-releases/democratic-caucus-elect-congresswoman-maxine-waters-to-return-as-chair-of-the-house-financial-services-committee-for-the-120th-congress"
+  },
+  "proposals": [
+   {
+    "text": "Introduced the Food for Palestinian Children and Families in Gaza Act (H.R. 7565) in February 2026; her release does not describe its provisions beyond the title.",
+    "source": "https://waters.house.gov/media-center/press-releases"
+   }
+  ],
+  "add_sources": [
+   "https://waters.house.gov/media-center/press-releases",
+   "https://waters.house.gov/media-center/press-releases/democratic-caucus-elect-congresswoman-maxine-waters-to-return-as-chair-of-the-house-financial-services-committee-for-the-120th-congress"
+  ],
+  "note": "No election-night statement found (one California-wide search; House press list). The statement used is her Dec 10, 2026 release after House Democrats chose her to chair the Financial Services Committee in the 120th Congress; it cites a 'resounding mandate' but is not an election-night victory statement. As chair she lists only general goals (cost of living, homeownership, protecting savings, industry accountability), not named bills."
+ },
+ {
+  "id": "house-ca-50",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the DROUGHT Act (Mar 2026), which would raise the federal share allowed for WIFIA-loan water projects from 80 to 90 percent in extreme-drought and disadvantaged areas.",
+    "source": "https://scottpeters.house.gov/press-releases/peters-introduces-legislation-to-combat-drought-build-local-water-infrastructure"
+   },
+   {
+    "text": "Sponsored the Providing Child Care for Police Officers Act (H.R. 3304), which would create a federal pilot grant program to help police departments offer child care to officers' families.",
+    "source": "https://scottpeters.house.gov/press-releases/bipartisan-problem-solvers-caucus-endorses-rep-peters-bill-to-bolster-child-care-for-law-enforcement"
+   }
+  ],
+  "themes": [
+   "cost"
+  ],
+  "add_sources": [
+   "https://scottpeters.house.gov/",
+   "https://scottpeters.house.gov/press-releases/peters-introduces-legislation-to-combat-drought-build-local-water-infrastructure",
+   "https://scottpeters.house.gov/press-releases/bipartisan-problem-solvers-caucus-endorses-rep-peters-bill-to-bolster-child-care-for-law-enforcement"
+  ],
+  "note": "Searched for a victory statement (one California-wide search; House site home page, stored copy Dec 10, 2026): none found. Proposals from two 2026 House releases (Jan 29 and Mar 5, 2026)."
+ },
+ {
+  "id": "house-ct-02",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Co-led, with Rep. Tim Walberg, the Improving Access to Workers' Compensation for Injured Federal Workers Act (H.R. 3170), which would let injured federal workers be treated by physician assistants and nurse practitioners; it got final House passage on Nov 30, 2026.",
+    "source": "https://courtney.house.gov/media-center/press-releases/house-passes-courtneys-bipartisan-bill-improve-health-care-access"
+   }
+  ],
+  "themes": [
+   "health"
+  ],
+  "add_sources": [
+   "https://courtney.house.gov/media-center/press-releases",
+   "https://courtney.house.gov/media-center/press-releases/house-passes-courtneys-bipartisan-bill-improve-health-care-access"
+  ],
+  "note": "No victory statement found: CT Mirror's election-night story (read in an earlier pass) has no Courtney quote, and his House press list (Nov 30-Dec 18, 2026) has none. His December releases cover submarine funding and farm bill items he backed but did not sponsor."
+ },
+ {
+  "id": "house-fl-04",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the Digital Assets Voluntary Disclosure Program Act (H.R. 9174, Jun 2026), which would set up a voluntary program for taxpayers to correct past digital-asset tax noncompliance.",
+    "source": "https://bean.house.gov/media/press-releases"
+   },
+   {
+    "text": "Introduced the DME Scammer Prevention Act (H.R. 8871, May 2026), which would tighten oversight and claims processing to prevent fraud in Medicare's durable medical equipment system; it passed committee May 21, 2026.",
+    "source": "https://bean.house.gov/media/press-releases"
+   }
+  ],
+  "themes": [
+   "health"
+  ],
+  "add_sources": [
+   "https://bean.house.gov/media/press-releases"
+  ],
+  "note": "Searched for a victory statement: one Florida-wide search; the Florida Voice 'reelection bids' roundup it returned is from 2024 and was not used; Florida Voice's 2026 Bean story could not be fetched (site error). His House press list (stored copy Dec 6, 2026) runs only to June 2026 and has no election statement."
+ },
+ {
+  "id": "house-fl-12",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Led the Major Richard Star Act, which would end the offset that cuts benefits for some combat-injured, medically retired veterans; it passed Congress in December 2026 inside a veterans package.",
+    "source": "https://bilirakis.house.gov/media/press-releases"
+   },
+   {
+    "text": "Introduced the Ensuring Patient Access to Critical Breakthrough Products Act of 2026 (Dec 2026), which would write into law a fast-track route for Medicare coverage decisions on breakthrough medical devices.",
+    "source": "https://bilirakis.house.gov/media/press-releases"
+   },
+   {
+    "text": "Introduced the Locality Pay Adjustment Act with Reps. Soto and Castor (Oct 2026), which would create federal locality-pay areas for Tampa and Orlando.",
+    "source": "https://bilirakis.house.gov/media/press-releases"
+   },
+   {
+    "text": "Introduced the WIPE OUT Burn Pits Act with Rep. Ruiz and others (Nov 2026), aimed at protecting service members from burn pits and improving care for veterans.",
+    "source": "https://bilirakis.house.gov/media/press-releases"
+   }
+  ],
+  "themes": [
+   "health"
+  ],
+  "add_sources": [
+   "https://bilirakis.house.gov/media/press-releases"
+  ],
+  "note": "Searched for a victory statement (one Florida-wide search; House press list Oct 30-Dec 17, 2026): none found."
+ },
+ {
+  "id": "house-fl-20",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the bipartisan RAISE Act of 2026 (Oct 2026), which would give USDA permanent authority to award block grants helping farmers and citrus growers recover from natural disasters.",
+    "source": "https://wassermanschultz.house.gov/news/documentsingle.aspx?DocumentID=3541"
+   },
+   {
+    "text": "Led Florida House Democrats in December 2026 in demanding that Florida Blue keep access to affordable HIV medication.",
+    "source": "https://wassermanschultz.house.gov/news/documentquery.aspx?DocumentTypeID=27"
+   }
+  ],
+  "themes": [
+   "health"
+  ],
+  "add_sources": [
+   "https://wassermanschultz.house.gov/news/documentquery.aspx?DocumentTypeID=27",
+   "https://wassermanschultz.house.gov/news/documentsingle.aspx?DocumentID=3541"
+  ],
+  "note": "Speech and quote were already on file (X post quoted by WLRN). Proposals from her House press list (to Dec 17, 2026). On Dec 2, 2026 Speaker-designate Jeffries named her co-chair of the Democratic Steering and Policy Committee. The RAISE Act release (Oct 5, 2026) still lists her as FL-25, her pre-2026 district number."
+ },
+ {
+  "id": "house-fl-28",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the SCREEN Act (Sep 2026), which would tighten federal visa screening to keep people tied to child sexual exploitation from entering the U.S.",
+    "source": "https://gimenez.house.gov/media/press-releases"
+   },
+   {
+    "text": "Introduced the bipartisan Affordable Housing Preservation and Protection Act with Rep. Shontel Brown and Sen. Lisa Blunt Rochester (Sep 2026), which would help repair and preserve distressed HUD-assisted apartment buildings.",
+    "source": "https://gimenez.house.gov/media/press-releases"
+   }
+  ],
+  "themes": [
+   "immigration",
+   "cost"
+  ],
+  "add_sources": [
+   "https://gimenez.house.gov/media/press-releases"
+  ],
+  "note": "Speech and quote were already on file (WLRN). Proposals from his House press list (stored copy Dec 6, 2026). Post-election releases (Nov 11-24, 2026) are an op-ed, a Tesla relocation invitation and a rescue-team tribute, not proposals."
+ },
+ {
+  "id": "house-ga-07",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the Common-Sense Cloud Security Act (Oct 2026), which would direct NIST to write updated cloud security standards to protect sensitive data and critical infrastructure.",
+    "source": "https://mccormick.house.gov/media/press-releases"
+   },
+   {
+    "text": "Introduced the Communist Control Act of 2026 (H.R. 10501), which would amend the 1954 Communist Control Act to apply its provisions to the Democratic Socialists of America.",
+    "source": "https://mccormick.house.gov/media/press-releases"
+   },
+   {
+    "text": "Introduced the Own Not Rent Act (Oct 2026), aimed at expanding homeownership for American families; the release excerpt does not give its provisions.",
+    "source": "https://mccormick.house.gov/media/press-releases"
+   }
+  ],
+  "themes": [
+   "tech",
+   "left"
+  ],
+  "add_sources": [
+   "https://mccormick.house.gov/media/press-releases"
+  ],
+  "note": "Searched for a victory statement (House press list Sep-Dec 2026): none found; no Georgia-specific news search was spent. Proposals from his House press list (stored copy Dec 20, 2026)."
+ },
+ {
+  "id": "house-hi-02",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the bipartisan Protecting Postal Service in Disaster-Impacted Communities Act with Rep. Jeff Hurd (Dec 2026), which would set restoration standards for mail service after disasters and give affected communities more say.",
+    "source": "https://tokuda.house.gov/media/press-releases"
+   },
+   {
+    "text": "Introduced the bipartisan Rural Emergency Hospital Designation Improvement Act ('REH 2.0', Sep 2026) to strengthen the rural emergency hospital program for hospitals at risk of closing.",
+    "source": "https://tokuda.house.gov/media/press-releases"
+   },
+   {
+    "text": "Called with Sen. Warnock and Rep. Sherman (Oct 2026) for a federal audit of refunds of $166 billion in tariffs they describe as illegal.",
+    "source": "https://tokuda.house.gov/media/press-releases"
+   }
+  ],
+  "themes": [
+   "health",
+   "cost"
+  ],
+  "add_sources": [
+   "https://tokuda.house.gov/media/press-releases"
+  ],
+  "note": "Searched for a victory statement (House press list Jul-Dec 2026): none found; no Hawaii news search was spent. Ted Lieu's Dec 9, 2026 release says he named Tokuda chair of the House Democratic Caucus Committee on Caucus Rules (https://lieu.house.gov/media-center/press-releases)."
+ },
+ {
+  "id": "house-il-06",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the Affordable Energy Now Act with Rep. Raja Krishnamoorthi (Dec 2026), which would lower electricity costs by making better use of the existing grid and reducing the need for costly new infrastructure.",
+    "source": "https://casten.house.gov/media/press-releases"
+   },
+   {
+    "text": "Introduced the Policing Insider Trading in Prediction Markets Act of 2026 with Rep. Ted Lieu, which would reward whistleblowers who report insider trading on prediction-market platforms.",
+    "source": "https://casten.house.gov/media/press-releases"
+   },
+   {
+    "text": "Co-led the Congressional Office of Technology Improvement and Enhancement Act (Oct 2026), which would rebuild Congress's in-house science and technology advice capacity after the end of the Office of Technology Assessment.",
+    "source": "https://casten.house.gov/media/press-releases"
+   },
+   {
+    "text": "Introduced the Stop Crypto ATM Scams Act with Rep. Maria Elvira Salazar (Jun 2026), which would require crypto ATM companies to follow anti-fraud and anti-money-laundering rules and protect fraud victims.",
+    "source": "https://casten.house.gov/media/press-releases"
+   }
+  ],
+  "themes": [
+   "cost",
+   "corruption",
+   "tech"
+  ],
+  "add_sources": [
+   "https://casten.house.gov/media/press-releases"
+  ],
+  "note": "Searched for a victory statement (House press list May-Dec 2026): none found; no Illinois news search was spent. Proposals from his House press list (stored copy Dec 14, 2026)."
+ },
+ {
+  "id": "house-il-15",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the Student Voter Data Protection Act with Sen. Mike Lee (Sep 2026), which would bar sharing college students' personal information without their consent.",
+    "source": "https://marymiller.house.gov/media/press-releases"
+   },
+   {
+    "text": "Sponsored the Stop Child Care Scams Act of 2026 (H.R. 7726), aimed at child care fraud; the House passed it in June 2026.",
+    "source": "https://marymiller.house.gov/media/press-releases"
+   },
+   {
+    "text": "Introduced the House version of the In God We Trust Act (May 2026), which would require the GSA to display the national motto on all federal buildings.",
+    "source": "https://marymiller.house.gov/media/press-releases"
+   },
+   {
+    "text": "Led 44 House members in an October 2026 letter calling for a citizens-only census count for apportioning House seats.",
+    "source": "https://marymiller.house.gov/media/press-releases"
+   }
+  ],
+  "themes": [
+   "process",
+   "schools"
+  ],
+  "add_sources": [
+   "https://marymiller.house.gov/media/press-releases"
+  ],
+  "note": "Searched for a victory statement (House press list to Nov 2, 2026, stored copy Dec 7): none found; no Illinois news search was spent."
+ },
+ {
+  "id": "house-in-04",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the Sudan IMPACT Act (H.R. 10795, Oct 2026), which would set up a U.S.-Sudan agriculture and minerals partnership tied to better protection of civilians in Sudan.",
+    "source": "https://baird.house.gov/news/documentquery.aspx?DocumentTypeID=27"
+   },
+   {
+    "text": "Sponsored four bills that cleared the House Foreign Affairs Committee in July 2026, including the No Official Palestine Entry (NOPE) Act and the Passports for Purple Hearts and Medals of Honor Act; the release does not describe their provisions.",
+    "source": "https://baird.house.gov/news/documentquery.aspx?DocumentTypeID=27"
+   }
+  ],
+  "add_sources": [
+   "https://indianacapitalchronicle.com/2026/11/04/indiana-democrats-gained-congressional-seat-gop-incumbents-lead-elsewhere/",
+   "https://baird.house.gov/news/documentquery.aspx?DocumentTypeID=27"
+  ],
+  "note": "Searched for a victory statement: Indiana Capital Chronicle's Nov 4, 2026 roundup has no post-result quote from Baird (it lists pre-election priorities only), and his House press list (to Nov 24, 2026) has none."
+ },
+ {
+  "id": "house-ks-02",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Sponsored the Criminal History Access Act, which helps state agencies run fuller background checks on police officers; the President signed it on Nov 23, 2026.",
+    "source": "https://schmidt.house.gov/media/press-releases"
+   },
+   {
+    "text": "Led a bill to designate the Quindaro Townsite in Kansas City, Kansas, as a National Historic Landmark; it cleared the House Natural Resources Committee in November 2026.",
+    "source": "https://schmidt.house.gov/media/press-releases"
+   },
+   {
+    "text": "Introduced, with Rep. Julie Johnson, the Senator Robert J. Dole Greatest Generation Education Program bill (Jul 2026), a World War II education initiative.",
+    "source": "https://schmidt.house.gov/media/press-releases"
+   },
+   {
+    "text": "Co-led the ABLE MATCH Act with Rep. Debbie Dingell (Jul 2026) to help more people with disabilities build savings in ABLE accounts.",
+    "source": "https://schmidt.house.gov/media/press-releases"
+   }
+  ],
+  "add_sources": [
+   "https://schmidt.house.gov/media/press-releases"
+  ],
+  "note": "Searched for a victory statement (House press list Jun-Nov 2026): none found; no Kansas news search was spent."
+ },
+ {
+  "id": "house-ky-05",
+  "searched": true,
+  "speech": {
+   "kind": "written statement",
+   "url": "https://www.newsfromthestates.com/article/incumbents-rogers-mcgarvey-cruise-easy-victories-congressional-races",
+   "date": "2026-11-03",
+   "quote": "It is a tremendous honor to earn the continued confidence of the people",
+   "quote_source": "https://www.newsfromthestates.com/article/incumbents-rogers-mcgarvey-cruise-easy-victories-congressional-races"
+  },
+  "add_sources": [
+   "https://www.newsfromthestates.com/article/incumbents-rogers-mcgarvey-cruise-easy-victories-congressional-races",
+   "https://halrogers.house.gov/press-releases",
+   "https://www.congressmanhalrogers.com/news/Hal-Rogers-wins-kentucky-primary-republican-nomination-2026"
+  ],
+  "note": "Election-night statement quoted by Kentucky Lantern via News From The States (Nov 3, 2026); quote is an exact excerpt shortened to stay under 15 words. No specific proposals found: his House press list (Oct 21-Dec 17, 2026) shows only votes for others' bills, and his May 19, 2026 campaign primary statement lists general aims (Appropriations seat, energy independence, tourism investment) but no named bill or concrete pledge."
+ },
+ {
+  "id": "house-ma-02",
+  "searched": true,
+  "speech": {
+   "kind": "written statement",
+   "url": "https://mcgovern.house.gov/news/documentsingle.aspx?DocumentID=400475",
+   "date": "2026-12-09",
+   "quote": "We will send big, bold bills to the House Floor.",
+   "quote_source": "https://mcgovern.house.gov/news/documentsingle.aspx?DocumentID=400475"
+  },
+  "proposals": [
+   {
+    "text": "Co-leads, with Rep. Nicole Malliotakis, the Medically Tailored Home-Delivered Meals Program Pilot Act (H.R. 5439), a six-year Medicare pilot at 40 hospitals delivering nutritionist-designed meals to patients with diet-related disease after discharge; it cleared Ways and Means in Sep 2026.",
+    "source": "https://mcgovern.house.gov/news/documentsingle.aspx?DocumentID=400458"
+   },
+   {
+    "text": "As incoming Rules Committee chairman (elected by House Democrats Dec 9, 2026), pledged to allow open debate and bring bills to the floor on lowering health care and living costs and ending tariffs.",
+    "source": "https://mcgovern.house.gov/news/documentsingle.aspx?DocumentID=400475"
+   }
+  ],
+  "themes": [
+   "health",
+   "cost",
+   "process"
+  ],
+  "add_sources": [
+   "https://mcgovern.house.gov/news/documentquery.aspx?DocumentTypeID=2472",
+   "https://mcgovern.house.gov/news/documentsingle.aspx?DocumentID=400475",
+   "https://mcgovern.house.gov/news/documentsingle.aspx?DocumentID=400458"
+  ],
+  "note": "No election-night statement found on his House site. The statement used is his Dec 9, 2026 release after House Democrats elected him chairman of the Rules Committee for the 120th Congress; it does not mention the November election. Its stated aims are general (no named bills)."
+ },
+ {
+  "id": "house-ma-09",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced, with Rep. Brian Fitzpatrick, the Designating the Russian Federation as a State Sponsor of Terrorism Act (Oct 2025), which would require the Secretary of State to designate Russia a state sponsor of terrorism unless abducted Ukrainian children are returned.",
+    "source": "https://keating.house.gov/media/press-releases"
+   },
+   {
+    "text": "Reintroduced the Ukraine War Risk Insurance Act of 2025 with Reps. McGovern and Quigley, which would provide war-risk insurance to commercial ships trading with Ukraine.",
+    "source": "https://keating.house.gov/media/press-releases"
+   },
+   {
+    "text": "Joined Rep. Jim Costa in leading a Dec 2, 2026 letter, signed by 38 members, calling for special envoy Steve Witkoff's removal from Ukraine peace talks.",
+    "source": "https://costa.house.gov/media/press-releases"
+   }
+  ],
+  "add_sources": [
+   "https://keating.house.gov/media/press-releases"
+  ],
+  "note": "Searched for a victory statement (House press list, latest item Sep 15, 2026): none found; no Massachusetts news search was spent. His House site posts few releases; the most recent bills found are from 2025 (119th Congress)."
+ },
+ {
+  "id": "house-md-07",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Reintroduced the Identifying Mass Shooters Act with Rep. Don Bacon (Dec 2026), which would direct the National Institute of Justice to study online content made by past mass shooters to help identify potential ones.",
+    "source": "https://mfume.house.gov/media/press-releases"
+   },
+   {
+    "text": "Co-led, with Rep. Gary Palmer, the SAID Act of 2026 (H.R. 7934), aimed at making federal agency settlement agreements more transparent; the House passed it unanimously in November 2026.",
+    "source": "https://mfume.house.gov/media/press-releases"
+   },
+   {
+    "text": "Introduced a House bill with Rep. Jackson (Sep 2026) that would require the U.S. to rejoin the World Health Organization and help contain the Ebola outbreak.",
+    "source": "https://mfume.house.gov/media/press-releases"
+   }
+  ],
+  "themes": [
+   "corruption",
+   "health"
+  ],
+  "add_sources": [
+   "https://mfume.house.gov/media/press-releases"
+  ],
+  "note": "Searched for a victory statement (House press list Sep-Dec 2026): none found; no Maryland news search was spent. Proposals from his House press list (stored copy Dec 14, 2026)."
+ }
+]

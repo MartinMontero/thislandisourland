@@ -182,8 +182,24 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Co-introduced a bill with Rep. Kweisi Mfume (October 2026) that would require the United States to rejoin the World Health Organization and help contain the Ebola outbreak.",
+     "source": "https://jonathanjackson.house.gov/media/press-releases/reps-jackson-and-mfume-introduce-bill-requiring-us-rejoin-who-and-help-contain"
+    },
+    {
+     "text": "Co-introduced a proposed constitutional amendment (June 2026) with Reps. Mark Pocan and Ro Khanna to set out an explicit right to vote.",
+     "source": "https://jonathanjackson.house.gov/media/press-releases"
+    },
+    {
+     "text": "Reintroduced, with Sen. Tammy Duckworth (July 2026), a gun-violence bill named for slain Chicago student Blair Holt.",
+     "source": "https://jonathanjackson.house.gov/media/press-releases"
+    }
+   ],
+   "themes": [
+    "health",
+    "process"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -192,9 +208,11 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/IL",
     "https://www.axios.com/local/chicago/2026/11/04/election-2026-illinois-chicago-us-house-results",
-    "https://www.nprillinois.org/government-politics/2026-12-09/midterm-election-turnout-was-average-in-illinois"
+    "https://www.nprillinois.org/government-politics/2026-12-09/midterm-election-turnout-was-average-in-illinois",
+    "https://jonathanjackson.house.gov/media/press-releases"
    ],
-   "notes": "Numbers from The Green Papers, which lists them as certified by the Illinois State Board of Elections on 4 Dec 2026; NPR Illinois (9 Dec 2026) reports the board certified results 'on Friday' (4 Dec). The board's own results portal did not show 2026 general results when checked, so not confirmed against the official page. Tier 2: victory statement and priorities not searched (shared search budget exhausted)."
+   "notes": "Numbers from The Green Papers, which lists them as certified by the Illinois State Board of Elections on 4 Dec 2026; NPR Illinois (9 Dec 2026) reports the board certified results 'on Friday' (4 Dec). The board's own results portal did not show 2026 general results when checked, so not confirmed against the official page. Tier 2: victory statement and priorities not searched (shared search budget exhausted). Dec 21 pass: Read his official press list and home page (May to Dec 11, 2026): no statement on his re-election. No election-night statement found. Bill details are from release titles; the page gives no bill numbers.",
+   "searched": true
   },
   {
    "id": "house-il-02",
@@ -384,14 +402,29 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://www.newstribune.com/news/2026/nov/10/illinois-congressional-democrats-vow-to-balance/",
+    "date": "2026-11-10",
+    "quote": "Nobody gets what they want right away,",
+    "quote_source": "https://www.newstribune.com/news/2026/nov/10/illinois-congressional-democrats-vow-to-balance/"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Led the bill reauthorizing the 2021 ACT for ALS research programs, which was signed into law on Nov 3, 2026.",
+     "source": "https://quigley.house.gov/media-center/press-releases/quigleys-bill-reauthorizing-als-research-funding-signed-law"
+    },
+    {
+     "text": "Introduced the COUNT Act with Rep. Olszewski, which would update federal higher-education data so community colleges' results are measured and funded properly.",
+     "source": "https://quigley.house.gov/media-center/press-releases/quigley-olszewski-introduce-count-act-better-measure-community-college"
+    },
+    {
+     "text": "Introduced a bipartisan bill with Rep. Costa to strengthen U.S. defense innovation through partnership with Ukraine.",
+     "source": "https://quigley.house.gov/media-center/press-releases/quigley-costa-introduce-bipartisan-bill-strengthen-us-defense"
+    }
+   ],
+   "themes": [
+    "health"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -400,9 +433,12 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/IL",
     "https://www.axios.com/local/chicago/2026/11/04/election-2026-illinois-chicago-us-house-results",
-    "https://www.nprillinois.org/government-politics/2026-12-09/midterm-election-turnout-was-average-in-illinois"
+    "https://www.nprillinois.org/government-politics/2026-12-09/midterm-election-turnout-was-average-in-illinois",
+    "https://www.newstribune.com/news/2026/nov/10/illinois-congressional-democrats-vow-to-balance/",
+    "https://quigley.house.gov/media-center/press-releases"
    ],
-   "notes": "Numbers from The Green Papers, which lists them as certified by the Illinois State Board of Elections on 4 Dec 2026; NPR Illinois (9 Dec 2026) reports the board certified results 'on Friday' (4 Dec). The board's own results portal did not show 2026 general results when checked, so not confirmed against the official page. Tier 2: victory statement and priorities not searched (shared search budget exhausted)."
+   "notes": "Numbers from The Green Papers, which lists them as certified by the Illinois State Board of Elections on 4 Dec 2026; NPR Illinois (9 Dec 2026) reports the board certified results 'on Friday' (4 Dec). The board's own results portal did not show 2026 general results when checked, so not confirmed against the official page. Tier 2: victory statement and priorities not searched (shared search budget exhausted). Dec 21 pass: News Tribune (Nov 10, 2026; Capitol News Illinois-style roundup of Illinois Democrats) quotes him after winning a 10th term; he said he aims to help Reps. Budzinski and Jackson win Appropriations and Ways and Means seats. Proposals are from his House releases (Sept 16 to Nov 24, 2026); the Ukraine bill is described from its title only.",
+   "searched": true
   },
   {
    "id": "house-il-06",
@@ -433,8 +469,29 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the Affordable Energy Now Act with Rep. Raja Krishnamoorthi (Dec 2026), which would lower electricity costs by making better use of the existing grid and reducing the need for costly new infrastructure.",
+     "source": "https://casten.house.gov/media/press-releases"
+    },
+    {
+     "text": "Introduced the Policing Insider Trading in Prediction Markets Act of 2026 with Rep. Ted Lieu, which would reward whistleblowers who report insider trading on prediction-market platforms.",
+     "source": "https://casten.house.gov/media/press-releases"
+    },
+    {
+     "text": "Co-led the Congressional Office of Technology Improvement and Enhancement Act (Oct 2026), which would rebuild Congress's in-house science and technology advice capacity after the end of the Office of Technology Assessment.",
+     "source": "https://casten.house.gov/media/press-releases"
+    },
+    {
+     "text": "Introduced the Stop Crypto ATM Scams Act with Rep. Maria Elvira Salazar (Jun 2026), which would require crypto ATM companies to follow anti-fraud and anti-money-laundering rules and protect fraud victims.",
+     "source": "https://casten.house.gov/media/press-releases"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "cost",
+    "tech"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -443,9 +500,11 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/IL",
     "https://www.axios.com/local/chicago/2026/11/04/election-2026-illinois-chicago-us-house-results",
-    "https://www.nprillinois.org/government-politics/2026-12-09/midterm-election-turnout-was-average-in-illinois"
+    "https://www.nprillinois.org/government-politics/2026-12-09/midterm-election-turnout-was-average-in-illinois",
+    "https://casten.house.gov/media/press-releases"
    ],
-   "notes": "Numbers from The Green Papers, which lists them as certified by the Illinois State Board of Elections on 4 Dec 2026; NPR Illinois (9 Dec 2026) reports the board certified results 'on Friday' (4 Dec). The board's own results portal did not show 2026 general results when checked, so not confirmed against the official page. Tier 2: victory statement and priorities not searched (shared search budget exhausted)."
+   "notes": "Numbers from The Green Papers, which lists them as certified by the Illinois State Board of Elections on 4 Dec 2026; NPR Illinois (9 Dec 2026) reports the board certified results 'on Friday' (4 Dec). The board's own results portal did not show 2026 general results when checked, so not confirmed against the official page. Tier 2: victory statement and priorities not searched (shared search budget exhausted). Dec 21 pass: Searched for a victory statement (House press list May-Dec 2026): none found; no Illinois news search was spent. Proposals from his House press list (stored copy Dec 14, 2026).",
+   "searched": true
   },
   {
    "id": "house-il-07",
@@ -647,8 +706,29 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the Data Center Tax Accountability and Disclosure Act, which would deny federal bonus depreciation to AI data centers without LEED Gold or Platinum certification and require public reporting of their energy and water use.",
+     "source": "https://schneider.house.gov/media/press-releases/schneider-introduces-bill-protect-local-resources-abuse-large-data-centers"
+    },
+    {
+     "text": "Introduced, with Reps. Veasey and Castor, the Protecting Medicare Beneficiaries with Pre-Existing Conditions Act, which would bar Medigap insurers from denying or pricing coverage based on a pre-existing condition.",
+     "source": "https://schneider.house.gov/"
+    },
+    {
+     "text": "Introduced the Keep Healthcare Affordable Act, which would extend enhanced ACA premium tax credits through 2029.",
+     "source": "https://schneider.house.gov/"
+    },
+    {
+     "text": "Co-introduced the Repealing Outdated and Unilateral Tariff Authorities Act, which would repeal Section 338 of the Tariff Act of 1930.",
+     "source": "https://schneider.house.gov/"
+    }
+   ],
+   "themes": [
+    "cost",
+    "health",
+    "tech"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -657,9 +737,11 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/IL",
     "https://www.axios.com/local/chicago/2026/11/04/election-2026-illinois-chicago-us-house-results",
-    "https://www.nprillinois.org/government-politics/2026-12-09/midterm-election-turnout-was-average-in-illinois"
+    "https://www.nprillinois.org/government-politics/2026-12-09/midterm-election-turnout-was-average-in-illinois",
+    "https://schneider.house.gov/media/press-releases/schneider-introduces-bill-protect-local-resources-abuse-large-data-centers"
    ],
-   "notes": "Numbers from The Green Papers, which lists them as certified by the Illinois State Board of Elections on 4 Dec 2026; NPR Illinois (9 Dec 2026) reports the board certified results 'on Friday' (4 Dec). The board's own results portal did not show 2026 general results when checked, so not confirmed against the official page. Tier 2: victory statement and priorities not searched (shared search budget exhausted)."
+   "notes": "Numbers from The Green Papers, which lists them as certified by the Illinois State Board of Elections on 4 Dec 2026; NPR Illinois (9 Dec 2026) reports the board certified results 'on Friday' (4 Dec). The board's own results portal did not show 2026 general results when checked, so not confirmed against the official page. Tier 2: victory statement and priorities not searched (shared search budget exhausted). Dec 21 pass: Searched Illinois winners' statements: CBS Chicago and Patch results were 2024 stories, so no 2026 victory statement or quote found. Proposals from his House site (December 2026 releases).",
+   "searched": true
   },
   {
    "id": "house-il-11",
@@ -690,8 +772,24 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced, with Rep. Brian Fitzpatrick, the Public Service Loan Forgiveness Inclusion Act of 2026, which would let payments under graduated, extended and tiered standard repayment plans count toward a borrower's first 60 qualifying payments for Public Service Loan Forgiveness.",
+     "source": "https://foster.house.gov/media/press-releases/foster-introduces-bipartisan-legislation-expand-public-service-loan-0"
+    },
+    {
+     "text": "Co-leads the Congressional Office of Technology Improvement and Enhancement Act (Oct. 29, 2026), which would create an office giving Congress independent technical advice, reviving the Office of Technology Assessment defunded in 1995.",
+     "source": "https://takano.house.gov/newsroom/press-releases/reps-takano-casten-foster-beyer-and-obernolte-lead-bipartisan-coalition-to-create-the-congressional-office-of-technology"
+    },
+    {
+     "text": "Released a discussion draft of the Real-Time Regulatory Study Act of 2026 on Nov. 5, 2026, aimed at modernizing financial regulatory reporting and oversight; it is a draft, not a filed bill.",
+     "source": "https://foster.house.gov/media/press-releases/rep-foster-unveils-discussion-draft-legislation-modernize-financial-regulatory"
+    }
+   ],
+   "themes": [
+    "cost",
+    "tech"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -700,9 +798,11 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/IL",
     "https://www.axios.com/local/chicago/2026/11/04/election-2026-illinois-chicago-us-house-results",
-    "https://www.nprillinois.org/government-politics/2026-12-09/midterm-election-turnout-was-average-in-illinois"
+    "https://www.nprillinois.org/government-politics/2026-12-09/midterm-election-turnout-was-average-in-illinois",
+    "https://foster.house.gov/media/press-releases/foster-introduces-bipartisan-legislation-expand-public-service-loan-0"
    ],
-   "notes": "Numbers from The Green Papers, which lists them as certified by the Illinois State Board of Elections on 4 Dec 2026; NPR Illinois (9 Dec 2026) reports the board certified results 'on Friday' (4 Dec). The board's own results portal did not show 2026 general results when checked, so not confirmed against the official page. Tier 2: victory statement and priorities not searched (shared search budget exhausted)."
+   "notes": "Numbers from The Green Papers, which lists them as certified by the Illinois State Board of Elections on 4 Dec 2026; NPR Illinois (9 Dec 2026) reports the board certified results 'on Friday' (4 Dec). The board's own results portal did not show 2026 general results when checked, so not confirmed against the official page. Tier 2: victory statement and priorities not searched (shared search budget exhausted). Dec 21 pass: No victory statement found: his House home page has no re-election statement. He voted against the BAAJA permitting bill (Dec. 1, 2026 statement).",
+   "searched": true
   },
   {
    "id": "house-il-12",
@@ -733,8 +833,19 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Sponsored the Take Care of America's Veterans Act, a package of 60 veterans bills that passed the House in December 2026, aimed at better VA health-care access, more benefits for combat-injured veterans and less VA paperwork.",
+     "source": "https://bost.house.gov/2026/12/17/bost-applauds-house-passage-of-his-landmark-veterans-bill/"
+    },
+    {
+     "text": "Helped secure a $34.9 million U.S. Department of Agriculture investment in southern Illinois agriculture (October 2026).",
+     "source": "https://bost.house.gov/2026/10/23/2026-10-bost-helps-secure-34-9-million-from-usda-to-invest-in-southern-illinois-agriculture/"
+    }
+   ],
+   "themes": [
+    "health"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -743,9 +854,12 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/IL",
     "https://www.axios.com/local/chicago/2026/11/04/election-2026-illinois-chicago-us-house-results",
-    "https://www.nprillinois.org/government-politics/2026-12-09/midterm-election-turnout-was-average-in-illinois"
+    "https://www.nprillinois.org/government-politics/2026-12-09/midterm-election-turnout-was-average-in-illinois",
+    "https://bost.house.gov/",
+    "https://bost.house.gov/2026/12/17/bost-applauds-house-passage-of-his-landmark-veterans-bill/"
    ],
-   "notes": "Numbers from The Green Papers, which lists them as certified by the Illinois State Board of Elections on 4 Dec 2026; NPR Illinois (9 Dec 2026) reports the board certified results 'on Friday' (4 Dec). The board's own results portal did not show 2026 general results when checked, so not confirmed against the official page. Tier 2: victory statement and priorities not searched (shared search budget exhausted)."
+   "notes": "Numbers from The Green Papers, which lists them as certified by the Illinois State Board of Elections on 4 Dec 2026; NPR Illinois (9 Dec 2026) reports the board certified results 'on Friday' (4 Dec). The board's own results portal did not show 2026 general results when checked, so not confirmed against the official page. Tier 2: victory statement and priorities not searched (shared search budget exhausted). Dec 21 pass: His official press-release list failed to load; the home page news list (Sep 29 to Dec 17, 2026) has no re-election statement. His Dec 17 release notes his House Veterans' Affairs Committee chairmanship is ending with the change in House control. No election-night statement found.",
+   "searched": true
   },
   {
    "id": "house-il-13",
@@ -826,8 +940,24 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the DHS Funding Accountability Act, which would repeal $200 billion in ICE and CBP funding from the 2025 budget law.",
+     "source": "https://underwood.house.gov/media/press-releases/underwood-introduces-legislation-rescind-billions-ice-and-cbp-funding"
+    },
+    {
+     "text": "Introduced the bipartisan Educating Future Nurses Act with Reps. Kiggans and Bonamici, which would expand clinical training for advanced practice registered nurses.",
+     "source": "https://underwood.house.gov/media/press-releases/underwood-introduces-bipartisan-legislation-train-more-nurses"
+    },
+    {
+     "text": "Introduced a bill with Rep. Mike Levin to extend lethal-means safety training to all VA staff who work with veterans, plus community care providers and family caregivers, to prevent veteran suicides.",
+     "source": "https://underwood.house.gov/media/press-releases/underwood-introduces-legislation-prevent-veteran-suicides"
+    }
+   ],
+   "themes": [
+    "health",
+    "immigration"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -836,9 +966,12 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/IL",
     "https://www.axios.com/local/chicago/2026/11/04/election-2026-illinois-chicago-us-house-results",
-    "https://www.nprillinois.org/government-politics/2026-12-09/midterm-election-turnout-was-average-in-illinois"
+    "https://www.nprillinois.org/government-politics/2026-12-09/midterm-election-turnout-was-average-in-illinois",
+    "https://underwood.house.gov/media/press-releases",
+    "https://www.newstribune.com/news/2026/nov/10/illinois-congressional-democrats-vow-to-balance/"
    ],
-   "notes": "Numbers from The Green Papers, which lists them as certified by the Illinois State Board of Elections on 4 Dec 2026; NPR Illinois (9 Dec 2026) reports the board certified results 'on Friday' (4 Dec). The board's own results portal did not show 2026 general results when checked, so not confirmed against the official page. Tier 2: victory statement and priorities not searched (shared search budget exhausted)."
+   "notes": "Numbers from The Green Papers, which lists them as certified by the Illinois State Board of Elections on 4 Dec 2026; NPR Illinois (9 Dec 2026) reports the board certified results 'on Friday' (4 Dec). The board's own results portal did not show 2026 general results when checked, so not confirmed against the official page. Tier 2: victory statement and priorities not searched (shared search budget exhausted). Dec 21 pass: No victory statement found: one Illinois search; the Nov 10 News Tribune roundup of Illinois Democrats does not mention her; her House releases (Aug 27 to Dec 10, 2026) have none. A Nov 18, 2026 House release says she was elected Vice Chair of the House Democratic Caucus for the 120th Congress. Proposals are from her House releases.",
+   "searched": true
   },
   {
    "id": "house-il-15",
@@ -869,8 +1002,28 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the Student Voter Data Protection Act with Sen. Mike Lee (Sep 2026), which would bar sharing college students' personal information without their consent.",
+     "source": "https://marymiller.house.gov/media/press-releases"
+    },
+    {
+     "text": "Sponsored the Stop Child Care Scams Act of 2026 (H.R. 7726), aimed at child care fraud; the House passed it in June 2026.",
+     "source": "https://marymiller.house.gov/media/press-releases"
+    },
+    {
+     "text": "Introduced the House version of the In God We Trust Act (May 2026), which would require the GSA to display the national motto on all federal buildings.",
+     "source": "https://marymiller.house.gov/media/press-releases"
+    },
+    {
+     "text": "Led 44 House members in an October 2026 letter calling for a citizens-only census count for apportioning House seats.",
+     "source": "https://marymiller.house.gov/media/press-releases"
+    }
+   ],
+   "themes": [
+    "process",
+    "schools"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -879,9 +1032,11 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/IL",
     "https://www.axios.com/local/chicago/2026/11/04/election-2026-illinois-chicago-us-house-results",
-    "https://www.nprillinois.org/government-politics/2026-12-09/midterm-election-turnout-was-average-in-illinois"
+    "https://www.nprillinois.org/government-politics/2026-12-09/midterm-election-turnout-was-average-in-illinois",
+    "https://marymiller.house.gov/media/press-releases"
    ],
-   "notes": "Numbers from The Green Papers, which lists them as certified by the Illinois State Board of Elections on 4 Dec 2026; NPR Illinois (9 Dec 2026) reports the board certified results 'on Friday' (4 Dec). The board's own results portal did not show 2026 general results when checked, so not confirmed against the official page. Tier 2: victory statement and priorities not searched (shared search budget exhausted)."
+   "notes": "Numbers from The Green Papers, which lists them as certified by the Illinois State Board of Elections on 4 Dec 2026; NPR Illinois (9 Dec 2026) reports the board certified results 'on Friday' (4 Dec). The board's own results portal did not show 2026 general results when checked, so not confirmed against the official page. Tier 2: victory statement and priorities not searched (shared search budget exhausted). Dec 21 pass: Searched for a victory statement (House press list to Nov 2, 2026, stored copy Dec 7): none found; no Illinois news search was spent.",
+   "searched": true
   },
   {
    "id": "house-il-16",
@@ -906,14 +1061,26 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://www.nprillinois.org/illinois/2026-11-03/u-s-rep-lahood-beats-democratic-challenger-paul-nolley-in-illinois-16th-district",
+    "date": "2026-11-03",
+    "quote": "I tell my staff all the time I have 750,000 bosses.",
+    "quote_source": "https://www.nprillinois.org/illinois/2026-11-03/u-s-rep-lahood-beats-democratic-challenger-paul-nolley-in-illinois-16th-district"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the bipartisan Route 66 National Historic Trail Designation Act (H.R. 5470); the House passed the Senate companion, S. 2887, on December 9, 2026.",
+     "source": "https://lahood.house.gov/news?id=81B0059F-B00F-4EFB-9364-B255C23B9C79"
+    },
+    {
+     "text": "Said on election night that local governments, not Washington, should set policy on data centers.",
+     "source": "https://www.nprillinois.org/illinois/2026-11-03/u-s-rep-lahood-beats-democratic-challenger-paul-nolley-in-illinois-16th-district"
+    }
+   ],
+   "themes": [
+    "federalism",
+    "tech"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -922,9 +1089,12 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/IL",
     "https://www.axios.com/local/chicago/2026/11/04/election-2026-illinois-chicago-us-house-results",
-    "https://www.nprillinois.org/government-politics/2026-12-09/midterm-election-turnout-was-average-in-illinois"
+    "https://www.nprillinois.org/government-politics/2026-12-09/midterm-election-turnout-was-average-in-illinois",
+    "https://www.nprillinois.org/illinois/2026-11-03/u-s-rep-lahood-beats-democratic-challenger-paul-nolley-in-illinois-16th-district",
+    "https://lahood.house.gov/news?id=81B0059F-B00F-4EFB-9364-B255C23B9C79"
    ],
-   "notes": "Numbers from The Green Papers, which lists them as certified by the Illinois State Board of Elections on 4 Dec 2026; NPR Illinois (9 Dec 2026) reports the board certified results 'on Friday' (4 Dec). The board's own results portal did not show 2026 general results when checked, so not confirmed against the official page. Tier 2: victory statement and priorities not searched (shared search budget exhausted)."
+   "notes": "Numbers from The Green Papers, which lists them as certified by the Illinois State Board of Elections on 4 Dec 2026; NPR Illinois (9 Dec 2026) reports the board certified results 'on Friday' (4 Dec). The board's own results portal did not show 2026 general results when checked, so not confirmed against the official page. Tier 2: victory statement and priorities not searched (shared search budget exhausted). Dec 21 pass: Election-night remarks to supporters in Peoria reported by NPR Illinois. He was named the Leader's designee on the House Republican Steering Committee (House site, Dec 3, 2026).",
+   "searched": true
   },
   {
    "id": "house-il-17",
@@ -955,8 +1125,19 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced a bill on Dec. 8, 2026 that would have the Comptroller General report to Congress on fraudulent online rental listings, with recommendations for stopping them.",
+     "source": "https://sorensen.house.gov/media/press-releases/congressman-eric-sorensen-introduces-new-legislation-root-out-fraud-rental"
+    },
+    {
+     "text": "Backs year-round nationwide sales of E15 gasoline, a provision he says is in the bipartisan farm bill he voted for in December 2026.",
+     "source": "https://sorensen.house.gov/media/press-releases/congressman-eric-sorensen-celebrates-passage-comprehensive-long-overdue-and"
+    }
+   ],
+   "themes": [
+    "cost"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -965,9 +1146,11 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/IL",
     "https://www.axios.com/local/chicago/2026/11/04/election-2026-illinois-chicago-us-house-results",
-    "https://www.nprillinois.org/government-politics/2026-12-09/midterm-election-turnout-was-average-in-illinois"
+    "https://www.nprillinois.org/government-politics/2026-12-09/midterm-election-turnout-was-average-in-illinois",
+    "https://sorensen.house.gov/media/press-releases/congressman-eric-sorensen-introduces-new-legislation-root-out-fraud-rental"
    ],
-   "notes": "Numbers from The Green Papers, which lists them as certified by the Illinois State Board of Elections on 4 Dec 2026; NPR Illinois (9 Dec 2026) reports the board certified results 'on Friday' (4 Dec). The board's own results portal did not show 2026 general results when checked, so not confirmed against the official page. Axios spells the name 'Sorenson'; Green Papers 'Sorensen'. Axios notes he is the first openly gay person elected to Congress from Illinois. Tier 2: victory statement and priorities not searched (shared search budget exhausted)."
+   "notes": "Numbers from The Green Papers, which lists them as certified by the Illinois State Board of Elections on 4 Dec 2026; NPR Illinois (9 Dec 2026) reports the board certified results 'on Friday' (4 Dec). The board's own results portal did not show 2026 general results when checked, so not confirmed against the official page. Axios spells the name 'Sorenson'; Green Papers 'Sorensen'. Axios notes he is the first openly gay person elected to Congress from Illinois. Tier 2: victory statement and priorities not searched (shared search budget exhausted). Dec 21 pass: No victory statement found: his House home page has no re-election statement or November releases. The E15 item is from the home page summary of his farm-bill release; that release was not opened. Official spelling on his House site is 'Sorensen'.",
+   "searched": true
   },
   {
    "id": "governor-wi",
@@ -1090,7 +1273,16 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Introduced, with Rep. Nick Langworthy, the COMPACT Act (Sept. 23, 2026), which would end taxpayer-funded biomedical testing on dogs and cats.",
+     "source": "https://pocan.house.gov/media-center/press-releases/congressmen-pocan-and-langworthy-introduce-bipartisan-compact-act-end"
+    },
+    {
+     "text": "Led 16 members with Sen. Peter Welch in asking USDA to drop a 25% cost-share requirement for its Dairy Business Innovation grants (Oct. 20, 2026).",
+     "source": "https://pocan.house.gov/media-center/press-releases/pocan-welch-lead-16-members-urging-ag-sec-rollins-reissue-dairy"
+    }
+   ],
    "themes": [],
    "fit": null,
    "firsts": [],
@@ -1098,9 +1290,11 @@
    "profiled_on_site": false,
    "verification": "reported",
    "sources": [
-    "https://www.thegreenpapers.com/G26/WI"
+    "https://www.thegreenpapers.com/G26/WI",
+    "https://pocan.house.gov/media-center/press-releases"
    ],
-   "notes": "Numbers from The Green Papers, which lists the Wisconsin Elections Commission returns as certified on 30 Nov 2026. The Commission's own canvass page for 2026 could not be read in this pass, so not confirmed against the official page. No Republican on the ballot; runner-up line is scattered write-ins. Tier 2: victory statement and priorities not searched (shared search budget exhausted)."
+   "notes": "Numbers from The Green Papers, which lists the Wisconsin Elections Commission returns as certified on 30 Nov 2026. The Commission's own canvass page for 2026 could not be read in this pass, so not confirmed against the official page. No Republican on the ballot; runner-up line is scattered write-ins. Tier 2: victory statement and priorities not searched (shared search budget exhausted). Dec 21 pass: No victory statement found: his House home page and press-release list (through Dec. 1, 2026) have no re-election statement. He ran without a Republican opponent. The dairy item is a letter, not a bill.",
+   "searched": true
   },
   {
    "id": "house-wi-03",
@@ -1663,9 +1857,12 @@
    "sources": [
     "https://electionresults.sos.mn.gov/Results/Index?ersElectionId=201&scenario=USRepresentative&districtId=558",
     "https://www.sos.mn.gov/elections-voting/election-results/2026/2026-general-election-results/2026-state-canvassing-board-general/",
-    "https://www.thegreenpapers.com/G26/MN"
+    "https://www.thegreenpapers.com/G26/MN",
+    "https://mprnews.org/story/2026/11/03/minnesotas-1st-and-2nd-districts-headline-us-house-races",
+    "https://morrison.house.gov/media/press-releases"
    ],
-   "notes": "Official Minnesota Secretary of State results page read; the State Canvassing Board certified the general election on 19 Nov 2026. The results pages still carry an 'unofficial' banner, but the totals read match the certified figures carried by The Green Papers. Tier 2: victory statement and priorities not searched (shared search budget exhausted)."
+   "notes": "Official Minnesota Secretary of State results page read; the State Canvassing Board certified the general election on 19 Nov 2026. The results pages still carry an 'unofficial' banner, but the totals read match the certified figures carried by The Green Papers. Tier 2: victory statement and priorities not searched (shared search budget exhausted). Dec 21 pass: Searched, none found. One targeted search returned results pages and 2024 coverage; MPR News's Nov 3, 2026 House roundup reports her win with no quote or pledge. Her House press releases page served only Nov to Dec 2025 items (health care press events and a letter to HHS led with the Democratic Doctors Caucus), with no bills she introduced.",
+   "searched": true
   },
   {
    "id": "house-mn-04",
@@ -1732,14 +1929,30 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "written statement",
+    "url": "https://en.royanews.tv/news/75695",
+    "date": "2026-11-04",
+    "quote": "We will not allow Trump to silence us.",
+    "quote_source": "https://en.royanews.tv/news/75695"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced with Rep. Adam Smith the Somalia TPS Act, which would extend temporary protected status for Somali nationals by 18 months, retroactive to March 17, 2026.",
+     "source": "https://omar.house.gov/media/press-releases/representatives-ilhan-omar-adam-smith-introduce-bill-extend-temporary"
+    },
+    {
+     "text": "Reintroduced with Sen. Bernie Sanders and more than 100 colleagues a bill to end child hunger.",
+     "source": "https://omar.house.gov/media/press-releases/news-sanders-omar-more-100-colleagues-introduce-legislation-end-child-hunger"
+    },
+    {
+     "text": "Introduced a resolution to mark December 16 as a national day of awareness for missing and murdered Black women and girls.",
+     "source": "https://omar.house.gov/media/press-releases/rep-ilhan-omar-introduces-resolution-mark-december-16-missing-and-murdered"
+    }
+   ],
+   "themes": [
+    "immigration",
+    "left"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -1748,9 +1961,12 @@
    "sources": [
     "https://electionresults.sos.mn.gov/Results/Index?ersElectionId=201&scenario=USRepresentative&districtId=560",
     "https://www.sos.mn.gov/elections-voting/election-results/2026/2026-general-election-results/2026-state-canvassing-board-general/",
-    "https://www.thegreenpapers.com/G26/MN"
+    "https://www.thegreenpapers.com/G26/MN",
+    "https://en.royanews.tv/news/75695",
+    "https://omar.house.gov/"
    ],
-   "notes": "Official Minnesota Secretary of State results page read; the State Canvassing Board certified the general election on 19 Nov 2026. The results pages still carry an 'unofficial' banner, but the totals read match the certified figures carried by The Green Papers. Independent DeVelle L. Jackson received 24,236 votes (7.03%). Tier 2: victory statement and priorities not searched (shared search budget exhausted)."
+   "notes": "Official Minnesota Secretary of State results page read; the State Canvassing Board certified the general election on 19 Nov 2026. The results pages still carry an 'unofficial' banner, but the totals read match the certified figures carried by The Green Papers. Independent DeVelle L. Jackson received 24,236 votes (7.03%). Tier 2: victory statement and priorities not searched (shared search budget exhausted). Dec 21 pass: Victory post on X quoted by Roya News (Nov 4, 2026); her post also said 'Thank you, Minnesota!' Several outlets in results (Fox News, Daily Beast) report she won a fifth term while under federal investigation; not read. Valley News Live (Nov 4) had no post-result quote. Proposals from her House site home page; child hunger bill provisions not described there.",
+   "searched": true
   },
   {
    "id": "house-mn-06",

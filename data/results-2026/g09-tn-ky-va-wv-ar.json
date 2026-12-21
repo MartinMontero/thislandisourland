@@ -340,8 +340,15 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced, with Rep. Betty McCollum, the Critical Materials Future Act (Sept. 15, 2026), which would create an Energy Department pilot program to finance domestic critical-material processing, using tools such as contracts for differences.",
+     "source": "https://vanepps.house.gov/media/press-releases/van-epps-and-mccollum-introduce-bipartisan-critical-materials-future-act"
+    }
+   ],
+   "themes": [
+    "tech"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -350,9 +357,11 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/TN",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee",
-    "https://www.elections.tn.gov/district/congressional"
+    "https://www.elections.tn.gov/district/congressional",
+    "https://vanepps.house.gov/media/press-releases/van-epps-and-mccollum-introduce-bipartisan-critical-materials-future-act"
    ],
-   "notes": "Certified totals as listed by The Green Papers, which cites the Tennessee Division of Elections returns and says non-gubernatorial offices were certified 1 December 2026. The state's own results site (elections.tn.gov) still labels the races 'Final Unofficial Results' and its candidate tables did not render for this fetch, so the numbers were not read from the state page itself. Van Epps won a 2025 special election after Mark Green resigned; the district was substantially redrawn in May 2026 (per Wikipedia). Re-elected by about two points."
+   "notes": "Certified totals as listed by The Green Papers, which cites the Tennessee Division of Elections returns and says non-gubernatorial offices were certified 1 December 2026. The state's own results site (elections.tn.gov) still labels the races 'Final Unofficial Results' and its candidate tables did not render for this fetch, so the numbers were not read from the state page itself. Van Epps won a 2025 special election after Mark Green resigned; the district was substantially redrawn in May 2026 (per Wikipedia). Re-elected by about two points. Dec 21 pass: No victory statement found: his House home page (December 2026 releases) has none. He also introduced the SHIELD for Victims Act in September 2026 (Tennessee Star item on his site), but its provisions were not shown.",
+   "searched": true
   },
   {
    "id": "house-tn-08",
@@ -602,7 +611,20 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Announced a run for Kentucky governor on November 16, 2026, saying his priority would be to cut taxes so Kentuckians keep more of what they earn.",
+     "source": "https://www.fox19.com/2026/11/17/rep-james-comer-announces-run-kentucky-governor/?outputType=amp"
+    },
+    {
+     "text": "Sponsored H.R. 1276, signed into law in September 2026, which removes outdated National Park Service restrictions affecting the Oscar Cross Boys and Girls Club property.",
+     "source": "https://comer.house.gov/2026/09/11/comers-legislation-supporting-oscar-cross-boys-and-girls-club-signed-into-law/"
+    },
+    {
+     "text": "Reintroduced the MARINA Act (January 2026), aimed at giving Kentucky's recreational marina owners more protections.",
+     "source": "https://comer.house.gov/media"
+    }
+   ],
    "themes": [],
    "fit": null,
    "firsts": [],
@@ -612,9 +634,13 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/KY",
     "https://vrsws.sos.ky.gov/liveresults/Statewide",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Kentucky"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Kentucky",
+    "https://www.newsfromthestates.com/article/incumbents-rogers-mcgarvey-cruise-easy-victories-congressional-races",
+    "https://www.fox19.com/2026/11/17/rep-james-comer-announces-run-kentucky-governor/?outputType=amp",
+    "https://comer.house.gov/media"
    ],
-   "notes": "Totals from The Green Papers, which labels them certified by the Kentucky State Board of Elections but gives no date. The Kentucky Secretary of State's live results page was also read; it labels all results unofficial and its totals match within one vote."
+   "notes": "Totals from The Green Papers, which labels them certified by the Kentucky State Board of Elections but gives no date. The Kentucky Secretary of State's live results page was also read; it labels all results unofficial and its totals match within one vote. Dec 21 pass: Kentucky Lantern via News From The States reports he won easily over John 'Drew' Williams but quotes nothing from him. FOX19 (Nov 16, 2026) reports he announced a 2027 run for governor at a tele-town hall after winning a sixth full term; if he becomes governor a special election would fill the seat. His official media page (stored copy Oct 25) shows no post-election releases. One search used. No victory statement found.",
+   "searched": true
   },
   {
    "id": "house-ky-02",
@@ -683,14 +709,31 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://www.newsfromthestates.com/article/incumbents-rogers-mcgarvey-cruise-easy-victories-congressional-races",
+    "date": "2026-11-03",
+    "quote": "This is about decency over division. This is about compassion over cruelty.",
+    "quote_source": "https://www.newsfromthestates.com/article/incumbents-rogers-mcgarvey-cruise-easy-victories-congressional-races"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Co-led the Stand By NICU Babies and Families Act with Rep. Pettersen, which would give parents of NICU newborns up to 12 more weeks of FMLA leave.",
+     "source": "https://mcgarvey.house.gov/media/press-releases/reps-mcgarvey-and-pettersen-introduce-bill-to-extend-fmla-for-nicu-parents"
+    },
+    {
+     "text": "Introduced the INNOVATE Act with Rep. Luttrell, which would strengthen the VA's innovation offices and cut red tape that delays new treatments for veterans.",
+     "source": "https://mcgarvey.house.gov/media/press-releases/mcgarvey-luttrell-introduce-bill-to-speed-up-healthcare-innovation-for-veterans"
+    },
+    {
+     "text": "Introduced the Child Safety and Well-Being Act, which would create an independent commission to speak for children in federal policymaking.",
+     "source": "https://mcgarvey.house.gov/media/press-releases/congressman-mcgarvey-introduces-legislation-to-protect-the-well-being-of-children-in-federal-policymaking-for-national-childrens-week"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "cost",
+    "health"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -699,9 +742,12 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/KY",
     "https://vrsws.sos.ky.gov/liveresults/Statewide",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Kentucky"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Kentucky",
+    "https://www.newsfromthestates.com/article/incumbents-rogers-mcgarvey-cruise-easy-victories-congressional-races",
+    "https://mcgarvey.house.gov/media/press-releases"
    ],
-   "notes": "Totals from The Green Papers, which labels them certified by the Kentucky State Board of Elections but gives no date. The Kentucky Secretary of State's live results page was also read; it labels all results unofficial and its totals match within one vote."
+   "notes": "Totals from The Green Papers, which labels them certified by the Kentucky State Board of Elections but gives no date. The Kentucky Secretary of State's live results page was also read; it labels all results unofficial and its totals match within one vote. Dec 21 pass: Kentucky Lantern (via News From The States) quotes his election-night remarks on corruption and Kentucky fuel prices (gas over $4, diesel over $6.50) and the war with Iran; he named no bills. Proposals are from his House releases (June 11 to Dec 3, 2026).",
+   "searched": true
   },
   {
    "id": "house-ky-04",
@@ -784,11 +830,11 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "written statement",
+    "url": "https://www.newsfromthestates.com/article/incumbents-rogers-mcgarvey-cruise-easy-victories-congressional-races",
+    "date": "2026-11-03",
+    "quote": "It is a tremendous honor to earn the continued confidence of the people",
+    "quote_source": "https://www.newsfromthestates.com/article/incumbents-rogers-mcgarvey-cruise-easy-victories-congressional-races"
    },
    "proposals": [],
    "themes": [],
@@ -800,9 +846,13 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/KY",
     "https://vrsws.sos.ky.gov/liveresults/Statewide",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Kentucky"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Kentucky",
+    "https://www.newsfromthestates.com/article/incumbents-rogers-mcgarvey-cruise-easy-victories-congressional-races",
+    "https://halrogers.house.gov/press-releases",
+    "https://www.congressmanhalrogers.com/news/Hal-Rogers-wins-kentucky-primary-republican-nomination-2026"
    ],
-   "notes": "Totals from The Green Papers, which labels them certified by the Kentucky State Board of Elections but gives no date. The Kentucky Secretary of State's live results page was also read; it labels all results unofficial and its totals match within one vote."
+   "notes": "Totals from The Green Papers, which labels them certified by the Kentucky State Board of Elections but gives no date. The Kentucky Secretary of State's live results page was also read; it labels all results unofficial and its totals match within one vote. Dec 21 pass: Election-night statement quoted by Kentucky Lantern via News From The States (Nov 3, 2026); quote is an exact excerpt shortened to stay under 15 words. No specific proposals found: his House press list (Oct 21-Dec 17, 2026) shows only votes for others' bills, and his May 19, 2026 campaign primary statement lists general aims (Appropriations seat, energy independence, tourism investment) but no named bill or concrete pledge.",
+   "searched": true
   },
   {
    "id": "house-ky-06",
@@ -1097,8 +1147,28 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Sponsored the Celestial Time Standardization Act (H.R. 2313), which would direct NASA to set a time standard for the Moon and other bodies; the House passed it in the NASA reauthorization on Dec. 16, 2026.",
+     "source": "https://mcclellan.house.gov/2026/12/16/house-passes-two-mcclellan-bills-to-establish-celestial-time-standard-and-fight-wildfires-in-nasa-reauthorization-bill/"
+    },
+    {
+     "text": "Sponsored, with Rep. Vince Fong, the ACERO Act (H.R. 390), which would authorize NASA's project developing drones for wildfire response in low visibility; also passed in the NASA bill.",
+     "source": "https://mcclellan.house.gov/2026/12/16/house-passes-two-mcclellan-bills-to-establish-celestial-time-standard-and-fight-wildfires-in-nasa-reauthorization-bill/"
+    },
+    {
+     "text": "Sponsored H.R. 5243, which would increase data transparency for Medicare Advantage supplemental benefits; the House passed it unanimously on Dec. 14, 2026.",
+     "source": "https://mcclellan.house.gov/2026/12/14/house-passes-mcclellan-bill-to-increase-data-transparency-for-medicare-advantage-supplemental-benefits/"
+    },
+    {
+     "text": "Introduced the Child Care Assistance for Maternal Health Act (H.R. 11243) on Dec. 8, 2026, which concerns child care help tied to maternal health (details not read).",
+     "source": "https://mcclellan.house.gov/2026/12/08/mcclellan-introduces-child-care-assistance-for-maternal-health-act-to-strengthen-family-wellness/"
+    }
+   ],
+   "themes": [
+    "health",
+    "tech"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -1108,9 +1178,11 @@
     "https://www.thegreenpapers.com/G26/VA",
     "https://virginiamercury.com/2026/11/03/warner-wins-fourth-term-luria-ousts-kiggans-in-va-02-taylor-triumphs-in-va-01/",
     "https://www.wdbj7.com/2026/12/07/virginia-board-elections-certifies-2026-midterm-election-results/",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia",
+    "https://mcclellan.house.gov/2026/12/16/house-passes-two-mcclellan-bills-to-establish-celestial-time-standard-and-fight-wildfires-in-nasa-reauthorization-bill/"
    ],
-   "notes": "Certified totals as listed by The Green Papers, citing the Virginia Department of Elections, certified 7 December 2026 (the State Board of Elections certification meeting is also reported by WDBJ). The state's results site could not be read (it is a script-rendered page and direct access was refused), so verification is 'reported'."
+   "notes": "Certified totals as listed by The Green Papers, citing the Virginia Department of Elections, certified 7 December 2026 (the State Board of Elections certification meeting is also reported by WDBJ). The state's results site could not be read (it is a script-rendered page and direct access was refused), so verification is 'reported'. Dec 21 pass: No victory statement found: her House home page (December 2026 releases) has none and no November items. The Democratic Women's Caucus elected her a vice chair (Dec. 2, 2026 release). The Medicare Advantage and child care items are from home-page summaries; those releases were not opened.",
+   "searched": true
   },
   {
    "id": "house-va-05",
@@ -1557,8 +1629,19 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Co-leads, with Rep. Suzanne Bonamici, the Safe Disposal of Opioids Act (Oct. 1, 2026), which would fund prescription drug disposal sites through a fee of one cent per 100 milligrams of opioids sold, exempting cancer and hospice patients.",
+     "source": "https://rileymoore.house.gov/media/press-releases/congressman-riley-m-moore-co-leads-safe-disposal-opioids-act-help-prevent"
+    },
+    {
+     "text": "Introduced the bipartisan Shenandoah VALOR Act, which would expand the Shenandoah Valley Battlefields National Historic District into West Virginia.",
+     "source": "https://rileymoore.house.gov/media/press-releases/congressman-riley-m-moore-introduces-bipartisan-shenandoah-valor-act-expand"
+    }
+   ],
+   "themes": [
+    "health"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -1566,9 +1649,11 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/WV",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_West_Virginia"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_West_Virginia",
+    "https://rileymoore.house.gov/media/press-releases/congressman-riley-m-moore-co-leads-safe-disposal-opioids-act-help-prevent"
    ],
-   "notes": "Certified totals as listed by The Green Papers, citing West Virginia Secretary of State returns certified 14 December 2026. The state's own results page was not read. Moore won 70.8% in 2024 (Wikipedia). No victory statement or priorities fetched (budgets ran out)."
+   "notes": "Certified totals as listed by The Green Papers, citing West Virginia Secretary of State returns certified 14 December 2026. The state's own results page was not read. Moore won 70.8% in 2024 (Wikipedia). No victory statement or priorities fetched (budgets ran out). Dec 21 pass: No victory statement found: his House home page (stored copy Nov. 9, 2026, newest release Oct. 28) has none. The VALOR Act is from a release title only.",
+   "searched": true
   },
   {
    "id": "senate-wv",
@@ -1747,13 +1832,22 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "written statement",
+    "url": "https://talkbusiness.net/2026/11/hill-holds-narrow-lead-over-jones-other-arkansas-congressional-incumbents-win-reelection/",
+    "date": "2026-11-03",
+    "quote": "Representing the people of the 3rd District of Arkansas in Congress is the greatest honor",
+    "quote_source": "https://talkbusiness.net/2026/11/hill-holds-narrow-lead-over-jones-other-arkansas-congressional-incumbents-win-reelection/"
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Cosponsored a bill to ban Chinese-made vehicles from American roads, which passed the House in December 2026.",
+     "source": "https://womack.house.gov/news/documentquery.aspx?DocumentTypeID=2067"
+    },
+    {
+     "text": "Cosponsored a bill to improve Medicare transparency and accountability for seniors, which passed the House in December 2026.",
+     "source": "https://womack.house.gov/news/documentquery.aspx?DocumentTypeID=2067"
+    }
+   ],
    "themes": [],
    "fit": null,
    "firsts": [],
@@ -1762,9 +1856,13 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/AR",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Arkansas"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Arkansas",
+    "https://talkbusiness.net/2026/11/hill-holds-narrow-lead-over-jones-other-arkansas-congressional-incumbents-win-reelection/",
+    "https://katv.com/news/local/steve-womack-wins-arkansas-3rd-congressional-district-race",
+    "https://womack.house.gov/news/documentquery.aspx?DocumentTypeID=2067"
    ],
-   "notes": "Totals from The Green Papers, citing Arkansas Secretary of State general election returns; the page does not say whether they are certified. Wikipedia (stored copy) gives the same House totals. The state's own results page was not read. Bobby Wilson (Libertarian) took 3.62%."
+   "notes": "Totals from The Green Papers, citing Arkansas Secretary of State general election returns; the page does not say whether they are certified. Wikipedia (stored copy) gives the same House totals. The state's own results page was not read. Bobby Wilson (Libertarian) took 3.62%. Dec 21 pass: Talk Business & Politics (Nov 4, 2026) quotes his election-night statement; he said he would keep working on federal investments, constituent services and economic policy (paraphrase). KATV's race story has no quote. His House press releases (first page, read now) list no bills he sponsored, only two he cosponsored; those are recorded as cosponsorships, not his own bills.",
+   "searched": true
   },
   {
    "id": "house-ar-04",
@@ -1795,7 +1893,24 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Introduced the Fair Care Act of 2026, a health plan combining more than 75 bipartisan proposals meant to lower costs, reduce the uninsured and protect people with preexisting conditions.",
+     "source": "https://westerman.house.gov/media-center/press-releases"
+    },
+    {
+     "text": "Introduced the Strong American Wood (SAW) Act with Rep. Marie Gluesenkamp Perez to build demand for U.S.-grown wood and support domestic pulp, paper and wood-product markets.",
+     "source": "https://westerman.house.gov/media-center/press-releases"
+    },
+    {
+     "text": "Sponsored the Crossett Experimental Forest Act of 2026, which would transfer the forest in Ashley County from federal to Arkansas ownership; it passed the House in November 2026.",
+     "source": "https://westerman.house.gov/media-center/press-releases"
+    },
+    {
+     "text": "Introduced the Veterans Owner-Builders' Rights Act, which would create a five-year VA pilot of direct home loans for rural veterans building their own homes.",
+     "source": "https://westerman.house.gov/media-center/press-releases"
+    }
+   ],
    "themes": [],
    "fit": null,
    "firsts": [],
@@ -1804,9 +1919,13 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/AR",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Arkansas"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Arkansas",
+    "https://katv.com/news/bruce-westerman-wins-arkansas-4th-congressional-district-race",
+    "https://talkbusiness.net/2026/11/hill-holds-narrow-lead-over-jones-other-arkansas-congressional-incumbents-win-reelection/",
+    "https://westerman.house.gov/media-center/press-releases"
    ],
-   "notes": "Totals from The Green Papers, citing Arkansas Secretary of State general election returns; the page does not say whether they are certified. Wikipedia (stored copy) gives the same House totals. The state's own results page was not read."
+   "notes": "Totals from The Green Papers, citing Arkansas Secretary of State general election returns; the page does not say whether they are certified. Wikipedia (stored copy) gives the same House totals. The state's own results page was not read. Dec 21 pass: Searched for an election-night statement: KATV (Nov 3) and Talk Business & Politics (Nov 4) report his seventh-term win over Rus Russell but carry no quote from him. Proposals from the westerman.house.gov press-release list (stored copy Dec 5, 2026).",
+   "searched": true
   },
   {
    "id": "senate-ar",

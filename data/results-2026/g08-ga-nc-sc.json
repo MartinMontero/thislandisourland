@@ -83,7 +83,16 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Co-introduced the Ocmulgee Mounds National Park and Preserve Establishment Act with Rep. Austin Scott and Georgia's senators, which would make the Ocmulgee Mounds in Middle Georgia the state's first national park and preserve.",
+     "source": "https://austinscott.house.gov/press-releases?id=C2292F4B-A751-4997-BBF0-C611A78952C7"
+    },
+    {
+     "text": "Supported H.R. 9416, the Ocmulgee Mounds National Park Redesignation Act, which passed the House by voice vote in December 2026 and went to the Senate.",
+     "source": "https://bishop.house.gov/media-center/press-releases/reps-sanford-bishop-austin-scott-praise-house-passage-of-ocmulgee-mounds-national-park-redesignation-act"
+    }
+   ],
    "themes": [],
    "fit": "Georgia's 14 seats kept the same 9 R, 5 D split in 2026 (FOX 5 Atlanta, citing AP), even as Democrats won the governor's and Senate races and gained House seats nationally.",
    "firsts": [],
@@ -93,9 +102,12 @@
    "sources": [
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia",
     "https://www.fox5atlanta.com/news/map-u-s-house-races-georgia-election-results-ap",
-    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/"
+    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/",
+    "https://www.atlantanewsfirst.com/2026/11/04/dean-georgia-delegation-sanford-bishop-wins-18th-term/",
+    "https://bishop.house.gov/media-center"
    ],
-   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. AP call recorded by FOX 5 Atlanta."
+   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. AP call recorded by FOX 5 Atlanta. Dec 21 pass: Searched Georgia winners' statements; Atlanta News First (Nov 3, 2026) has no Bishop quotes. AJC and Georgia Democrats pages found were 2022, not used. House media center has no post-election statement on its first page. Atlanta News First reports this is his 18th term.",
+   "searched": true
   },
   {
    "id": "house-ga-03",
@@ -126,7 +138,16 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Sponsored the bipartisan Muhammad Ali American Boxing Revival Act, which passed Congress and was signed into law on Dec. 11, 2026 (provisions not read).",
+     "source": "https://jack.house.gov/media/press-releases/president-trump-signs-congressman-brian-jacks-bipartisan-muhammad-ali-american"
+    },
+    {
+     "text": "Authored the House rule (H.Res. 1698, passed 213-211) that brought Sen. Ted Cruz's Protect College Sports Act to the floor; the act would set national rules for college athletics, including athlete pay for name and image, a 5% cap on agent fees and injury medical coverage.",
+     "source": "https://jack.house.gov/media/press-releases/us-house-passes-landmark-legislation-congressman-brian-jack-and-senator-ted"
+    }
+   ],
    "themes": [],
    "fit": "Georgia's 14 seats kept the same 9 R, 5 D split in 2026 (FOX 5 Atlanta, citing AP), even as Democrats won the governor's and Senate races and gained House seats nationally.",
    "firsts": [],
@@ -136,9 +157,12 @@
    "sources": [
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia",
     "https://www.fox5atlanta.com/news/map-u-s-house-races-georgia-election-results-ap",
-    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/"
+    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/",
+    "https://www.wrdw.com/2026/11/11/after-democratic-gains-gas-brian-jack-will-lead-gop-push-win-back-house/",
+    "https://www.atlantanewsfirst.com/2026/11/04/trump-ally-us-rep-brian-jack-defeats-maura-keller-georgias-3rd-district/"
    ],
-   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. AP call recorded by FOX 5 Atlanta."
+   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. AP call recorded by FOX 5 Atlanta. Dec 21 pass: No victory statement found: one Georgia search, Atlanta News First's election-night story (no quotes from him) and his House home page checked. WRDW (Nov. 11, 2026) reports he was elected to lead the National Republican Congressional Committee, succeeding Richard Hudson, who lost his seat on Nov. 3; no quote given. Opponent was Maura Keller (D).",
+   "searched": true
   },
   {
    "id": "house-ga-04",
@@ -169,8 +193,24 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the Justice is BLIND Act (July 2026), which would require federal judges and Supreme Court justices to put their financial assets in blind trusts.",
+     "source": "https://hankjohnson.house.gov/media-center/press-releases"
+    },
+    {
+     "text": "Introduced the Open Meetings Act (June 2026), with a Senate companion from Sen. Mazie Hirono, which would require meetings of the federal Judicial Conference to be more open to the public.",
+     "source": "https://hankjohnson.house.gov/media-center/press-releases/congressman-johnson-sen-hirono-push-judiciary-be-more-open-accountable"
+    },
+    {
+     "text": "Co-introduced a House resolution (June 2026) calling for voting-rights reforms after the Supreme Court's Louisiana v. Callais decision.",
+     "source": "https://hankjohnson.house.gov/media-center/press-releases/congressman-johnson-co-introduces-resolution-calling-reforms-protect"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "process"
+   ],
    "fit": "Georgia's 14 seats kept the same 9 R, 5 D split in 2026 (FOX 5 Atlanta, citing AP), even as Democrats won the governor's and Senate races and gained House seats nationally.",
    "firsts": [],
    "tier": 2,
@@ -179,9 +219,11 @@
    "sources": [
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia",
     "https://www.fox5atlanta.com/news/map-u-s-house-races-georgia-election-results-ap",
-    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/"
+    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/",
+    "https://hankjohnson.house.gov/media-center/press-releases"
    ],
-   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. AP call recorded by FOX 5 Atlanta."
+   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. AP call recorded by FOX 5 Atlanta. Dec 21 pass: Read two pages of his official press releases (June to Dec 17, 2026): no statement on his own re-election. No election-night statement found.",
+   "searched": true
   },
   {
    "id": "house-ga-05",
@@ -269,7 +311,12 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Sponsored a bipartisan bill to combat human trafficking that the House passed in March 2026.",
+     "source": "https://mcbath.house.gov/press-releases"
+    }
+   ],
    "themes": [],
    "fit": "Georgia's 14 seats kept the same 9 R, 5 D split in 2026 (FOX 5 Atlanta, citing AP), even as Democrats won the governor's and Senate races and gained House seats nationally.",
    "firsts": [],
@@ -279,9 +326,12 @@
    "sources": [
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia",
     "https://www.fox5atlanta.com/news/map-u-s-house-races-georgia-election-results-ap",
-    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/"
+    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/",
+    "https://www.atlantanewsfirst.com/2026/11/04/gun-control-advocate-lucy-mcbath-keeps-metro-atlanta-congressional-seat/",
+    "https://mcbath.house.gov/press-releases"
    ],
-   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. AP call recorded by FOX 5 Atlanta."
+   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. AP call recorded by FOX 5 Atlanta. Dec 21 pass: No victory statement found: Atlanta News First's Nov 3, 2026 race story has no McBath quote; WSB-TV's similar story is from 2024. Her House press releases page served only Feb to Mar 2026 items: a House-passed bipartisan anti-trafficking bill (no name or details) and a Feb 12 gun safety legislation announcement (no details), so only the first is recorded and both need checking.",
+   "searched": true
   },
   {
    "id": "house-ga-07",
@@ -312,8 +362,24 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the Common-Sense Cloud Security Act (Oct 2026), which would direct NIST to write updated cloud security standards to protect sensitive data and critical infrastructure.",
+     "source": "https://mccormick.house.gov/media/press-releases"
+    },
+    {
+     "text": "Introduced the Communist Control Act of 2026 (H.R. 10501), which would amend the 1954 Communist Control Act to apply its provisions to the Democratic Socialists of America.",
+     "source": "https://mccormick.house.gov/media/press-releases"
+    },
+    {
+     "text": "Introduced the Own Not Rent Act (Oct 2026), aimed at expanding homeownership for American families; the release excerpt does not give its provisions.",
+     "source": "https://mccormick.house.gov/media/press-releases"
+    }
+   ],
+   "themes": [
+    "left",
+    "tech"
+   ],
    "fit": "Georgia's 14 seats kept the same 9 R, 5 D split in 2026 (FOX 5 Atlanta, citing AP), even as Democrats won the governor's and Senate races and gained House seats nationally.",
    "firsts": [],
    "tier": 2,
@@ -322,9 +388,11 @@
    "sources": [
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia",
     "https://www.fox5atlanta.com/news/map-u-s-house-races-georgia-election-results-ap",
-    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/"
+    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/",
+    "https://mccormick.house.gov/media/press-releases"
    ],
-   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. AP call recorded by FOX 5 Atlanta."
+   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. AP call recorded by FOX 5 Atlanta. Dec 21 pass: Searched for a victory statement (House press list Sep-Dec 2026): none found; no Georgia-specific news search was spent. Proposals from his House press list (stored copy Dec 20, 2026).",
+   "searched": true
   },
   {
    "id": "house-ga-08",
@@ -355,7 +423,16 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Co-introduced the Ocmulgee Mounds National Park and Preserve Establishment Act with Rep. Sanford Bishop and Georgia's senators, which would make the Ocmulgee Mounds the state's first national park and preserve.",
+     "source": "https://austinscott.house.gov/press-releases?id=C2292F4B-A751-4997-BBF0-C611A78952C7"
+    },
+    {
+     "text": "Spoke for H.R. 9416, the Ocmulgee Mounds National Park Redesignation Act, which passed the House by voice vote in December 2026.",
+     "source": "https://bishop.house.gov/media-center/press-releases/reps-sanford-bishop-austin-scott-praise-house-passage-of-ocmulgee-mounds-national-park-redesignation-act"
+    }
+   ],
    "themes": [],
    "fit": "Georgia's 14 seats kept the same 9 R, 5 D split in 2026 (FOX 5 Atlanta, citing AP), even as Democrats won the governor's and Senate races and gained House seats nationally.",
    "firsts": [],
@@ -365,9 +442,12 @@
    "sources": [
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia",
     "https://www.fox5atlanta.com/news/map-u-s-house-races-georgia-election-results-ap",
-    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/"
+    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/",
+    "https://www.atlantanewsfirst.com/2026/11/04/austin-scott-wins-reelection-georgias-8th-district/",
+    "https://austinscott.house.gov/press-releases?id=C2292F4B-A751-4997-BBF0-C611A78952C7"
    ],
-   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. AP call recorded by FOX 5 Atlanta."
+   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. AP call recorded by FOX 5 Atlanta. Dec 21 pass: Atlanta News First (Nov 3, 2026) reports his ninth-term win with no quotes. His House site home page shows no post-election statement (he posted one after 2022, not found for 2026). Only one bill found.",
+   "searched": true
   },
   {
    "id": "house-ga-09",
@@ -398,8 +478,16 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the Make Apportionment Great Again (MAGA) Act on Sept. 15, 2026, which would require a new House reapportionment before the 2028 election that excludes non-citizens from the count and would add a citizenship question to the 2030 and later censuses.",
+     "source": "https://clyde.house.gov/news/documentsingle.aspx?DocumentID=3781"
+    }
+   ],
+   "themes": [
+    "immigration",
+    "process"
+   ],
    "fit": "Georgia's 14 seats kept the same 9 R, 5 D split in 2026 (FOX 5 Atlanta, citing AP), even as Democrats won the governor's and Senate races and gained House seats nationally.",
    "firsts": [],
    "tier": 2,
@@ -408,9 +496,12 @@
    "sources": [
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia",
     "https://www.fox5atlanta.com/news/map-u-s-house-races-georgia-election-results-ap",
-    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/"
+    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/",
+    "https://clyde.house.gov/news/documentsingle.aspx?DocumentID=3781",
+    "https://www.atlantanewsfirst.com/2026/11/04/navy-gun-store-congress-andrew-clyde-reelected-georgias-9th-district/"
    ],
-   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. AP call recorded by FOX 5 Atlanta."
+   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. AP call recorded by FOX 5 Atlanta. Dec 21 pass: No victory statement found: one Georgia search, Atlanta News First's election-night profile (no quotes from him) and his House home page (no November releases) checked.",
+   "searched": true
   },
   {
    "id": "house-ga-10",
@@ -568,7 +659,16 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Introduced the House version of the Retire through Ownership Act (S. 2403), signed into law in October 2026, which clarifies the legal and regulatory rules for setting up new employee stock ownership plans.",
+     "source": "https://allen.house.gov/news/documentsingle.aspx?DocumentID=7417"
+    },
+    {
+     "text": "Led a bipartisan letter (November 2026) asking for Emergency Forest Restoration Program funding for foresters and landowners.",
+     "source": "https://allen.house.gov/news/documentsingle.aspx?DocumentID=7451"
+    }
+   ],
    "themes": [],
    "fit": "Republican hold at about 52.1%, the closest of Georgia's incumbent-held seats in the Wikipedia figures.",
    "firsts": [],
@@ -578,9 +678,11 @@
    "sources": [
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia",
     "https://www.fox5atlanta.com/news/map-u-s-house-races-georgia-election-results-ap",
-    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/"
+    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/",
+    "https://allen.house.gov/news/documentquery.aspx?DocumentTypeID=27"
    ],
-   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. AP call recorded by FOX 5 Atlanta."
+   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. AP call recorded by FOX 5 Atlanta. Dec 21 pass: Read his official press-release list (Aug to Nov 9, 2026): no statement on his re-election. No election-night statement found.",
+   "searched": true
   },
   {
    "id": "house-ga-13",
@@ -802,11 +904,11 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://ncnewsline.com/2026/11/04/us-rep-don-davis-defeats-republican-laurie-buckhout-in-rematch-for-ncs-1st-congressional-district/",
+    "date": "2026-11-03",
+    "quote": "Thank you with all of my heart.",
+    "quote_source": "https://ncnewsline.com/2026/11/04/us-rep-don-davis-defeats-republican-laurie-buckhout-in-rematch-for-ncs-1st-congressional-district/"
    },
    "proposals": [
     {
@@ -826,9 +928,12 @@
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_North_Carolina",
     "https://ncnewsline.com/2026/11/10/meet-north-carolinas-us-house-members-for-the-120th-congress/",
     "https://abc11.com/post/vote-2026-nc-midterm-election-results-certified-unanimously-state-board-elections/20075312/",
-    "https://www.wect.com/2026/11/24/north-carolina-state-board-certifies-midterm-results-with-2-races-still-under-recount/?outputType=amp"
+    "https://www.wect.com/2026/11/24/north-carolina-state-board-certifies-midterm-results-with-2-races-still-under-recount/?outputType=amp",
+    "https://ncnewsline.com/2026/11/04/us-rep-don-davis-defeats-republican-laurie-buckhout-in-rematch-for-ncs-1st-congressional-district/",
+    "https://dondavis.house.gov/media/press-releases"
    ],
-   "notes": "The NC State Board of Elections unanimously certified the 2026 results on Nov. 24, 2026 (ABC11, WECT). Vote figures are from Wikipedia and match the unofficial margins NC Newsline reported on Nov. 10; the official canvass detail (er.ncsbe.gov) could not be read from this environment, so final certified totals may differ slightly. Libertarian Tom Bailey 9,881 (3.1%). Context (WRAL): seven of the eight seats Democrats flipped or might flip in NC went for Trump by double digits in 2024; state party chair Anderson Clayton cited gas prices and health-care cuts. National Law Review's Nov. 6 recount table conflicts with itself on NC-1 (lists Greg Murphy as leader); disregarded."
+   "notes": "The NC State Board of Elections unanimously certified the 2026 results on Nov. 24, 2026 (ABC11, WECT). Vote figures are from Wikipedia and match the unofficial margins NC Newsline reported on Nov. 10; the official canvass detail (er.ncsbe.gov) could not be read from this environment, so final certified totals may differ slightly. Libertarian Tom Bailey 9,881 (3.1%). Context (WRAL): seven of the eight seats Democrats flipped or might flip in NC went for Trump by double digits in 2024; state party chair Anderson Clayton cited gas prices and health-care cuts. National Law Review's Nov. 6 recount table conflicts with itself on NC-1 (lists Greg Murphy as leader); disregarded. Dec 21 pass: NC Newsline (Nov 4, 2026) quotes his election-night victory speech; it says he stressed federal funding for eastern North Carolina, health care access and the cost of living, without naming bills. Buckhout conceded (WLOS, Carolina Journal, per search titles; not read). His House releases (Nov 2 to Dec 17, 2026) show no bill he introduced, only a farm bill vote and a Dec 3 letter seeking answers on an ICE facility at Rivers Correctional. No new specific proposals found.",
+   "searched": true
   },
   {
    "id": "house-nc-02",
@@ -960,8 +1065,28 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the American Tariff Rebate Act, which would give working households refundable tax credits as relief from tariff costs.",
+     "source": "https://foushee.house.gov/media/press-releases"
+    },
+    {
+     "text": "Sponsored with Rep. James Moylan the SAFE Platforms Act (H.R. 10433), which would require online platforms to build in safety features and answer for fraudulent content such as scams aimed at seniors.",
+     "source": "https://foushee.house.gov/media/press-releases"
+    },
+    {
+     "text": "Introduced the Stealth Bot Prohibition Act with Reps. Laurel Lee and Gus Bilirakis, which would set transparency rules for automated web crawlers and crack down on bots that hide their identity while scraping content.",
+     "source": "https://foushee.house.gov/media/press-releases"
+    },
+    {
+     "text": "Introduced the Stop Prison Price Gouging Act of 2026, which would bar federal prison commissaries from charging above fair market value.",
+     "source": "https://foushee.house.gov/media/press-releases"
+    }
+   ],
+   "themes": [
+    "cost",
+    "tech"
+   ],
    "fit": "North Carolina's delegation moved from 10 R, 4 D to 11 D, 3 R (NC Newsline count) under the map the General Assembly redrew in October 2025.",
    "firsts": [],
    "tier": 2,
@@ -971,9 +1096,11 @@
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_North_Carolina",
     "https://ncnewsline.com/2026/11/10/meet-north-carolinas-us-house-members-for-the-120th-congress/",
     "https://abc11.com/post/vote-2026-nc-midterm-election-results-certified-unanimously-state-board-elections/20075312/",
-    "https://www.wect.com/2026/11/24/north-carolina-state-board-certifies-midterm-results-with-2-races-still-under-recount/?outputType=amp"
+    "https://www.wect.com/2026/11/24/north-carolina-state-board-certifies-midterm-results-with-2-races-still-under-recount/?outputType=amp",
+    "https://foushee.house.gov/media/press-releases"
    ],
-   "notes": "The NC State Board of Elections unanimously certified the 2026 results on Nov. 24, 2026 (ABC11, WECT). Vote figures are from Wikipedia and match the unofficial margins NC Newsline reported on Nov. 10; the official canvass detail (er.ncsbe.gov) could not be read from this environment, so final certified totals may differ slightly."
+   "notes": "The NC State Board of Elections unanimously certified the 2026 results on Nov. 24, 2026 (ABC11, WECT). Vote figures are from Wikipedia and match the unofficial margins NC Newsline reported on Nov. 10; the official canvass detail (er.ncsbe.gov) could not be read from this environment, so final certified totals may differ slightly. Dec 21 pass: NC Newsline (Nov 10, 2026) profile has no Foushee quote; it reports she won nearly 80% against Republican Max Ganorkar and is an original cosponsor of Medicare for All. Her House press page has no post-election statement; she is ranking member at a Science Committee space weather hearing (Nov 19). Bills are from 2026 releases (July to October) on her press page.",
+   "searched": true
   },
   {
    "id": "house-nc-05",
@@ -1139,8 +1266,19 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Sponsored the Improving Water Quality Certifications and American Energy Infrastructure Act (H.R. 3928), which would limit state Clean Water Act Section 401 reviews to water quality so they cannot be used to stall energy and infrastructure projects; it was folded into the BAAJA permitting package (H.R. 2347).",
+     "source": "https://rouzer.house.gov/news/documentsingle.aspx?DocumentID=3325"
+    },
+    {
+     "text": "Sponsored the Nationwide Permitting Improvement Act (H.R. 3927), which would write the long-standing Nationwide Permit process into law; it was also included in BAAJA.",
+     "source": "https://rouzer.house.gov/news/documentsingle.aspx?DocumentID=3325"
+    }
+   ],
+   "themes": [
+    "federalism"
+   ],
    "fit": "Republican hold by under one point in a strong Democratic year in North Carolina.",
    "firsts": [],
    "tier": 2,
@@ -1150,9 +1288,12 @@
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_North_Carolina",
     "https://ncnewsline.com/2026/11/10/meet-north-carolinas-us-house-members-for-the-120th-congress/",
     "https://abc11.com/post/vote-2026-nc-midterm-election-results-certified-unanimously-state-board-elections/20075312/",
-    "https://www.wect.com/2026/11/24/north-carolina-state-board-certifies-midterm-results-with-2-races-still-under-recount/?outputType=amp"
+    "https://www.wect.com/2026/11/24/north-carolina-state-board-certifies-midterm-results-with-2-races-still-under-recount/?outputType=amp",
+    "https://rouzer.house.gov/news/documentsingle.aspx?DocumentID=3325",
+    "https://rouzer.house.gov/news/documentsingle.aspx?DocumentID=3331"
    ],
-   "notes": "The NC State Board of Elections unanimously certified the 2026 results on Nov. 24, 2026 (ABC11, WECT). Vote figures are from Wikipedia and match the unofficial margins NC Newsline reported on Nov. 10; the official canvass detail (er.ncsbe.gov) could not be read from this environment, so final certified totals may differ slightly. Libertarian Maad Abu-Ghazalah 3,135 (0.9%)."
+   "notes": "The NC State Board of Elections unanimously certified the 2026 results on Nov. 24, 2026 (ABC11, WECT). Vote figures are from Wikipedia and match the unofficial margins NC Newsline reported on Nov. 10; the official canvass detail (er.ncsbe.gov) could not be read from this environment, so final certified totals may differ slightly. Libertarian Maad Abu-Ghazalah 3,135 (0.9%). Dec 21 pass: No victory statement found: his House press-release archive has no November 2026 items and no re-election statement. He was elected House Republican leader (ranking member) of the Transportation and Infrastructure Committee (Dec. 7, 2026 release).",
+   "searched": true
   },
   {
    "id": "house-nc-08",
@@ -1414,8 +1555,19 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Sponsored a bill to invest $250 million in Centers of Excellence at the 1890 land-grant universities; it was folded into the Farm, Food, and National Security Act of 2026, which passed the House 376 to 43.",
+     "source": "https://adams.house.gov/media-center/press-releases/rep-adams-bill-invest-250-million-1890-universities-centers-excellence"
+    },
+    {
+     "text": "Introduced the Quality Educator Partnership Act with Rep. Bonamici and Sens. Reed, Van Hollen and Wyden, aimed at the national teacher shortage.",
+     "source": "https://adams.house.gov/media-center/press-releases/adams-bonamici-hayes-sykes-reed-van-hollen-and-wyden-introduce-quality"
+    }
+   ],
+   "themes": [
+    "schools"
+   ],
    "fit": "Safe Democratic hold; with Foxx's defeat, Adams becomes the longest-serving member of North Carolina's delegation (NC Newsline).",
    "firsts": [],
    "tier": 2,
@@ -1425,9 +1577,11 @@
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_North_Carolina",
     "https://ncnewsline.com/2026/11/10/meet-north-carolinas-us-house-members-for-the-120th-congress/",
     "https://abc11.com/post/vote-2026-nc-midterm-election-results-certified-unanimously-state-board-elections/20075312/",
-    "https://www.wect.com/2026/11/24/north-carolina-state-board-certifies-midterm-results-with-2-races-still-under-recount/?outputType=amp"
+    "https://www.wect.com/2026/11/24/north-carolina-state-board-certifies-midterm-results-with-2-races-still-under-recount/?outputType=amp",
+    "https://adams.house.gov/media-center/press-releases"
    ],
-   "notes": "The NC State Board of Elections unanimously certified the 2026 results on Nov. 24, 2026 (ABC11, WECT). Vote figures are from Wikipedia and match the unofficial margins NC Newsline reported on Nov. 10; the official canvass detail (er.ncsbe.gov) could not be read from this environment, so final certified totals may differ slightly."
+   "notes": "The NC State Board of Elections unanimously certified the 2026 results on Nov. 24, 2026 (ABC11, WECT). Vote figures are from Wikipedia and match the unofficial margins NC Newsline reported on Nov. 10; the official canvass detail (er.ncsbe.gov) could not be read from this environment, so final certified totals may differ slightly. Dec 21 pass: No victory statement found: NC Newsline's Nov 10, 2026 profile of the delegation has no quote from her, and her House releases (Sept 24 to Dec 17, 2026) carry none. Proposals are from those releases.",
+   "searched": true
   },
   {
    "id": "house-nc-13",
@@ -1758,8 +1912,15 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the SNAP Fraud Accountability Act on Sept. 2, 2026, which would lower the threshold for criminal charges for SNAP benefit fraud from $5,000 to $1,000.",
+     "source": "https://timmons.house.gov/news/documentsingle.aspx?DocumentID=609"
+    }
+   ],
+   "themes": [
+    "corruption"
+   ],
    "fit": "South Carolina's delegation went from 6 R, 1 D to 5 R, 2 D, with the 1st District the only flip.",
    "firsts": [],
    "tier": 2,
@@ -1768,9 +1929,11 @@
    "sources": [
     "https://abcnews4.com/news/local/williamsburg-county/south-carolina-voters-set-to-decide-senate-governor-and-statewide-races-on-election-day",
     "https://abcnews4.com/news/local/2026-11-16-south-carolina-certifies-2026-election-results-with-more-than-2-million-votes-cast-early-voting",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_South_Carolina"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_South_Carolina",
+    "https://timmons.house.gov/news/documentsingle.aspx?DocumentID=609"
    ],
-   "notes": "SC State Election Commission certified statewide results (ABC News 4, Nov. 16, 2026; SC Daily Gazette says certification was Wednesday, Nov. 11). The official results site (enr-scvotes.org) could not be read; district vote totals not obtained. Winner per AP as reported by ABC News 4; nominees per Wikipedia."
+   "notes": "SC State Election Commission certified statewide results (ABC News 4, Nov. 16, 2026; SC Daily Gazette says certification was Wednesday, Nov. 11). The official results site (enr-scvotes.org) could not be read; district vote totals not obtained. Winner per AP as reported by ABC News 4; nominees per Wikipedia. Dec 21 pass: No victory statement found: his House home page shows no November or December 2026 releases and no re-election statement. Other bills (disaster preparedness, regulatory rollback, waste) appear only as truncated titles.",
+   "searched": true
   },
   {
    "id": "house-sc-05",
@@ -1801,8 +1964,25 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Pledges to back a border wall, restore the Remain in Mexico policy and cut federal funding to sanctuary cities.",
+     "source": "https://wesclimer.com/pillars/"
+    },
+    {
+     "text": "Supports abolishing the federal Department of Education and returning control of schools to parents and local communities.",
+     "source": "https://wesclimer.com/pillars/"
+    },
+    {
+     "text": "Pledges to vote to cut federal spending, block tax increases and back DOGE-style reductions in federal agencies.",
+     "source": "https://wesclimer.com/pillars/"
+    }
+   ],
+   "themes": [
+    "federalism",
+    "immigration",
+    "schools"
+   ],
    "fit": "Open seat left by Ralph Norman (R), who ran for statewide office; Republicans held it.",
    "firsts": [],
    "tier": 1,
@@ -1811,9 +1991,12 @@
    "sources": [
     "https://abcnews4.com/news/local/williamsburg-county/south-carolina-voters-set-to-decide-senate-governor-and-statewide-races-on-election-day",
     "https://abcnews4.com/news/local/2026-11-16-south-carolina-certifies-2026-election-results-with-more-than-2-million-votes-cast-early-voting",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_South_Carolina"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_South_Carolina",
+    "https://wesclimer.com/pillars/",
+    "https://scdailygazette.com/2026/06/22/gop-senator-running-for-congress-resigns-enabling-voters-to-replace-him-in-november/"
    ],
-   "notes": "SC State Election Commission certified statewide results (ABC News 4, Nov. 16, 2026; SC Daily Gazette says certification was Wednesday, Nov. 11). The official results site (enr-scvotes.org) could not be read; district vote totals not obtained. Winner per AP as reported by ABC News 4. Victory speech, proposals and vote totals not found before budget ran out. Wikipedia's House page says Norman ran for governor, while its Senate page shows Norman losing an Aug. 25 Republican special Senate runoff to Darline Graham; which race he ended in was not reconciled."
+   "notes": "SC State Election Commission certified statewide results (ABC News 4, Nov. 16, 2026; SC Daily Gazette says certification was Wednesday, Nov. 11). The official results site (enr-scvotes.org) could not be read; district vote totals not obtained. Winner per AP as reported by ABC News 4. Victory speech, proposals and vote totals not found before budget ran out. Wikipedia's House page says Norman ran for governor, while its Senate page shows Norman losing an Aug. 25 Republican special Senate runoff to Darline Graham; which race he ended in was not reconciled. Dec 21 pass: No victory statement found: one news search, his Wikipedia page and campaign home page (last modified July 24, 2026) checked. Proposals are campaign pledges from his 'Pillars' page, written before the election. SC Daily Gazette (June 22, 2026) reports he resigned his state Senate seat effective Nov. 3, 2026.",
+   "searched": true
   },
   {
    "id": "house-sc-06",

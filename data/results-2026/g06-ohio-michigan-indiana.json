@@ -962,8 +962,20 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the Right-of-Way Infrastructure Development Act, which would open unused interstate rights-of-way to electric transmission and broadband lines.",
+     "source": "https://scholten.house.gov/media/press-releases/congresswoman-scholten-introduces-right-way-infrastructure-development-act-cut"
+    },
+    {
+     "text": "Introduced four bills to improve health care and child care for servicemembers and address shortages of military aviation maintenance workers.",
+     "source": "https://scholten.house.gov/media/press-releases/congresswoman-scholten-introduces-four-bills-improve-health-care-child-care"
+    }
+   ],
+   "themes": [
+    "health",
+    "tech"
+   ],
    "fit": "Democratic hold in a year when Michigan Democrats flipped three House seats (4th, 7th, 10th) and moved the delegation from 7-6 Republican to 9-4 Democratic.",
    "firsts": [],
    "tier": 2,
@@ -972,9 +984,11 @@
    "sources": [
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan",
     "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/",
-    "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election"
+    "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election",
+    "https://scholten.house.gov/media/press-releases"
    ],
-   "notes": "Vote totals are from Wikipedia's Michigan House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Michigan's Board of State Canvassers certified the election on Nov. 23, 2026 (https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election), and no recount petitions had been filed as of that afternoon (Michigan Public). The official Michigan results site could not be reached. Third term (Michigan Advance). Victory statement and stated priorities not found. See gaps on search limits."
+   "notes": "Vote totals are from Wikipedia's Michigan House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Michigan's Board of State Canvassers certified the election on Nov. 23, 2026 (https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election), and no recount petitions had been filed as of that afternoon (Michigan Public). The official Michigan results site could not be reached. Third term (Michigan Advance). Victory statement and stated priorities not found. See gaps on search limits. Dec 21 pass: No victory statement found: Michigan Advance's Nov 4, 2026 roundup reports her third-term win (57.3% to 41.2%, unofficial) with no quote; her House releases (Nov 13 to Dec 4, 2026) carry none. A Nov 16 small-business bill was found but its contents were not shown, so it is not recorded.",
+   "searched": true
   },
   {
    "id": "house-mi-05",
@@ -1048,8 +1062,24 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Sponsored with Rep. John Moolenaar the Connected Vehicle Security Act (H.R. 8730), which would ban the import and sale of vehicles and connected car technology tied to China or other foreign adversaries; it passed both chambers and went to the President in December 2026.",
+     "source": "https://debbiedingell.house.gov/news/documentsingle.aspx?DocumentID=7699"
+    },
+    {
+     "text": "Introduced the Stop Medical Deepfakes Act, which would ban sharing AI-generated content that poses as doctors or other medical professionals and let the FTC penalize violations.",
+     "source": "https://debbiedingell.house.gov/news/documentsingle.aspx?DocumentID=7671"
+    },
+    {
+     "text": "Introduced with Rep. Kathy Castor legislation to strengthen American solar manufacturing (December 15, 2026).",
+     "source": "https://debbiedingell.house.gov/news/documentsingle.aspx?DocumentID=7694"
+    }
+   ],
+   "themes": [
+    "health",
+    "tech"
+   ],
    "fit": "Democratic hold in a year when Michigan Democrats flipped three House seats (4th, 7th, 10th) and moved the delegation from 7-6 Republican to 9-4 Democratic.",
    "firsts": [],
    "tier": 2,
@@ -1058,9 +1088,12 @@
    "sources": [
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan",
     "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/",
-    "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election"
+    "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election",
+    "https://debbiedingell.house.gov/news/documentsingle.aspx?DocumentID=7699",
+    "https://debbiedingell.house.gov/news/documentsingle.aspx?DocumentID=7671"
    ],
-   "notes": "Vote totals are from Wikipedia's Michigan House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Michigan's Board of State Canvassers certified the election on Nov. 23, 2026 (https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election), and no recount petitions had been filed as of that afternoon (Michigan Public). The official Michigan results site could not be reached. Michigan Advance (unofficial) gave 71.8% to 25.8%, which conflicts with Wikipedia's 67.46% to 30.30%. Victory statement and stated priorities not found. See gaps on search limits."
+   "notes": "Vote totals are from Wikipedia's Michigan House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Michigan's Board of State Canvassers certified the election on Nov. 23, 2026 (https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election), and no recount petitions had been filed as of that afternoon (Michigan Public). The official Michigan results site could not be reached. Michigan Advance (unofficial) gave 71.8% to 25.8%, which conflicts with Wikipedia's 67.46% to 30.30%. Victory statement and stated priorities not found. See gaps on search limits. Dec 21 pass: Searched for a 2026 victory statement; results were AP race-call reposts and 2022/2024 stories (FOX 2 'sixth straight term' piece is from Nov 2024), so no 2026 quote found. Her House site has no November 2026 statement. Solar bill described from its headline only.",
+   "searched": true
   },
   {
    "id": "house-mi-08",
@@ -1091,8 +1124,24 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the Working Parents Tax Relief Act, which would return up to an extra $5,500 per child under age four to working parents.",
+     "source": "https://mcdonaldrivet.house.gov/media/press-releases/congresswoman-mcdonald-rivet-introduces-bill-cut-taxes-working-families"
+    },
+    {
+     "text": "Introduced the bipartisan No Profiting from Public Service Act, aimed at stopping public officials from profiting from their office, including through insider stock trading.",
+     "source": "https://mcdonaldrivet.house.gov/media/press-releases/rep-mcdonald-rivet-leads-bipartisan-effort-stop-insider-trading-public"
+    },
+    {
+     "text": "Led a bipartisan call with Rep. Michelle Fischbach for federal disaster assistance for sugarbeet farmers (Dec. 8, 2026).",
+     "source": "https://mcdonaldrivet.house.gov/media/press-releases/reps-mcdonald-rivet-fischbach-lead-bipartisan-call-disaster-assistance"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "cost"
+   ],
    "fit": "Democratic hold in a year when Michigan Democrats flipped three House seats (4th, 7th, 10th) and moved the delegation from 7-6 Republican to 9-4 Democratic.",
    "firsts": [],
    "tier": 2,
@@ -1101,9 +1150,11 @@
    "sources": [
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan",
     "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/",
-    "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election"
+    "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election",
+    "https://mcdonaldrivet.house.gov/"
    ],
-   "notes": "Vote totals are from Wikipedia's Michigan House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Michigan's Board of State Canvassers certified the election on Nov. 23, 2026 (https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election), and no recount petitions had been filed as of that afternoon (Michigan Public). The official Michigan results site could not be reached. Second term (Michigan Advance). Victory statement and stated priorities not found. See gaps on search limits."
+   "notes": "Vote totals are from Wikipedia's Michigan House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Michigan's Board of State Canvassers certified the election on Nov. 23, 2026 (https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election), and no recount petitions had been filed as of that afternoon (Michigan Public). The official Michigan results site could not be reached. Second term (Michigan Advance). Victory statement and stated priorities not found. See gaps on search limits. Dec 21 pass: No victory statement found: her House home page (December 2026 releases) has none. Proposals read from release summaries on that page; individual releases not opened, and the two featured bill releases are undated.",
+   "searched": true
   },
   {
    "id": "house-mi-09",
@@ -1659,8 +1710,19 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the Utility Affordability and Transparency Act (H.R. 10687, October 2026), which would give utility customers more information and keep taxpayers and ratepayers from paying to keep outdated or costly power plants open.",
+     "source": "https://mrvan.house.gov/media/press-releases/rep-frank-j-mrvan-introduces-utility-affordability-and-transparency-act"
+    },
+    {
+     "text": "Joined other Indiana members in a November 2026 letter asking NOAA to create a National Estuarine Research Reserve in Northwest Indiana.",
+     "source": "https://mrvan.house.gov/media/press-releases/members-delegation-send-letter-noaa-requesting-nerr-northwest-indiana"
+    }
+   ],
+   "themes": [
+    "cost"
+   ],
    "fit": "Democratic hold of a seat a failed 2025 Republican redistricting push had targeted.",
    "firsts": [],
    "tier": 2,
@@ -1669,9 +1731,11 @@
    "sources": [
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Indiana",
     "https://indianacapitalchronicle.com/2026/11/04/indiana-democrats-gained-congressional-seat-gop-incumbents-lead-elsewhere/",
-    "https://electiondayresults.org/midterms-2026/in/"
+    "https://electiondayresults.org/midterms-2026/in/",
+    "https://mrvan.house.gov/media/press-releases"
    ],
-   "notes": "Vote totals are from Wikipedia's Indiana House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Indiana Capital Chronicle's AP figures from Nov. 4 (partial reporting) are consistent. Indiana's official results site was not reached and certification was not confirmed. Wikipedia says Trump urged a redraw in late 2025 aimed partly at unseating Mrvan; the Indiana Senate rejected it 31-19 on Dec. 11, 2025. Victory statement and stated priorities not found. See gaps on search limits."
+   "notes": "Vote totals are from Wikipedia's Indiana House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Indiana Capital Chronicle's AP figures from Nov. 4 (partial reporting) are consistent. Indiana's official results site was not reached and certification was not confirmed. Wikipedia says Trump urged a redraw in late 2025 aimed partly at unseating Mrvan; the Indiana Senate rejected it 31-19 on Dec. 11, 2025. Victory statement and stated priorities not found. See gaps on search limits. Dec 21 pass: Indiana Capital Chronicle (Nov 4, 2026) reports he beat Porter County Commissioner Barb Regnitz (R) and that his campaign stressed infrastructure money, union jobs, reproductive rights and lower drug prices, but quotes nothing from him after the result. His official press list (Oct 1 to Dec 18, 2026) has no re-election statement. No election-night statement found.",
+   "searched": true
   },
   {
    "id": "house-in-02",
@@ -1756,8 +1820,19 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced legislation that would bar the federal government from building a vehicle 'fingerprinting' database from Flock license-plate camera data.",
+     "source": "https://stutzman.house.gov/media/press-releases/rep-stutzman-introduces-legislation-prohibiting-federal-governments-creation"
+    },
+    {
+     "text": "Introduced the No Leniency for Fentanyl Dealers Act, the House companion to Sen. John Kennedy's Fairness in Fentanyl Sentencing Act.",
+     "source": "https://stutzman.house.gov/media/press-releases/rep-stutzman-introduces-no-leniency-fentanyl-dealers-act"
+    }
+   ],
+   "themes": [
+    "tech"
+   ],
    "fit": "Republican hold on Indiana's unchanged map; the state Senate rejected a mid-decade redraw in December 2025.",
    "firsts": [],
    "tier": 2,
@@ -1766,9 +1841,11 @@
    "sources": [
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Indiana",
     "https://indianacapitalchronicle.com/2026/11/04/indiana-democrats-gained-congressional-seat-gop-incumbents-lead-elsewhere/",
-    "https://electiondayresults.org/midterms-2026/in/"
+    "https://electiondayresults.org/midterms-2026/in/",
+    "https://stutzman.house.gov/media/press-releases"
    ],
-   "notes": "Vote totals are from Wikipedia's Indiana House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Indiana Capital Chronicle's AP figures from Nov. 4 (partial reporting) are consistent. Indiana's official results site was not reached and certification was not confirmed. Victory statement and stated priorities not found. See gaps on search limits."
+   "notes": "Vote totals are from Wikipedia's Indiana House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Indiana Capital Chronicle's AP figures from Nov. 4 (partial reporting) are consistent. Indiana's official results site was not reached and certification was not confirmed. Victory statement and stated priorities not found. See gaps on search limits. Dec 21 pass: No victory statement found: Indiana Capital Chronicle's Nov 4, 2026 roundup quotes no post-result words from him and only paraphrases his platform (cutting federal spending, border security, gun rights, less federal role in education, another try at redrawing Indiana's map). His House releases (June 3 to Dec 14, 2026) carry no election statement. The Flock bill is described from its title only.",
+   "searched": true
   },
   {
    "id": "house-in-04",
@@ -1799,7 +1876,16 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Introduced the Sudan IMPACT Act (H.R. 10795, Oct 2026), which would set up a U.S.-Sudan agriculture and minerals partnership tied to better protection of civilians in Sudan.",
+     "source": "https://baird.house.gov/news/documentquery.aspx?DocumentTypeID=27"
+    },
+    {
+     "text": "Sponsored four bills that cleared the House Foreign Affairs Committee in July 2026, including the No Official Palestine Entry (NOPE) Act and the Passports for Purple Hearts and Medals of Honor Act; the release does not describe their provisions.",
+     "source": "https://baird.house.gov/news/documentquery.aspx?DocumentTypeID=27"
+    }
+   ],
    "themes": [],
    "fit": "Republican hold on Indiana's unchanged map; the state Senate rejected a mid-decade redraw in December 2025.",
    "firsts": [],
@@ -1809,9 +1895,11 @@
    "sources": [
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Indiana",
     "https://indianacapitalchronicle.com/2026/11/04/indiana-democrats-gained-congressional-seat-gop-incumbents-lead-elsewhere/",
-    "https://electiondayresults.org/midterms-2026/in/"
+    "https://electiondayresults.org/midterms-2026/in/",
+    "https://baird.house.gov/news/documentquery.aspx?DocumentTypeID=27"
    ],
-   "notes": "Vote totals are from Wikipedia's Indiana House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Indiana Capital Chronicle's AP figures from Nov. 4 (partial reporting) are consistent. Indiana's official results site was not reached and certification was not confirmed. Victory statement and stated priorities not found. See gaps on search limits."
+   "notes": "Vote totals are from Wikipedia's Indiana House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Indiana Capital Chronicle's AP figures from Nov. 4 (partial reporting) are consistent. Indiana's official results site was not reached and certification was not confirmed. Victory statement and stated priorities not found. See gaps on search limits. Dec 21 pass: Searched for a victory statement: Indiana Capital Chronicle's Nov 4, 2026 roundup has no post-result quote from Baird (it lists pre-election priorities only), and his House press list (to Nov 24, 2026) has none.",
+   "searched": true
   },
   {
    "id": "house-in-06",
@@ -1842,8 +1930,19 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the Freight Rail Cybersecurity Enhancement Act (H.R. 11119), which would create a federal grant program to help short line and regional railroads protect systems used to move military equipment and hazardous materials.",
+     "source": "https://shreve.house.gov/media/press-releases/shreve-introduces-bill-protect-freight-rail-cyberattacks"
+    },
+    {
+     "text": "Sponsored the Dismantle Foreign Scam Syndicates Act (H.R. 5490), which would have the State Department lead a federal task force against overseas fraud networks; the House passed it unanimously on November 20, 2026.",
+     "source": "https://shreve.house.gov/media/press-releases/house-unanimously-passes-shreve-bill-shut-down-foreign-scam-syndicates"
+    }
+   ],
+   "themes": [
+    "tech"
+   ],
    "fit": "Republican hold on Indiana's unchanged map; the state Senate rejected a mid-decade redraw in December 2025.",
    "firsts": [],
    "tier": 2,
@@ -1852,9 +1951,12 @@
    "sources": [
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Indiana",
     "https://indianacapitalchronicle.com/2026/11/04/indiana-democrats-gained-congressional-seat-gop-incumbents-lead-elsewhere/",
-    "https://electiondayresults.org/midterms-2026/in/"
+    "https://electiondayresults.org/midterms-2026/in/",
+    "https://shreve.house.gov/media/press-releases/shreve-introduces-bill-protect-freight-rail-cyberattacks",
+    "https://shreve.house.gov/media/press-releases/house-unanimously-passes-shreve-bill-shut-down-foreign-scam-syndicates"
    ],
-   "notes": "Vote totals are from Wikipedia's Indiana House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Indiana Capital Chronicle's AP figures from Nov. 4 (partial reporting) are consistent. Indiana's official results site was not reached and certification was not confirmed. Indiana Capital Chronicle gives the runner-up's name as Cynthia 'Cinde' Wirth. Victory statement and stated priorities not found. See gaps on search limits."
+   "notes": "Vote totals are from Wikipedia's Indiana House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Indiana Capital Chronicle's AP figures from Nov. 4 (partial reporting) are consistent. Indiana's official results site was not reached and certification was not confirmed. Indiana Capital Chronicle gives the runner-up's name as Cynthia 'Cinde' Wirth. Victory statement and stated priorities not found. See gaps on search limits. Dec 21 pass: Searched for a 2026 victory statement; Indiana Capital Chronicle (Nov 4) has no Shreve quote, and the WISH-TV 'after Pence retires' story found is from 2024. House site home page shows no post-election statement. Proposals from his House site, described there (not read on the individual release pages).",
+   "searched": true
   },
   {
    "id": "house-in-07",
@@ -1885,7 +1987,12 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Joined Rep. Rick Larsen and other House Democrats in a Nov. 24, 2026 letter pressing the FAA to make the rollout of its new SMART air traffic control program safe and transparent.",
+     "source": "https://carson.house.gov/media/press-releases/ranking-members-larsen-carson-house-democrats-faa-smart-rollout-must-be-safe"
+    }
+   ],
    "themes": [],
    "fit": "Democratic hold of a seat a failed 2025 Republican redistricting push had targeted.",
    "firsts": [],
@@ -1895,9 +2002,11 @@
    "sources": [
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Indiana",
     "https://indianacapitalchronicle.com/2026/11/04/indiana-democrats-gained-congressional-seat-gop-incumbents-lead-elsewhere/",
-    "https://electiondayresults.org/midterms-2026/in/"
+    "https://electiondayresults.org/midterms-2026/in/",
+    "https://carson.house.gov/"
    ],
-   "notes": "Vote totals are from Wikipedia's Indiana House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Indiana Capital Chronicle's AP figures from Nov. 4 (partial reporting) are consistent. Indiana's official results site was not reached and certification was not confirmed. Libertarian James Sceniak also ran. Wikipedia says the failed 2025 redraw was aimed partly at unseating Carson. Victory statement and stated priorities not found. See gaps on search limits."
+   "notes": "Vote totals are from Wikipedia's Indiana House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Indiana Capital Chronicle's AP figures from Nov. 4 (partial reporting) are consistent. Indiana's official results site was not reached and certification was not confirmed. Libertarian James Sceniak also ran. Wikipedia says the failed 2025 redraw was aimed partly at unseating Carson. Victory statement and stated priorities not found. See gaps on search limits. Dec 21 pass: No victory statement found: his House home page (Nov-Dec 2026) has none. No bill he sponsored in the 119th Congress was found; his 'legislation signed into law' page was last updated in October 2022. He is ranking member of the Aviation Subcommittee. The one item is a letter, not a bill.",
+   "searched": true
   },
   {
    "id": "house-in-08",
@@ -1928,7 +2037,12 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Introduced the Ready Reserve Force Modernization Accountability Act (September 2026), which would push the Navy and the Maritime Administration to finish designs for replacement Ready Reserve Force cargo ships and report to Congress on a 10-ship construction program.",
+     "source": "https://messmer.house.gov/news/documentsingle.aspx?DocumentID=327"
+    }
+   ],
    "themes": [],
    "fit": "Republican hold on Indiana's unchanged map; the state Senate rejected a mid-decade redraw in December 2025.",
    "firsts": [],
@@ -1938,9 +2052,11 @@
    "sources": [
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Indiana",
     "https://indianacapitalchronicle.com/2026/11/04/indiana-democrats-gained-congressional-seat-gop-incumbents-lead-elsewhere/",
-    "https://electiondayresults.org/midterms-2026/in/"
+    "https://electiondayresults.org/midterms-2026/in/",
+    "https://messmer.house.gov/"
    ],
-   "notes": "Vote totals are from Wikipedia's Indiana House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Indiana Capital Chronicle's AP figures from Nov. 4 (partial reporting) are consistent. Indiana's official results site was not reached and certification was not confirmed. Victory statement and stated priorities not found. See gaps on search limits."
+   "notes": "Vote totals are from Wikipedia's Indiana House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Indiana Capital Chronicle's AP figures from Nov. 4 (partial reporting) are consistent. Indiana's official results site was not reached and certification was not confirmed. Victory statement and stated priorities not found. See gaps on search limits. Dec 21 pass: Indiana Capital Chronicle (Nov 4, 2026) reports he beat Evansville City Council member Mary Allen (D) but gives no words from him and no platform. His official press-release list failed to load; the home page news list (Sep to Nov 24, 2026) has no re-election statement and names only one bill in that period. No election-night statement found.",
+   "searched": true
   },
   {
    "id": "house-in-09",

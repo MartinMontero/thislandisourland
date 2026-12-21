@@ -375,8 +375,15 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Sponsored the Making National Parks Safer Act (H.R. 7031), which passed the House in December 2026 and would have the Interior Department evaluate Next Generation 911 so park call centers can receive texts, photos and video.",
+     "source": "https://fulcher.house.gov/2026/12/10/fulcher-announces-house-passage-of-making-national-parks-safer-act/"
+    }
+   ],
+   "themes": [
+    "tech"
+   ],
    "fit": "A safe Republican hold.",
    "firsts": [],
    "tier": 2,
@@ -385,9 +392,12 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/ID",
     "https://www.spokesman.com/elections/2026/idaho-general-election-nov-3/races/",
-    "https://idahocapitalsun.com/2026/11/24/two-thirds-of-idaho-voters-turned-out-for-2026-general-election-final-results-show/"
+    "https://idahocapitalsun.com/2026/11/24/two-thirds-of-idaho-voters-turned-out-for-2026-general-election-final-results-show/",
+    "https://idahonews.com/news/local/idaho-rep-russ-fulcher-wins-reelection",
+    "https://fulcher.house.gov/2026/12/10/fulcher-announces-house-passage-of-making-national-parks-safer-act/"
    ],
-   "notes": "The Green Papers lists Idaho's returns as certified 3 December 2026; Idaho Capital Sun reports the State Board of Canvassers certified on 24 November 2026. The official page (results.voteidaho.gov) is a script-driven app that could not be read. Totals match the Spokesman-Review results page. Victory statement and priorities not found (Tier 2)."
+   "notes": "The Green Papers lists Idaho's returns as certified 3 December 2026; Idaho Capital Sun reports the State Board of Canvassers certified on 24 November 2026. The official page (results.voteidaho.gov) is a script-driven app that could not be read. Totals match the Spokesman-Review results page. Victory statement and priorities not found (Tier 2). Dec 21 pass: Idaho News 6/KIVI and idahonews.com (Nov 4, 2026) report the win with no Fulcher quote; the KIVI result was a 2020 story. House site shows no post-election statement; December posts mention permitting and cybersecurity but name no bill of his. Only one sponsored bill found.",
+   "searched": true
   },
   {
    "id": "house-id-02",
@@ -418,8 +428,19 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Cosponsored the Preserving a Sharia-Free America Act (H.R. 5722), which would bar foreign nationals who observe Sharia from entering the United States.",
+     "source": "https://simpson.house.gov/news/documentsingle.aspx?DocumentID=402084"
+    },
+    {
+     "text": "Argues in an op-ed that the planned United States Space Academy should be located in Idaho.",
+     "source": "https://simpson.house.gov/news/documentsingle.aspx?DocumentID=402079"
+    }
+   ],
+   "themes": [
+    "immigration"
+   ],
    "fit": "A Republican hold with a narrower margin than 2024 (Simpson won 61.4% in 2024 per Wikipedia; 51.7% in 2026).",
    "firsts": [],
    "tier": 2,
@@ -428,9 +449,11 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/ID",
     "https://idahocapitalsun.com/2026/11/03/idaho-republican-us-sen-jim-risch-retains-seat-against-independent-challenger-todd-achilles/",
-    "https://idahocapitalsun.com/2026/11/24/two-thirds-of-idaho-voters-turned-out-for-2026-general-election-final-results-show/"
+    "https://idahocapitalsun.com/2026/11/24/two-thirds-of-idaho-voters-turned-out-for-2026-general-election-final-results-show/",
+    "https://simpson.house.gov/"
    ],
-   "notes": "The Green Papers lists Idaho's returns as certified 3 December 2026; Idaho Capital Sun reports the State Board of Canvassers certified on 24 November 2026. The official page (results.voteidaho.gov) is a script-driven app that could not be read. Others: Tripp Hutchinson (I) 3.52%, Emre Houser (I) 2.38%, Will Johanson (L) 2.16%. Victory statement and priorities not found (Tier 2)."
+   "notes": "The Green Papers lists Idaho's returns as certified 3 December 2026; Idaho Capital Sun reports the State Board of Canvassers certified on 24 November 2026. The official page (results.voteidaho.gov) is a script-driven app that could not be read. Others: Tripp Hutchinson (I) 3.52%, Emre Houser (I) 2.38%, Will Johanson (L) 2.16%. Victory statement and priorities not found (Tier 2). Dec 21 pass: No victory statement found: his House home page (releases through Nov. 19) has no re-election statement and names no bill he introduced himself. Proposals read from release summaries on that page; individual releases not opened.",
+   "searched": true
   },
   {
    "id": "senate-mt",
@@ -924,14 +947,24 @@
    },
    "special_circumstances": "Ranked choice: won in round 3 after Eric Hafner (D, 7.96% first count) and Jim McDermott (L, 2.66%) were eliminated.",
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "written statement",
+    "url": "https://alaskabeacon.com/2026/11/18/alaska-re-elects-republican-nick-begich-to-us-house-showing-limits-of-blue-tsunami/",
+    "date": "2026-11-18",
+    "quote": "Alaska's best days remain in front of us",
+    "quote_source": "https://alaskabeacon.com/2026/11/18/alaska-re-elects-republican-nick-begich-to-us-house-showing-limits-of-blue-tsunami/"
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Sponsored the Air Traffic Situational Awareness Enhancement Act (H.R. 8597), which would have the FAA install airborne position reference tools at federal contract control towers that lack them, with controller training and cost-share credits for towers that already bought such systems; it passed the House on Dec. 9, 2026.",
+     "source": "https://begich.house.gov/media/press-releases/congressman-begich-secures-house-passage-bipartisan-aviation-safety"
+    },
+    {
+     "text": "Sponsored the Archie Cavanaugh Migratory Bird Treaty Clarification Act (H.R. 6021), which would clarify federal law so authentic Alaska Native handicrafts containing nonedible migratory bird parts are protected; it passed the House.",
+     "source": "https://begich.house.gov/media/press-releases/congressman-begich-marks-historic-freshman-milestone-14th-bill-passed-us-house"
+    }
+   ],
    "themes": [
+    "federalism",
     "process"
    ],
    "fit": "A narrow Republican hold decided by ranked-choice tabulation: Begich led the first count 47.56% to 41.82% and won the final round 51.35% to 48.65%.",
@@ -940,9 +973,13 @@
    "profiled_on_site": false,
    "verification": "reported",
    "sources": [
-    "https://www.thegreenpapers.com/G26/AK"
+    "https://www.thegreenpapers.com/G26/AK",
+    "https://alaskabeacon.com/2026/11/18/alaska-re-elects-republican-nick-begich-to-us-house-showing-limits-of-blue-tsunami/",
+    "https://begich.house.gov/media/press-releases/congressman-begich-secures-house-passage-bipartisan-aviation-safety",
+    "https://begich.house.gov/media/press-releases/congressman-begich-marks-historic-freshman-milestone-14th-bill-passed-us-house"
    ],
-   "notes": "Totals from The Green Papers, which lists the Alaska Division of Elections returns as certified 23 November 2026. Final-round figures shown. Green Papers labels Bill Hill 'Nonpartisan (Democratic)'; he is a former Bristol Bay Borough school superintendent. Green Papers notes Begich's first-count vote figure is garbled in its source. Victory statement and priorities not found (Tier 2)."
+   "notes": "Totals from The Green Papers, which lists the Alaska Division of Elections returns as certified 23 November 2026. Final-round figures shown. Green Papers labels Bill Hill 'Nonpartisan (Democratic)'; he is a former Bristol Bay Borough school superintendent. Green Papers notes Begich's first-count vote figure is garbled in its source. Victory statement and priorities not found (Tier 2). Dec 21 pass: Victory statement quoted by Alaska Beacon (James Brooks, Nov. 18, 2026), after ranked-choice tabulation. His stated post-election priorities were general (resource development, infrastructure, new industries). Proposals from his House press releases. The Migratory Bird bill release shows conflicting 2025/2026 datelines.",
+   "searched": true
   },
   {
    "id": "house-wa-01",
@@ -1159,8 +1196,19 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Released the Healthy Forests Incentives Act of 2026 (Nov. 2, 2026), which would have USDA set long-term stewardship plans for high-risk national forest areas, target biomass tax incentives and grants at material removed from them, and have GAO review Forest Service reporting.",
+     "source": "https://baumgartner.house.gov/2026/11/02/baumgartner-releases-healthy-forests-incentives-act-to-reduce-wildfire-risk/"
+    },
+    {
+     "text": "Called with Education Secretary Linda McMahon on Gov. Bob Ferguson to opt Washington into federal educational tax credits for families (Oct. 2026).",
+     "source": "https://baumgartner.house.gov/2026/10/20/icymi-secretary-of-education-linda-mcmahon-and-congressman-baumgartner-call-on-governor-ferguson-to-unlock-educational-tax-credits-for-washington-families/"
+    }
+   ],
+   "themes": [
+    "schools"
+   ],
    "fit": "A Republican hold by about 4.6 points in eastern Washington, closer than the district's usual margin.",
    "firsts": [],
    "tier": 2,
@@ -1168,9 +1216,11 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/WA",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington",
+    "https://baumgartner.house.gov/2026/11/02/baumgartner-releases-healthy-forests-incentives-act-to-reduce-wildfire-risk/"
    ],
-   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. The 'closer than usual' clause is a judgement; 2024 margin was not fetched. Victory statement and priorities not found (Tier 2)."
+   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. The 'closer than usual' clause is a judgement; 2024 margin was not fetched. Victory statement and priorities not found (Tier 2). Dec 21 pass: No victory statement found: his House home page (stored copy, newest item Nov. 2, 2026) has none. The forest bill text was 'released'; formal introduction was not confirmed. The tax-credit item is from a truncated release title.",
+   "searched": true
   },
   {
    "id": "house-wa-06",
@@ -1726,8 +1776,20 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Sponsored the Expanding Access to Capital for Rural Job Creators Act (H.R. 1190), which requires the SEC to study and report yearly on the barriers rural small businesses face in raising capital; it was signed into law in December 2026.",
+     "source": "https://bynum.house.gov/media/press-releases/bynums-bipartisan-bill-expand-capital-access-rural-job-creators-signed-law"
+    },
+    {
+     "text": "Called on the House to create a standing Committee on Artificial Intelligence (Dec. 11, 2026).",
+     "source": "https://bynum.house.gov/media/press-releases/congresswoman-bynum-calls-house-create-committee-artificial-intelligence"
+    }
+   ],
+   "themes": [
+    "cost",
+    "tech"
+   ],
    "fit": "A Democratic hold by about 10 points in a seat Bynum flipped in 2024 (Wikipedia).",
    "firsts": [],
    "tier": 2,
@@ -1735,9 +1797,11 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/OR",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Oregon"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Oregon",
+    "https://bynum.house.gov/media/press-releases/bynums-bipartisan-bill-expand-capital-access-rural-job-creators-signed-law"
    ],
-   "notes": "Percentages from The Green Papers (Oregon Secretary of State returns); the page says 'certified circa 12 December 2026' and is not explicit that certification happened, so status is marked certified with that caveat. House vote counts were not captured (only percentages read before the fetch budget ran out). Victory statement and priorities not found (Tier 2)."
+   "notes": "Percentages from The Green Papers (Oregon Secretary of State returns); the page says 'certified circa 12 December 2026' and is not explicit that certification happened, so status is marked certified with that caveat. House vote counts were not captured (only percentages read before the fetch budget ran out). Victory statement and priorities not found (Tier 2). Dec 21 pass: No victory statement found: her House home page has no November 2026 releases or re-election statement. The AI committee item is from a release title; the release itself was not opened.",
+   "searched": true
   },
   {
    "id": "house-or-06",
@@ -1863,14 +1927,23 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://www.staradvertiser.com/2026/11/04/hawaii-news/u-s-reps-ed-case-and-jill-tokuda-easily-win-reelection/",
+    "date": "2026-11-03",
+    "quote": "The president requested a referendum on the president's performance,",
+    "quote_source": "https://www.staradvertiser.com/2026/11/04/hawaii-news/u-s-reps-ed-case-and-jill-tokuda-easily-win-reelection/"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced, with Rep. Moylan of Guam, the bipartisan National Wildlife Refuge System Invasive Species Strike Team Act; his House site reports the House approved his invasive-species bill.",
+     "source": "https://case.house.gov/news/documentsingle.aspx?DocumentID=4977"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "cost",
+    "health"
+   ],
    "fit": "A safe Democratic hold after Case beat state Sen. Jarrett Keohokalole 58.5% to 37.4% in the August primary (Wikipedia).",
    "firsts": [],
    "tier": 2,
@@ -1878,9 +1951,13 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/HI",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Hawaii"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Hawaii",
+    "https://www.staradvertiser.com/2026/11/04/hawaii-news/u-s-reps-ed-case-and-jill-tokuda-easily-win-reelection/",
+    "https://www.civilbeat.org/2026/11/case-tokuda-win-easily-as-democrats-take-house-senate/",
+    "https://case.house.gov/"
    ],
-   "notes": "Totals from The Green Papers (Hawaii Office of Elections returns, certified 24 November 2026). Percentages there include blank and over votes in the denominator. Hawaii had no U.S. Senate race in 2026. Jordan Conley (Green) 3.77%, Nathan Berning (NP) 1.26%. Victory statement and priorities not found (Tier 2)."
+   "notes": "Totals from The Green Papers (Hawaii Office of Elections returns, certified 24 November 2026). Percentages there include blank and over votes in the denominator. Hawaii had no U.S. Senate race in 2026. Jordan Conley (Green) 3.77%, Nathan Berning (NP) 1.26%. Victory statement and priorities not found (Tier 2). Dec 21 pass: Star-Advertiser (Nov 4, 2026) quotes his election-night remarks: he said the election was run on the cost of living and named a check on the president, corruption, Social Security, Medicare and health care as priorities, with no named bills. Civil Beat (Nov 3) says he calls bringing federal money home a top priority and expected congressional inquiries into the administration; its quote from him was given before the result, so it is not used. His House press releases page failed to load; the home page showed one bill.",
+   "searched": true
   },
   {
    "id": "house-hi-02",
@@ -1911,8 +1988,24 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the bipartisan Protecting Postal Service in Disaster-Impacted Communities Act with Rep. Jeff Hurd (Dec 2026), which would set restoration standards for mail service after disasters and give affected communities more say.",
+     "source": "https://tokuda.house.gov/media/press-releases"
+    },
+    {
+     "text": "Introduced the bipartisan Rural Emergency Hospital Designation Improvement Act ('REH 2.0', Sep 2026) to strengthen the rural emergency hospital program for hospitals at risk of closing.",
+     "source": "https://tokuda.house.gov/media/press-releases"
+    },
+    {
+     "text": "Called with Sen. Warnock and Rep. Sherman (Oct 2026) for a federal audit of refunds of $166 billion in tariffs they describe as illegal.",
+     "source": "https://tokuda.house.gov/media/press-releases"
+    }
+   ],
+   "themes": [
+    "cost",
+    "health"
+   ],
    "fit": "A safe Democratic hold.",
    "firsts": [],
    "tier": 2,
@@ -1920,9 +2013,11 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/HI",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Hawaii"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Hawaii",
+    "https://tokuda.house.gov/media/press-releases"
    ],
-   "notes": "Totals from The Green Papers (Hawaii Office of Elections returns, certified 24 November 2026). Percentages there include blank and over votes in the denominator. Hawaii had no U.S. Senate race in 2026. Victory statement and priorities not found (Tier 2)."
+   "notes": "Totals from The Green Papers (Hawaii Office of Elections returns, certified 24 November 2026). Percentages there include blank and over votes in the denominator. Hawaii had no U.S. Senate race in 2026. Victory statement and priorities not found (Tier 2). Dec 21 pass: Searched for a victory statement (House press list Jul-Dec 2026): none found; no Hawaii news search was spent. Ted Lieu's Dec 9, 2026 release says he named Tokuda chair of the House Democratic Caucus Committee on Caucus Rules (https://lieu.house.gov/media-center/press-releases).",
+   "searched": true
   },
   {
    "id": "delegate-gu",
@@ -2139,17 +2234,31 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Sponsored the Veterans TRAVEL Act of 2025 (H.R. 3400), which would let the VA send traveling doctors, with a travel bonus, to remote areas such as the Northern Mariana Islands for up to a year.",
+     "source": "https://king-hinds.house.gov/media/press-releases/congresswoman-king-hinds-introduces-veterans-travel-act"
+    },
+    {
+     "text": "Co-led the Post-Disaster Protection Act (H.R. 8409) with Reps. Frost and Ezell, which would extend the deadline to appeal a FEMA aid denial from 60 to 90 days; the House passed it in December 2026.",
+     "source": "https://frost.house.gov/media/press-releases/breaking-frost-bill-to-protect-disaster-survivors-passes-us-house"
+    }
+   ],
+   "themes": [
+    "health"
+   ],
    "fit": "A Republican hold; King-Hinds, first elected in 2024, won a second term.",
    "firsts": [],
    "tier": 2,
    "profiled_on_site": false,
    "verification": "reported",
    "sources": [
-    "https://www.thegreenpapers.com/G26/MP"
+    "https://www.thegreenpapers.com/G26/MP",
+    "https://king-hinds.house.gov",
+    "https://king-hinds.house.gov/media/press-releases/congresswoman-king-hinds-introduces-veterans-travel-act"
    ],
-   "notes": "Totals from The Green Papers (Commonwealth Election Commission returns, certified 6 November 2026). Victory statement and priorities not found (Tier 2)."
+   "notes": "Totals from The Green Papers (Commonwealth Election Commission returns, certified 6 November 2026). Victory statement and priorities not found (Tier 2). Dec 21 pass: No victory statement found: one targeted search returned 2024 coverage; the Wikipedia article on the 2026 race (stored copy, Dec 7) still had a blank results table and cites no post-election news; her House home page (retrieved Dec 3) has no election statement, only Nov 30, 2026 newsletters on FEMA grants and other topics.",
+   "searched": true
   }
  ],
  "gaps": [

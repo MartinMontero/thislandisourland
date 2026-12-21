@@ -222,8 +222,19 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced, with Rep. Lou Correa, the SCAM Act (Feb. 12, 2026), which would require online platforms to verify advertisers, take down fraudulent ads on set timelines and face FTC, state and consumer enforcement if they profit from scam ads.",
+     "source": "https://meuser.house.gov/media/press-releases/meuser-correa-introduce-bipartisan-bill-crack-down-predatory-online-scammers"
+    },
+    {
+     "text": "Called for stricter penalties for people who commit Affordable Care Act enrollment fraud (Dec. 7, 2026).",
+     "source": "https://meuser.house.gov/media/press-releases/meuser-applauds-white-house-fraud-task-force-sting-against-obamacare"
+    }
+   ],
+   "themes": [
+    "tech"
+   ],
    "fit": "Incumbent Republican re-elected; seat did not change party.",
    "firsts": [],
    "tier": 2,
@@ -231,9 +242,11 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/PA",
-    "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-"
+    "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-",
+    "https://meuser.house.gov/media/press-releases/meuser-correa-introduce-bipartisan-bill-crack-down-predatory-online-scammers"
    ],
-   "notes": "Totals from The Green Papers, which lists them as Pennsylvania Department of State returns certified about Dec 8, 2026; the Department's certification release (Dec 8) was read but the official returns site (electionreturns.pa.gov) could not be fetched, so these totals were not read on a state page. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+   "notes": "Totals from The Green Papers, which lists them as Pennsylvania Department of State returns certified about Dec 8, 2026; the Department's certification release (Dec 8) was read but the official returns site (electionreturns.pa.gov) could not be fetched, so these totals were not read on a state page. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached. Dec 21 pass: No victory statement found: his House home page (December 2026 releases) has none and no November items. The penalties item is from a release title; that release was not opened.",
+   "searched": true
   },
   {
    "id": "house-pa-11",
@@ -492,8 +505,24 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Co-led, with Reps. Suzan DelBene, John Joyce and Ami Bera, the Improving Seniors' Timely Access to Care Act, which would streamline Medicare Advantage prior authorization to cut wait times and paperwork; it passed the House unanimously.",
+     "source": "https://kelly.house.gov/media/press-releases/kelly-delbene-joyce-bera-applaud-us-house-passage-improving-seniors-timely"
+    },
+    {
+     "text": "Introduced, with Rep. Adrian Smith, legislation (Dec. 16, 2026) to expand the Federal Scholarship Tax Credit for donations to scholarship-granting organizations; details not given.",
+     "source": "https://kelly.house.gov/media/press-releases/kelly-smith-introduce-legislation-expand-educational-opportunities-american"
+    },
+    {
+     "text": "Says the tax package the House passed on Dec. 14, 2026 includes his initiatives to strengthen the IRS whistleblower program and protect taxpayers from tax fraud and identity theft.",
+     "source": "https://kelly.house.gov/media/press-releases/kelly-applauds-house-passage-tax-package-secures-key-legislative-victories"
+    }
+   ],
+   "themes": [
+    "health",
+    "schools"
+   ],
    "fit": "Incumbent Republican re-elected; seat did not change party.",
    "firsts": [],
    "tier": 2,
@@ -501,9 +530,11 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/PA",
-    "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-"
+    "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-",
+    "https://kelly.house.gov/"
    ],
-   "notes": "Totals from The Green Papers, which lists them as Pennsylvania Department of State returns certified about Dec 8, 2026; the Department's certification release (Dec 8) was read but the official returns site (electionreturns.pa.gov) could not be fetched, so these totals were not read on a state page. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+   "notes": "Totals from The Green Papers, which lists them as Pennsylvania Department of State returns certified about Dec 8, 2026; the Department's certification release (Dec 8) was read but the official returns site (electionreturns.pa.gov) could not be fetched, so these totals were not read on a state page. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached. Dec 21 pass: No victory statement found: his House home page (December 2026 releases) has none and no November items. Proposals read from release summaries on the home page; individual releases not opened.",
+   "searched": true
   },
   {
    "id": "house-pa-17",
@@ -982,14 +1013,34 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "written statement",
+    "url": "https://conaway.house.gov/media/press-releases/congressman-conaway-statement-election-results",
+    "date": "2026-11-04",
+    "quote": "the opportunity to continue serving our home in Central and South Jersey.",
+    "quote_source": "https://conaway.house.gov/media/press-releases/congressman-conaway-statement-election-results"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced a bill with Rep. Murphy to set safeguards on the use of AI in Medicare Advantage prior-authorization decisions.",
+     "source": "https://conaway.house.gov/media/press-releases/conaway-and-murphy-introduce-bill-protect-patients-ai-assisted-insurance"
+    },
+    {
+     "text": "Introduced a bill to ensure service members separated solely for pseudofolliculitis barbae (a shaving-related skin condition) get honorable discharges and veterans benefits.",
+     "source": "https://conaway.house.gov/media/press-releases/congressman-conaway-introduces-bill-protect-access-veterans-benefits"
+    },
+    {
+     "text": "Introduced a bipartisan, bicameral bill with Rep. Luttrell to provide mental health services to incarcerated veterans.",
+     "source": "https://conaway.house.gov/media/press-releases/conaway-luttrell-introduce-bipartisan-bicameral-bill-provide-mental-health"
+    },
+    {
+     "text": "Introduced bicameral legislation with Rep. Van Drew and Sens. Kim and Booker directing a study of the Mullica River for wild and scenic river designation.",
+     "source": "https://conaway.house.gov/media/press-releases/conaway-van-drew-kim-booker-introduce-bicameral-legislation-conserve-new"
+    }
+   ],
+   "themes": [
+    "health",
+    "tech"
+   ],
    "fit": "Incumbent Democrat re-elected; seat did not change party.",
    "firsts": [],
    "tier": 2,
@@ -997,9 +1048,13 @@
    "verification": "confirmed",
    "sources": [
     "https://nj.gov/state/elections/assets/pdf/election-results/2026/2026-official-general-results-us-house.pdf",
-    "https://www.thegreenpapers.com/G26/NJ"
+    "https://www.thegreenpapers.com/G26/NJ",
+    "https://conaway.house.gov/media/press-releases/congressman-conaway-statement-election-results",
+    "https://conaway.house.gov/media/press-releases",
+    "https://newjerseymonitor.com/2026/11/03/rep-herb-conaway-wins-second-term-in-congress/"
    ],
-   "notes": "Official totals from the New Jersey Division of Elections 'Official List' dated 12/02/2026; percentages computed from the district total on that list. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+   "notes": "Official totals from the New Jersey Division of Elections 'Official List' dated 12/02/2026; percentages computed from the district total on that list. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached. Dec 21 pass: His House office posted a Nov 4, 2026 statement on the election results thanking 3rd District voters; the quote is a short exact excerpt from it. New Jersey Monitor (Nov 3 and Nov 6) has no post-result quote; it reports he won 63% to 36%. Proposals are from his House releases (Mar 24 to Dec 1, 2026).",
+   "searched": true
   },
   {
    "id": "house-nj-04",
@@ -1072,7 +1127,20 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Introduced with Rep. Erin Houchin the bipartisan Task Force to End Financial Abuse Act, aimed at helping domestic violence survivors trapped in debt that abusers took out in their names.",
+     "source": "https://gottheimer.house.gov/"
+    },
+    {
+     "text": "Introduced with Rep. Jen Kiggans the bipartisan Keep Kids Safe Gun Storage Act to promote safe firearm storage and keep guns away from children (December 14, 2026).",
+     "source": "https://gottheimer.house.gov/"
+    },
+    {
+     "text": "Has pushed legislation to require the U.S. Holocaust Memorial Museum to develop a school curriculum on the October 7 attacks and antisemitism.",
+     "source": "https://www.jns.org/news/u-s-news/gottheimer-reelected-in-new-jersey"
+    }
+   ],
    "themes": [],
    "fit": "Incumbent Democrat re-elected; seat did not change party.",
    "firsts": [],
@@ -1081,9 +1149,14 @@
    "verification": "confirmed",
    "sources": [
     "https://nj.gov/state/elections/assets/pdf/election-results/2026/2026-official-general-results-us-house.pdf",
-    "https://www.thegreenpapers.com/G26/NJ"
+    "https://www.thegreenpapers.com/G26/NJ",
+    "https://www.newsfromthestates.com/article/voters-reelect-rep-josh-gottheimer-sixth-term",
+    "https://www.jns.org/news/u-s-news/gottheimer-reelected-in-new-jersey",
+    "https://newjerseymonitor.com/2026/11/06/nj-democrats-election-day-2026/",
+    "https://gottheimer.house.gov/"
    ],
-   "notes": "Official totals from the New Jersey Division of Elections 'Official List' dated 12/02/2026; percentages computed from the district total on that list. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+   "notes": "Official totals from the New Jersey Division of Elections 'Official List' dated 12/02/2026; percentages computed from the district total on that list. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached. Dec 21 pass: Searched for a victory statement: New Jersey Monitor (Nov 6), NJ Monitor via News From the States (Nov 3) and JNS (Nov 3) report his sixth-term win but carry no post-result quote (JNS quotes are from 2025). NJ Monitor gives 62% to 35% over Republican Sean Kirrane. House site shows no November 2026 statement.",
+   "searched": true
   },
   {
    "id": "house-nj-06",
@@ -1114,8 +1187,19 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the Disaster Declaration Accountability Act on Dec. 15, 2026, which would require the President to publish all pending major disaster requests and every decision to approve or deny them.",
+     "source": "https://pallone.house.gov/media/press-releases/pallone-introduces-bill-stop-trump-hiding-where-federal-disaster-aid-going"
+    },
+    {
+     "text": "Secured reauthorization of his BEACH Act through 2030, funding beach water-quality testing and public warnings, in the water resources package the House passed on Dec. 17, 2026.",
+     "source": "https://pallone.house.gov/media/press-releases/house-passes-pallone-bill-fight-pollution-threatening-jersey-shore-beaches"
+    }
+   ],
+   "themes": [
+    "process"
+   ],
    "fit": "Incumbent Democrat re-elected; seat did not change party.",
    "firsts": [],
    "tier": 2,
@@ -1123,9 +1207,11 @@
    "verification": "confirmed",
    "sources": [
     "https://nj.gov/state/elections/assets/pdf/election-results/2026/2026-official-general-results-us-house.pdf",
-    "https://www.thegreenpapers.com/G26/NJ"
+    "https://www.thegreenpapers.com/G26/NJ",
+    "https://pallone.house.gov/media/press-releases/pallone-introduces-bill-stop-trump-hiding-where-federal-disaster-aid-going"
    ],
-   "notes": "Official totals from the New Jersey Division of Elections 'Official List' dated 12/02/2026; percentages computed from the district total on that list. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+   "notes": "Official totals from the New Jersey Division of Elections 'Official List' dated 12/02/2026; percentages computed from the district total on that list. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached. Dec 21 pass: No victory statement found: his House home page (December 2026 releases) has none and no November items. BEACH Act details are from the home page summary; that release was not opened.",
+   "searched": true
   },
   {
    "id": "house-nj-08",
@@ -1241,8 +1327,23 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Sponsored a bill requiring the SBA's veteran business office to set up procedures for required reporting on veteran-owned small businesses; the House passed it on Veterans Day 2026.",
+     "source": "https://mciver.house.gov/media/press-releases/mcivers-bill-on-veterans-small-businesses-passes-house-on-veterans-day"
+    },
+    {
+     "text": "Introduced a bill to reauthorize the Small Business Development Center Program through fiscal 2029 and widen access to free business help.",
+     "source": "https://mciver.house.gov/media/press-releases/mciver-introduces-bill-to-strengthen-small-business-development-centers"
+    },
+    {
+     "text": "Introduced a bill to remove barriers that keep schools and community groups from serving free summer meals to children and families.",
+     "source": "https://mciver.house.gov/media/press-releases/mciver-introduces-bill-to-expand-access-to-summer-meals-for-families"
+    }
+   ],
+   "themes": [
+    "cost"
+   ],
    "fit": "Incumbent Democrat re-elected; seat did not change party.",
    "firsts": [],
    "tier": 2,
@@ -1250,9 +1351,12 @@
    "verification": "confirmed",
    "sources": [
     "https://nj.gov/state/elections/assets/pdf/election-results/2026/2026-official-general-results-us-house.pdf",
-    "https://www.thegreenpapers.com/G26/NJ"
+    "https://www.thegreenpapers.com/G26/NJ",
+    "https://mciver.house.gov/media/press-releases",
+    "https://newjerseymonitor.com/2026/11/06/nj-democrats-election-day-2026/"
    ],
-   "notes": "Official totals from the New Jersey Division of Elections 'Official List' dated 12/02/2026; percentages computed from the district total on that list. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+   "notes": "Official totals from the New Jersey Division of Elections 'Official List' dated 12/02/2026; percentages computed from the district total on that list. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached. Dec 21 pass: No victory statement found: one New Jersey search; New Jersey Monitor's Nov 6, 2026 roundup gives only her result (85%); her House releases (July 2 to Dec 15, 2026) carry none. Proposals are from those releases.",
+   "searched": true
   },
   {
    "id": "house-nj-11",
@@ -1626,24 +1730,50 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://whyy.org/articles/election-2026-delaware-congress-mcbride-arminio/",
+    "date": "2026-11-03",
+    "quote": "I hope that Congress will hold the administration's feet to the fire.",
+    "quote_source": "https://whyy.org/articles/election-2026-delaware-congress-mcbride-arminio/"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Says federal immigration officers should have to follow the same rules and guardrails as state and local police.",
+     "source": "https://whyy.org/articles/election-2026-delaware-congress-mcbride-arminio/"
+    },
+    {
+     "text": "Says she will work to reverse recent cuts to food assistance and health care and to push toward universal health coverage and affordable child care.",
+     "source": "https://whyy.org/articles/election-2026-delaware-congress-mcbride-arminio/"
+    },
+    {
+     "text": "Says she wants rules on new technologies that protect workers.",
+     "source": "https://whyy.org/articles/election-2026-delaware-congress-mcbride-arminio/"
+    }
+   ],
+   "themes": [
+    "cost",
+    "health",
+    "immigration",
+    "tech"
+   ],
    "fit": "Incumbent Democrat re-elected to a second term; seat did not change party.",
-   "firsts": [],
+   "firsts": [
+    {
+     "text": "First openly transgender person re-elected to Congress (as reported by LGBTQ Nation, based on a Decision Desk HQ projection).",
+     "source": "https://www.lgbtqnation.com/2026/11/sarah-mcbride-is-the-first-out-trans-person-reelected-to-congress/"
+    }
+   ],
    "tier": 2,
    "profiled_on_site": false,
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/DE",
-    "https://whyy.org/articles/election-2026-delaware-results-winners-losers/"
+    "https://whyy.org/articles/election-2026-delaware-results-winners-losers/",
+    "https://whyy.org/articles/election-2026-delaware-congress-mcbride-arminio/",
+    "https://www.lgbtqnation.com/2026/11/sarah-mcbride-is-the-first-out-trans-person-reelected-to-congress/"
    ],
-   "notes": "Totals from The Green Papers, which lists them as returns from Delaware's Commissioner of Elections, certified Nov 10, 2026. The state's own results page (elections.delaware.gov/results/enr/GE2026.html) was fetched but loads its numbers by script and showed none, so the totals were not read on a state page. Victory statement and stated priorities not searched: the shared web search budget ran out. McBride is widely reported as the first openly transgender member of Congress (from her 2024 election); that was not checked against a fetched source in this pass."
+   "notes": "Totals from The Green Papers, which lists them as returns from Delaware's Commissioner of Elections, certified Nov 10, 2026. The state's own results page (elections.delaware.gov/results/enr/GE2026.html) was fetched but loads its numbers by script and showed none, so the totals were not read on a state page. Victory statement and stated priorities not searched: the shared web search budget ran out. McBride is widely reported as the first openly transgender member of Congress (from her 2024 election); that was not checked against a fetched source in this pass. Dec 21 pass: Victory remarks at the Democratic watch party in Wilmington reported by WHYY (Nov 3, updated Nov 4, 2026). Her social post after the win, quoted by LGBTQ Nation, reads in part: 'Thank you, Delaware. I love our state of neighbors with all my heart'. Proposals come from a pre-election WHYY interview summarized in the same article. WHYY's apostrophe in the quote may be a curly one.",
+   "searched": true
   },
   {
    "id": "house-md-01",
@@ -1668,11 +1798,11 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://marylandmatters.org/2026/11/07/andy-harris-survived-another-blue-wave-but-what-now/",
+    "date": "2026-11-03",
+    "quote": "The blue wave did not hit the 1st Congressional District",
+    "quote_source": "https://marylandmatters.org/2026/11/07/andy-harris-survived-another-blue-wave-but-what-now/"
    },
    "proposals": [],
    "themes": [],
@@ -1683,9 +1813,13 @@
    "verification": "confirmed",
    "sources": [
     "https://elections.maryland.gov/elections/2026/general_Results/gen_results_2026_4.html",
-    "https://www.thegreenpapers.com/G26/MD"
+    "https://www.thegreenpapers.com/G26/MD",
+    "https://marylandmatters.org/2026/11/07/andy-harris-survived-another-blue-wave-but-what-now/",
+    "https://marylandmatters.org/2026/11/04/harris-holds-on-against-spirited-challenge-from-schwartz-other-house-members-cruise-to-wins/",
+    "https://harris.house.gov/"
    ],
-   "notes": "Official totals from the Maryland State Board of Elections page titled 'Official 2026 Gubernatorial General Election Results', last refreshed 12/09/2026. Closest Maryland House race: about a 4.4-point margin. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+   "notes": "Official totals from the Maryland State Board of Elections page titled 'Official 2026 Gubernatorial General Election Results', last refreshed 12/09/2026. Closest Maryland House race: about a 4.4-point margin. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached. Dec 21 pass: Remarks to reporters at his Cambridge watch party, reported by Maryland Matters (Nov 7, 2026). He told Capital News Service the Freedom Caucus 'will come back probably bigger than ever' and said he is not backing a successor as its chair. No specific bills or agenda found: the article says he named none, and his House site home page lists no bill he sponsored (only applause releases on H-2B visas, Honga River dredging and USDA relief).",
+   "searched": true
   },
   {
    "id": "house-md-02",
@@ -1716,7 +1850,12 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Sponsored the bipartisan PARTNER Act, which includes the African Union Diplomatic Parity Act giving the African Union's observer mission to the UN diplomatic privileges and immunities; it passed the Senate on Dec. 17, 2026 and went to the President.",
+     "source": "https://olszewski.house.gov/media/press-releases/congressman-olszewskis-bipartisan-partner-act-passes-senate-heads-presidents"
+    }
+   ],
    "themes": [],
    "fit": "Incumbent Democrat re-elected; seat did not change party.",
    "firsts": [],
@@ -1725,9 +1864,12 @@
    "verification": "confirmed",
    "sources": [
     "https://elections.maryland.gov/elections/2026/general_Results/gen_results_2026_4.html",
-    "https://www.thegreenpapers.com/G26/MD"
+    "https://www.thegreenpapers.com/G26/MD",
+    "https://olszewski.house.gov/media/press-releases/congressman-olszewskis-bipartisan-partner-act-passes-senate-heads-presidents",
+    "https://olszewski.house.gov/media/press-releases/olszewski-selected-house-majority-leaders-council-120th-congress"
    ],
-   "notes": "Official totals from the Maryland State Board of Elections page titled 'Official 2026 Gubernatorial General Election Results', last refreshed 12/09/2026. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+   "notes": "Official totals from the Maryland State Board of Elections page titled 'Official 2026 Gubernatorial General Election Results', last refreshed 12/09/2026. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached. Dec 21 pass: No victory statement found: his House home page (December 2026 releases) has none. He was selected for the House Majority Leader's Council for the 120th Congress (Dec. 15, 2026 release).",
+   "searched": true
   },
   {
    "id": "house-md-03",
@@ -1851,8 +1993,19 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the Federal Data Stewardship Act, which would give Americans a way to hold the federal government accountable for protecting their personal data.",
+     "source": "https://mcclaindelaney.house.gov/media/press-releases/representative-april-mcclain-delaney-introduces-bill-strengthen-privacy"
+    },
+    {
+     "text": "Introduced the bipartisan AGRI-FLOOD Resilience and Infrastructure Act with Rep. Carol Miller, which would help rural communities prepare for floods, protect farmland and cut recovery costs.",
+     "source": "https://mcclaindelaney.house.gov/media/press-releases/representatives-april-mcclain-delaney-carol-miller-introduce-bipartisan-bill"
+    }
+   ],
+   "themes": [
+    "tech"
+   ],
    "fit": "Incumbent Democrat re-elected; seat did not change party.",
    "firsts": [],
    "tier": 2,
@@ -1860,9 +2013,13 @@
    "verification": "confirmed",
    "sources": [
     "https://elections.maryland.gov/elections/2026/general_Results/gen_results_2026_4.html",
-    "https://www.thegreenpapers.com/G26/MD"
+    "https://www.thegreenpapers.com/G26/MD",
+    "https://thedailyrecord.com/2026/11/03/april-mcclain-delaney-maryland-congress-robin-ficker/",
+    "https://wjla.com/news/elections/april-mcclain-delaney-maryland-6th-district-congressional-incumbent-second-term-legislator-politics",
+    "https://mcclaindelaney.house.gov/media/press-releases"
    ],
-   "notes": "Official totals from the Maryland State Board of Elections page titled 'Official 2026 Gubernatorial General Election Results', last refreshed 12/09/2026. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+   "notes": "Official totals from the Maryland State Board of Elections page titled 'Official 2026 Gubernatorial General Election Results', last refreshed 12/09/2026. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached. Dec 21 pass: No victory statement found: The Daily Record and WJLA (both Nov 3, 2026) have no quotes from her; The Daily Record notes she called for the president's impeachment during her first term. Her House releases (Oct 13 to Dec 17, 2026) carry no election statement. Proposals are from those releases.",
+   "searched": true
   },
   {
    "id": "house-md-07",
@@ -1893,8 +2050,24 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Reintroduced the Identifying Mass Shooters Act with Rep. Don Bacon (Dec 2026), which would direct the National Institute of Justice to study online content made by past mass shooters to help identify potential ones.",
+     "source": "https://mfume.house.gov/media/press-releases"
+    },
+    {
+     "text": "Co-led, with Rep. Gary Palmer, the SAID Act of 2026 (H.R. 7934), aimed at making federal agency settlement agreements more transparent; the House passed it unanimously in November 2026.",
+     "source": "https://mfume.house.gov/media/press-releases"
+    },
+    {
+     "text": "Introduced a House bill with Rep. Jackson (Sep 2026) that would require the U.S. to rejoin the World Health Organization and help contain the Ebola outbreak.",
+     "source": "https://mfume.house.gov/media/press-releases"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "health"
+   ],
    "fit": "Incumbent Democrat re-elected; seat did not change party.",
    "firsts": [],
    "tier": 2,
@@ -1902,9 +2075,11 @@
    "verification": "confirmed",
    "sources": [
     "https://elections.maryland.gov/elections/2026/general_Results/gen_results_2026_4.html",
-    "https://www.thegreenpapers.com/G26/MD"
+    "https://www.thegreenpapers.com/G26/MD",
+    "https://mfume.house.gov/media/press-releases"
    ],
-   "notes": "Official totals from the Maryland State Board of Elections page titled 'Official 2026 Gubernatorial General Election Results', last refreshed 12/09/2026. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+   "notes": "Official totals from the Maryland State Board of Elections page titled 'Official 2026 Gubernatorial General Election Results', last refreshed 12/09/2026. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached. Dec 21 pass: Searched for a victory statement (House press list Sep-Dec 2026): none found; no Maryland news search was spent. Proposals from his House press list (stored copy Dec 14, 2026).",
+   "searched": true
   },
   {
    "id": "house-md-08",
@@ -1935,8 +2110,24 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Co-introduced with Rep. Young Kim the BARK Act, which would encourage pet suppliers to donate usable leftover food and supplies to animal shelters with liability protection; it passed the House on December 16, 2026.",
+     "source": "https://raskin.house.gov/press-releases?id=9F3DA7A7-B9F8-4E0E-B695-6FC1457F3EC5"
+    },
+    {
+     "text": "Co-introduced with Rep. Houlahan the Stop Censoring Military Families Act, which would restore books removed from Defense Department schools.",
+     "source": "https://raskin.house.gov/press-releases?id=C22AB964-EB02-43DC-B4AC-0221EA9ACA75"
+    },
+    {
+     "text": "In December 2026 demanded, with Rep. Houlahan, records on a $5.7 million no-bid Pentagon schools contract awarded to a firm with no prior federal contracting experience.",
+     "source": "https://raskin.house.gov/press-releases?id=C22AB964-EB02-43DC-B4AC-0221EA9ACA75"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "schools"
+   ],
    "fit": "Incumbent Democrat re-elected; seat did not change party.",
    "firsts": [],
    "tier": 2,
@@ -1944,9 +2135,12 @@
    "verification": "confirmed",
    "sources": [
     "https://elections.maryland.gov/elections/2026/general_Results/gen_results_2026_4.html",
-    "https://www.thegreenpapers.com/G26/MD"
+    "https://www.thegreenpapers.com/G26/MD",
+    "https://raskin.house.gov/press-releases?id=9F3DA7A7-B9F8-4E0E-B695-6FC1457F3EC5",
+    "https://raskin.house.gov/press-releases?id=C22AB964-EB02-43DC-B4AC-0221EA9ACA75"
    ],
-   "notes": "Official totals from the Maryland State Board of Elections page titled 'Official 2026 Gubernatorial General Election Results', last refreshed 12/09/2026. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+   "notes": "Official totals from the Maryland State Board of Elections page titled 'Official 2026 Gubernatorial General Election Results', last refreshed 12/09/2026. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached. Dec 21 pass: Searched Maryland winners' statements: Maryland Matters (Nov 4) reports him heading for a sixth term with 83% but quotes him nowhere. His House site has no November 2026 or post-election statement. Proposals from his House site.",
+   "searched": true
   },
   {
    "id": "governor-md",

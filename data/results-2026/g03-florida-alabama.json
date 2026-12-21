@@ -210,14 +210,30 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://flvoicenews.com/?p=147166",
+    "date": "2026-11-03",
+    "quote": "Americans everywhere are frustrated, and they have every right to be.",
+    "quote_source": "https://flvoicenews.com/?p=147166"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced, with Reps. Luna, Burchett and Fitzpatrick, a bill to bar stock trading by members of Congress, the President, the Vice President, federal judges and senior officials.",
+     "source": "https://cammack.house.gov/media/press-releases/cammack-luna-burchett-fitzpatrick-introduce-historic-stock-ban-legislation"
+    },
+    {
+     "text": "Sponsored the Registration Review of Glyphosate Act of 2026 (H.R. 11333), which would require the EPA to finish its glyphosate review by Dec 31, 2027; the House passed it in December 2026.",
+     "source": "https://cammack.house.gov/media/press-releases/house-passes-cammacks-bill-set-firm-deadline-epas-glyphosate-review"
+    },
+    {
+     "text": "Led the Charlotte Woodward Organ Transplant Discrimination Prevention Act, which Congress passed in December 2026 inside a funding bill.",
+     "source": "https://cammack.house.gov/media/press-releases/congress-passes-representative-cammacks-charlotte-woodward-act-major-win"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "health"
+   ],
    "fit": "Seat held by the incumbent party under Florida's 2026 mid-decade map.",
    "firsts": [],
    "tier": 2,
@@ -226,9 +242,12 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/FL",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida",
-    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf"
+    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
+    "https://flvoicenews.com/?p=147166",
+    "https://cammack.house.gov/media/press-releases"
    ],
-   "notes": "Third: Mike Klein (no party) 1.87%."
+   "notes": "Third: Mike Klein (no party) 1.87%. Dec 21 pass: Florida Voice (Nov 3, 2026) quotes her victory remarks; she said she would keep working for district residents (no bill named). Proposals are from her House releases, Nov 19 to Dec 15, 2026.",
+   "searched": true
   },
   {
    "id": "house-fl-04",
@@ -259,8 +278,19 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the Digital Assets Voluntary Disclosure Program Act (H.R. 9174, Jun 2026), which would set up a voluntary program for taxpayers to correct past digital-asset tax noncompliance.",
+     "source": "https://bean.house.gov/media/press-releases"
+    },
+    {
+     "text": "Introduced the DME Scammer Prevention Act (H.R. 8871, May 2026), which would tighten oversight and claims processing to prevent fraud in Medicare's durable medical equipment system; it passed committee May 21, 2026.",
+     "source": "https://bean.house.gov/media/press-releases"
+    }
+   ],
+   "themes": [
+    "health"
+   ],
    "fit": "Republican hold by about 6,300 votes (2.1 points), down from a 14.5-point margin in 2024 against the same Democratic opponent.",
    "firsts": [],
    "tier": 2,
@@ -270,9 +300,11 @@
     "https://www.thegreenpapers.com/G26/FL",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida",
     "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
-    "https://www.wgcu.org/elections/2026-11-04/democrats-hold-ground-in-redrawn-u-s-house-seats-but-gop-avoids-washout"
+    "https://www.wgcu.org/elections/2026-11-04/democrats-hold-ground-in-redrawn-u-s-house-seats-but-gop-avoids-washout",
+    "https://bean.house.gov/media/press-releases"
    ],
-   "notes": "Others: Todd Schaefer (no party) 1.06%, Mike Sell (Florida Forward) 0.61%."
+   "notes": "Others: Todd Schaefer (no party) 1.06%, Mike Sell (Florida Forward) 0.61%. Dec 21 pass: Searched for a victory statement: one Florida-wide search; the Florida Voice 'reelection bids' roundup it returned is from 2024 and was not used; Florida Voice's 2026 Bean story could not be fetched (site error). His House press list (stored copy Dec 6, 2026) runs only to June 2026 and has no election statement.",
+   "searched": true
   },
   {
    "id": "house-fl-05",
@@ -357,8 +389,20 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Sponsored the K-12 AI Literacy and Readiness Act of 2026, which would let existing federal school funds pay for teaching students to use AI safely and for training teachers and staff to use and teach it.",
+     "source": "https://fine.house.gov/news/documentsingle.aspx?DocumentID=209"
+    },
+    {
+     "text": "Introduced, with Rep. Derrick Van Orden and Sen. Tim Sheehy, legislation to help veteran small business owners (Feb. 20, 2026; title only seen).",
+     "source": "https://fine.house.gov/"
+    }
+   ],
+   "themes": [
+    "schools",
+    "tech"
+   ],
    "fit": "Seat held by the incumbent party under Florida's 2026 mid-decade map.",
    "firsts": [],
    "tier": 2,
@@ -367,9 +411,11 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/FL",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida",
-    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf"
+    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
+    "https://fine.house.gov/news/documentsingle.aspx?DocumentID=209"
    ],
-   "notes": "Fine won the Republican primary with 57.64% (Florida Division of Elections primary page). Third: Andrew Parrott (Libertarian) 1.12%."
+   "notes": "Fine won the Republican primary with 57.64% (Florida Division of Elections primary page). Third: Andrew Parrott (Libertarian) 1.12%. Dec 21 pass: No victory statement found: his House site's newest release is Aug. 7, 2026 and there is no re-election statement. Proposals from his House releases.",
+   "searched": true
   },
   {
    "id": "house-fl-07",
@@ -455,8 +501,24 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Co-introduced the One Giant LEAP Act (May 2026) with Rep. George Whitesides, which would create a single online Transportation Department portal for commercial space launch licence applications.",
+     "source": "https://greekreporter.com/2026/11/04/mike-haridopolos-wins-reelection-florida-house-congress-2026/"
+    },
+    {
+     "text": "Secured a provision in the Water Resources Development Act of 2026 (H.R. 9497) letting the Canaveral Port Authority seek ownership of federal land at Port Canaveral no longer needed for the harbor project.",
+     "source": "https://haridopolos.house.gov/media?page=0"
+    },
+    {
+     "text": "Backs the Bipartisan American Affordability and Jobs Act, which he says would lower power bills by speeding up construction of energy projects.",
+     "source": "https://haridopolos.house.gov/media/press-releases/watch-rep-haridopolos-urges-congress-lower-power-bills"
+    }
+   ],
+   "themes": [
+    "cost",
+    "tech"
+   ],
    "fit": "Seat held by the incumbent party under Florida's 2026 mid-decade map.",
    "firsts": [],
    "tier": 2,
@@ -465,9 +527,12 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/FL",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida",
-    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf"
+    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
+    "https://greekreporter.com/2026/11/04/mike-haridopolos-wins-reelection-florida-house-congress-2026/",
+    "https://haridopolos.house.gov/media?page=0"
    ],
-   "notes": ""
+   "notes": "Dec 21 pass: Greek Reporter (Nov 4, 2026) reports he beat Democrat Jennifer Jenkins, 53.42% to 46.58% in unofficial returns, but carries no words from him after the win. His official media page (Oct 6 to Dec 10, 2026) has no re-election statement; on Dec 10 he was named Republican Study Committee vice chair. One state-wide search used.",
+   "searched": true
   },
   {
    "id": "house-fl-09",
@@ -557,8 +622,28 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the Home By 30 Act with Sen. Adam Schiff, which would give young buyers down payment help and fund affordable housing construction.",
+     "source": "https://frost.house.gov/media/press-releases/frost-schiff-introduce-home-by-30-act-to-help-young-americans-achieve-homeownership"
+    },
+    {
+     "text": "Co-led the Post-Disaster Protection Act (H.R. 8409), which would extend the deadline to appeal a FEMA aid denial from 60 to 90 days; the House passed it in December 2026.",
+     "source": "https://frost.house.gov/media/press-releases/breaking-frost-bill-to-protect-disaster-survivors-passes-us-house"
+    },
+    {
+     "text": "Introduced the No Kids as Bait Act, which would bar ICE from taking children into custody to arrest their parents or caregivers.",
+     "source": "https://frost.house.gov/media/press-releases/congressman-maxwell-frost-introduces-no-kids-as-bait-act-to-stop-ice-from-using-children-to-target-their-families"
+    },
+    {
+     "text": "Introduced the Right to Record Act with Sen. Richard Blumenthal, which would let people sue federal officials who violate their rights while they lawfully record them.",
+     "source": "https://frost.house.gov/media/press-releases/congressman-maxwell-frost-and-senator-richard-blumenthal-introduce-the-right-to-record-act"
+    }
+   ],
+   "themes": [
+    "cost",
+    "immigration"
+   ],
    "fit": "Seat held by the incumbent party under Florida's 2026 mid-decade map.",
    "firsts": [],
    "tier": 2,
@@ -567,9 +652,11 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/FL",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida",
-    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf"
+    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
+    "https://frost.house.gov/media/press-releases"
    ],
-   "notes": "GT Law lists Frost as 'Elected'."
+   "notes": "GT Law lists Frost as 'Elected'. Dec 21 pass: No victory statement found: his House releases (May 11 to Dec 10, 2026) carry none, and a combined Florida search found nothing for him (WLRN's South Florida roundup does not cover his district). Proposals are from his House releases.",
+   "searched": true
   },
   {
    "id": "house-fl-11",
@@ -654,8 +741,27 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Led the Major Richard Star Act, which would end the offset that cuts benefits for some combat-injured, medically retired veterans; it passed Congress in December 2026 inside a veterans package.",
+     "source": "https://bilirakis.house.gov/media/press-releases"
+    },
+    {
+     "text": "Introduced the Ensuring Patient Access to Critical Breakthrough Products Act of 2026 (Dec 2026), which would write into law a fast-track route for Medicare coverage decisions on breakthrough medical devices.",
+     "source": "https://bilirakis.house.gov/media/press-releases"
+    },
+    {
+     "text": "Introduced the Locality Pay Adjustment Act with Reps. Soto and Castor (Oct 2026), which would create federal locality-pay areas for Tampa and Orlando.",
+     "source": "https://bilirakis.house.gov/media/press-releases"
+    },
+    {
+     "text": "Introduced the WIPE OUT Burn Pits Act with Rep. Ruiz and others (Nov 2026), aimed at protecting service members from burn pits and improving care for veterans.",
+     "source": "https://bilirakis.house.gov/media/press-releases"
+    }
+   ],
+   "themes": [
+    "health"
+   ],
    "fit": "Republican hold by under seven points, down from 71.0% in 2024 under the earlier map.",
    "firsts": [],
    "tier": 2,
@@ -664,9 +770,11 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/FL",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida",
-    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf"
+    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
+    "https://bilirakis.house.gov/media/press-releases"
    ],
-   "notes": "Third: Branden Scrivener (no party) 1.32%."
+   "notes": "Third: Branden Scrivener (no party) 1.32%. Dec 21 pass: Searched for a victory statement (one Florida-wide search; House press list Oct 30-Dec 17, 2026): none found.",
+   "searched": true
   },
   {
    "id": "house-fl-13",
@@ -691,14 +799,34 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "written statement",
+    "url": "https://floridianpress.com/2026/11/anna-paulina-luna-secures-re-election-bid-against-leela-gray/",
+    "date": "2026-11-04",
+    "quote": "In politics there is no participation trophy. There are only winners and losers.",
+    "quote_source": "https://floridianpress.com/2026/11/anna-paulina-luna-secures-re-election-bid-against-leela-gray/"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Said at her election-night watch party that she will push for term limits for members of Congress.",
+     "source": "https://wusf.org/text/politics-issues/2026-11-03/2026-pinellas-election-results-anna-paulina-luna-wins-florida-congressional-district-13"
+    },
+    {
+     "text": "Said she will keep refusing corporate PAC money.",
+     "source": "https://wusf.org/text/politics-issues/2026-11-03/2026-pinellas-election-results-anna-paulina-luna-wins-florida-congressional-district-13"
+    },
+    {
+     "text": "Introduced the bipartisan Foreign Propaganda Disclosure Act, which would require paid social media influencers working for foreign governments to register under the Foreign Agents Registration Act.",
+     "source": "https://luna.house.gov/news/documentsingle.aspx?DocumentID=682"
+    },
+    {
+     "text": "Her campaign platform calls for a ban on stock trading by members of Congress (insider trading).",
+     "source": "https://wusf.org/text/politics-issues/2026-11-03/2026-pinellas-election-results-anna-paulina-luna-wins-florida-congressional-district-13"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "tech"
+   ],
    "fit": "Republican hold by 2,462 votes (0.8 points); GT Law listed it as too close to call on election night.",
    "firsts": [],
    "tier": 2,
@@ -708,9 +836,13 @@
     "https://www.thegreenpapers.com/G26/FL",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida",
     "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
-    "https://www.wgcu.org/elections/2026-11-04/democrats-hold-ground-in-redrawn-u-s-house-seats-but-gop-avoids-washout"
+    "https://www.wgcu.org/elections/2026-11-04/democrats-hold-ground-in-redrawn-u-s-house-seats-but-gop-avoids-washout",
+    "https://floridianpress.com/2026/11/anna-paulina-luna-secures-re-election-bid-against-leela-gray/",
+    "https://wusf.org/text/politics-issues/2026-11-03/2026-pinellas-election-results-anna-paulina-luna-wins-florida-congressional-district-13",
+    "https://luna.house.gov/news/documentsingle.aspx?DocumentID=682"
    ],
-   "notes": "Third: Tony D'Arrigo (no party) 1.84%."
+   "notes": "Third: Tony D'Arrigo (no party) 1.84%. Dec 21 pass: Victory post on X (Nov 4) quoted in Floridian Press; WUSF covered her watch party remarks (her 17-word 'win by one vote' quote was too long to use). WGCU source read: no quote. Proposals from WUSF and her House site.",
+   "searched": true
   },
   {
    "id": "house-fl-14",
@@ -741,8 +873,15 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Asked CMS, with Rep. Emily Randall, to extend HealthCare.gov enrollment deadlines for 2027 coverage to Dec. 31, 2026 and Jan. 30, 2027, so people do not lose coverage during a new verification system.",
+     "source": "https://castor.house.gov/news/documentsingle.aspx?DocumentID=405325"
+    }
+   ],
+   "themes": [
+    "health"
+   ],
    "fit": "One of four Democratic-held seats the new map was expected to flip; Castor held it by about five points against a former Republican state representative (WGCU).",
    "firsts": [],
    "tier": 2,
@@ -752,9 +891,11 @@
     "https://www.thegreenpapers.com/G26/FL",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida",
     "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
-    "https://www.wgcu.org/elections/2026-11-04/democrats-hold-ground-in-redrawn-u-s-house-seats-but-gop-avoids-washout"
+    "https://www.wgcu.org/elections/2026-11-04/democrats-hold-ground-in-redrawn-u-s-house-seats-but-gop-avoids-washout",
+    "https://castor.house.gov/news/documentsingle.aspx?DocumentID=405325"
    ],
-   "notes": "Third: Brian Lambert (Libertarian) 2.91%."
+   "notes": "Third: Brian Lambert (Libertarian) 2.91%. Dec 21 pass: No victory statement found: her House home page (December 2026 releases) has none and names no bills she sponsored; the Sponsored Legislation page was not read. The CMS letter (Dec. 10, 2026) also cites the Insurance Fraud Accountability Act without saying she sponsors it.",
+   "searched": true
   },
   {
    "id": "governor-al",
@@ -1079,11 +1220,11 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "written statement",
+    "url": "https://www.alreporter.com/2026/11/04/incumbent-representatives-command-victories-in-u-s-house-races",
+    "date": "2026-11-04",
+    "quote": "It's truly the honor of my life!",
+    "quote_source": "https://www.alreporter.com/2026/11/04/incumbent-representatives-command-victories-in-u-s-house-races"
    },
    "proposals": [],
    "themes": [],
@@ -1094,9 +1235,12 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/AL",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Alabama"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Alabama",
+    "https://www.alreporter.com/2026/11/04/incumbent-representatives-command-victories-in-u-s-house-races",
+    "https://aderholt.house.gov/media-center/press-releases"
    ],
-   "notes": ""
+   "notes": "Dec 21 pass: Alabama Political Reporter (Nov 4, 2026) quotes his thank-you message to the Fourth District; it names no pledges. His House press releases page (read now) shows only a Nov 12, 2026 resolution recognizing National Adoption Month as something he introduced, which is commemorative and not recorded as a proposal. congress.gov could not be read (robots). No specific proposals found.",
+   "searched": true
   },
   {
    "id": "house-al-05",
@@ -1121,13 +1265,22 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://www.alreporter.com/2026/11/04/incumbent-representatives-command-victories-in-u-s-house-races",
+    "date": "2026-11-03",
+    "quote": "We're going to continue to tell our story of North Alabama",
+    "quote_source": "https://www.alreporter.com/2026/11/04/incumbent-representatives-command-victories-in-u-s-house-races"
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Sponsored the PERFORM Act (H.R. 9936), which would tie the Postmaster General's pay to the Postal Service's mail delivery and financial performance.",
+     "source": "https://strong.house.gov/media/press-releases"
+    },
+    {
+     "text": "Sponsored the Civil Preparedness for Agroterrorism Exercise Act of 2026 (H.R. 9394), which would strengthen national preparation for and response to agroterrorism; the House passed it unanimously in September 2026.",
+     "source": "https://strong.house.gov/media/press-releases"
+    }
+   ],
    "themes": [],
    "fit": "Republican hold by about six points in a seat Strong won unopposed in 2024 (Wikipedia).",
    "firsts": [],
@@ -1136,9 +1289,12 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/AL",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Alabama"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Alabama",
+    "https://www.alreporter.com/2026/11/04/incumbent-representatives-command-victories-in-u-s-house-races",
+    "https://strong.house.gov/media/press-releases"
    ],
-   "notes": ""
+   "notes": "Dec 21 pass: Election-night remarks to WHNT News 19 as reported by Alabama Reporter (Nov 4, 2026); quote is a shortened exact excerpt. Proposals read from the press-release list on strong.house.gov (stored copy Dec 15, 2026). No victory statement on the House site.",
+   "searched": true
   },
   {
    "id": "house-al-06",
@@ -1226,8 +1382,20 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Co-leads, with Rep. Jodey Arrington, the Nancy Gardner Sewell Medicare Multi-Cancer Early Detection Screening Coverage Act (H.R. 842), which would let Medicare cover FDA-approved blood tests that screen for many cancers at once; the House passed it in a January 2026 spending package.",
+     "source": "https://sewell.house.gov/press-releases?id=FF60C9C2-A3CC-4FFF-BA6B-F29DE68798C1"
+    },
+    {
+     "text": "Cosponsored a constitutional amendment that would reverse the Supreme Court's ruling on presidential immunity.",
+     "source": "https://sewell.house.gov/"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "health"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -1235,9 +1403,11 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/AL",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Alabama"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Alabama",
+    "https://sewell.house.gov/press-releases?id=FF60C9C2-A3CC-4FFF-BA6B-F29DE68798C1"
    ],
-   "notes": "District 7 gained Monroe and Conecuh counties and ceded Lowndes County to District 2 in the 2026 redraw."
+   "notes": "District 7 gained Monroe and Conecuh counties and ceded Lowndes County to District 2 in the 2026 redraw. Dec 21 pass: No victory statement found: her House site shows no November 2026 releases and no re-election statement. Proposals from her House press releases.",
+   "searched": true
   },
   {
    "id": "house-fl-15",
@@ -1268,17 +1438,40 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Sponsored the bipartisan Safe Cloud Storage Act, signed into law in December 2026, which updates how police store and process digital evidence in child sexual exploitation cases.",
+     "source": "https://laurellee.house.gov/media/press-releases/rep-laurel-lees-bipartisan-safe-cloud-storage-act-signed-law-president-trump"
+    },
+    {
+     "text": "Introduced the Ballots by Election Day Act (September 2026), which would require ballots in federal elections to be received by the close of polls on Election Day.",
+     "source": "https://laurellee.house.gov/media/press-releases"
+    },
+    {
+     "text": "Introduced the Unleash American Pipelines Act (September 2026), which would change how courts review federal permits for natural gas pipelines.",
+     "source": "https://laurellee.house.gov/media/press-releases"
+    },
+    {
+     "text": "Co-introduced the bipartisan SLOTHS Act with Rep. Maxwell Frost, which would ban importing sloths except for research and accredited conservation.",
+     "source": "https://laurellee.house.gov/media/press-releases/rep-laurel-lee-joins-rep-maxwell-frost-introduce-bipartisan-sloths-act-protect"
+    }
+   ],
+   "themes": [
+    "process",
+    "tech"
+   ],
    "fit": "Seat held by the incumbent party under Florida's 2026 mid-decade map.",
    "firsts": [],
    "tier": 2,
    "profiled_on_site": false,
    "verification": "reported",
    "sources": [
-    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf"
+    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
+    "https://laurellee.house.gov/media/press-releases",
+    "https://laurellee.house.gov/media/press-releases/congresswoman-laurel-lee-selected-serve-republican-leader-house-judiciary"
    ],
-   "notes": "Vote totals not found in any source the fetch budget allowed; The Green Papers and Wikipedia pages were cut off before this district. Winner from GT Law's election overview."
+   "notes": "Vote totals not found in any source the fetch budget allowed; The Green Papers and Wikipedia pages were cut off before this district. Winner from GT Law's election overview. Dec 21 pass: Her official press list (Sep 3 to Dec 17, 2026) has no re-election statement; on Dec 8 she was selected Republican leader of the House Judiciary Committee. A campaign page, votelaurel.com/laurel-lee-wins-reelection-to-floridas-15th-congressional-district, carries a victory statement but gives no date and says she has served 'these past two years', which points to her 2024 win, so it was not used. No dated 2026 victory statement found.",
+   "searched": true
   },
   {
    "id": "house-fl-16",
@@ -1409,7 +1602,12 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Introduced the Establishing Gold Standard Science Act, which would tighten conflict-of-interest and disclosure rules for the EPA's Science Advisory Board and bar registered lobbyists from serving on it.",
+     "source": "https://franklin.house.gov/news/documentsingle.aspx?DocumentID=1936"
+    }
+   ],
    "themes": [],
    "fit": "Seat held by the incumbent party under Florida's 2026 mid-decade map.",
    "firsts": [],
@@ -1417,9 +1615,12 @@
    "profiled_on_site": false,
    "verification": "reported",
    "sources": [
-    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf"
+    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
+    "https://franklin.house.gov/",
+    "https://franklin.house.gov/news/documentsingle.aspx?DocumentID=1936"
    ],
-   "notes": "Vote totals not found in any source the fetch budget allowed; The Green Papers and Wikipedia pages were cut off before this district. Winner from GT Law's election overview."
+   "notes": "Vote totals not found in any source the fetch budget allowed; The Green Papers and Wikipedia pages were cut off before this district. Winner from GT Law's election overview. Dec 21 pass: No victory statement found: his House home page (latest releases Sept to Dec 2026) carries none and a combined Florida search found nothing for him. His House site lists a Dec 10, 2026 release naming him chair of the Republican Study Committee's National Security Task Force for the 120th Congress (title only). Only one bill he introduced was found on the first page of releases.",
+   "searched": true
   },
   {
    "id": "house-fl-19",
@@ -1493,8 +1694,19 @@
     "quote": "Tonight, our winning campaign stands on the shoulders of hardworking families",
     "quote_source": "https://www.wlrn.org/light/government-politics/2026-11-03/elections-congressional-dandiya-frankel-gimenez-mast-south-florida"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the bipartisan RAISE Act of 2026 (Oct 2026), which would give USDA permanent authority to award block grants helping farmers and citrus growers recover from natural disasters.",
+     "source": "https://wassermanschultz.house.gov/news/documentsingle.aspx?DocumentID=3541"
+    },
+    {
+     "text": "Led Florida House Democrats in December 2026 in demanding that Florida Blue keep access to affordable HIV medication.",
+     "source": "https://wassermanschultz.house.gov/news/documentquery.aspx?DocumentTypeID=27"
+    }
+   ],
+   "themes": [
+    "health"
+   ],
    "fit": "Democratic hold; Wasserman Schultz moved from the old 25th district, which redistricting shifted to the right, and won a plurality-Black district's primary that Roll Call described as marked by racial tensions after redistricting.",
    "firsts": [],
    "tier": 2,
@@ -1503,9 +1715,12 @@
    "sources": [
     "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
     "https://www.wlrn.org/light/government-politics/2026-11-03/elections-congressional-dandiya-frankel-gimenez-mast-south-florida",
-    "https://rollcall.com/2026/08/18/florida-rep-cory-mills-loses-primary-as-wasserman-schultz-moskowitz-prevail/"
+    "https://rollcall.com/2026/08/18/florida-rep-cory-mills-loses-primary-as-wasserman-schultz-moskowitz-prevail/",
+    "https://wassermanschultz.house.gov/news/documentquery.aspx?DocumentTypeID=27",
+    "https://wassermanschultz.house.gov/news/documentsingle.aspx?DocumentID=3541"
    ],
-   "notes": "Vote totals not found in any source the fetch budget allowed; The Green Papers and Wikipedia pages were cut off before this district. Winner from GT Law's election overview. AP call 7:09 p.m. EST (WLRN). WLRN's background describes her as Florida's first Jewish congresswoman, a first from her 2004 election, not a 2026 first. Speech: X post quoted by WLRN. Roll Call (Aug 18, 2026) reports Cherfilus-McCormick resigned earlier in 2026 before facing Ethics Committee punishment; the seat may have been vacant at the election (not confirmed)."
+   "notes": "Vote totals not found in any source the fetch budget allowed; The Green Papers and Wikipedia pages were cut off before this district. Winner from GT Law's election overview. AP call 7:09 p.m. EST (WLRN). WLRN's background describes her as Florida's first Jewish congresswoman, a first from her 2004 election, not a 2026 first. Speech: X post quoted by WLRN. Roll Call (Aug 18, 2026) reports Cherfilus-McCormick resigned earlier in 2026 before facing Ethics Committee punishment; the seat may have been vacant at the election (not confirmed). Dec 21 pass: Speech and quote were already on file (X post quoted by WLRN). Proposals from her House press list (to Dec 17, 2026). On Dec 2, 2026 Speaker-designate Jeffries named her co-chair of the Democratic Steering and Policy Committee. The RAISE Act release (Oct 5, 2026) still lists her as FL-25, her pre-2026 district number.",
+   "searched": true
   },
   {
    "id": "house-fl-21",
@@ -1536,8 +1751,23 @@
     "quote": "Thank you to everyone who has entrusted me to serve",
     "quote_source": "https://www.wlrn.org/light/government-politics/2026-11-03/elections-congressional-dandiya-frankel-gimenez-mast-south-florida"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Added an amendment to the 2026 Water Resources Development Act requiring the Army Corps of Engineers to explain its Lake Okeechobee release operations, including why gates were opened and where the water went.",
+     "source": "https://mast.house.gov/wrda2026/"
+    },
+    {
+     "text": "Added an amendment stating in law that the 17,000-acre EAA Reservoir exists to send water south and end harmful discharges to the coasts.",
+     "source": "https://mast.house.gov/wrda2026/"
+    },
+    {
+     "text": "Backed the GRACE for Military Survivors Act (H.R. 9489), which would give Gold Star families three years instead of one to move death benefits into a Roth IRA or education savings account.",
+     "source": "https://mast.house.gov/2026/12/11/more-time-for-gold-star-families/"
+    }
+   ],
+   "themes": [
+    "health"
+   ],
    "fit": "Seat held by the incumbent party under Florida's 2026 mid-decade map.",
    "firsts": [],
    "tier": 2,
@@ -1545,9 +1775,12 @@
    "verification": "reported",
    "sources": [
     "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
-    "https://www.wlrn.org/light/government-politics/2026-11-03/elections-congressional-dandiya-frankel-gimenez-mast-south-florida"
+    "https://www.wlrn.org/light/government-politics/2026-11-03/elections-congressional-dandiya-frankel-gimenez-mast-south-florida",
+    "https://mast.house.gov/wrda2026/",
+    "https://mast.house.gov/2026/12/11/more-time-for-gold-star-families/"
    ],
-   "notes": "Vote totals not found in any source the fetch budget allowed; The Green Papers and Wikipedia pages were cut off before this district. Winner from GT Law's election overview. AP call 8:13 p.m. EST (WLRN). Quote is the opening of a longer statement quoted by WLRN."
+   "notes": "Vote totals not found in any source the fetch budget allowed; The Green Papers and Wikipedia pages were cut off before this district. Winner from GT Law's election overview. AP call 8:13 p.m. EST (WLRN). Quote is the opening of a longer statement quoted by WLRN. Dec 21 pass: Existing WLRN statement kept (also pledged to stop toxic discharges). Proposals from his House site; his Legislation page only points to Congress.gov. Page does not say he sponsored the GRACE Act, so worded as backed. 'health' theme is weak (water quality); drop if not fitting.",
+   "searched": true
   },
   {
    "id": "house-fl-22",
@@ -1629,8 +1862,19 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Reintroduced, with Reps. Ro Khanna, Greg Landsman and Brian Fitzpatrick, bipartisan legislation to combat sexual assault on college campuses and require more accountability and transparency from schools (Oct. 29, 2026).",
+     "source": "https://khanna.house.gov/media/press-releases/release-khanna-frankel-landsman-and-fitzpatrick-reintroduce-bipartisan"
+    },
+    {
+     "text": "Introduced, with Rep. Maria Elvira Salazar, a resolution recognizing Nov. 9-15, 2026 as National Caregiving Youth Week.",
+     "source": "https://frankel.house.gov/news/documentsingle.aspx?DocumentID=5037"
+    }
+   ],
+   "themes": [
+    "schools"
+   ],
    "fit": "Democratic hold; Frankel, who represented the old 22nd district, ran in the renumbered 23rd (WLRN).",
    "firsts": [],
    "tier": 2,
@@ -1638,9 +1882,11 @@
    "verification": "reported",
    "sources": [
     "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
-    "https://www.wlrn.org/light/government-politics/2026-11-03/elections-congressional-dandiya-frankel-gimenez-mast-south-florida"
+    "https://www.wlrn.org/light/government-politics/2026-11-03/elections-congressional-dandiya-frankel-gimenez-mast-south-florida",
+    "https://frankel.house.gov/"
    ],
-   "notes": "Vote totals not found in any source the fetch budget allowed; The Green Papers and Wikipedia pages were cut off before this district. Winner from GT Law's election overview. AP call 7:34 p.m. EST (WLRN). Won the Democratic primary with 74.72%."
+   "notes": "Vote totals not found in any source the fetch budget allowed; The Green Papers and Wikipedia pages were cut off before this district. Winner from GT Law's election overview. AP call 7:34 p.m. EST (WLRN). Won the Democratic primary with 74.72%. Dec 21 pass: No victory statement found: WLRN's election-night story says only that she 'coasted to victory' and quotes her not at all; her House home page has no re-election statement. The campus sexual assault bill is known from Khanna's release-list summary; its name was not given there.",
+   "searched": true
   },
   {
    "id": "house-fl-24",
@@ -1671,8 +1917,20 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Says he plans to push to lower the Medicare eligibility age and raise the income limits for Medicaid.",
+     "source": "https://www.cbsnews.com/news/2026-florida-primary-district-24-oliver-gilbert/"
+    },
+    {
+     "text": "Vowed during the campaign to fight for Temporary Protected Status for Haitians (reported in a CBS News video headline; no details in the article text).",
+     "source": "https://www.cbsnews.com/news/2026-florida-primary-district-24-oliver-gilbert/"
+    }
+   ],
+   "themes": [
+    "health",
+    "immigration"
+   ],
    "fit": "Open Democratic seat held; Gilbert, described on Wikipedia as a moderate Democrat, won a narrow seven-way primary in a district where the Democratic nomination is considered tantamount to election.",
    "firsts": [],
    "tier": 1,
@@ -1682,9 +1940,11 @@
     "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
     "https://www.wlrn.org/light/government-politics/2026-11-03/elections-congressional-dandiya-frankel-gimenez-mast-south-florida",
     "https://en.wikipedia.org/wiki/Oliver_Gilbert_III",
-    "https://rollcall.com/2026/08/18/florida-rep-cory-mills-loses-primary-as-wasserman-schultz-moskowitz-prevail/"
+    "https://rollcall.com/2026/08/18/florida-rep-cory-mills-loses-primary-as-wasserman-schultz-moskowitz-prevail/",
+    "https://www.cbsnews.com/news/2026-florida-primary-district-24-oliver-gilbert/"
    ],
-   "notes": "Vote totals not found in any source the fetch budget allowed; The Green Papers and Wikipedia pages were cut off before this district. Winner from GT Law's election overview. AP call 7:20 p.m. EST (WLRN). WLRN body text spells his name 'Oliver Gilbert II'; headline, GT Law and the state primary page give 'Oliver G. Gilbert III'. Gilbert is a Miami-Dade County commissioner and former commission chair (WLRN). No victory statement or proposals found in the sources reached; search budget used up before a dedicated search. Runner-up spelled 'Te Mayonna Brown' by GT Law and 'Mayonna Te Brown' by Wikipedia. Gilbert was endorsed by retiring Rep. Frederica Wilson (Wikipedia). Wikipedia reports no 2026 platform."
+   "notes": "Vote totals not found in any source the fetch budget allowed; The Green Papers and Wikipedia pages were cut off before this district. Winner from GT Law's election overview. AP call 7:20 p.m. EST (WLRN). WLRN body text spells his name 'Oliver Gilbert II'; headline, GT Law and the state primary page give 'Oliver G. Gilbert III'. Gilbert is a Miami-Dade County commissioner and former commission chair (WLRN). No victory statement or proposals found in the sources reached; search budget used up before a dedicated search. Runner-up spelled 'Te Mayonna Brown' by GT Law and 'Mayonna Te Brown' by Wikipedia. Gilbert was endorsed by retiring Rep. Frederica Wilson (Wikipedia). Wikipedia reports no 2026 platform. Dec 21 pass: No victory statement found: WLRN's election-night story quotes nobody from his campaign; Wikipedia (Dec 21 copy) names Republican Mayonna Te Brown as his opponent but has no result or quotes and no campaign site address; one search turned up primary-night coverage only. Proposals are from his Aug 18, 2026 primary-night remarks to CBS News Miami, before the general election. He succeeds retiring Rep. Frederica Wilson.",
+   "searched": true
   },
   {
    "id": "house-fl-25",
@@ -1715,8 +1975,19 @@
     "quote": "voters want leaders who think for themselves, stand up to extremes",
     "quote_source": "https://www.wlrn.org/light/government-politics/2026-11-03/elections-congressional-dandiya-frankel-gimenez-mast-south-florida"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "His campaign site pledges to fight any effort to cut, weaken or privatize Social Security and Medicare.",
+     "source": "https://jaredforflorida.com/"
+    },
+    {
+     "text": "Sponsored H.R. 8419, which passed the House unanimously in December 2026 and would name the Coral Springs post office for the late Vice Mayor Nancy Metayer.",
+     "source": "https://moskowitz.house.gov/"
+    }
+   ],
+   "themes": [
+    "health"
+   ],
    "fit": "One of four Democratic-held seats the new map targeted; Moskowitz held a redrawn district Trump won 54-45% in 2024, against the Republican mayor of Boca Raton (WLRN, WGCU).",
    "firsts": [],
    "tier": 2,
@@ -1725,9 +1996,12 @@
    "sources": [
     "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
     "https://www.wlrn.org/light/government-politics/2026-11-03/elections-congressional-dandiya-frankel-gimenez-mast-south-florida",
-    "https://www.wgcu.org/elections/2026-11-04/democrats-hold-ground-in-redrawn-u-s-house-seats-but-gop-avoids-washout"
+    "https://www.wgcu.org/elections/2026-11-04/democrats-hold-ground-in-redrawn-u-s-house-seats-but-gop-avoids-washout",
+    "https://moskowitz.house.gov/",
+    "https://jaredforflorida.com/"
    ],
-   "notes": "Vote totals not found in any source the fetch budget allowed; The Green Papers and Wikipedia pages were cut off before this district. Winner from GT Law's election overview. AP call 8:07 p.m. EST (WLRN). Quote is part of a longer statement quoted by WLRN."
+   "notes": "Vote totals not found in any source the fetch budget allowed; The Green Papers and Wikipedia pages were cut off before this district. Winner from GT Law's election overview. AP call 8:07 p.m. EST (WLRN). Quote is part of a longer statement quoted by WLRN. Dec 21 pass: Existing quote confirmed: WLRN quotes his election-night statement and remarks, including 'This district was re-drawn to defeat me. Voters had other plans.' and a vow to keep confronting antisemitism from the far right or far left; his opponent was Boca Raton Mayor Scott Singer (R). Official site press list failed to load; the home page lists only a post-office bill and votes. Campaign site has no victory message and lists cost-of-living topics (property insurance, drug prices) without specific plans. Wikipedia lists no 119th Congress bills.",
+   "searched": true
   },
   {
    "id": "house-fl-26",
@@ -1796,14 +2070,30 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "written statement",
+    "url": "https://www.wlrn.org/light/government-politics/2026-11-10/associated-press-republican-rep-maria-elvira-salazar-wins-fl-27-congressional-race",
+    "date": "2026-11-10",
+    "quote": "This victory sends a message beyond Miami: We prevailed because we LISTENED,",
+    "quote_source": "https://www.wlrn.org/light/government-politics/2026-11-10/associated-press-republican-rep-maria-elvira-salazar-wins-fl-27-congressional-race"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Promotes her Dignity Act (H.R. 4393) to overhaul the immigration system; her office reported 56 House supporters in November 2026, and WLRN says the latest version is stalled in the House.",
+     "source": "https://salazar.house.gov/media/press-releases/dignity-act-surpasses-50-co-sponsors-expanding-bipartisan-support-congress"
+    },
+    {
+     "text": "Co-led the Pray Safe Act (H.R. 5645) with Rep. Grace Meng to strengthen security for houses of worship and nonprofits; the House passed it in December 2026.",
+     "source": "https://salazar.house.gov/media/press-releases/house-passes-salazar-and-mengs-bipartisan-pray-safe-act-protect-houses-worship"
+    },
+    {
+     "text": "Introduced the Tropical Forest and Coral Reef Conservation Reauthorization Act of 2026 (H.R. 10505) with Reps. Bera and Gimenez to renew a U.S. program protecting tropical forests and reefs.",
+     "source": "https://salazar.house.gov/media/press-releases/salazar-bera-gimenez-introduce-bipartisan-bill-protect-tropical-forests-and"
+    }
+   ],
+   "themes": [
+    "cost",
+    "immigration"
+   ],
    "fit": "Republican hold by about half a point in late returns (50.27% to 49.73%) (WGCU).",
    "firsts": [],
    "tier": 2,
@@ -1812,9 +2102,12 @@
    "sources": [
     "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
     "https://www.wlrn.org/light/government-politics/2026-11-03/elections-congressional-dandiya-frankel-gimenez-mast-south-florida",
-    "https://www.wgcu.org/elections/2026-11-04/democrats-hold-ground-in-redrawn-u-s-house-seats-but-gop-avoids-washout"
+    "https://www.wgcu.org/elections/2026-11-04/democrats-hold-ground-in-redrawn-u-s-house-seats-but-gop-avoids-washout",
+    "https://www.wlrn.org/light/government-politics/2026-11-10/associated-press-republican-rep-maria-elvira-salazar-wins-fl-27-congressional-race",
+    "https://salazar.house.gov/media/press-releases"
    ],
-   "notes": "Vote totals not found in any source the fetch budget allowed; The Green Papers and Wikipedia pages were cut off before this district. Winner from GT Law's election overview. WGCU reported 50.27% to 49.73% in late election-night returns; final totals not found."
+   "notes": "Vote totals not found in any source the fetch budget allowed; The Green Papers and Wikipedia pages were cut off before this district. Winner from GT Law's election overview. WGCU reported 50.27% to 49.73% in late election-night returns; final totals not found. Dec 21 pass: WLRN (Nov 10, 2026) reports AP called the race for her at 5:47 p.m. that day after a mandatory recount; she led by 1,116 votes after Election Night. Quote is from her post on X as quoted by WLRN. She also said families told her they want secure borders, safe communities and relief from rising costs.",
+   "searched": true
   },
   {
    "id": "house-fl-28",
@@ -1845,8 +2138,20 @@
     "quote": "This victory belongs to EVERY single one of you.",
     "quote_source": "https://www.wlrn.org/light/government-politics/2026-11-03/elections-congressional-dandiya-frankel-gimenez-mast-south-florida"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the SCREEN Act (Sep 2026), which would tighten federal visa screening to keep people tied to child sexual exploitation from entering the U.S.",
+     "source": "https://gimenez.house.gov/media/press-releases"
+    },
+    {
+     "text": "Introduced the bipartisan Affordable Housing Preservation and Protection Act with Rep. Shontel Brown and Sen. Lisa Blunt Rochester (Sep 2026), which would help repair and preserve distressed HUD-assisted apartment buildings.",
+     "source": "https://gimenez.house.gov/media/press-releases"
+    }
+   ],
+   "themes": [
+    "cost",
+    "immigration"
+   ],
    "fit": "Seat held by the incumbent party under Florida's 2026 mid-decade map.",
    "firsts": [],
    "tier": 2,
@@ -1854,9 +2159,11 @@
    "verification": "reported",
    "sources": [
     "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
-    "https://www.wlrn.org/light/government-politics/2026-11-03/elections-congressional-dandiya-frankel-gimenez-mast-south-florida"
+    "https://www.wlrn.org/light/government-politics/2026-11-03/elections-congressional-dandiya-frankel-gimenez-mast-south-florida",
+    "https://gimenez.house.gov/media/press-releases"
    ],
-   "notes": "Vote totals not found in any source the fetch budget allowed; The Green Papers and Wikipedia pages were cut off before this district. Winner from GT Law's election overview. AP call 7:55 p.m. EST (WLRN)."
+   "notes": "Vote totals not found in any source the fetch budget allowed; The Green Papers and Wikipedia pages were cut off before this district. Winner from GT Law's election overview. AP call 7:55 p.m. EST (WLRN). Dec 21 pass: Speech and quote were already on file (WLRN). Proposals from his House press list (stored copy Dec 6, 2026). Post-election releases (Nov 11-24, 2026) are an op-ed, a Tesla relocation invitation and a rescue-team tribute, not proposals.",
+   "searched": true
   }
  ],
  "gaps": [

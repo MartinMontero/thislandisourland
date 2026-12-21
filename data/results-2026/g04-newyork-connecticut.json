@@ -344,8 +344,15 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Co-introduced, as House Foreign Affairs ranking member, an amendment to the 2027 defense bill (Dec. 9, 2026) that would bar funding for military force against Iran, including a naval blockade, unless Congress declares war or authorizes it, except to defend against imminent attack.",
+     "source": "https://meeks.house.gov/media/press-releases/house-foreign-affairs-ranking-member-meeks-and-members-introduce-amendment-end"
+    }
+   ],
+   "themes": [
+    "process"
+   ],
    "fit": "A safe Democratic hold in Queens.",
    "firsts": [],
    "tier": 2,
@@ -353,9 +360,12 @@
    "verification": "reported",
    "sources": [
     "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_York"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_York",
+    "https://meeks.house.gov/media/press-releases/house-foreign-affairs-ranking-member-meeks-and-members-introduce-amendment-end",
+    "https://qns.com/2026/11/queens-dems-romp-in-u-s-house-races/"
    ],
-   "notes": "Victory statement and priorities not found: search budget ran out."
+   "notes": "Victory statement and priorities not found: search budget ran out. Dec 21 pass: No victory statement found: one New York search, QNS's Nov. 4, 2026 roundup (no quotes; reports a 14th term with 80.5% over George Marsh (R)) and his House press-release list (Dec. 1-16, 2026) checked. No 2026 bill he introduced was found; the one item is an amendment.",
+   "searched": true
   },
   {
    "id": "house-ny-06",
@@ -853,17 +863,32 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Led the Setting Consumer Standards for Lithium-Ion Batteries Act (H.R. 973), which would require consumer safety standards for lithium-ion batteries; the Senate passed it unanimously on Nov. 19, 2026, after House passage in April 2025.",
+     "source": "https://ritchietorres.house.gov/"
+    },
+    {
+     "text": "Announced the Power To The Players Act, which would direct the FTC to write rules protecting people's ability to own and keep playing video games they buy.",
+     "source": "https://ritchietorres.house.gov/"
+    }
+   ],
+   "themes": [
+    "cost",
+    "tech"
+   ],
    "fit": "A safe Democratic hold in the Bronx.",
    "firsts": [],
    "tier": 2,
    "profiled_on_site": false,
    "verification": "reported",
    "sources": [
-    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
+    "https://ritchietorres.house.gov/",
+    "https://www.bxtimes.com/ritchie-torres-celebrates-re-election-to-ny-15/"
    ],
-   "notes": "Torres 76.7% and Sapaskis 10.6% leave about 12.7% for other candidates not shown in the NBC summary; check the full results. Victory statement and priorities not found: search budget ran out."
+   "notes": "Torres 76.7% and Sapaskis 10.6% leave about 12.7% for other candidates not shown in the NBC summary; check the full results. Victory statement and priorities not found: search budget ran out. Dec 21 pass: No general-election victory statement found: the Bronx Times piece quoting 'Tonight, the people of the Bronx have spoken' is dated June 24, 2026 (primary night), so it was not used; Advocate's midterm article has no post-election quote. Proposals from his House home page summaries (individual releases not linked there).",
+   "searched": true
   },
   {
    "id": "house-ny-16",
@@ -1241,17 +1266,41 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Sponsored the Expedited Access to Biosimilars Act (H.R. 9661), which would cut unneeded clinical studies for biosimilar drugs and set FDA deadlines; it was included in the Health Care Extenders and Improvement Act passed by the House in December 2026.",
+     "source": "https://langworthy.house.gov/media/press-releases/congressman-langworthy-applauds-house-passage-health-care-package-highlights"
+    },
+    {
+     "text": "Sponsored the CHECK Act (H.R. 9117), parts of which were included in that package, giving employer health plans access to pharmacy benefit manager claims and pricing data within 15 days at no cost.",
+     "source": "https://langworthy.house.gov/media/press-releases/congressman-langworthy-applauds-house-passage-health-care-package-highlights"
+    },
+    {
+     "text": "Sponsored the Energy Choice Act (first introduced in 2023), which would bar state and local governments from blocking energy hookups based on the type of energy, a response to natural gas bans in buildings.",
+     "source": "https://langworthy.house.gov/media/press-releases/congressman-nick-langworthy-introduces-energy-choice-act-end-blue-state-wars"
+    },
+    {
+     "text": "Introduced, with Rep. Mark Pocan, the COMPACT Act (Sept. 23, 2026), which would end taxpayer-funded biomedical testing on dogs and cats.",
+     "source": "https://pocan.house.gov/media-center/press-releases/congressmen-pocan-and-langworthy-introduce-bipartisan-compact-act-end"
+    }
+   ],
+   "themes": [
+    "cost",
+    "federalism",
+    "health"
+   ],
    "fit": "A safe Republican hold in western New York.",
    "firsts": [],
    "tier": 2,
    "profiled_on_site": false,
    "verification": "reported",
    "sources": [
-    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
+    "https://langworthy.house.gov/media/press-releases/congressman-langworthy-applauds-house-passage-health-care-package-highlights",
+    "https://langworthy.house.gov/media/press-releases/congressman-langworthy-appointed-top-republican-house-rules-committee"
    ],
-   "notes": "Victory statement and priorities not found: search budget ran out."
+   "notes": "Victory statement and priorities not found: search budget ran out. Dec 21 pass: No victory statement found: one New York search and his House home page (December 2026 releases, none in November) checked. He was appointed top Republican on the House Rules Committee (Dec. 16, 2026 release). The Energy Choice Act release is dated Oct. 26, 2023.",
+   "searched": true
   },
   {
    "id": "house-ny-24",
@@ -1466,8 +1515,15 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Co-led, with Rep. Tim Walberg, the Improving Access to Workers' Compensation for Injured Federal Workers Act (H.R. 3170), which would let injured federal workers be treated by physician assistants and nurse practitioners; it got final House passage on Nov 30, 2026.",
+     "source": "https://courtney.house.gov/media-center/press-releases/house-passes-courtneys-bipartisan-bill-improve-health-care-access"
+    }
+   ],
+   "themes": [
+    "health"
+   ],
    "fit": "A Democratic hold in eastern Connecticut; Democrats kept all five Connecticut seats.",
    "firsts": [],
    "tier": 2,
@@ -1476,9 +1532,12 @@
    "sources": [
     "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
     "https://ctmirror.org/2026/11/03/luke-bronin-declares-victory-as-ct-democrats-anticipate-sweep-in-u-s-house-races/",
-    "https://www.ctpublic.org/news/2026-11-03/luke-bronin-congress-ct-election-results"
+    "https://www.ctpublic.org/news/2026-11-03/luke-bronin-congress-ct-election-results",
+    "https://courtney.house.gov/media-center/press-releases",
+    "https://courtney.house.gov/media-center/press-releases/house-passes-courtneys-bipartisan-bill-improve-health-care-access"
    ],
-   "notes": "No direct quote from Courtney in CT Mirror's election-night story. Priorities not searched: budget ran out."
+   "notes": "No direct quote from Courtney in CT Mirror's election-night story. Priorities not searched: budget ran out. Dec 21 pass: No victory statement found: CT Mirror's election-night story (read in an earlier pass) has no Courtney quote, and his House press list (Nov 30-Dec 18, 2026) has none. His December releases cover submarine funding and farm bill items he backed but did not sponsor.",
+   "searched": true
   },
   {
    "id": "house-ct-03",
@@ -1625,9 +1684,11 @@
    "sources": [
     "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
     "https://ctmirror.org/2026/11/03/luke-bronin-declares-victory-as-ct-democrats-anticipate-sweep-in-u-s-house-races/",
-    "https://www.ctpublic.org/news/2026-11-03/luke-bronin-congress-ct-election-results"
+    "https://www.ctpublic.org/news/2026-11-03/luke-bronin-congress-ct-election-results",
+    "https://hayes.house.gov/press-releases?id=913930F0-11A4-484A-A5D8-989F360A6FAB"
    ],
-   "notes": "Hayes described the race as nastier than before (CT Mirror). Priorities not searched: budget ran out."
+   "notes": "Hayes described the race as nastier than before (CT Mirror). Priorities not searched: budget ran out. Dec 21 pass: Existing election-night quote (CT Mirror) kept. No specific proposals found: her House home page names no bills (it shows only totals of 34 bills introduced in the 119th Congress). A Dec. 10, 2026 House release says she was elected Chair of the House Committee on Education and Labor for the new Congress; it lists no specific plans and does not call her a first.",
+   "searched": true
   }
  ],
  "gaps": [
