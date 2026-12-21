@@ -1,0 +1,1555 @@
+{
+ "group": "g04-newyork-connecticut",
+ "retrieved": "2026-12-21",
+ "states": [
+  "NY",
+  "CT"
+ ],
+ "records": [
+  {
+   "id": "governor-ny",
+   "office": "governor",
+   "state": "NY",
+   "district": null,
+   "winner": "Kathy Hochul",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Kathy Hochul (D)",
+   "runner_up": "Bruce Blakeman (R)",
+   "result": {
+    "winner_pct": 60.2,
+    "runner_up_pct": 39.6,
+    "winner_votes": 3795641,
+    "runner_up_votes": 2499721,
+    "status": "certified",
+    "as_of": "2026-12-09",
+    "source": "https://www.cityandstateny.com/politics/2026/12/detailed-look-hochuls-gains-november/417771/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.amny.com/news/hochul-wins-reelection-makes-ny-history/",
+    "date": "2026-11-03",
+    "quote": "I will never, ever, ever take your faith in me for granted.",
+    "quote_source": "https://www.amny.com/news/hochul-wins-reelection-makes-ny-history/"
+   },
+   "proposals": [
+    {
+     "text": "Create a permanent Fair Share for Universal Child Care Fund, paid for by a 1-percentage-point corporate tax increase on businesses with over $10 million in taxable income and a 10% withholding on the pass-through entity tax for people earning at least $2 million a year.",
+     "source": "https://governor.ny.gov/news/governor-hochul-announces-plan-establish-permanent-funding-universal-child-care"
+    },
+    {
+     "text": "Raise more than $3 billion a year from those taxes so that at least $8.5 billion is available for universal child care starting in 2028.",
+     "source": "https://governor.ny.gov/news/governor-hochul-announces-plan-establish-permanent-funding-universal-child-care"
+    },
+    {
+     "text": "Cut the corporate tax rate to 5.65% for businesses with under $5 million in income (about 95,000 businesses).",
+     "source": "https://governor.ny.gov/news/governor-hochul-announces-plan-establish-permanent-funding-universal-child-care"
+    },
+    {
+     "text": "Make pre-K universal statewide by fall 2028 (a goal she had announced earlier, restated in the December 8 plan).",
+     "source": "https://governor.ny.gov/news/governor-hochul-announces-plan-establish-permanent-funding-universal-child-care"
+    }
+   ],
+   "themes": [
+    "cost",
+    "schools",
+    "oligarchy"
+   ],
+   "fit": "A Democratic hold by about 20.5 points against Nassau County Executive Bruce Blakeman; City & State reports Hochul gained about 655,000 votes over 2022 while statewide turnout rose about 7%.",
+   "firsts": [
+    {
+     "text": "Hochul and running mate Adrienne Adams are the first all-woman gubernatorial ticket elected in New York state history; Adams is the state's first Black woman elected lieutenant governor (as reported).",
+     "source": "https://www.amny.com/news/hochul-wins-reelection-makes-ny-history/"
+    }
+   ],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.cityandstateny.com/opinion/2026/12/editors-note-did-hochul-win-20-or-21/417767/",
+    "https://www.cityandstateny.com/politics/2026/12/detailed-look-hochuls-gains-november/417771/",
+    "https://www.amny.com/news/hochul-wins-reelection-makes-ny-history/",
+    "https://www.fox5ny.com/news/ny-election-results-2026-new-york",
+    "https://governor.ny.gov/news/governor-hochul-announces-plan-establish-permanent-funding-universal-child-care",
+    "https://news.bgov.com/bloomberg-government-news/hochul-targets-taxes-housing-and-tech-in-sweeping-2027-agenda",
+    "https://elections.ny.gov/node/296"
+   ],
+   "notes": "City & State reports the State Board of Elections certified the results on Dec. 9, 2026 (6.38 million ballots). Percentages differ by method: 60.2%/39.6% (candidates plus write-ins, as NBC and City & State show), 60.17%/39.62% (State Board method), 59.52%/39.2% (share of all ballots including blanks and voids). Hochul also received 392,470 votes on the Working Families Party line (included in her total). The State Board's certified-results file could not be read (the page served a binary file to the fetch tool and the host is blocked for direct download), so verification is 'reported'. Another reported line from the speech, per Fox 5 NY: 'This is how we take back our country' (https://www.fox5ny.com/news/ny-election-results-2026-new-york). In the speech she also said she would work with President Trump on jobs, affordability and public safety but push back on actions that threaten New Yorkers' rights. Bloomberg Government (Dec 14) also reports 2027 plans to build housing and further regulate new technology, without specifics in the visible text."
+  },
+  {
+   "id": "governor-ct",
+   "office": "governor",
+   "state": "CT",
+   "district": null,
+   "winner": "Ned Lamont",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Ned Lamont (D)",
+   "runner_up": "Ryan Fazio (R)",
+   "result": {
+    "winner_pct": 59.6,
+    "runner_up_pct": 40.4,
+    "winner_votes": 772250,
+    "runner_up_votes": 524233,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://ctmirror.org/2026/11/03/gov-ned-lamont-defeats-ryan-fazio-winning-3rd-term/",
+    "date": "2026-11-03",
+    "quote": "We're going to win in 2028. We're going to take this country back",
+    "quote_source": "https://ctmirror.org/2026/11/03/gov-ned-lamont-defeats-ryan-fazio-winning-3rd-term/"
+   },
+   "proposals": [
+    {
+     "text": "Expand early childhood education.",
+     "source": "https://www.wfsb.com/2026/11/04/lamont-wins-historic-third-term-connecticut-governor/"
+    },
+    {
+     "text": "Bring down the cost of health care, which he says is straining local budgets, families and nonprofits.",
+     "source": "https://www.wfsb.com/2026/11/04/lamont-wins-historic-third-term-connecticut-governor/"
+    },
+    {
+     "text": "Keep lowering taxes for the middle class.",
+     "source": "https://www.wfsb.com/2026/11/04/lamont-wins-historic-third-term-connecticut-governor/"
+    }
+   ],
+   "themes": [
+    "cost",
+    "health",
+    "schools"
+   ],
+   "fit": "A Democratic hold; the AP called it shortly after 9:15 p.m. and Lamont never trailed in a public poll. Lamont used his victory remarks to point Democrats toward 2028, and Democrats also expanded their majorities in the state legislature.",
+   "firsts": [
+    {
+     "text": "The win makes Lamont, 72, Connecticut's longest-serving governor since statehood; his third term begins Jan. 6, 2027 (as reported).",
+     "source": "https://ctmirror.org/2026/11/03/gov-ned-lamont-defeats-ryan-fazio-winning-3rd-term/"
+    }
+   ],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
+    "https://ctmirror.org/2026/11/03/gov-ned-lamont-defeats-ryan-fazio-winning-3rd-term/",
+    "https://www.fox5ny.com/news/ct-election-results-2026-connecticut",
+    "https://www.wfsb.com/2026/11/04/lamont-wins-historic-third-term-connecticut-governor/",
+    "https://www.nbcconnecticut.com/news/local/gov-lamont-other-state-democrats-hold-post-election-news-conference-at-state-capitol/3792439/"
+   ],
+   "notes": "Vote totals are from the NBC New York results page (AP data, 100% of expected vote). I could not find or read the Connecticut Secretary of the State's certified 2026 results. Proposals are from WFSB's Nov 4 report of his remarks ('Build on what we got. Early childhood education and bring down the cost of healthcare.'); they are broad aims, not detailed plans. WFSB also reports he wants to fight the Trump administration's war and tariffs. CT Mirror reports he has all but ruled out a fourth term in 2030. WFSB's caption calls it a 'historic third term' without explaining why; CT Mirror's longest-serving-governor point is the basis given in firsts."
+  },
+  {
+   "id": "house-ny-01",
+   "office": "house",
+   "state": "NY",
+   "district": "1",
+   "winner": "Nick LaLota",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Nick LaLota (R)",
+   "runner_up": "Christopher Gallant (D)",
+   "result": {
+    "winner_pct": 50.6,
+    "runner_up_pct": 49.3,
+    "winner_votes": 155973,
+    "runner_up_votes": 151945,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A Republican hold on Long Island by about 4,000 votes (50.6% to 49.3%) in a year Democrats won the House.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_York"
+   ],
+   "notes": "Winner listed on NBC as Nicholas LaLota. Close margin on the AP figures shown by NBC; no recount reported in the sources I read. Gallant won the Democratic primary 62.9%-37.0% (Wikipedia). Victory statement and priorities not found: the search budget ran out before Tier 2 searches."
+  },
+  {
+   "id": "house-ny-02",
+   "office": "house",
+   "state": "NY",
+   "district": "2",
+   "winner": "Andrew Garbarino",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Andrew Garbarino (R)",
+   "runner_up": "Patrick Halpin (D)",
+   "result": {
+    "winner_pct": 51.1,
+    "runner_up_pct": 48.8,
+    "winner_votes": 130371,
+    "runner_up_votes": 124382,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A Republican hold on Long Island by about 6,000 votes (51.1% to 48.8%).",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_York"
+   ],
+   "notes": "Close margin on the AP figures shown by NBC; no recount reported in the sources I read. Victory statement and priorities not found: search budget ran out."
+  },
+  {
+   "id": "house-ny-03",
+   "office": "house",
+   "state": "NY",
+   "district": "3",
+   "winner": "Tom Suozzi",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Tom Suozzi (D)",
+   "runner_up": "Michael LiPetri Jr. (R)",
+   "result": {
+    "winner_pct": 55.1,
+    "runner_up_pct": 44.6,
+    "winner_votes": 153868,
+    "runner_up_votes": 124539,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A Democratic hold of a Long Island swing seat rated Lean D before the election.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_York"
+   ],
+   "notes": "Winner listed on NBC as Thomas Suozzi. Victory statement and priorities not found: search budget ran out."
+  },
+  {
+   "id": "house-ny-04",
+   "office": "house",
+   "state": "NY",
+   "district": "4",
+   "winner": "Laura Gillen",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Laura Gillen (D)",
+   "runner_up": "Jeanine Driscoll (R)",
+   "result": {
+    "winner_pct": 56.4,
+    "runner_up_pct": 43.2,
+    "winner_votes": 165388,
+    "runner_up_votes": 126776,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A Democratic hold of the Nassau County seat Gillen flipped in 2024.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_York"
+   ],
+   "notes": "Victory statement and priorities not found: search budget ran out."
+  },
+  {
+   "id": "house-ny-05",
+   "office": "house",
+   "state": "NY",
+   "district": "5",
+   "winner": "Gregory Meeks",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Gregory Meeks (D)",
+   "runner_up": "George Marsh (R)",
+   "result": {
+    "winner_pct": 80.6,
+    "runner_up_pct": 19.1,
+    "winner_votes": 135446,
+    "runner_up_votes": 32117,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A safe Democratic hold in Queens.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_York"
+   ],
+   "notes": "Victory statement and priorities not found: search budget ran out."
+  },
+  {
+   "id": "house-ny-06",
+   "office": "house",
+   "state": "NY",
+   "district": "6",
+   "winner": "Grace Meng",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Grace Meng (D)",
+   "runner_up": "Joseph Chou (R)",
+   "result": {
+    "winner_pct": 68.9,
+    "runner_up_pct": 30.3,
+    "winner_votes": 98200,
+    "runner_up_votes": 43219,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A safe Democratic hold in Queens; Meng had a contested primary, winning 56.8% to 42.9% over Chuck Park.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_York"
+   ],
+   "notes": "Victory statement and priorities not found: search budget ran out."
+  },
+  {
+   "id": "house-ny-07",
+   "office": "house",
+   "state": "NY",
+   "district": "7",
+   "winner": "Claire Valdez",
+   "party": "D",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Nydia Velázquez (D)",
+   "runner_up": "Melvin Rivera (R)",
+   "result": {
+    "winner_pct": 83.7,
+    "runner_up_pct": 14.6,
+    "winner_votes": 151437,
+    "runner_up_votes": 26452,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [
+    "left"
+   ],
+   "fit": "An open Democratic seat (Velázquez retired) won by a DSA-aligned candidate who beat Antonio Reynoso and Julie Won in the June primary, with Mamdani and Bernie Sanders endorsing.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": true,
+   "verification": "reported",
+   "sources": [
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_York",
+    "https://www.amny.com/news/manhattan-election-results-congress-state/",
+    "https://abc7ny.com/amp/post/new-york-state-primary-day-2026-key-congressional-races-ballot-polls-open/19361090/"
+   ],
+   "notes": "Already profiled on site; speech and proposals not re-researched. Primary: Valdez 56.1% (37,531), Reynoso 35.8%, Won 6.3%, Kumar 1.7% (Wikipedia)."
+  },
+  {
+   "id": "house-ny-08",
+   "office": "house",
+   "state": "NY",
+   "district": "8",
+   "winner": "Hakeem Jeffries",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Hakeem Jeffries (D)",
+   "runner_up": "Lewis Mizrahi (R)",
+   "result": {
+    "winner_pct": 78.9,
+    "runner_up_pct": 19.8,
+    "winner_votes": 135688,
+    "runner_up_votes": 34034,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A safe Democratic hold; with Democrats winning the House, Fox 5 NY and amNY report Jeffries is positioned to become Speaker.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_York",
+    "https://www.fox5ny.com/news/nyc-election-results-2026-new-york-city"
+   ],
+   "notes": "Speaker election is a January 2027 event and was not checked. Victory statement and priorities not found: search budget ran out."
+  },
+  {
+   "id": "house-ny-09",
+   "office": "house",
+   "state": "NY",
+   "district": "9",
+   "winner": "Yvette Clarke",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Yvette Clarke (D)",
+   "runner_up": "Joel Anabilah-Azumah (R)",
+   "result": {
+    "winner_pct": 82.1,
+    "runner_up_pct": 17.0,
+    "winner_votes": 154498,
+    "runner_up_votes": 31935,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A safe Democratic hold in Brooklyn.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_York"
+   ],
+   "notes": "NBC lists the runner-up as Joel Azumah; Wikipedia as Joel Anabilah-Azumah. Victory statement and priorities not found: search budget ran out."
+  },
+  {
+   "id": "house-ny-10",
+   "office": "house",
+   "state": "NY",
+   "district": "10",
+   "winner": "Brad Lander",
+   "party": "D",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Dan Goldman (D)",
+   "runner_up": "Jennifer Moore (R)",
+   "result": {
+    "winner_pct": 83.4,
+    "runner_up_pct": 15.7,
+    "winner_votes": 180857,
+    "runner_up_votes": 33969,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   },
+   "special_circumstances": "Won the Democratic primary over incumbent Dan Goldman on June 23, 2026 (65.8% to 34% with 92% counted, per JTA).",
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.amny.com/news/mamdani-democratic-sweep-hochul-2026-election/",
+    "date": "2026-11-04",
+    "quote": "It's fighters versus folders,",
+    "quote_source": "https://www.amny.com/news/mamdani-democratic-sweep-hochul-2026-election/"
+   },
+   "proposals": [
+    {
+     "text": "Restrict stock trading by members of Congress right away.",
+     "source": "https://www.amny.com/news/mamdani-democratic-sweep-hochul-2026-election/"
+    },
+    {
+     "text": "Reverse federal health care cuts.",
+     "source": "https://www.amny.com/news/mamdani-democratic-sweep-hochul-2026-election/"
+    },
+    {
+     "text": "Assert Congress's authority over the war in Iran.",
+     "source": "https://www.amny.com/news/mamdani-democratic-sweep-hochul-2026-election/"
+    },
+    {
+     "text": "Oppose using U.S. tax dollars to fund Israel's military campaigns and refuse AIPAC money.",
+     "source": "https://www.jta.org/2026/06/23/politics/lander-challenges-the-incumbent-goldman-in-nys-10th-district"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "health",
+    "left"
+   ],
+   "fit": "One of the Mamdani-backed primary wins that removed a sitting Democratic incumbent in New York City; the general election in this safe seat was not competitive.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
+    "https://www.amny.com/news/manhattan-election-results-congress-state/",
+    "https://www.amny.com/news/mamdani-democratic-sweep-hochul-2026-election/",
+    "https://www.jta.org/2026/06/23/politics/lander-challenges-the-incumbent-goldman-in-nys-10th-district",
+    "https://abc7ny.com/amp/post/new-york-state-primary-day-2026-key-congressional-races-ballot-polls-open/19361090/",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_York"
+   ],
+   "notes": "Remarks quoted are from a WNYC radio interview the day after the election (Nov 4), as reported by amNY; no separate election-night speech found. In his June 23 primary victory speech he said: 'We cannot keep paying for Netanyahu's wars with our tax dollars.' (JTA). Earlier vote count in amNY (Nov 4): 167,343 (83.21%) to 31,912; the NBC figure is later. Wikipedia gives the primary date both as June 23 and June 24; JTA and the NY State Board use June 23."
+  },
+  {
+   "id": "house-ny-11",
+   "office": "house",
+   "state": "NY",
+   "district": "11",
+   "winner": "Nicole Malliotakis",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Nicole Malliotakis (R)",
+   "runner_up": "Mike DeCillis (party not confirmed in sources read)",
+   "result": {
+    "winner_pct": 55.6,
+    "runner_up_pct": 44.3,
+    "winner_votes": 104400,
+    "runner_up_votes": 83201,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A Republican hold of the Staten Island-based seat, the only New York City district Republicans held.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   ],
+   "notes": "Runner-up's party not shown on the NBC page and not checked elsewhere. Victory statement and priorities not found: search budget ran out."
+  },
+  {
+   "id": "house-ny-12",
+   "office": "house",
+   "state": "NY",
+   "district": "12",
+   "winner": "Micah Lasher",
+   "party": "D",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Jerry Nadler (D)",
+   "runner_up": "Caroline Shinkle (R)",
+   "result": {
+    "winner_pct": 77.1,
+    "runner_up_pct": 20.0,
+    "winner_votes": 209715,
+    "runner_up_votes": 54495,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   },
+   "special_circumstances": "Open seat: Nadler retired. Lasher won a crowded June 23 Democratic primary that included Alex Bores.",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [
+    "oligarchy"
+   ],
+   "fit": "An open Manhattan seat held by Democrats; ABC 7 reports Bloomberg spent millions backing the race, making the primary one of the most expensive congressional primaries in the country. Lasher, Hochul's former policy director, was endorsed by Nadler and Hochul; Mamdani did not endorse.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
+    "https://www.amny.com/news/manhattan-election-results-congress-state/",
+    "https://abc7ny.com/amp/post/new-york-state-primary-day-2026-key-congressional-races-ballot-polls-open/19361090/",
+    "https://ny1.com/nyc/all-boroughs/politics/2026/06/24/5-takeaways-from-new-york-2026-primary-election-results"
+   ],
+   "notes": "No election-night remarks found in amNY, Fox 5 NY or NY1 coverage I read. Proposals not found: Ballotpedia's NY-12 page I could fetch was an out-of-date copy with no positions, and the shared search and fetch budgets ran out before I could reach his campaign site. The 'oligarchy' tag rests only on the reported Bloomberg spending in the primary. amNY's Nov 4 count was 193,614 (77.2%) to 50,212; NBC's figure is later. Ballotpedia listed three independent candidates (Robb Huhn, Wilneida Negron, Karen Ortiz)."
+  },
+  {
+   "id": "house-ny-13",
+   "office": "house",
+   "state": "NY",
+   "district": "13",
+   "winner": "Darializa Avila Chevalier",
+   "party": "D",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Adriano Espaillat (D)",
+   "runner_up": "Jomo Williams (R)",
+   "result": {
+    "winner_pct": 87.6,
+    "runner_up_pct": 11.3,
+    "winner_votes": 148428,
+    "runner_up_votes": 19181,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   },
+   "special_circumstances": "Won the June 23 Democratic primary over incumbent Adriano Espaillat, chair of the Congressional Hispanic Caucus.",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [
+    "left"
+   ],
+   "fit": "A DSA member backed by Mayor Mamdani who removed a 10-year Democratic incumbent in the primary; one of two New York City incumbents ousted by the left in June, along with NY-10.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
+    "https://www.amny.com/news/manhattan-election-results-congress-state/",
+    "https://www.amny.com/news/mamdani-democratic-sweep-hochul-2026-election/",
+    "https://abc7ny.com/amp/post/new-york-state-primary-day-2026-key-congressional-races-ballot-polls-open/19361090/",
+    "https://ny1.com/nyc/all-boroughs/politics/2026/06/24/5-takeaways-from-new-york-2026-primary-election-results"
+   ],
+   "notes": "No election-night remarks found in the coverage I read. amNY quotes a pre-election photo caption in which she called her campaign 'a movement' rather than 'a machine'. amNY reports Mamdani hopes to work with her on his affordability agenda but quotes no proposal from her. Proposals and any reported 'first' not found: shared search and fetch budgets ran out before a second search. The site may want to check whether outlets reported a first (none of amNY, NY1 or ABC 7 did). amNY's Nov 4 count was 141,014 (87.52%); NBC's figure is later."
+  },
+  {
+   "id": "house-ny-14",
+   "office": "house",
+   "state": "NY",
+   "district": "14",
+   "winner": "Alexandria Ocasio-Cortez",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Alexandria Ocasio-Cortez (D)",
+   "runner_up": "Diamant Hysenaj (party not confirmed in sources read)",
+   "result": {
+    "winner_pct": 78.4,
+    "runner_up_pct": 21.4,
+    "winner_votes": 112318,
+    "runner_up_votes": 30582,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A safe Democratic hold in the Bronx and Queens.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   ],
+   "notes": "Victory statement and priorities not found: search budget ran out. City & State carried a headline 'DSA eyes replacement for AOC in Congress' (not read)."
+  },
+  {
+   "id": "house-ny-15",
+   "office": "house",
+   "state": "NY",
+   "district": "15",
+   "winner": "Ritchie Torres",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Ritchie Torres (D)",
+   "runner_up": "Stylo Sapaskis (party not confirmed in sources read)",
+   "result": {
+    "winner_pct": 76.7,
+    "runner_up_pct": 10.6,
+    "winner_votes": 98462,
+    "runner_up_votes": 13580,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A safe Democratic hold in the Bronx.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   ],
+   "notes": "Torres 76.7% and Sapaskis 10.6% leave about 12.7% for other candidates not shown in the NBC summary; check the full results. Victory statement and priorities not found: search budget ran out."
+  },
+  {
+   "id": "house-ny-16",
+   "office": "house",
+   "state": "NY",
+   "district": "16",
+   "winner": "George Latimer",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "George Latimer (D)",
+   "runner_up": "Joseph Cinquemani (party not confirmed in sources read)",
+   "result": {
+    "winner_pct": 75.8,
+    "runner_up_pct": 23.9,
+    "winner_votes": 176568,
+    "runner_up_votes": 55591,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A safe Democratic hold in Westchester and the Bronx.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
+    "https://abc7ny.com/post/conley-wins-ny-17-bennett-defeats-kean-nj-7/20014683/"
+   ],
+   "notes": "Westchester voting machines failed to scan ballots on Election Day (programming error; ballots held in emergency bags and counted from Nov 4, per ABC 7), which affected counting in this district too. Victory statement and priorities not found: search budget ran out."
+  },
+  {
+   "id": "house-ny-17",
+   "office": "house",
+   "state": "NY",
+   "district": "17",
+   "winner": "Cait Conley",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Mike Lawler (R)",
+   "runner_up": "Mike Lawler (R)",
+   "result": {
+    "winner_pct": 53.0,
+    "runner_up_pct": 46.9,
+    "winner_votes": 168457,
+    "runner_up_votes": 148867,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   },
+   "special_circumstances": "Lawler conceded on election night before the AP call. A programming error kept voting machines at most Westchester polling places from scanning ballots on Election Day; ballots went into emergency bags and counting began Nov 4.",
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.wamc.org/news/2026-11-04/election-2026-new-york-cait-conley-flips-17th-congressional-district",
+    "date": "2026-11-03",
+    "quote": "And you answered that call.",
+    "quote_source": "https://www.wamc.org/news/2026-11-04/election-2026-new-york-cait-conley-flips-17th-congressional-district"
+   },
+   "proposals": [
+    {
+     "text": "Ban members of Congress from trading stocks while in office.",
+     "source": "https://caitconley.com/policy/"
+    },
+    {
+     "text": "Cap insulin prices at $35 for everyone.",
+     "source": "https://caitconley.com/policy/"
+    },
+    {
+     "text": "Require body cameras and visible ID for law enforcement and prohibit masked agents.",
+     "source": "https://caitconley.com/policy/"
+    },
+    {
+     "text": "Create a public service housing loan program for teachers, nurses and first responders with no down payment and no private mortgage insurance.",
+     "source": "https://caitconley.com/policy/"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "health",
+    "immigration",
+    "cost"
+   ],
+   "fit": "A Democratic flip of a Lower Hudson Valley seat that Kamala Harris won 49.9% to 49.3% in 2024; Lawler had won it 52.1% to 45.8% that year. Conley, an Army veteran and former National Security Council and CISA staffer, ran on affordability.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
+    "https://news.ballotpedia.org/2026/11/06/cait-conley-d-working-families-party-defeated-incumbent-michael-lawler-r-conservative-party-in-the-general-election-for-new-yorks-17th-congressional-district/",
+    "https://www.wamc.org/news/2026-11-04/election-2026-new-york-cait-conley-flips-17th-congressional-district",
+    "https://bronx.news12.com/voters-were-craving-a-fighter-cait-conley-speaks-with-news-12s-tara-rosenblum-about-landslide-district-17-win",
+    "https://abc7ny.com/post/conley-wins-ny-17-bennett-defeats-kean-nj-7/20014683/",
+    "https://caitconley.com/policy/",
+    "https://www.fox5ny.com/news/ny-17-cait-conley-mike-lawler-politics-election-new-york"
+   ],
+   "notes": "Ballotpedia lists her lines as Democratic and Working Families Party. In a News 12 interview the next day she said: 'What I took away from last night was that Democratic voters were craving a fighter.' (https://bronx.news12.com/voters-were-craving-a-fighter-cait-conley-speaks-with-news-12s-tara-rosenblum-about-landslide-district-17-win). Other policy items on her site: cap federal student loan interest rates, fully fund school lunch for all who qualify, expand federal BRIC grants for Hudson Valley infrastructure, universal background checks."
+  },
+  {
+   "id": "house-ny-18",
+   "office": "house",
+   "state": "NY",
+   "district": "18",
+   "winner": "Pat Ryan",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Pat Ryan (D)",
+   "runner_up": "Jackie Auringer (party not confirmed in sources read)",
+   "result": {
+    "winner_pct": 63.2,
+    "runner_up_pct": 36.7,
+    "winner_votes": 174407,
+    "runner_up_votes": 101151,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A Democratic hold of a Hudson Valley seat by a wide margin.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   ],
+   "notes": "Victory statement and priorities not found: search budget ran out."
+  },
+  {
+   "id": "house-ny-19",
+   "office": "house",
+   "state": "NY",
+   "district": "19",
+   "winner": "Josh Riley",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Josh Riley (D)",
+   "runner_up": "Peter Oberacker (party not confirmed in sources read)",
+   "result": {
+    "winner_pct": 57.9,
+    "runner_up_pct": 42.0,
+    "winner_votes": 174668,
+    "runner_up_votes": 126868,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A Democratic hold of an upstate swing seat Riley flipped in 2024, now by about 16 points.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   ],
+   "notes": "Victory statement and priorities not found: search budget ran out."
+  },
+  {
+   "id": "house-ny-20",
+   "office": "house",
+   "state": "NY",
+   "district": "20",
+   "winner": "Paul Tonko",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Paul Tonko (D)",
+   "runner_up": "Ralph Ambrosio (party not confirmed in sources read)",
+   "result": {
+    "winner_pct": 63.9,
+    "runner_up_pct": 36.1,
+    "winner_votes": 187093,
+    "runner_up_votes": 105667,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A safe Democratic hold in the Capital Region.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   ],
+   "notes": "Victory statement and priorities not found: search budget ran out."
+  },
+  {
+   "id": "house-ny-21",
+   "office": "house",
+   "state": "NY",
+   "district": "21",
+   "winner": "Anthony Constantino",
+   "party": "R",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Elise Stefanik (R)",
+   "runner_up": "Blake Gendebien (D)",
+   "result": {
+    "winner_pct": 50.6,
+    "runner_up_pct": 49.2,
+    "winner_votes": 142858,
+    "runner_up_votes": 139002,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   },
+   "special_circumstances": "Constantino declared victory on election night before an AP call; Gendebien conceded in a statement on Nov 6.",
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.cityandstateny.com/politics/2026/11/constantino-declares-victory-ny-21-gendebien-not-conceding/417028/",
+    "date": "2026-11-03",
+    "quote": "I'm gonna spend the next two years winning you over",
+    "quote_source": "https://www.cityandstateny.com/politics/2026/11/constantino-declares-victory-ny-21-gendebien-not-conceding/417028/"
+   },
+   "proposals": [
+    {
+     "text": "Introduce day-one legislation called 'Operation Overhaul' to make it easier to apply for legal immigration so the country can take in more legal immigrants.",
+     "source": "https://www.wamc.org/news/2026-10-06/ny-21-interview-republican-anthony-constantino"
+    },
+    {
+     "text": "Seek federal funding to expand cell and internet service in the district.",
+     "source": "https://www.wamc.org/news/2026-10-06/ny-21-interview-republican-anthony-constantino"
+    },
+    {
+     "text": "Support President Trump in negotiating a trade deal with Canada that removes tariffs.",
+     "source": "https://www.wamc.org/news/2026-10-06/ny-21-interview-republican-anthony-constantino"
+    }
+   ],
+   "themes": [
+    "immigration",
+    "cost",
+    "tech"
+   ],
+   "fit": "A narrow Republican hold of the North Country seat Stefanik won by more than 20 points in 2024; Trump endorsed Constantino, the Sticker Mule CEO, who beat Assembly Member Robert Smullen in the June primary, and the margin fell to about 1.4 points on the NBC figures.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
+    "https://www.cityandstateny.com/politics/2026/11/constantino-declares-victory-ny-21-gendebien-not-conceding/417028/",
+    "https://www.wamc.org/news/2026-11-06/gendebien-concedes-in-ny-21",
+    "https://www.wamc.org/news/2026-10-06/ny-21-interview-republican-anthony-constantino",
+    "https://www.wcax.com/2026/12/08/congressman-elect-constantino-resigns-ceo-position-focus-representing-north-country/"
+   ],
+   "notes": "Stefanik left the seat after a brief run for governor (WAMC). The opening of his victory remarks, per City & State, told Gendebien voters they 'made a big mistake'. Margin sources differ slightly: City & State cited preliminary state data of 51% to 48.8%; WAMC said nearly 2 points; NBC shows 50.6% to 49.2%. WCAX reports (Dec 8) that he resigned as Sticker Mule CEO to focus on the seat; that article was not read. The 'tech' tag rests on the broadband/cell-service proposal."
+  },
+  {
+   "id": "house-ny-22",
+   "office": "house",
+   "state": "NY",
+   "district": "22",
+   "winner": "John Mannion",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "John Mannion (D)",
+   "runner_up": "Kailee Buller (party not confirmed in sources read)",
+   "result": {
+    "winner_pct": 58.7,
+    "runner_up_pct": 41.2,
+    "winner_votes": 164860,
+    "runner_up_votes": 115884,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A Democratic hold of the Syracuse-area seat Mannion flipped in 2024.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   ],
+   "notes": "Victory statement and priorities not found: search budget ran out."
+  },
+  {
+   "id": "house-ny-23",
+   "office": "house",
+   "state": "NY",
+   "district": "23",
+   "winner": "Nick Langworthy",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Nick Langworthy (R)",
+   "runner_up": "Aaron Gies (party not confirmed in sources read)",
+   "result": {
+    "winner_pct": 60.1,
+    "runner_up_pct": 39.9,
+    "winner_votes": 184841,
+    "runner_up_votes": 122796,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A safe Republican hold in western New York.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   ],
+   "notes": "Victory statement and priorities not found: search budget ran out."
+  },
+  {
+   "id": "house-ny-24",
+   "office": "house",
+   "state": "NY",
+   "district": "24",
+   "winner": "Claudia Tenney",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Claudia Tenney (R)",
+   "runner_up": "Alissa Ellman (party not confirmed in sources read)",
+   "result": {
+    "winner_pct": 60.1,
+    "runner_up_pct": 39.8,
+    "winner_votes": 175467,
+    "runner_up_votes": 116220,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A safe Republican hold in upstate New York.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   ],
+   "notes": "Victory statement and priorities not found: search budget ran out."
+  },
+  {
+   "id": "house-ny-25",
+   "office": "house",
+   "state": "NY",
+   "district": "25",
+   "winner": "Joseph Morelle",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Joseph Morelle (D)",
+   "runner_up": "Virginia McIntyre (party not confirmed in sources read)",
+   "result": {
+    "winner_pct": 63.2,
+    "runner_up_pct": 36.5,
+    "winner_votes": 182673,
+    "runner_up_votes": 105508,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A safe Democratic hold in the Rochester area.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   ],
+   "notes": "Victory statement and priorities not found: search budget ran out."
+  },
+  {
+   "id": "house-ny-26",
+   "office": "house",
+   "state": "NY",
+   "district": "26",
+   "winner": "Timothy Kennedy",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Timothy Kennedy (D)",
+   "runner_up": "Dennis Hannon (party not confirmed in sources read)",
+   "result": {
+    "winner_pct": 66.2,
+    "runner_up_pct": 33.7,
+    "winner_votes": 168398,
+    "runner_up_votes": 85766,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A safe Democratic hold in the Buffalo area.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   ],
+   "notes": "Victory statement and priorities not found: search budget ran out."
+  },
+  {
+   "id": "house-ct-01",
+   "office": "house",
+   "state": "CT",
+   "district": "1",
+   "winner": "Luke Bronin",
+   "party": "D",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "John Larson (D)",
+   "runner_up": "Amy Chai (R)",
+   "result": {
+    "winner_pct": 67.3,
+    "runner_up_pct": 31.0,
+    "winner_votes": 170477,
+    "runner_up_votes": 78461,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   },
+   "special_circumstances": "Won the Aug. 11, 2026 Democratic primary over incumbent John Larson, who had held the seat since 1999.",
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.ctpublic.org/news/2026-11-03/luke-bronin-congress-ct-election-results",
+    "date": "2026-11-03",
+    "quote": "Donald Trump's entire presidency has been a con",
+    "quote_source": "https://www.ctpublic.org/news/2026-11-03/luke-bronin-congress-ct-election-results"
+   },
+   "proposals": [],
+   "themes": [
+    "tech",
+    "cost"
+   ],
+   "fit": "A primary upset that replaced a 27-year Democratic incumbent with the former Hartford mayor; the general election in this Democratic seat was not close. Bronin framed the Democrats' task as earning back public trust and preparing to win the White House in 2028.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
+    "https://ctmirror.org/2026/11/03/luke-bronin-declares-victory-as-ct-democrats-anticipate-sweep-in-u-s-house-races/",
+    "https://www.ctpublic.org/news/2026-11-03/luke-bronin-congress-ct-election-results",
+    "https://www.fox5ny.com/news/ct-election-results-2026-connecticut",
+    "https://ctmirror.org/2026/08/11/john-larson-luke-bronin-primary-election-results/",
+    "https://news.ballotpedia.org/2026/08/13/luke-bronin-d-defeated-incumbent-john-larson-d-ruth-fortune-d-and-jillian-gilchrest-d-in-the-democratic-primary-for-connecticuts-1st-congressional-district-on-august-11-2026/"
+   ],
+   "notes": "Full quote per CT Public: 'Donald Trump's entire presidency has been a con, and today, we can say the American people have stopped falling for it.' Green Party nominee Mary Sanders also ran. Specific proposals not found. CT Mirror's primary-night story (https://ctmirror.org/2026/08/11/john-larson-luke-bronin-primary-election-results/) lists his themes as sensible regulation of artificial intelligence, affordability, expanding renewable energy, and generational change in Democratic leadership, but names no concrete bill or action, so none are entered as proposals; theme tags rest on that story. Primary result per that story (AP, about 51% counted): Bronin 53.5%, Larson 34.7%, Gilchrest and Fortune about 11.8% combined. Primary opponents also included Ruth Fortune and Jillian Gilchrest (Ballotpedia headline)."
+  },
+  {
+   "id": "house-ct-02",
+   "office": "house",
+   "state": "CT",
+   "district": "2",
+   "winner": "Joe Courtney",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Joe Courtney (D)",
+   "runner_up": "George Austin (R)",
+   "result": {
+    "winner_pct": 62.3,
+    "runner_up_pct": 37.6,
+    "winner_votes": 180834,
+    "runner_up_votes": 109202,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A Democratic hold in eastern Connecticut; Democrats kept all five Connecticut seats.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
+    "https://ctmirror.org/2026/11/03/luke-bronin-declares-victory-as-ct-democrats-anticipate-sweep-in-u-s-house-races/",
+    "https://www.ctpublic.org/news/2026-11-03/luke-bronin-congress-ct-election-results"
+   ],
+   "notes": "No direct quote from Courtney in CT Mirror's election-night story. Priorities not searched: budget ran out."
+  },
+  {
+   "id": "house-ct-03",
+   "office": "house",
+   "state": "CT",
+   "district": "3",
+   "winner": "Rosa DeLauro",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Rosa DeLauro (D)",
+   "runner_up": "Christopher Lancia (R)",
+   "result": {
+    "winner_pct": 61.2,
+    "runner_up_pct": 35.6,
+    "winner_votes": 151261,
+    "runner_up_votes": 87885,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://ctmirror.org/2026/11/03/luke-bronin-declares-victory-as-ct-democrats-anticipate-sweep-in-u-s-house-races/",
+    "date": "2026-11-03",
+    "quote": "restore the power of the purse to the Congress.",
+    "quote_source": "https://ctmirror.org/2026/11/03/luke-bronin-declares-victory-as-ct-democrats-anticipate-sweep-in-u-s-house-races/"
+   },
+   "proposals": [
+    {
+     "text": "Use the Appropriations Committee gavel to restore Congress's control over federal spending.",
+     "source": "https://ctmirror.org/2026/11/03/luke-bronin-declares-victory-as-ct-democrats-anticipate-sweep-in-u-s-house-races/"
+    }
+   ],
+   "themes": [],
+   "fit": "A Democratic hold; DeLauro won a 19th term and said she expects to chair the Appropriations Committee with Democrats in the House majority.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
+    "https://ctmirror.org/2026/11/03/luke-bronin-declares-victory-as-ct-democrats-anticipate-sweep-in-u-s-house-races/",
+    "https://www.ctpublic.org/news/2026-11-03/luke-bronin-congress-ct-election-results"
+   ],
+   "notes": "Independent Thomas Egan also ran. Her stated aim, per CT Mirror, is to 'restore the power of the purse to the Congress' as Appropriations chair."
+  },
+  {
+   "id": "house-ct-04",
+   "office": "house",
+   "state": "CT",
+   "district": "4",
+   "winner": "Jim Himes",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Jim Himes (D)",
+   "runner_up": "Michael Goldstein (R)",
+   "result": {
+    "winner_pct": 65.6,
+    "runner_up_pct": 32.5,
+    "winner_votes": 157412,
+    "runner_up_votes": 78052,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://ctmirror.org/2026/11/03/luke-bronin-declares-victory-as-ct-democrats-anticipate-sweep-in-u-s-house-races/",
+    "date": "2026-11-03",
+    "quote": "for a really small delegation, we're going to punch well above our weight",
+    "quote_source": "https://ctmirror.org/2026/11/03/luke-bronin-declares-victory-as-ct-democrats-anticipate-sweep-in-u-s-house-races/"
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A Democratic hold in Fairfield County.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
+    "https://ctmirror.org/2026/11/03/luke-bronin-declares-victory-as-ct-democrats-anticipate-sweep-in-u-s-house-races/",
+    "https://www.ctpublic.org/news/2026-11-03/luke-bronin-congress-ct-election-results"
+   ],
+   "notes": "Independent Benjamin Wesley also ran. Priorities not searched: budget ran out."
+  },
+  {
+   "id": "house-ct-05",
+   "office": "house",
+   "state": "CT",
+   "district": "5",
+   "winner": "Jahana Hayes",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Jahana Hayes (D)",
+   "runner_up": "Chris Shea (R)",
+   "result": {
+    "winner_pct": 57.8,
+    "runner_up_pct": 42.1,
+    "winner_votes": 146370,
+    "runner_up_votes": 106670,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://ctmirror.org/2026/11/03/luke-bronin-declares-victory-as-ct-democrats-anticipate-sweep-in-u-s-house-races/",
+    "date": "2026-11-03",
+    "quote": "And tomorrow, we get back to work,",
+    "quote_source": "https://ctmirror.org/2026/11/03/luke-bronin-declares-victory-as-ct-democrats-anticipate-sweep-in-u-s-house-races/"
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A Democratic hold of the most competitive Connecticut seat; Hayes won a fifth term by about 16 points.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
+    "https://ctmirror.org/2026/11/03/luke-bronin-declares-victory-as-ct-democrats-anticipate-sweep-in-u-s-house-races/",
+    "https://www.ctpublic.org/news/2026-11-03/luke-bronin-congress-ct-election-results"
+   ],
+   "notes": "Hayes described the race as nastier than before (CT Mirror). Priorities not searched: budget ran out."
+  }
+ ],
+ "gaps": [
+  "No U.S. Senate race in New York or Connecticut in 2026: confirmed from Wikipedia's 2026 United States Senate elections page (33 regular states plus Florida and Ohio specials; neither NY nor CT listed). No senate records written.",
+  "Official results: the NY State Board of Elections certified-results file (elections.ny.gov) could not be read (served as a binary file to the fetch tool; direct download blocked by this environment's network rules). The governor's certification (Dec 9, 2026) is from City & State. House figures are the AP numbers on NBC New York's results page (100% of expected vote) and are marked unofficial; they were not checked against certified county or state canvass totals.",
+  "Connecticut: I could not find or read a 2026 certified statement of vote from the Secretary of the State. All CT figures are AP numbers via NBC New York, marked unofficial.",
+  "All 26 NY House seats and all 5 CT House seats have records (31 House records, 2 governor records).",
+  "Tier 2 seats: the shared web-search budget (200 per turn across all agents) ran out early and the shared fetch budget was exhausted repeatedly, so I could not run the one-search-for-statement and one-search-for-priorities step for most Tier 2 incumbents. Statements exist only where an already-fetched story quoted them (CT-3, CT-4, CT-5). NY Tier 2 speech/proposal fields are empty for that reason, not because nothing exists.",
+  "Runner-up parties for NY-11, NY-14, NY-15, NY-16, NY-18 to NY-20 and NY-22 to NY-26 are not confirmed in the sources I read (NBC's table omits party).",
+  "NY-12 (Micah Lasher) and NY-13 (Darializa Avila Chevalier): no victory speech and no proposals found; budgets ran out before I could reach their campaign sites or a second search. Whether outlets reported Avila Chevalier as a first was not established.",
+  "CT-1 (Luke Bronin): themes found but no concrete proposals.",
+  "NY-15: Torres 76.7% plus Sapaskis 10.6% leaves about 12.7% for other candidates not shown in the summary I read.",
+  "Lamont victory quote and other quotes were copied from the fetch tool's extraction of the article text, not from a raw page download; spot-checking against the live page is advised before publishing."
+ ]
+}

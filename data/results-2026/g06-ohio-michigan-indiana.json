@@ -1,0 +1,1934 @@
+{
+ "group": "g06-ohio-michigan-indiana",
+ "retrieved": "2026-12-21",
+ "states": [
+  "OH",
+  "MI",
+  "IN"
+ ],
+ "records": [
+  {
+   "id": "house-oh-01",
+   "office": "house",
+   "state": "OH",
+   "district": "1",
+   "winner": "Greg Landsman",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Greg Landsman (D)",
+   "runner_up": "Eric Conroy (R)",
+   "result": {
+    "winner_pct": 54.4,
+    "runner_up_pct": 42.9,
+    "winner_votes": 176453,
+    "runner_up_votes": 139343,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://electiondayresults.org/midterms-2026/oh/house-1/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Democratic hold in a district the October 2025 Ohio redistricting commission map made more Republican-friendly.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://electiondayresults.org/midterms-2026/oh/house-1/",
+    "https://www.newsfromthestates.com/node/436734",
+    "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Ohio"
+   ],
+   "notes": "Numbers are the 100%-reporting unofficial count shown by electiondayresults.org, which says it collects from official state sites. Ohio's Secretary of State certified the results on Dec. 4, 2026 (https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04), but the certified-results PDF could not be read, so certified totals are not recorded here. Libertarian Nathan Weise 8,675 (2.7%). The October 2025 commission map made the 1st District more Republican-friendly, according to Wikipedia's Ohio House elections page; Landsman held it. Victory statement and stated priorities not found. See gaps on search limits."
+  },
+  {
+   "id": "house-oh-02",
+   "office": "house",
+   "state": "OH",
+   "district": "2",
+   "winner": "David Taylor",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "David Taylor (R)",
+   "runner_up": "Jennifer Mazzuckelli (D)",
+   "result": {
+    "winner_pct": 64.2,
+    "runner_up_pct": 35.8,
+    "winner_votes": 175411,
+    "runner_up_votes": 97638,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://electiondayresults.org/midterms-2026/oh/house-2/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Republican hold in a year when Ohio Democrats flipped three House seats (7th, 10th, 15th).",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://electiondayresults.org/midterms-2026/oh/house-2/",
+    "https://www.newsfromthestates.com/node/436734",
+    "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04"
+   ],
+   "notes": "Numbers are the 100%-reporting unofficial count shown by electiondayresults.org, which says it collects from official state sites. Ohio's Secretary of State certified the results on Dec. 4, 2026 (https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04), but the certified-results PDF could not be read, so certified totals are not recorded here. Sources spell the runner-up 'Jen Mazzuckelli' and 'Jennifer Mazzuckelli'. Victory statement and stated priorities not found. See gaps on search limits."
+  },
+  {
+   "id": "house-oh-03",
+   "office": "house",
+   "state": "OH",
+   "district": "3",
+   "winner": "Joyce Beatty",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Joyce Beatty (D)",
+   "runner_up": "Cleophus Dulaney (R)",
+   "result": {
+    "winner_pct": 77.2,
+    "runner_up_pct": 22.8,
+    "winner_votes": 231925,
+    "runner_up_votes": 68407,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://electiondayresults.org/midterms-2026/oh/house-3/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Democratic hold in a year when Ohio Democrats flipped three House seats (7th, 10th, 15th).",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://electiondayresults.org/midterms-2026/oh/house-3/",
+    "https://www.newsfromthestates.com/node/436734",
+    "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04"
+   ],
+   "notes": "Numbers are the 100%-reporting unofficial count shown by electiondayresults.org, which says it collects from official state sites. Ohio's Secretary of State certified the results on Dec. 4, 2026 (https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04), but the certified-results PDF could not be read, so certified totals are not recorded here. One law-firm summary spells the runner-up 'Cleophus Delaney'; the results feed and Wikipedia use 'Dulaney'. Victory statement and stated priorities not found. See gaps on search limits."
+  },
+  {
+   "id": "house-oh-04",
+   "office": "house",
+   "state": "OH",
+   "district": "4",
+   "winner": "Jim Jordan",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Jim Jordan (R)",
+   "runner_up": "Joshua Kolasinski (D)",
+   "result": {
+    "winner_pct": 64.5,
+    "runner_up_pct": 31.3,
+    "winner_votes": 197084,
+    "runner_up_votes": 95497,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://electiondayresults.org/midterms-2026/oh/house-4/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Republican hold in a year when Ohio Democrats flipped three House seats (7th, 10th, 15th).",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://electiondayresults.org/midterms-2026/oh/house-4/",
+    "https://www.newsfromthestates.com/node/436734",
+    "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04"
+   ],
+   "notes": "Numbers are the 100%-reporting unofficial count shown by electiondayresults.org, which says it collects from official state sites. Ohio's Secretary of State certified the results on Dec. 4, 2026 (https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04), but the certified-results PDF could not be read, so certified totals are not recorded here. Independent Tracey Tackett 13,005 (4.3%). Victory statement and stated priorities not found. See gaps on search limits."
+  },
+  {
+   "id": "house-oh-05",
+   "office": "house",
+   "state": "OH",
+   "district": "5",
+   "winner": "Bob Latta",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Bob Latta (R)",
+   "runner_up": "Brian Shaver (D)",
+   "result": {
+    "winner_pct": 54.3,
+    "runner_up_pct": 42.6,
+    "winner_votes": 163382,
+    "runner_up_votes": 128142,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://electiondayresults.org/midterms-2026/oh/house-5/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Republican hold in a year when Ohio Democrats flipped three House seats (7th, 10th, 15th).",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://electiondayresults.org/midterms-2026/oh/house-5/",
+    "https://www.newsfromthestates.com/node/436734",
+    "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04"
+   ],
+   "notes": "Numbers are the 100%-reporting unofficial count shown by electiondayresults.org, which says it collects from official state sites. Ohio's Secretary of State certified the results on Dec. 4, 2026 (https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04), but the certified-results PDF could not be read, so certified totals are not recorded here. Libertarian Michael Veloff 9,577 (3.2%). Margin (11.7 points) is narrower than the 'Solid R' pre-election rating. Victory statement and stated priorities not found. See gaps on search limits."
+  },
+  {
+   "id": "house-oh-06",
+   "office": "house",
+   "state": "OH",
+   "district": "6",
+   "winner": "Michael Rulli",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Michael Rulli (R)",
+   "runner_up": "Elizabeth Kirtley (D)",
+   "result": {
+    "winner_pct": 60.4,
+    "runner_up_pct": 39.6,
+    "winner_votes": 163675,
+    "runner_up_votes": 107310,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://electiondayresults.org/midterms-2026/oh/house-6/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Republican hold in a year when Ohio Democrats flipped three House seats (7th, 10th, 15th).",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://electiondayresults.org/midterms-2026/oh/house-6/",
+    "https://www.newsfromthestates.com/node/436734",
+    "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04"
+   ],
+   "notes": "Numbers are the 100%-reporting unofficial count shown by electiondayresults.org, which says it collects from official state sites. Ohio's Secretary of State certified the results on Dec. 4, 2026 (https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04), but the certified-results PDF could not be read, so certified totals are not recorded here. Victory statement and stated priorities not found. See gaps on search limits."
+  },
+  {
+   "id": "house-oh-08",
+   "office": "house",
+   "state": "OH",
+   "district": "8",
+   "winner": "Warren Davidson",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Warren Davidson (R)",
+   "runner_up": "Vanessa Enoch (D)",
+   "result": {
+    "winner_pct": 52.1,
+    "runner_up_pct": 47.9,
+    "winner_votes": 168689,
+    "runner_up_votes": 154828,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://electiondayresults.org/midterms-2026/oh/house-8/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Republican hold by 4.2 points in a district rated safe Republican, as Ohio Democrats flipped three other seats.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://electiondayresults.org/midterms-2026/oh/house-8/",
+    "https://www.newsfromthestates.com/node/436734",
+    "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04"
+   ],
+   "notes": "Numbers are the 100%-reporting unofficial count shown by electiondayresults.org, which says it collects from official state sites. Ohio's Secretary of State certified the results on Dec. 4, 2026 (https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04), but the certified-results PDF could not be read, so certified totals are not recorded here. Margin 4.2 points in a district rated 'Solid R' before the election. Victory statement and stated priorities not found. See gaps on search limits."
+  },
+  {
+   "id": "house-oh-09",
+   "office": "house",
+   "state": "OH",
+   "district": "9",
+   "winner": "Marcy Kaptur",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Marcy Kaptur (D)",
+   "runner_up": "Derek Merrin (R)",
+   "result": {
+    "winner_pct": 52.7,
+    "runner_up_pct": 47.2,
+    "winner_votes": 159306,
+    "runner_up_votes": 142830,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://electiondayresults.org/midterms-2026/oh/house-9/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "written statement",
+    "url": "https://ohiocapitaljournal.com/2026/11/04/ohio-democrats-flip-two-us-congressional-districts-delegation-stands-at-7-7-with-1-race-undecided/",
+    "date": "2026-11-04",
+    "quote": "the people of Northwest Ohio have placed their trust in me",
+    "quote_source": "https://ohiocapitaljournal.com/2026/11/04/ohio-democrats-flip-two-us-congressional-districts-delegation-stands-at-7-7-with-1-race-undecided/"
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Democratic hold in a district the October 2025 commission map made more Republican-friendly; rated a toss-up.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://electiondayresults.org/midterms-2026/oh/house-9/",
+    "https://www.newsfromthestates.com/node/436734",
+    "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04",
+    "https://ohiocapitaljournal.com/2026/11/04/ohio-democrats-flip-two-us-congressional-districts-delegation-stands-at-7-7-with-1-race-undecided/",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Ohio"
+   ],
+   "notes": "Numbers are the 100%-reporting unofficial count shown by electiondayresults.org, which says it collects from official state sites. Ohio's Secretary of State certified the results on Dec. 4, 2026 (https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04), but the certified-results PDF could not be read, so certified totals are not recorded here. Rematch of 2024. The electiondayresults.org page wrongly labels Merrin as the winner while showing Kaptur ahead by 16,476 votes; the Ohio Capital Journal reports the AP projected Kaptur the winner on Wednesday morning, Nov. 4. Other candidate Kathy McKinstry 175 votes (Wikipedia's pre-election list named a Libertarian, Matthew Althaus). The October 2025 commission map made the 9th more Republican-friendly. Ohio Capital Journal calls Kaptur, in office since 1983, the longest-serving woman in congressional history. Stated priorities not found. See gaps on search limits."
+  },
+  {
+   "id": "house-oh-11",
+   "office": "house",
+   "state": "OH",
+   "district": "11",
+   "winner": "Shontel Brown",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Shontel Brown (D)",
+   "runner_up": "Mike Kirchner (R)",
+   "result": {
+    "winner_pct": 83.5,
+    "runner_up_pct": 16.5,
+    "winner_votes": 219971,
+    "runner_up_votes": 43373,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://electiondayresults.org/midterms-2026/oh/house-11/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Democratic hold in a year when Ohio Democrats flipped three House seats (7th, 10th, 15th).",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://electiondayresults.org/midterms-2026/oh/house-11/",
+    "https://www.newsfromthestates.com/node/436734",
+    "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04"
+   ],
+   "notes": "Numbers are the 100%-reporting unofficial count shown by electiondayresults.org, which says it collects from official state sites. Ohio's Secretary of State certified the results on Dec. 4, 2026 (https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04), but the certified-results PDF could not be read, so certified totals are not recorded here. Wikipedia's pre-election list spells the runner-up 'Mike Krichner'. The results feed shows the race as 'Leading' rather than 'Called', but the Ohio Capital Journal and Cleveland 19 report Brown as the winner. Victory statement and stated priorities not found. See gaps on search limits."
+  },
+  {
+   "id": "house-oh-12",
+   "office": "house",
+   "state": "OH",
+   "district": "12",
+   "winner": "Troy Balderson",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Troy Balderson (R)",
+   "runner_up": "Jerrad Christian (D)",
+   "result": {
+    "winner_pct": 59.4,
+    "runner_up_pct": 40.6,
+    "winner_votes": 191926,
+    "runner_up_votes": 131211,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://electiondayresults.org/midterms-2026/oh/house-12/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Republican hold in a year when Ohio Democrats flipped three House seats (7th, 10th, 15th).",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://electiondayresults.org/midterms-2026/oh/house-12/",
+    "https://www.newsfromthestates.com/node/436734",
+    "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04"
+   ],
+   "notes": "Numbers are the 100%-reporting unofficial count shown by electiondayresults.org, which says it collects from official state sites. Ohio's Secretary of State certified the results on Dec. 4, 2026 (https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04), but the certified-results PDF could not be read, so certified totals are not recorded here. Victory statement and stated priorities not found. See gaps on search limits."
+  },
+  {
+   "id": "house-oh-13",
+   "office": "house",
+   "state": "OH",
+   "district": "13",
+   "winner": "Emilia Sykes",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Emilia Sykes (D)",
+   "runner_up": "Carey Coleman (R)",
+   "result": {
+    "winner_pct": 60.0,
+    "runner_up_pct": 38.4,
+    "winner_votes": 190593,
+    "runner_up_votes": 122078,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://electiondayresults.org/midterms-2026/oh/house-13/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "written statement",
+    "url": "https://ohiocapitaljournal.com/2026/11/04/ohio-democrats-flip-two-us-congressional-districts-delegation-stands-at-7-7-with-1-race-undecided/",
+    "date": "2026-11-04",
+    "quote": "It is my great honor to be re-elected to represent my community.",
+    "quote_source": "https://ohiocapitaljournal.com/2026/11/04/ohio-democrats-flip-two-us-congressional-districts-delegation-stands-at-7-7-with-1-race-undecided/"
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Democratic hold in a year when Ohio Democrats flipped three House seats (7th, 10th, 15th).",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://electiondayresults.org/midterms-2026/oh/house-13/",
+    "https://www.newsfromthestates.com/node/436734",
+    "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04",
+    "https://ohiocapitaljournal.com/2026/11/04/ohio-democrats-flip-two-us-congressional-districts-delegation-stands-at-7-7-with-1-race-undecided/"
+   ],
+   "notes": "Numbers are the 100%-reporting unofficial count shown by electiondayresults.org, which says it collects from official state sites. Ohio's Secretary of State certified the results on Dec. 4, 2026 (https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04), but the certified-results PDF could not be read, so certified totals are not recorded here. Independent Sandeep Dixit 5,104 (1.6%). Wikipedia says the October 2025 map made the 13th slightly more Democratic. Stated priorities not found. See gaps on search limits."
+  },
+  {
+   "id": "house-oh-14",
+   "office": "house",
+   "state": "OH",
+   "district": "14",
+   "winner": "David Joyce",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "David Joyce (R)",
+   "runner_up": "Maria Jukic (D)",
+   "result": {
+    "winner_pct": 55.0,
+    "runner_up_pct": 45.0,
+    "winner_votes": 179467,
+    "runner_up_votes": 146651,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://electiondayresults.org/midterms-2026/oh/house-14/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Republican hold in a year when Ohio Democrats flipped three House seats (7th, 10th, 15th).",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://electiondayresults.org/midterms-2026/oh/house-14/",
+    "https://www.newsfromthestates.com/node/436734",
+    "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04"
+   ],
+   "notes": "Numbers are the 100%-reporting unofficial count shown by electiondayresults.org, which says it collects from official state sites. Ohio's Secretary of State certified the results on Dec. 4, 2026 (https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04), but the certified-results PDF could not be read, so certified totals are not recorded here. Victory statement and stated priorities not found. See gaps on search limits."
+  },
+  {
+   "id": "house-oh-07",
+   "office": "house",
+   "state": "OH",
+   "district": "7",
+   "winner": "Brian Poindexter",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Max Miller (R)",
+   "runner_up": "Max Miller (R)",
+   "result": {
+    "winner_pct": 54.9,
+    "runner_up_pct": 45.0,
+    "winner_votes": 180614,
+    "runner_up_votes": 148177,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://electiondayresults.org/midterms-2026/oh/house-7/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "written statement",
+    "url": "https://ohiocapitaljournal.com/2026/11/04/ohio-democrats-flip-two-us-congressional-districts-delegation-stands-at-7-7-with-1-race-undecided/",
+    "date": "2026-11-04",
+    "quote": "Starting tomorrow, I'm getting to work on what I promised from day one",
+    "quote_source": "https://ohiocapitaljournal.com/2026/11/04/ohio-democrats-flip-two-us-congressional-districts-delegation-stands-at-7-7-with-1-race-undecided/"
+   },
+   "proposals": [
+    {
+     "text": "Ban stock trading by members of Congress.",
+     "source": "https://ohiocapitaljournal.com/2026/11/04/ohio-democrats-flip-two-us-congressional-districts-delegation-stands-at-7-7-with-1-race-undecided/"
+    },
+    {
+     "text": "Remove corporate and dark money from politics.",
+     "source": "https://ohiocapitaljournal.com/2026/11/04/ohio-democrats-flip-two-us-congressional-districts-delegation-stands-at-7-7-with-1-race-undecided/"
+    },
+    {
+     "text": "End blanket tariffs, which he says raise the cost of food, housing and construction.",
+     "source": "https://www.cleveland19.com/2026/10/28/embattled-miller-challenged-by-poindexter-what-know-about-ohio-7th-district-candidates/?outputType=apps"
+    },
+    {
+     "text": "Strengthen bargaining rights for workers, especially health care workers, to bring down health costs, and work toward a more universal health care system.",
+     "source": "https://www.cleveland19.com/2026/10/28/embattled-miller-challenged-by-poindexter-what-know-about-ohio-7th-district-candidates/?outputType=apps"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "oligarchy",
+    "cost",
+    "health"
+   ],
+   "fit": "A Democratic flip of a redrawn district Trump carried 55.1% to 44.1% in 2024, after the Republican incumbent faced abuse allegations in July 2026 that he denies and stayed on the ballot past the replacement deadline.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://electiondayresults.org/midterms-2026/oh/house-7/",
+    "https://ohiocapitaljournal.com/2026/11/04/ohio-democrats-flip-two-us-congressional-districts-delegation-stands-at-7-7-with-1-race-undecided/",
+    "https://news.ballotpedia.org/2026/11/06/brian-poindexter-d-defeated-incumbent-max-miller-r-thahbia-asad-independent-write-in-and-andrey-martinichin-independent-write-in-in-the-general-election-for-ohios-7th-congressional-dis/",
+    "https://www.cleveland19.com/2026/10/28/embattled-miller-challenged-by-poindexter-what-know-about-ohio-7th-district-candidates/?outputType=apps",
+    "https://www.news5cleveland.com/politics/america-votes/poindexter-declared-winner-in-ohios-hotly-contested-7th-district-race",
+    "https://ohiocapitaljournal.com/2026/11/04/ohio-2026-general-election-live-updates/",
+    "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04"
+   ],
+   "notes": "Numbers are the 100%-reporting unofficial count shown by electiondayresults.org, which says it collects from official state sites. Ohio's Secretary of State certified the results on Dec. 4, 2026 (https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04), but the certified-results PDF could not be read, so certified totals are not recorded here. Write-ins Andrey Martinichin 237 and Thahbia Asad 5. AP projection at 1:49 a.m. Nov. 4 (Ohio Capital Journal live updates). Poindexter is a union ironworker, apprenticeship instructor, and Brook Park city councilman elected in 2017 (Ballotpedia). Cleveland 19 paraphrases him as saying gas prices could be lowered by ending the war in Iran; that is a campaign argument, not recorded as a proposal. A law-firm summary (Bricker) lists Miller as the winner in its table while its text says Miller lost; all news reports say Poindexter won."
+  },
+  {
+   "id": "house-oh-10",
+   "office": "house",
+   "state": "OH",
+   "district": "10",
+   "winner": "Kristina Knickerbocker",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Mike Turner (R)",
+   "runner_up": "Mike Turner (R)",
+   "result": {
+    "winner_pct": 49.3,
+    "runner_up_pct": 47.7,
+    "winner_votes": 149024,
+    "runner_up_votes": 144086,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://electiondayresults.org/midterms-2026/oh/house-10/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.daytondailynews.com/local/congressional-vote-knickerbocker-leads-turner-landsman-projected-to-win/article_a92bfa17-40e2-5964-9979-40f92b6d437f.html",
+    "date": "2026-11-03",
+    "quote": "Today we are seeing everyday people stand up against the status quo of Washington",
+    "quote_source": "https://www.daytondailynews.com/local/congressional-vote-knickerbocker-leads-turner-landsman-projected-to-win/article_a92bfa17-40e2-5964-9979-40f92b6d437f.html"
+   },
+   "proposals": [],
+   "themes": [
+    "health",
+    "cost"
+   ],
+   "fit": "A Democratic flip of a Republican-held seat, decided by about 5,000 votes; Turner kept Greene County and the Butler County area added in redistricting while Knickerbocker carried Montgomery County.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://electiondayresults.org/midterms-2026/oh/house-10/",
+    "https://www.daytondailynews.com/local/congressional-vote-knickerbocker-leads-turner-landsman-projected-to-win/article_a92bfa17-40e2-5964-9979-40f92b6d437f.html",
+    "https://ohiocapitaljournal.com/2026/11/04/ohio-democrats-flip-two-us-congressional-districts-delegation-stands-at-7-7-with-1-race-undecided/",
+    "https://www.newsfromthestates.com/node/436734",
+    "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04"
+   ],
+   "notes": "Numbers are the 100%-reporting unofficial count shown by electiondayresults.org, which says it collects from official state sites. Ohio's Secretary of State certified the results on Dec. 4, 2026 (https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04), but the certified-results PDF could not be read, so certified totals are not recorded here. Libertarian Thomas McMasters 8,906 (2.9%). Remarks were made late Nov. 3 at her campaign party at Coco's Bistro in Dayton (Dayton Daily News). Decision Desk HQ projected her the winner; as of 10:30 a.m. Nov. 4 the AP had not called the race and no Turner concession was reported (Dayton Daily News). A later AP call was not found. Background per Dayton Daily News: Air Force veteran and former officer, 35, neuro-oncology nurse practitioner at Ohio State's Wexner center, first campaign, beat five candidates in the May primary. Proposals: no specific policy proposals found; the DCCC said she would work to make care affordable. Her written statement (Ohio Capital Journal) adds: 'you trusted me with your stories, and I'm taking every one of them to Washington.'"
+  },
+  {
+   "id": "house-oh-15",
+   "office": "house",
+   "state": "OH",
+   "district": "15",
+   "winner": "Don Leonard",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Mike Carey (R)",
+   "runner_up": "Mike Carey (R)",
+   "result": {
+    "winner_pct": 51.9,
+    "runner_up_pct": 45.3,
+    "winner_votes": 149287,
+    "runner_up_votes": 130225,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://electiondayresults.org/midterms-2026/oh/house-15/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "written statement",
+    "url": "https://ohiocapitaljournal.com/2026/11/04/ohio-democrats-flip-two-us-congressional-districts-delegation-stands-at-7-7-with-1-race-undecided/",
+    "date": "2026-11-04",
+    "quote": "We've built something real. Let's get to work.",
+    "quote_source": "https://ohiocapitaljournal.com/2026/11/04/ohio-democrats-flip-two-us-congressional-districts-delegation-stands-at-7-7-with-1-race-undecided/"
+   },
+   "proposals": [
+    {
+     "text": "Cut out-of-pocket costs of private health insurance in half and make a public option available to all Americans.",
+     "source": "https://ballotpedia.org/Don_Leonard"
+    },
+    {
+     "text": "Create a 21st-century GI Bill for building starter homes.",
+     "source": "https://ballotpedia.org/Don_Leonard"
+    },
+    {
+     "text": "Expand Head Start and subsidize private child care.",
+     "source": "https://ballotpedia.org/Don_Leonard"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "cost",
+    "health"
+   ],
+   "fit": "A Democratic flip of a Republican-held seat rated Lean Republican in October; one of three Ohio House seats Democrats took, moving the delegation from 10-5 Republican to 8-7 Democratic.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://electiondayresults.org/midterms-2026/oh/house-15/",
+    "https://ohiocapitaljournal.com/2026/11/04/ohio-democrats-flip-two-us-congressional-districts-delegation-stands-at-7-7-with-1-race-undecided/",
+    "https://ohiocapitaljournal.com/2026/11/04/ohio-2026-general-election-live-updates/",
+    "https://www.newsfromthestates.com/node/436734",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Ohio",
+    "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04",
+    "https://ballotpedia.org/Don_Leonard"
+   ],
+   "notes": "Numbers are the 100%-reporting unofficial count shown by electiondayresults.org, which says it collects from official state sites. Ohio's Secretary of State certified the results on Dec. 4, 2026 (https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04), but the certified-results PDF could not be read, so certified totals are not recorded here. Libertarian Brennan Barrington 8,135 (2.8%); two minor candidates 109 combined. AP projected the race at 11:00 p.m. Nov. 3 (Ohio Capital Journal live updates). Leonard previously taught regional and city planning at Ohio State (Ohio Capital Journal). A law-firm summary misspells him 'Don Leaonard'. Proposals: none found in three sources checked (Ohio Capital Journal results story and live updates, WTOP primary story); campaign site not reached. Second pass (Dec 21): Proposals are from Leonard's own answers to Ballotpedia's Candidate Connection survey (page still shows the May 5, 2026 primary). He states a goal that Congress 'can put $1000/mo back in the pockets of working families' and also names getting money out of politics (overturning Citizens United) and support for family caregivers."
+  },
+  {
+   "id": "governor-oh",
+   "office": "governor",
+   "state": "OH",
+   "district": null,
+   "winner": "Amy Acton",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Mike DeWine (R)",
+   "runner_up": "Vivek Ramaswamy (R)",
+   "result": {
+    "winner_pct": 52.3,
+    "runner_up_pct": 44.4,
+    "winner_votes": 2404178,
+    "runner_up_votes": 2039730,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://electiondayresults.org/midterms-2026/oh/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "An open-seat Democratic gain; Republican Gov. Mike DeWine was term-limited.",
+   "firsts": [
+    {
+     "text": "First woman and first Jewish governor of Ohio (as reported)",
+     "source": "https://ohiocapitaljournal.com/2026/11/04/repub/midterm-winners-include-several-who-made-history/"
+    }
+   ],
+   "tier": 1,
+   "profiled_on_site": true,
+   "verification": "reported",
+   "sources": [
+    "https://electiondayresults.org/midterms-2026/oh/",
+    "https://www.bricker.com/insights/publications/2026-ohio-general-election-results-and-analysis",
+    "https://en.wikipedia.org/wiki/2026_United_States_gubernatorial_elections",
+    "https://ohiocapitaljournal.com/2026/11/03/democrat-amy-acton-wins-race-for-ohio-governor-the-associated-press-projects/",
+    "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04"
+   ],
+   "notes": "Numbers are the 100%-reporting unofficial count shown by electiondayresults.org, which says it collects from official state sites. Ohio's Secretary of State certified the results on Dec. 4, 2026 (https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04), but the certified-results PDF could not be read, so certified totals are not recorded here. Libertarian Don Kissick 151,874 (3.3%). Bricker law firm gives Acton 52.31% and Ramaswamy 44.38%; Wikipedia 52.3% and 44.4%; all agree. Already profiled on the site; speech and proposals not re-researched."
+  },
+  {
+   "id": "senate-oh-special",
+   "office": "senate",
+   "state": "OH",
+   "district": null,
+   "winner": "Sherrod Brown",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Jon Husted (R), appointed",
+   "runner_up": "Jon Husted (R)",
+   "result": {
+    "winner_pct": 50.0,
+    "runner_up_pct": 45.1,
+    "winner_votes": 2301042,
+    "runner_up_votes": 2077748,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://electiondayresults.org/midterms-2026/oh/"
+   },
+   "special_circumstances": "Special election for the remainder of JD Vance's term; Brown serves two years.",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Democratic gain: the appointed Republican senator lost the special election.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": true,
+   "verification": "reported",
+   "sources": [
+    "https://electiondayresults.org/midterms-2026/oh/",
+    "https://www.bricker.com/insights/publications/2026-ohio-general-election-results-and-analysis",
+    "https://en.wikipedia.org/wiki/2026_United_States_Senate_elections",
+    "https://ohiocapitaljournal.com/2026/11/03/democrat-sherrod-brown-defeats-republican-jon-husted-in-ohio-us-senate-race-ap-projects/",
+    "https://www.cleveland19.com/2026/11/04/live-election-results-2026-ohio-is-counting-votes-now/?outputType=apps",
+    "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04"
+   ],
+   "notes": "Numbers are the 100%-reporting unofficial count shown by electiondayresults.org, which says it collects from official state sites. Ohio's Secretary of State certified the results on Dec. 4, 2026 (https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04), but the certified-results PDF could not be read, so certified totals are not recorded here. Libertarian William Redpath 128,272 (2.8%), Greg Levy 94,509 (2.1%). Source conflict: electiondayresults.org shows 50.0% to 45.1% and Bricker 50.01% to 45.15%, while Wikipedia's Senate elections page shows 50.2% to 44.9% (ratings table: 50.16%). Brown is a former U.S. senator (not the incumbent of this seat). Already profiled on the site."
+  },
+  {
+   "id": "house-mi-01",
+   "office": "house",
+   "state": "MI",
+   "district": "1",
+   "winner": "Jack Bergman",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Jack Bergman (R)",
+   "runner_up": "Callie Barr (D)",
+   "result": {
+    "winner_pct": 53.78,
+    "runner_up_pct": 44.23,
+    "winner_votes": 217741,
+    "runner_up_votes": 179114,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Republican hold in a year when Michigan Democrats flipped three House seats (4th, 7th, 10th) and moved the delegation from 7-6 Republican to 9-4 Democratic.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan",
+    "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/",
+    "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election"
+   ],
+   "notes": "Vote totals are from Wikipedia's Michigan House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Michigan's Board of State Canvassers certified the election on Nov. 23, 2026 (https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election), and no recount petitions had been filed as of that afternoon (Michigan Public). The official Michigan results site could not be reached. Michigan Advance (unofficial, Nov. 4) gave 53.2% to 44.7%. Bergman wins a sixth term. Victory statement and stated priorities not found. See gaps on search limits."
+  },
+  {
+   "id": "house-mi-02",
+   "office": "house",
+   "state": "MI",
+   "district": "2",
+   "winner": "John Moolenaar",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "John Moolenaar (R)",
+   "runner_up": "Benjamin Ambrose (D)",
+   "result": {
+    "winner_pct": 61.47,
+    "runner_up_pct": 36.97,
+    "winner_votes": 220696,
+    "runner_up_votes": 132695,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Republican hold in a year when Michigan Democrats flipped three House seats (4th, 7th, 10th) and moved the delegation from 7-6 Republican to 9-4 Democratic.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan",
+    "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/",
+    "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election"
+   ],
+   "notes": "Vote totals are from Wikipedia's Michigan House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Michigan's Board of State Canvassers certified the election on Nov. 23, 2026 (https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election), and no recount petitions had been filed as of that afternoon (Michigan Public). The official Michigan results site could not be reached. Seventh term (Michigan Advance). Victory statement and stated priorities not found. See gaps on search limits."
+  },
+  {
+   "id": "house-mi-03",
+   "office": "house",
+   "state": "MI",
+   "district": "3",
+   "winner": "Hillary Scholten",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Hillary Scholten (D)",
+   "runner_up": "Terri DeBoer (R)",
+   "result": {
+    "winner_pct": 57.17,
+    "runner_up_pct": 41.39,
+    "winner_votes": 211664,
+    "runner_up_votes": 153247,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Democratic hold in a year when Michigan Democrats flipped three House seats (4th, 7th, 10th) and moved the delegation from 7-6 Republican to 9-4 Democratic.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan",
+    "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/",
+    "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election"
+   ],
+   "notes": "Vote totals are from Wikipedia's Michigan House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Michigan's Board of State Canvassers certified the election on Nov. 23, 2026 (https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election), and no recount petitions had been filed as of that afternoon (Michigan Public). The official Michigan results site could not be reached. Third term (Michigan Advance). Victory statement and stated priorities not found. See gaps on search limits."
+  },
+  {
+   "id": "house-mi-05",
+   "office": "house",
+   "state": "MI",
+   "district": "5",
+   "winner": "Tim Walberg",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Tim Walberg (R)",
+   "runner_up": "Christian Vukasovich (D)",
+   "result": {
+    "winner_pct": 59.12,
+    "runner_up_pct": 38.55,
+    "winner_votes": 199538,
+    "runner_up_votes": 130126,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Republican hold in a year when Michigan Democrats flipped three House seats (4th, 7th, 10th) and moved the delegation from 7-6 Republican to 9-4 Democratic.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan",
+    "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/",
+    "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election"
+   ],
+   "notes": "Vote totals are from Wikipedia's Michigan House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Michigan's Board of State Canvassers certified the election on Nov. 23, 2026 (https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election), and no recount petitions had been filed as of that afternoon (Michigan Public). The official Michigan results site could not be reached. Michigan Advance (unofficial) gave Walberg 64.4%, which conflicts with Wikipedia's 59.12%. Ninth term. Victory statement and stated priorities not found. See gaps on search limits."
+  },
+  {
+   "id": "house-mi-06",
+   "office": "house",
+   "state": "MI",
+   "district": "6",
+   "winner": "Debbie Dingell",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Debbie Dingell (D)",
+   "runner_up": "Heather Smiley (R)",
+   "result": {
+    "winner_pct": 67.46,
+    "runner_up_pct": 30.3,
+    "winner_votes": 274871,
+    "runner_up_votes": 123438,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Democratic hold in a year when Michigan Democrats flipped three House seats (4th, 7th, 10th) and moved the delegation from 7-6 Republican to 9-4 Democratic.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan",
+    "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/",
+    "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election"
+   ],
+   "notes": "Vote totals are from Wikipedia's Michigan House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Michigan's Board of State Canvassers certified the election on Nov. 23, 2026 (https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election), and no recount petitions had been filed as of that afternoon (Michigan Public). The official Michigan results site could not be reached. Michigan Advance (unofficial) gave 71.8% to 25.8%, which conflicts with Wikipedia's 67.46% to 30.30%. Victory statement and stated priorities not found. See gaps on search limits."
+  },
+  {
+   "id": "house-mi-08",
+   "office": "house",
+   "state": "MI",
+   "district": "8",
+   "winner": "Kristen McDonald Rivet",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Kristen McDonald Rivet (D)",
+   "runner_up": "Thomas Smith (R)",
+   "result": {
+    "winner_pct": 55.52,
+    "runner_up_pct": 41.91,
+    "winner_votes": 195946,
+    "runner_up_votes": 147908,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Democratic hold in a year when Michigan Democrats flipped three House seats (4th, 7th, 10th) and moved the delegation from 7-6 Republican to 9-4 Democratic.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan",
+    "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/",
+    "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election"
+   ],
+   "notes": "Vote totals are from Wikipedia's Michigan House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Michigan's Board of State Canvassers certified the election on Nov. 23, 2026 (https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election), and no recount petitions had been filed as of that afternoon (Michigan Public). The official Michigan results site could not be reached. Second term (Michigan Advance). Victory statement and stated priorities not found. See gaps on search limits."
+  },
+  {
+   "id": "house-mi-09",
+   "office": "house",
+   "state": "MI",
+   "district": "9",
+   "winner": "Lisa McClain",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Lisa McClain (R)",
+   "runner_up": "Ray Pooley (D)",
+   "result": {
+    "winner_pct": 62.64,
+    "runner_up_pct": 34.71,
+    "winner_votes": 247845,
+    "runner_up_votes": 137349,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Republican hold in a year when Michigan Democrats flipped three House seats (4th, 7th, 10th) and moved the delegation from 7-6 Republican to 9-4 Democratic.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan",
+    "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/",
+    "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election"
+   ],
+   "notes": "Vote totals are from Wikipedia's Michigan House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Michigan's Board of State Canvassers certified the election on Nov. 23, 2026 (https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election), and no recount petitions had been filed as of that afternoon (Michigan Public). The official Michigan results site could not be reached. Michigan Advance (unofficial) gave McClain 61.7%. Fourth term. Victory statement and stated priorities not found. See gaps on search limits."
+  },
+  {
+   "id": "house-mi-12",
+   "office": "house",
+   "state": "MI",
+   "district": "12",
+   "winner": "Rashida Tlaib",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Rashida Tlaib (D)",
+   "runner_up": "James Hooper (R)",
+   "result": {
+    "winner_pct": 84.8,
+    "runner_up_pct": 12.7,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-11-04",
+    "source": "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Democratic hold with 84.8% of the vote, in a year when Michigan Democrats flipped three House seats.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/",
+    "https://www.newsfromthestates.com/node/436809",
+    "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election"
+   ],
+   "notes": "Percentages are unofficial AP figures reported by Michigan Advance on Nov. 4; vote totals not found (Wikipedia page text was cut off before this district). Fifth term. Michigan certified results Nov. 23. Victory statement and stated priorities not found. See gaps on search limits."
+  },
+  {
+   "id": "house-mi-04",
+   "office": "house",
+   "state": "MI",
+   "district": "4",
+   "winner": "Sean McCann",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Bill Huizenga (R)",
+   "runner_up": "Bill Huizenga (R)",
+   "result": {
+    "winner_pct": 50.12,
+    "runner_up_pct": 48.34,
+    "winner_votes": 184338,
+    "runner_up_votes": 177785,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "written statement",
+    "url": "https://michiganadvance.com/2026/11/04/mccann-declares-victory-against-huizenga-delivering-michigans-4th-congressional-district-for-dems/",
+    "date": "2026-11-04",
+    "quote": "This victory belongs to the people all across Southwest Michigan",
+    "quote_source": "https://michiganadvance.com/2026/11/04/mccann-declares-victory-against-huizenga-delivering-michigans-4th-congressional-district-for-dems/"
+   },
+   "proposals": [],
+   "themes": [
+    "corruption"
+   ],
+   "fit": "A Democratic flip of a seat held by a Republican in the House since 2011; Cook moved the race from Likely Republican to toss-up. Pollster Richard Czuba linked it to Democratic gains along the Lake Michigan shoreline.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan",
+    "https://michiganadvance.com/2026/11/04/mccann-declares-victory-against-huizenga-delivering-michigans-4th-congressional-district-for-dems/",
+    "https://bridgemi.com/?p=82751",
+    "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/",
+    "https://clickondetroit.com/news/local/2026/11/04/pollster-richard-czuba-breaks-down-how-michigan-democrats-won/",
+    "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election"
+   ],
+   "notes": "Vote totals are from Wikipedia's Michigan House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Michigan's Board of State Canvassers certified the election on Nov. 23, 2026 (https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election), and no recount petitions had been filed as of that afternoon (Michigan Public). The official Michigan results site could not be reached. AP called the race at 1:13 p.m. Nov. 4; Huizenga conceded that evening (Michigan Advance). McCann is a Kalamazoo state senator who has served in the Legislature on and off since 2011 (Bridge Michigan). Proposals: no specific policy proposals found; his statement says he will 'take on the corruption and policies shortchanging our families' and 'protect the American Dream for our children'. Campaign site not reached."
+  },
+  {
+   "id": "house-mi-07",
+   "office": "house",
+   "state": "MI",
+   "district": "7",
+   "winner": "William Lawrence",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Tom Barrett (R)",
+   "runner_up": "Tom Barrett (R)",
+   "result": {
+    "winner_pct": 51.05,
+    "runner_up_pct": 47.7,
+    "winner_votes": 202800,
+    "runner_up_votes": 189500,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://bridgemi.com/?p=82751",
+    "date": "2026-11-04",
+    "quote": "took on the richest and most powerful people in the world, and we won",
+    "quote_source": "https://bridgemi.com/?p=82751"
+   },
+   "proposals": [],
+   "themes": [
+    "left",
+    "oligarchy",
+    "cost",
+    "tech",
+    "corruption"
+   ],
+   "fit": "A Democratic flip of a mid-Michigan seat by a progressive organizer who beat two centrists in the August primary.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan",
+    "https://michiganadvance.com/2026/11/04/lawrence-says-democrats-must-deliver-bold-change-after-election-victories/",
+    "https://bridgemi.com/?p=82751",
+    "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/",
+    "https://www.newsfromthestates.com/node/436809",
+    "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election"
+   ],
+   "notes": "Vote totals are from Wikipedia's Michigan House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Michigan's Board of State Canvassers certified the election on Nov. 23, 2026 (https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election), and no recount petitions had been filed as of that afternoon (Michigan Public). The official Michigan results site could not be reached. Bridge Michigan calls him Will Lawrence; it describes him as a progressive community organizer who campaigned against high prices, the Iran war and data centers. AP called the race at 2:05 p.m. Nov. 4; Barrett conceded shortly after 2 a.m. and phoned Lawrence (Michigan Advance, Bridge). The day after, outside his Lansing campaign office, he said 'People in my district are tired of these endless wars' and named constituent services, ending foreign wars, accountability for big tech, economic security and anticorruption measures as priorities; Michigan Advance reports no specific policy proposals from him, so proposals is left empty. Barrett had described Lawrence as supporting defunding the police and looser immigration restrictions; that is the opponent's characterization, not Lawrence's stated platform."
+  },
+  {
+   "id": "house-mi-10",
+   "office": "house",
+   "state": "MI",
+   "district": "10",
+   "winner": "Christina Hines",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "John James (R)",
+   "runner_up": "Michael Bouchard Jr. (R)",
+   "result": {
+    "winner_pct": 52.45,
+    "runner_up_pct": 45.25,
+    "winner_votes": 188207,
+    "runner_up_votes": 162380,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "written statement",
+    "url": "https://michiganadvance.com/2026/11/04/in-michigans-10th-congressional-district-hines-claims-victory/?channel=brytalocals",
+    "date": "2026-11-04",
+    "quote": "working families in our district are sick of being left behind",
+    "quote_source": "https://michiganadvance.com/2026/11/04/in-michigans-10th-congressional-district-hines-claims-victory/?channel=brytalocals"
+   },
+   "proposals": [],
+   "themes": [
+    "cost"
+   ],
+   "fit": "A Democratic gain of an open Republican seat in southern Macomb and part of Oakland County, left open when John James ran for governor.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan",
+    "https://michiganadvance.com/2026/11/04/in-michigans-10th-congressional-district-hines-claims-victory/?channel=brytalocals",
+    "https://bridgemi.com/?p=82751",
+    "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/",
+    "https://clickondetroit.com/news/local/2026/11/04/pollster-richard-czuba-breaks-down-how-michigan-democrats-won/",
+    "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election"
+   ],
+   "notes": "Vote totals are from Wikipedia's Michigan House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Michigan's Board of State Canvassers certified the election on Nov. 23, 2026 (https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election), and no recount petitions had been filed as of that afternoon (Michigan Public). The official Michigan results site could not be reached. Other candidates: Andrea Kirby (Working Class) 3,984; Mike Saliba (L) 3,089; Kwabena Nkromo (G) 1,175. Hines won the Democratic primary with 47.01% over Eric Chung and Tim Greimel. Statement sent just before 4 a.m. Nov. 4; Bouchard conceded about 4:30 a.m.; AP called it before 12:30 p.m. Source conflict on background: Michigan Advance calls her a former prosecutor in Wayne and Washtenaw counties, Bridge Michigan a former prosecuting attorney in Macomb and Oakland counties. Proposals: none specific found; her campaign focused on bringing down costs (Michigan Advance)."
+  },
+  {
+   "id": "house-mi-11",
+   "office": "house",
+   "state": "MI",
+   "district": "11",
+   "winner": "Jeremy Moss",
+   "party": "D",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Haley Stevens (D)",
+   "runner_up": "Ethan Baker (party not confirmed)",
+   "result": {
+    "winner_pct": 59.6,
+    "runner_up_pct": null,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-11-04",
+    "source": "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "written statement",
+    "url": "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/",
+    "date": "2026-11-04",
+    "quote": "I will work hard every day to lower costs",
+    "quote_source": "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/"
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Democratic hold of an open seat; Haley Stevens ran for Senate and lost the primary.",
+   "firsts": [
+    {
+     "text": "Michigan's first openly LGBTQ+ member of Congress (as reported)",
+     "source": "https://www.newsfromthestates.com/node/436809"
+    }
+   ],
+   "tier": 1,
+   "profiled_on_site": true,
+   "verification": "reported",
+   "sources": [
+    "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/",
+    "https://www.newsfromthestates.com/node/436809",
+    "https://michiganadvance.com/2026/11/03/moss-wins-election-to-congress-takes-seat-currently-held-by-haley-stevens/",
+    "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election"
+   ],
+   "notes": "Percentage is unofficial AP data reported by Michigan Advance; runner-up share and vote totals not found (Wikipedia page text cut off before this district). Runner-up's party not stated in the sources read. Already profiled on the site."
+  },
+  {
+   "id": "house-mi-13",
+   "office": "house",
+   "state": "MI",
+   "district": "13",
+   "winner": "Donavan McKinney",
+   "party": "D",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Shri Thanedar (D)",
+   "runner_up": "T.P. Nykoriak (R)",
+   "result": {
+    "winner_pct": 75.5,
+    "runner_up_pct": null,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-11-03",
+    "source": "https://michiganadvance.com/2026/11/03/from-lansing-to-washington-donavan-mckinney-wins-congressional-seat/"
+   },
+   "special_circumstances": "Beat incumbent Shri Thanedar in the August Democratic primary.",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [
+    "left"
+   ],
+   "fit": "A Democratic hold in Detroit by a state representative and labor organizer, backed by the Working Families Party, who unseated the sitting member in the primary.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://michiganadvance.com/2026/11/03/from-lansing-to-washington-donavan-mckinney-wins-congressional-seat/",
+    "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/",
+    "https://bridgemi.com/?p=82751",
+    "https://en.wikipedia.org/wiki/Michigan%27s_13th_congressional_district",
+    "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election"
+   ],
+   "notes": "AP called the race at 10:33 p.m. Nov. 3; 75.5% is unofficial AP data. Runner-up share and vote totals not found. Sources spell his first name Donavan (Michigan Advance) and Donovan (Bridge Michigan). Speech: none found in Michigan Advance's win story or Bridge Michigan. Proposals: none found in his own words; Michigan Democratic Party chair Curtis Hertel said his leadership would be key to 'making the wealthy pay their fair share, expanding access to healthcare and housing', and the Working Families Party said he would 'stand up to corporate greed'. Primary vote totals not found."
+  },
+  {
+   "id": "governor-mi",
+   "office": "governor",
+   "state": "MI",
+   "district": null,
+   "winner": "Jocelyn Benson",
+   "party": "D",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Gretchen Whitmer (D)",
+   "runner_up": "John James (R)",
+   "result": {
+    "winner_pct": 54.5,
+    "runner_up_pct": 43.8,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_gubernatorial_elections"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://michiganadvance.com/2026/11/04/benson-promises-bipartisan-approach-as-she-prepares-to-take-office-with-democratic-trifecta/",
+    "date": "2026-11-04",
+    "quote": "I'm going to Lansing not to play political games but to get things done.",
+    "quote_source": "https://michiganadvance.com/2026/11/04/benson-promises-bipartisan-approach-as-she-prepares-to-take-office-with-democratic-trifecta/"
+   },
+   "proposals": [
+    {
+     "text": "Voluntarily make the governor's office subject to public records requests.",
+     "source": "https://michiganadvance.com/2026/11/04/benson-promises-bipartisan-approach-as-she-prepares-to-take-office-with-democratic-trifecta/"
+    },
+    {
+     "text": "Evaluate ways to reduce Michigan's gas tax.",
+     "source": "https://michiganadvance.com/2026/11/04/benson-promises-bipartisan-approach-as-she-prepares-to-take-office-with-democratic-trifecta/"
+    },
+    {
+     "text": "Announce a first-100-days agenda in the weeks after the election, focused on lowering costs and improving public schools.",
+     "source": "https://michiganadvance.com/2026/11/04/benson-promises-bipartisan-approach-as-she-prepares-to-take-office-with-democratic-trifecta/"
+    }
+   ],
+   "themes": [
+    "cost",
+    "schools",
+    "corruption"
+   ],
+   "fit": "Democratic hold of an open seat (Whitmer term-limited) after independent Mike Duggan suspended his campaign in May 2026; Democrats also regained the state House to form a trifecta.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_gubernatorial_elections",
+    "https://en.wikipedia.org/wiki/2026_Michigan_gubernatorial_election",
+    "https://michiganadvance.com/2026/11/04/benson-promises-bipartisan-approach-as-she-prepares-to-take-office-with-democratic-trifecta/",
+    "https://fox2detroit.com/news/election-2026-michigan-results-who-won",
+    "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/",
+    "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election"
+   ],
+   "notes": "Percentages from Wikipedia's 2026 gubernatorial elections page; vote totals not found. Other candidates: Anthony Hudson (L) 0.9%, Donna Brandenburg (U.S. Taxpayers) 0.4%, Douglas Campbell (G) 0.4%. Running mate Winnie Brinks. James conceded by phone (Michigan Advance). Remarks were at a press conference the morning of Nov. 4. Michigan Democratic Party chair Curtis Hertel said the Democratic legislative majorities were the largest since 1978. Michigan certified Nov. 23."
+  },
+  {
+   "id": "senate-mi",
+   "office": "senate",
+   "state": "MI",
+   "district": null,
+   "winner": "Abdul El-Sayed",
+   "party": "D",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Gary Peters (D)",
+   "runner_up": "Mike Rogers (R)",
+   "result": {
+    "winner_pct": 52.6,
+    "runner_up_pct": 45.4,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_Senate_elections"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Democratic hold of an open seat (Peters retired) after a progressive won the August primary over Rep. Haley Stevens by under one point; Stevens later endorsed Republican Mike Rogers.",
+   "firsts": [
+    {
+     "text": "Michigan elected the first Muslim senator (as reported)",
+     "source": "https://ohiocapitaljournal.com/2026/11/04/repub/midterm-winners-include-several-who-made-history/"
+    }
+   ],
+   "tier": 1,
+   "profiled_on_site": true,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_Senate_elections",
+    "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Michigan",
+    "https://fox2detroit.com/news/election-2026-michigan-results-who-won",
+    "https://clickondetroit.com/news/local/2026/11/04/pollster-richard-czuba-breaks-down-how-michigan-democrats-won/",
+    "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/",
+    "https://ohiocapitaljournal.com/2026/11/04/repub/midterm-winners-include-several-who-made-history/",
+    "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election"
+   ],
+   "notes": "Percentages from Wikipedia's 2026 Senate elections page (ratings table: 52.56%); vote totals not found. Others: Lydia Christensen (L) 1.0%, Tim Long (U.S. Taxpayers) 0.6%, Douglas P. Marsh (G) 0.3%, Walter P. Kristy (Natural Law) 0.2%. Democratic primary Aug. 4: El-Sayed 744,952 (48.45%), Stevens 731,160 (47.55%). Already profiled on the site."
+  },
+  {
+   "id": "house-in-01",
+   "office": "house",
+   "state": "IN",
+   "district": "1",
+   "winner": "Frank Mrvan",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Frank Mrvan (D)",
+   "runner_up": "Barb Regnitz (R)",
+   "result": {
+    "winner_pct": 63.0,
+    "runner_up_pct": 37.0,
+    "winner_votes": 142213,
+    "runner_up_votes": 83468,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Indiana"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Democratic hold of a seat a failed 2025 Republican redistricting push had targeted.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Indiana",
+    "https://indianacapitalchronicle.com/2026/11/04/indiana-democrats-gained-congressional-seat-gop-incumbents-lead-elsewhere/",
+    "https://electiondayresults.org/midterms-2026/in/"
+   ],
+   "notes": "Vote totals are from Wikipedia's Indiana House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Indiana Capital Chronicle's AP figures from Nov. 4 (partial reporting) are consistent. Indiana's official results site was not reached and certification was not confirmed. Wikipedia says Trump urged a redraw in late 2025 aimed partly at unseating Mrvan; the Indiana Senate rejected it 31-19 on Dec. 11, 2025. Victory statement and stated priorities not found. See gaps on search limits."
+  },
+  {
+   "id": "house-in-02",
+   "office": "house",
+   "state": "IN",
+   "district": "2",
+   "winner": "Rudy Yakym",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Rudy Yakym (R)",
+   "runner_up": "Jamee Decio (D)",
+   "result": {
+    "winner_pct": 51.2,
+    "runner_up_pct": 46.1,
+    "winner_votes": 98917,
+    "runner_up_votes": 89072,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://electiondayresults.org/midterms-2026/in/house-2/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Republican hold by about 5 points on an unchanged map.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://electiondayresults.org/midterms-2026/in/house-2/",
+    "https://indianacapitalchronicle.com/2026/11/04/indiana-democrats-gained-congressional-seat-gop-incumbents-lead-elsewhere/",
+    "https://electiondayresults.org/midterms-2026/in/"
+   ],
+   "notes": "Vote totals are from Wikipedia's Indiana House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Indiana Capital Chronicle's AP figures from Nov. 4 (partial reporting) are consistent. Indiana's official results site was not reached and certification was not confirmed. Wikipedia's page has no 2nd District tally, so figures are from electiondayresults.org (marked 'Leading', not called, date unclear). Libertarian William Eric Henry 5,209 (2.7%). Indiana Capital Chronicle reported Yakym at 51.86% with 86% in on Nov. 4 and that the race was later called. Victory statement and stated priorities not found. See gaps on search limits."
+  },
+  {
+   "id": "house-in-03",
+   "office": "house",
+   "state": "IN",
+   "district": "3",
+   "winner": "Marlin Stutzman",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Marlin Stutzman (R)",
+   "runner_up": "Kelly Thompson (D)",
+   "result": {
+    "winner_pct": 54.9,
+    "runner_up_pct": 45.1,
+    "winner_votes": 109692,
+    "runner_up_votes": 90180,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Indiana"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Republican hold on Indiana's unchanged map; the state Senate rejected a mid-decade redraw in December 2025.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Indiana",
+    "https://indianacapitalchronicle.com/2026/11/04/indiana-democrats-gained-congressional-seat-gop-incumbents-lead-elsewhere/",
+    "https://electiondayresults.org/midterms-2026/in/"
+   ],
+   "notes": "Vote totals are from Wikipedia's Indiana House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Indiana Capital Chronicle's AP figures from Nov. 4 (partial reporting) are consistent. Indiana's official results site was not reached and certification was not confirmed. Victory statement and stated priorities not found. See gaps on search limits."
+  },
+  {
+   "id": "house-in-04",
+   "office": "house",
+   "state": "IN",
+   "district": "4",
+   "winner": "Jim Baird",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Jim Baird (R)",
+   "runner_up": "Drew Cox (D)",
+   "result": {
+    "winner_pct": 54.2,
+    "runner_up_pct": 45.8,
+    "winner_votes": 115014,
+    "runner_up_votes": 97142,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Indiana"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Republican hold on Indiana's unchanged map; the state Senate rejected a mid-decade redraw in December 2025.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Indiana",
+    "https://indianacapitalchronicle.com/2026/11/04/indiana-democrats-gained-congressional-seat-gop-incumbents-lead-elsewhere/",
+    "https://electiondayresults.org/midterms-2026/in/"
+   ],
+   "notes": "Vote totals are from Wikipedia's Indiana House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Indiana Capital Chronicle's AP figures from Nov. 4 (partial reporting) are consistent. Indiana's official results site was not reached and certification was not confirmed. Victory statement and stated priorities not found. See gaps on search limits."
+  },
+  {
+   "id": "house-in-06",
+   "office": "house",
+   "state": "IN",
+   "district": "6",
+   "winner": "Jefferson Shreve",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Jefferson Shreve (R)",
+   "runner_up": "Cynthia Wirth (D)",
+   "result": {
+    "winner_pct": 55.1,
+    "runner_up_pct": 44.9,
+    "winner_votes": 111116,
+    "runner_up_votes": 90576,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Indiana"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Republican hold on Indiana's unchanged map; the state Senate rejected a mid-decade redraw in December 2025.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Indiana",
+    "https://indianacapitalchronicle.com/2026/11/04/indiana-democrats-gained-congressional-seat-gop-incumbents-lead-elsewhere/",
+    "https://electiondayresults.org/midterms-2026/in/"
+   ],
+   "notes": "Vote totals are from Wikipedia's Indiana House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Indiana Capital Chronicle's AP figures from Nov. 4 (partial reporting) are consistent. Indiana's official results site was not reached and certification was not confirmed. Indiana Capital Chronicle gives the runner-up's name as Cynthia 'Cinde' Wirth. Victory statement and stated priorities not found. See gaps on search limits."
+  },
+  {
+   "id": "house-in-07",
+   "office": "house",
+   "state": "IN",
+   "district": "7",
+   "winner": "André Carson",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "André Carson (D)",
+   "runner_up": "Patrick McAuley (R)",
+   "result": {
+    "winner_pct": 77.0,
+    "runner_up_pct": 20.4,
+    "winner_votes": 159211,
+    "runner_up_votes": 42208,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Indiana"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Democratic hold of a seat a failed 2025 Republican redistricting push had targeted.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Indiana",
+    "https://indianacapitalchronicle.com/2026/11/04/indiana-democrats-gained-congressional-seat-gop-incumbents-lead-elsewhere/",
+    "https://electiondayresults.org/midterms-2026/in/"
+   ],
+   "notes": "Vote totals are from Wikipedia's Indiana House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Indiana Capital Chronicle's AP figures from Nov. 4 (partial reporting) are consistent. Indiana's official results site was not reached and certification was not confirmed. Libertarian James Sceniak also ran. Wikipedia says the failed 2025 redraw was aimed partly at unseating Carson. Victory statement and stated priorities not found. See gaps on search limits."
+  },
+  {
+   "id": "house-in-08",
+   "office": "house",
+   "state": "IN",
+   "district": "8",
+   "winner": "Mark Messmer",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Mark Messmer (R)",
+   "runner_up": "Mary Allen (D)",
+   "result": {
+    "winner_pct": 55.2,
+    "runner_up_pct": 44.8,
+    "winner_votes": 117667,
+    "runner_up_votes": 95317,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Indiana"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Republican hold on Indiana's unchanged map; the state Senate rejected a mid-decade redraw in December 2025.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Indiana",
+    "https://indianacapitalchronicle.com/2026/11/04/indiana-democrats-gained-congressional-seat-gop-incumbents-lead-elsewhere/",
+    "https://electiondayresults.org/midterms-2026/in/"
+   ],
+   "notes": "Vote totals are from Wikipedia's Indiana House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Indiana Capital Chronicle's AP figures from Nov. 4 (partial reporting) are consistent. Indiana's official results site was not reached and certification was not confirmed. Victory statement and stated priorities not found. See gaps on search limits."
+  },
+  {
+   "id": "house-in-09",
+   "office": "house",
+   "state": "IN",
+   "district": "9",
+   "winner": "Erin Houchin",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Erin Houchin (R)",
+   "runner_up": "Brad Meyer (D)",
+   "result": {
+    "winner_pct": 54.0,
+    "runner_up_pct": 43.5,
+    "winner_votes": 122326,
+    "runner_up_votes": 98480,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Indiana"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "written statement",
+    "url": "https://indianacapitalchronicle.com/2026/11/04/indiana-democrats-gained-congressional-seat-gop-incumbents-lead-elsewhere/",
+    "date": "2026-11-04",
+    "quote": "I will continue working to hold government accountable, lower the cost of healthcare",
+    "quote_source": "https://indianacapitalchronicle.com/2026/11/04/indiana-democrats-gained-congressional-seat-gop-incumbents-lead-elsewhere/"
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Republican hold on Indiana's unchanged map; the state Senate rejected a mid-decade redraw in December 2025.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Indiana",
+    "https://indianacapitalchronicle.com/2026/11/04/indiana-democrats-gained-congressional-seat-gop-incumbents-lead-elsewhere/",
+    "https://electiondayresults.org/midterms-2026/in/"
+   ],
+   "notes": "Vote totals are from Wikipedia's Indiana House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Indiana Capital Chronicle's AP figures from Nov. 4 (partial reporting) are consistent. Indiana's official results site was not reached and certification was not confirmed. Libertarian Tonya Hudson also ran. Stated priorities not found. See gaps on search limits."
+  },
+  {
+   "id": "house-in-05",
+   "office": "house",
+   "state": "IN",
+   "district": "5",
+   "winner": "J.D. Ford",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Victoria Spartz (R)",
+   "runner_up": "Victoria Spartz (R)",
+   "result": {
+    "winner_pct": 51.7,
+    "runner_up_pct": 48.3,
+    "winner_votes": 134476,
+    "runner_up_votes": 125851,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Indiana"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "written statement",
+    "url": "https://indianacapitalchronicle.com/2026/11/03/democrat-j-d-ford-declared-win-over-victoria-spartz-in-major-upset-for-indianas-5th-district/",
+    "date": "2026-11-03",
+    "quote": "This victory belongs to every person who has felt ignored by Washington",
+    "quote_source": "https://indianacapitalchronicle.com/2026/11/03/democrat-j-d-ford-declared-win-over-victoria-spartz-in-major-upset-for-indianas-5th-district/"
+   },
+   "proposals": [
+    {
+     "text": "Restrict purchases of housing by large corporations and international investors.",
+     "source": "https://indianacapitalchronicle.com/2026/11/03/democrat-j-d-ford-declared-win-over-victoria-spartz-in-major-upset-for-indianas-5th-district/"
+    },
+    {
+     "text": "Require data centers to pay their own utility and water costs instead of shifting them to existing customers.",
+     "source": "https://indianacapitalchronicle.com/2026/11/03/democrat-j-d-ford-declared-win-over-victoria-spartz-in-major-upset-for-indianas-5th-district/"
+    },
+    {
+     "text": "Protect Medicaid funding, preserve rural hospitals and lower prescription drug costs.",
+     "source": "https://indianacapitalchronicle.com/2026/11/03/democrat-j-d-ford-declared-win-over-victoria-spartz-in-major-upset-for-indianas-5th-district/"
+    },
+    {
+     "text": "Hold regular town halls and strengthen congressional oversight of federal agencies.",
+     "source": "https://indianacapitalchronicle.com/2026/11/03/democrat-j-d-ford-declared-win-over-victoria-spartz-in-major-upset-for-indianas-5th-district/"
+    }
+   ],
+   "themes": [
+    "cost",
+    "health",
+    "tech"
+   ],
+   "fit": "The only Indiana seat to change party: a Democratic flip of a suburban Indianapolis district Spartz won by more than 18 points in 2024, on a map the state Senate refused to redraw. Cook moved it from Likely to Lean Republican days before the vote.",
+   "firsts": [
+    {
+     "text": "Ford was Indiana's first openly gay state legislator (as reported); no source read calls him Indiana's first openly gay member of Congress.",
+     "source": "https://indianacapitalchronicle.com/2026/11/03/democrat-j-d-ford-declared-win-over-victoria-spartz-in-major-upset-for-indianas-5th-district/"
+    }
+   ],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Indiana",
+    "https://indianacapitalchronicle.com/2026/11/03/democrat-j-d-ford-declared-win-over-victoria-spartz-in-major-upset-for-indianas-5th-district/",
+    "https://indianacapitalchronicle.com/2026/11/04/indiana-democrats-gained-congressional-seat-gop-incumbents-lead-elsewhere/",
+    "https://electiondayresults.org/midterms-2026/in/"
+   ],
+   "notes": "Vote totals are from Wikipedia's Indiana House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Indiana Capital Chronicle's AP figures from Nov. 4 (partial reporting) are consistent. Indiana's official results site was not reached and certification was not confirmed. AP called the race early Nov. 4. Ford is a state senator from Indianapolis (District 29) since 2018 and voted against the proposed congressional map. He also criticized Trump's tariffs. Spartz, first elected in 2020, blamed changing Hamilton County demographics, Democratic spending and what she called a dishonest campaign; no concession was reported. Possible historic first (first openly gay member of Congress from Indiana) is not stated in any source read and needs checking."
+  }
+ ],
+ "gaps": [
+  "No result is marked certified. Ohio certified on Dec. 4, 2026 and Michigan on Nov. 23, 2026, but the Ohio certified-results PDF (www.ohiosos.gov) and Michigan's official results site could not be read from this environment; Indiana's official results site was not reached. All figures are unofficial counts from electiondayresults.org (Ohio, IN-2), Wikipedia (Michigan, Indiana), or AP figures reported by news outlets. Verification is therefore 'reported' for every record.",
+  "The shared web search budget ran out early in this run and the fetch budget was repeatedly exhausted, so Tier 2 incumbents did not get a dedicated search for a victory statement or stated priorities. Statements were filled only where they appeared in articles already read (Kaptur, Sykes, Houchin).",
+  "Vote totals missing for MI-11, MI-12, MI-13, the Michigan governor race and the Michigan Senate race (percentages only); runner-up percentages missing for MI-11 and MI-13.",
+  "Proposals not found for Kristina Knickerbocker (OH-10), Don Leonard (OH-15), Sean McCann (MI-4), William Lawrence (MI-7), Christina Hines (MI-10) and Donavan McKinney (MI-13); their campaign websites were not reached. No victory speech or statement found for McKinney.",
+  "No video of any victory speech was found; speech records are written statements or reported remarks.",
+  "Indiana had no U.S. Senate race in 2026 (Indiana Capital Chronicle: Senators Todd Young and Jim Banks were not on the ballot). No source read mentions an Indiana governor race in 2026, and none was listed; this was not separately confirmed.",
+  "House seat count: Ohio 15 of 15, Michigan 13 of 13, Indiana 9 of 9 records present."
+ ]
+}

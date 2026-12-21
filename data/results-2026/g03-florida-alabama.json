@@ -1,0 +1,1757 @@
+{
+ "group": "g03-florida-alabama",
+ "retrieved": "2026-12-21",
+ "states": [
+  "FL",
+  "AL"
+ ],
+ "records": [
+  {
+   "id": "governor-fl",
+   "office": "governor",
+   "state": "FL",
+   "district": null,
+   "winner": "[name withheld: site policy]",
+   "party": "R",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Ron DeSantis (R), term-limited",
+   "runner_up": "David Jolly (D)",
+   "result": {
+    "winner_pct": 50.0,
+    "runner_up_pct": 48.73,
+    "winner_votes": 4135955,
+    "runner_up_votes": 4030579,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://floridaelectionwatch.gov/StateOffices"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Open seat held by Republicans by about 105,000 votes (50.0% to 48.7%), a closer margin than recent Florida statewide races; the Democratic nominee, David Jolly, is a former Republican congressman who ran with Gwen Graham as his running mate.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://floridaelectionwatch.gov/StateOffices",
+    "https://www.thegreenpapers.com/G26/FL",
+    "https://www.gtlaw.com/en/insights/2026/11/sunshine-state-insider-2026-florida-general-election-report"
+   ],
+   "notes": "Winner's name withheld under site policy; no speech, quote or proposals recorded by design. Running mate: Bryan Avila (R). Florida Election Watch (Florida Division of Elections) labels the totals 'Official Election Results' but shows no certification date; The Green Papers says Florida results were 'Certified circa 1 December 2026'. GT Law (unofficial) gives 50.02% to 48.71%. Other candidates: Scott Jewett (Libertarian) 0.46% and six minor/no-party candidates. GT Law reports the winner as Florida's first Black governor and the first Black Republican elected governor in U.S. history; not entered under firsts because of the site policy, left for the editors to decide."
+  },
+  {
+   "id": "senate-fl-special",
+   "office": "senate",
+   "state": "FL",
+   "district": null,
+   "winner": "Ashley Moody",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Ashley Moody (R), appointed January 2025 after Marco Rubio resigned to become Secretary of State",
+   "runner_up": "Angie Nixon (D)",
+   "result": {
+    "winner_pct": 50.86,
+    "runner_up_pct": 48.0,
+    "winner_votes": 4211733,
+    "runner_up_votes": 3975375,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://www.thegreenpapers.com/G26/FL"
+   },
+   "special_circumstances": "Special election for the rest of Marco Rubio's term, which ends in January 2029; Moody faces re-election in 2028 (GT Law).",
+   "speech": {
+    "kind": "written statement",
+    "url": "https://ashleymoody.com/sen-ashley-moody-declares-victory-in-floridas-special-u-s-senate-election-garners-most-votes-on-ballot-for-third-consecutive-election/",
+    "date": "2026-11-03",
+    "quote": "Florida has spoken.",
+    "quote_source": "https://ashleymoody.com/sen-ashley-moody-declares-victory-in-floridas-special-u-s-senate-election-garners-most-votes-on-ballot-for-third-consecutive-election/"
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Appointed Republican incumbent kept the seat by under three points against a Democratic state representative who won her primary over Alex Vindman, 56.1% to 43.9% (Florida Division of Elections primary results).",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/FL",
+    "https://www.gtlaw.com/en/insights/2026/11/sunshine-state-insider-2026-florida-general-election-report",
+    "https://floridaelectionwatch.gov/FederalOffices",
+    "https://ashleymoody.com/sen-ashley-moody-declares-victory-in-floridas-special-u-s-senate-election-garners-most-votes-on-ballot-for-third-consecutive-election/",
+    "https://ashleymoody.com/",
+    "https://en.wikipedia.org/wiki/Ashley_Moody"
+   ],
+   "notes": "Totals from The Green Papers (labelled certified circa 1 Dec 2026); GT Law's unofficial figures are 50.87% to 47.99%. Third: Neil Gillespie (no party) 1.14%. The Green Papers says Moody was sworn in for the new term on November 30, 2026. The Florida Division of Elections general-election page for federal offices could not be read (fetch returned the primary results). Her campaign's victory release says she received more votes than anyone else on Florida's ballot for the third election in a row (consistent with the totals: 4,211,733 for her against 4,135,955 for the governor's race winner). No specific proposals found: her campaign site has no issues page and states only general aims, and the victory release lists general commitments (stand up for Florida families, demand accountability in Washington). Wikipedia notes her Senate votes against extending ACA premium subsidies (Dec 2025) and against an Iran war-powers resolution (March 2026)."
+  },
+  {
+   "id": "house-fl-01",
+   "office": "house",
+   "state": "FL",
+   "district": "1",
+   "winner": "Jimmy Patronis",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Jimmy Patronis (R), elected in the 2025 special election after Matt Gaetz resigned",
+   "runner_up": "Gay Valimont (D)",
+   "result": {
+    "winner_pct": 62.51,
+    "runner_up_pct": 35.66,
+    "winner_votes": 181972,
+    "runner_up_votes": 103812,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://www.thegreenpapers.com/G26/FL"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Seat held by the incumbent party under Florida's 2026 mid-decade map.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/FL",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida",
+    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf"
+   ],
+   "notes": "The Green Papers spells the runner-up 'Jennifer Valimont'; Wikipedia and GT Law give 'Gay Valimont', the name she ran under in 2024 (Florida Division of Elections 2024 results). Third: Tyler Davis (no party) 1.83%."
+  },
+  {
+   "id": "house-fl-02",
+   "office": "house",
+   "state": "FL",
+   "district": "2",
+   "winner": "Austin Rogers",
+   "party": "R",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Neal Dunn (R), did not seek re-election",
+   "runner_up": "Amanda Marie Green (D)",
+   "result": {
+    "winner_pct": 52.08,
+    "runner_up_pct": 47.92,
+    "winner_votes": 161191,
+    "runner_up_votes": 148322,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://www.thegreenpapers.com/G26/FL"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Open Republican seat held by about four points (52.1% to 47.9%), a narrower margin than Neal Dunn's 61.6% in 2024 under the earlier map.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/FL",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida",
+    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
+    "https://rollcall.com/2026/08/18/florida-rep-cory-mills-loses-primary-as-wasserman-schultz-moskowitz-prevail/"
+   ],
+   "notes": "Rogers won an eight-way Republican primary with 30.47% (Florida Division of Elections primary page). Roll Call: Rogers is an attorney and former general counsel to Sen. Rick Scott. No victory statement or platform found; search budget used up."
+  },
+  {
+   "id": "house-fl-03",
+   "office": "house",
+   "state": "FL",
+   "district": "3",
+   "winner": "Kat Cammack",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Kat Cammack (R)",
+   "runner_up": "Seth Harp (D)",
+   "result": {
+    "winner_pct": 55.14,
+    "runner_up_pct": 42.99,
+    "winner_votes": 165666,
+    "runner_up_votes": 129176,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://www.thegreenpapers.com/G26/FL"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Seat held by the incumbent party under Florida's 2026 mid-decade map.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/FL",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida",
+    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf"
+   ],
+   "notes": "Third: Mike Klein (no party) 1.87%."
+  },
+  {
+   "id": "house-fl-04",
+   "office": "house",
+   "state": "FL",
+   "district": "4",
+   "winner": "Aaron Bean",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Aaron Bean (R)",
+   "runner_up": "LaShonda Holloway (D)",
+   "result": {
+    "winner_pct": 50.21,
+    "runner_up_pct": 48.12,
+    "winner_votes": 151217,
+    "runner_up_votes": 144926,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://www.thegreenpapers.com/G26/FL"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Republican hold by about 6,300 votes (2.1 points), down from a 14.5-point margin in 2024 against the same Democratic opponent.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/FL",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida",
+    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
+    "https://www.wgcu.org/elections/2026-11-04/democrats-hold-ground-in-redrawn-u-s-house-seats-but-gop-avoids-washout"
+   ],
+   "notes": "Others: Todd Schaefer (no party) 1.06%, Mike Sell (Florida Forward) 0.61%."
+  },
+  {
+   "id": "house-fl-05",
+   "office": "house",
+   "state": "FL",
+   "district": "5",
+   "winner": "John Rutherford",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "John Rutherford (R)",
+   "runner_up": "Rachel Grage (D)",
+   "result": {
+    "winner_pct": 56.4,
+    "runner_up_pct": 43.59,
+    "winner_votes": 188076,
+    "runner_up_votes": 145296,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://www.thegreenpapers.com/G26/FL"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Seat held by the incumbent party under Florida's 2026 mid-decade map.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/FL",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida",
+    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf"
+   ],
+   "notes": "Runner-up votes: Wikipedia 145,296; The Green Papers 145,345. Wikipedia figure used; conflict unresolved."
+  },
+  {
+   "id": "house-fl-06",
+   "office": "house",
+   "state": "FL",
+   "district": "6",
+   "winner": "Randy Fine",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Randy Fine (R), elected in the April 2025 special election after Mike Waltz resigned",
+   "runner_up": "Eric Yonce (D)",
+   "result": {
+    "winner_pct": 58.93,
+    "runner_up_pct": 39.93,
+    "winner_votes": 195391,
+    "runner_up_votes": 132393,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://www.thegreenpapers.com/G26/FL"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Seat held by the incumbent party under Florida's 2026 mid-decade map.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/FL",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida",
+    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf"
+   ],
+   "notes": "Fine won the Republican primary with 57.64% (Florida Division of Elections primary page). Third: Andrew Parrott (Libertarian) 1.12%."
+  },
+  {
+   "id": "house-fl-07",
+   "office": "house",
+   "state": "FL",
+   "district": "7",
+   "winner": "Ryan Elijah",
+   "party": "R",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Cory Mills (R), lost the Republican primary",
+   "runner_up": "Bale Dalton (D)",
+   "result": {
+    "winner_pct": 49.71,
+    "runner_up_pct": 49.21,
+    "winner_votes": 161303,
+    "runner_up_votes": 159689,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://www.thegreenpapers.com/G26/FL"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Republican hold by 1,614 votes (0.5 points) after the incumbent, Cory Mills, lost the August primary to Elijah, 47.3% to 34.1%.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/FL",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida",
+    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
+    "https://www.wgcu.org/elections/2026-11-04/democrats-hold-ground-in-redrawn-u-s-house-seats-but-gop-avoids-washout",
+    "https://rollcall.com/2026/08/18/florida-rep-cory-mills-loses-primary-as-wasserman-schultz-moskowitz-prevail/"
+   ],
+   "notes": "Margin is 0.497% of 324,478 votes cast, inside Florida's 0.5% automatic machine-recount threshold; no source read confirms whether a recount was held. GT Law listed the race as too close to call on election night. Third: Christopher Dennison (Libertarian) 1.07%. Roll Call: Elijah is a former TV news anchor, endorsed in the primary by Reps. Anna Paulina Luna and Mike Haridopolos; Mills faced a House Ethics Committee investigation and allegations of sexual misconduct and campaign finance violations, and Gov. DeSantis said he did not support Mills' re-election. No victory statement or platform found; search budget used up."
+  },
+  {
+   "id": "house-fl-08",
+   "office": "house",
+   "state": "FL",
+   "district": "8",
+   "winner": "Mike Haridopolos",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Mike Haridopolos (R)",
+   "runner_up": "Jennifer Jenkins (D)",
+   "result": {
+    "winner_pct": 53.16,
+    "runner_up_pct": 46.84,
+    "winner_votes": 169945,
+    "runner_up_votes": 149741,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://www.thegreenpapers.com/G26/FL"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Seat held by the incumbent party under Florida's 2026 mid-decade map.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/FL",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida",
+    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "house-fl-09",
+   "office": "house",
+   "state": "FL",
+   "district": "9",
+   "winner": "Darren Soto",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Darren Soto (D)",
+   "runner_up": "Dan Green (R)",
+   "result": {
+    "winner_pct": 50.27,
+    "runner_up_pct": 49.73,
+    "winner_votes": 143354,
+    "runner_up_votes": 141814,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://www.thegreenpapers.com/G26/FL"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Democratic hold by 1,540 votes (0.54 points) in a seat forecasters had marked as a possible Republican pickup under the new map.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/FL",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida",
+    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
+    "https://www.wgcu.org/elections/2026-11-04/democrats-hold-ground-in-redrawn-u-s-house-seats-but-gop-avoids-washout"
+   ],
+   "notes": "GT Law listed the race as too close to call on election night. Margin is just above Florida's 0.5% automatic-recount threshold. WGCU: Democrats held all four Democratic-held seats (9, 14, 22, 25) the new map was expected to flip."
+  },
+  {
+   "id": "house-fl-10",
+   "office": "house",
+   "state": "FL",
+   "district": "10",
+   "winner": "Maxwell Frost",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Maxwell Frost (D)",
+   "runner_up": null,
+   "result": {
+    "winner_pct": null,
+    "runner_up_pct": null,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://www.thegreenpapers.com/G26/FL"
+   },
+   "special_circumstances": "Unopposed; Florida does not print uncontested races on the ballot, so no vote totals.",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Seat held by the incumbent party under Florida's 2026 mid-decade map.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/FL",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida",
+    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf"
+   ],
+   "notes": "GT Law lists Frost as 'Elected'."
+  },
+  {
+   "id": "house-fl-11",
+   "office": "house",
+   "state": "FL",
+   "district": "11",
+   "winner": "Joe Strada",
+   "party": "R",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Daniel Webster (R), withdrew from the race",
+   "runner_up": "James Pericola (D)",
+   "result": {
+    "winner_pct": 52.92,
+    "runner_up_pct": 45.99,
+    "winner_votes": 193595,
+    "runner_up_votes": 168246,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://www.thegreenpapers.com/G26/FL"
+   },
+   "special_circumstances": "Republican primary went to an automatic machine recount; Strada won by 393 votes over Carey Baker (33.49% to 33.01%).",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Open Republican seat held by about seven points after a primary decided by 393 votes and a machine recount.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/FL",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida",
+    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf"
+   ],
+   "notes": "Primary figures and 'Automatic Machine Recount Completed' from the Florida Division of Elections primary page. Third in general: Ralph Groves (Libertarian) 1.08%. No victory statement or platform found; search budget used up."
+  },
+  {
+   "id": "house-fl-12",
+   "office": "house",
+   "state": "FL",
+   "district": "12",
+   "winner": "Gus Bilirakis",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Gus Bilirakis (R)",
+   "runner_up": "Kimberly Overman (D)",
+   "result": {
+    "winner_pct": 52.73,
+    "runner_up_pct": 45.95,
+    "winner_votes": 150879,
+    "runner_up_votes": 131468,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://www.thegreenpapers.com/G26/FL"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Republican hold by under seven points, down from 71.0% in 2024 under the earlier map.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/FL",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida",
+    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf"
+   ],
+   "notes": "Third: Branden Scrivener (no party) 1.32%."
+  },
+  {
+   "id": "house-fl-13",
+   "office": "house",
+   "state": "FL",
+   "district": "13",
+   "winner": "Anna Paulina Luna",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Anna Paulina Luna (R)",
+   "runner_up": "Leela Gray (D)",
+   "result": {
+    "winner_pct": 49.47,
+    "runner_up_pct": 48.69,
+    "winner_votes": 155193,
+    "runner_up_votes": 152731,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://www.thegreenpapers.com/G26/FL"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Republican hold by 2,462 votes (0.8 points); GT Law listed it as too close to call on election night.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/FL",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida",
+    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
+    "https://www.wgcu.org/elections/2026-11-04/democrats-hold-ground-in-redrawn-u-s-house-seats-but-gop-avoids-washout"
+   ],
+   "notes": "Third: Tony D'Arrigo (no party) 1.84%."
+  },
+  {
+   "id": "house-fl-14",
+   "office": "house",
+   "state": "FL",
+   "district": "14",
+   "winner": "Kathy Castor",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Kathy Castor (D)",
+   "runner_up": "Mike Beltran (R)",
+   "result": {
+    "winner_pct": 51.23,
+    "runner_up_pct": 45.86,
+    "winner_votes": 153841,
+    "runner_up_votes": 137716,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://www.thegreenpapers.com/G26/FL"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "One of four Democratic-held seats the new map was expected to flip; Castor held it by about five points against a former Republican state representative (WGCU).",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/FL",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida",
+    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
+    "https://www.wgcu.org/elections/2026-11-04/democrats-hold-ground-in-redrawn-u-s-house-seats-but-gop-avoids-washout"
+   ],
+   "notes": "Third: Brian Lambert (Libertarian) 2.91%."
+  },
+  {
+   "id": "governor-al",
+   "office": "governor",
+   "state": "AL",
+   "district": null,
+   "winner": "Tommy Tuberville",
+   "party": "R",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Kay Ivey (R), term-limited",
+   "runner_up": "Doug Jones (D)",
+   "result": {
+    "winner_pct": 51.78,
+    "runner_up_pct": 47.87,
+    "winner_votes": 872910,
+    "runner_up_votes": 806868,
+    "status": "certified",
+    "as_of": "2026-11-23",
+    "source": "https://www.thegreenpapers.com/G26/AL"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "written statement",
+    "url": "https://www.coachforgovernor.com/post/governor-elect-tuberville-names-jordan-doufexis-as-chief-of-staff",
+    "date": "2026-11-05",
+    "quote": "We're going to work for the people of Alabama.",
+    "quote_source": "https://www.coachforgovernor.com/post/governor-elect-tuberville-names-jordan-doufexis-as-chief-of-staff"
+   },
+   "proposals": [
+    {
+     "text": "Expand school choice, with support for charter, magnet, private, public and homeschool options.",
+     "source": "https://www.coachforgovernor.com/issues"
+    },
+    {
+     "text": "Lower state taxes further and cut spending he considers wasteful.",
+     "source": "https://www.coachforgovernor.com/issues"
+    },
+    {
+     "text": "Work with the Trump administration to deport people in the country illegally who have committed crimes.",
+     "source": "https://www.coachforgovernor.com/issues"
+    },
+    {
+     "text": "Seek more space and defense industry investment and jobs for Alabama.",
+     "source": "https://www.coachforgovernor.com/issues"
+    }
+   ],
+   "themes": [
+    "cost",
+    "immigration",
+    "schools"
+   ],
+   "fit": "Open Republican seat held by about 66,000 votes (3.9 points), in a rematch of the 2020 Senate race that Tuberville won; Democrats have not won an Alabama governor's race since 1998 (Wikipedia).",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/AL",
+    "https://en.wikipedia.org/wiki/2026_Alabama_gubernatorial_election",
+    "https://www.coachforgovernor.com/issues",
+    "https://ballotpedia.org/Tommy_Tuberville",
+    "https://www.coachforgovernor.com/press-releases",
+    "https://www.coachforgovernor.com/post/governor-elect-tuberville-names-jordan-doufexis-as-chief-of-staff"
+   ],
+   "notes": "Totals from The Green Papers, which cites the Secretary of State's canvass 'Certified 23 November 2026'; the Alabama Secretary of State's own results page could not be read (fetch budget). Write-ins 0.35%. Primaries May 19: Tuberville 85.4%, Jones 78.6%. Wikipedia reported residency-eligibility challenges to Tuberville appealed to the Alabama Supreme Court in July 2026; no ruling was found in the sources read. Proposals come from his campaign issues page ('Coach's Alabama First Agenda'), which states goals without detail on how they would be carried out. No victory speech, transcript or statement was found: the campaign home page showed none, and the search budget for this run was used up before a news search could be made. Second pass (Dec 21): No election-night speech found. The quote is from his first post-election release (Nov. 5, 2026), naming Jordan Doufexis chief of staff, in which he also said his team would bring 'common sense and accountability back to state government'. Later November releases are staff appointments and inaugural plans; the Nov. 25 release says he will be sworn in as Alabama's 55th governor on Jan. 18, 2027. No new policy proposals in these releases."
+  },
+  {
+   "id": "senate-al",
+   "office": "senate",
+   "state": "AL",
+   "district": null,
+   "winner": "Barry Moore",
+   "party": "R",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Tommy Tuberville (R), ran for governor",
+   "runner_up": "Everett Wess (D)",
+   "result": {
+    "winner_pct": 54.68,
+    "runner_up_pct": 45.2,
+    "winner_votes": 918207,
+    "runner_up_votes": 759018,
+    "status": "certified",
+    "as_of": "2026-11-23",
+    "source": "https://www.thegreenpapers.com/G26/AL"
+   },
+   "special_circumstances": "Both nominees won June 16 runoffs: Moore over Jared Hudson 55.8% to 44.2%; Wess over Dakarai Larriett 54.6% to 45.4% (Wikipedia).",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Push for deportation of people in the country illegally, starting with the most violent, and make English the official language.",
+     "source": "https://ballotpedia.org/Barry_Moore_(Alabama)"
+    },
+    {
+     "text": "Arrest and prosecute sanctuary-city officials who obstruct federal immigration enforcement.",
+     "source": "https://ballotpedia.org/Barry_Moore_(Alabama)"
+    },
+    {
+     "text": "Work with the Trump administration to cut federal regulations and shrink government.",
+     "source": "https://ballotpedia.org/Barry_Moore_(Alabama)"
+    },
+    {
+     "text": "Fund the Department of Veterans Affairs and protect the GI Bill.",
+     "source": "https://ballotpedia.org/Barry_Moore_(Alabama)"
+    }
+   ],
+   "themes": [
+    "immigration"
+   ],
+   "fit": "Open Republican seat held by about nine and a half points; Moore leaves the House seat for Alabama's 1st district, which Republicans also held.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/AL",
+    "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Alabama",
+    "https://ballotpedia.org/Barry_Moore_(Alabama)"
+   ],
+   "notes": "Certified totals from The Green Papers (canvass 23 Nov 2026). Wikipedia's stored copy gives 917,347 (54.71%) to 759,336 (45.29%); the certified canvass figures are used. Write-ins 0.12%. Proposals are from his campaign website text dated Feb 12, 2026, as quoted on Ballotpedia. No victory speech or statement was found; the search budget for this run ran out before a news search could be made."
+  },
+  {
+   "id": "house-al-01",
+   "office": "house",
+   "state": "AL",
+   "district": "1",
+   "winner": "Jerry Carl",
+   "party": "R",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Barry Moore (R), ran for U.S. Senate",
+   "runner_up": "Clyde Jones (D)",
+   "result": {
+    "winner_pct": 58.9,
+    "runner_up_pct": 41.02,
+    "winner_votes": 137578,
+    "runner_up_votes": 95812,
+    "status": "certified",
+    "as_of": "2026-11-23",
+    "source": "https://www.thegreenpapers.com/G26/AL"
+   },
+   "special_circumstances": "Nominated in a special primary held under the redrawn map (74.7%).",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Support a Balanced Budget Amendment to the U.S. Constitution.",
+     "source": "https://jerrycarlforcongress.com/issues/"
+    },
+    {
+     "text": "Withhold pay from members of Congress until they pass a balanced budget.",
+     "source": "https://jerrycarlforcongress.com/issues/"
+    },
+    {
+     "text": "Oppose any use of federal tax dollars to fund abortions.",
+     "source": "https://jerrycarlforcongress.com/issues/"
+    }
+   ],
+   "themes": [],
+   "fit": "Open Republican seat won by a former member who lost the 2024 member-versus-member primary to Barry Moore after court-ordered redistricting; Moore's Senate run reopened the seat. Carl's 18-point margin is well below Moore's 78.4% in 2024.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/AL",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Alabama",
+    "https://en.wikipedia.org/wiki/Jerry_Carl",
+    "https://jerrycarlforcongress.com/",
+    "https://jerrycarlforcongress.com/issues/"
+   ],
+   "notes": "Carl previously represented Alabama's 1st district from 2021 to 2025 (Wikipedia). After the Supreme Court's June 2, 2026 ruling, Alabama used its Legislature-approved congressional map in place of the court-ordered map; districts 1, 2, 6 and 7 changed and special primaries were held (Wikipedia). No victory speech or statement found; his campaign site shows none, and Wikipedia cites an Alabama Daily News article headlined \"'Feels like I never left,' Jerry Carl readies for return to Congress\" whose text was not read. Takes office January 3, 2027 (Wikipedia)."
+  },
+  {
+   "id": "house-al-02",
+   "office": "house",
+   "state": "AL",
+   "district": "2",
+   "winner": "Shomari Figures",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Shomari Figures (D)",
+   "runner_up": "Rhett Marques (R)",
+   "result": {
+    "winner_pct": 53.72,
+    "runner_up_pct": 46.14,
+    "winner_votes": 124822,
+    "runner_up_votes": 107209,
+    "status": "certified",
+    "as_of": "2026-11-23",
+    "source": "https://www.thegreenpapers.com/G26/AL"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Democratic hold by about 7.6 points in a district the Legislature redrew after the June 2 Supreme Court ruling; most forecasters had rated it a likely or lean Republican pickup (Wikipedia).",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/AL",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Alabama"
+   ],
+   "notes": "After the Supreme Court's June 2, 2026 ruling, Alabama used its Legislature-approved congressional map in place of the court-ordered map; districts 1, 2, 6 and 7 changed and special primaries were held (Wikipedia). The redraw added Coffee County and Wiregrass areas and removed majority-Black parts of Mobile County. Marques won the Republican special primary with 50.0%."
+  },
+  {
+   "id": "house-al-03",
+   "office": "house",
+   "state": "AL",
+   "district": "3",
+   "winner": "Mike Rogers",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Mike Rogers (R)",
+   "runner_up": "Lee McInnis (D)",
+   "result": {
+    "winner_pct": 63.83,
+    "runner_up_pct": 36.03,
+    "winner_votes": 141964,
+    "runner_up_votes": 80124,
+    "status": "certified",
+    "as_of": "2026-11-23",
+    "source": "https://www.thegreenpapers.com/G26/AL"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/AL",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Alabama"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "house-al-04",
+   "office": "house",
+   "state": "AL",
+   "district": "4",
+   "winner": "Robert Aderholt",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Robert Aderholt (R)",
+   "runner_up": "Amanda Pusczek (D)",
+   "result": {
+    "winner_pct": 74.79,
+    "runner_up_pct": 25.09,
+    "winner_votes": 160203,
+    "runner_up_votes": 53740,
+    "status": "certified",
+    "as_of": "2026-11-23",
+    "source": "https://www.thegreenpapers.com/G26/AL"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/AL",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Alabama"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "house-al-05",
+   "office": "house",
+   "state": "AL",
+   "district": "5",
+   "winner": "Dale Strong",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Dale Strong (R)",
+   "runner_up": "Andrew Sneed (D)",
+   "result": {
+    "winner_pct": 53.13,
+    "runner_up_pct": 46.76,
+    "winner_votes": 142386,
+    "runner_up_votes": 125311,
+    "status": "certified",
+    "as_of": "2026-11-23",
+    "source": "https://www.thegreenpapers.com/G26/AL"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Republican hold by about six points in a seat Strong won unopposed in 2024 (Wikipedia).",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/AL",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Alabama"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "house-al-06",
+   "office": "house",
+   "state": "AL",
+   "district": "6",
+   "winner": "Gary Palmer",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Gary Palmer (R)",
+   "runner_up": "Maurice Mercer (D)",
+   "result": {
+    "winner_pct": 57.39,
+    "runner_up_pct": 42.51,
+    "winner_votes": 150107,
+    "runner_up_votes": 111203,
+    "status": "certified",
+    "as_of": "2026-11-23",
+    "source": "https://www.thegreenpapers.com/G26/AL"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/AL",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Alabama"
+   ],
+   "notes": "District 6 ceded half of Elmore County to District 2 in the 2026 redraw."
+  },
+  {
+   "id": "house-al-07",
+   "office": "house",
+   "state": "AL",
+   "district": "7",
+   "winner": "Terri Sewell",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Terri Sewell (D)",
+   "runner_up": "Ammie Akin (R)",
+   "result": {
+    "winner_pct": 69.47,
+    "runner_up_pct": 30.46,
+    "winner_votes": 173034,
+    "runner_up_votes": 75872,
+    "status": "certified",
+    "as_of": "2026-11-23",
+    "source": "https://www.thegreenpapers.com/G26/AL"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/AL",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Alabama"
+   ],
+   "notes": "District 7 gained Monroe and Conecuh counties and ceded Lowndes County to District 2 in the 2026 redraw."
+  },
+  {
+   "id": "house-fl-15",
+   "office": "house",
+   "state": "FL",
+   "district": "15",
+   "winner": "Laurel Lee",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Laurel Lee (R)",
+   "runner_up": "Robert People (D)",
+   "result": {
+    "winner_pct": null,
+    "runner_up_pct": null,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-11-04",
+    "source": "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Seat held by the incumbent party under Florida's 2026 mid-decade map.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf"
+   ],
+   "notes": "Vote totals not found in any source the fetch budget allowed; The Green Papers and Wikipedia pages were cut off before this district. Winner from GT Law's election overview."
+  },
+  {
+   "id": "house-fl-16",
+   "office": "house",
+   "state": "FL",
+   "district": "16",
+   "winner": "Sydney Gruters",
+   "party": "R",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Vern Buchanan (R), did not seek re-election",
+   "runner_up": "Kelly Kirschner (D)",
+   "result": {
+    "winner_pct": null,
+    "runner_up_pct": null,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-11-04",
+    "source": "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Open Republican seat (Vern Buchanan retired); Gruters, a former Agriculture Department official and wife of RNC Chair Joe Gruters, faced former Sarasota mayor Kelly Kirschner (Roll Call). She won the primary with 63.45%.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
+    "https://rollcall.com/2026/08/18/florida-rep-cory-mills-loses-primary-as-wasserman-schultz-moskowitz-prevail/"
+   ],
+   "notes": "Vote totals not found in any source the fetch budget allowed; The Green Papers and Wikipedia pages were cut off before this district. Winner from GT Law's election overview. No victory statement or platform found; search budget used up."
+  },
+  {
+   "id": "house-fl-17",
+   "office": "house",
+   "state": "FL",
+   "district": "17",
+   "winner": "Greg Steube",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Greg Steube (R)",
+   "runner_up": "Matthew Montavon (D)",
+   "result": {
+    "winner_pct": null,
+    "runner_up_pct": null,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-11-04",
+    "source": "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Seat held by the incumbent party under Florida's 2026 mid-decade map.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf"
+   ],
+   "notes": "Vote totals not found in any source the fetch budget allowed; The Green Papers and Wikipedia pages were cut off before this district. Winner from GT Law's election overview."
+  },
+  {
+   "id": "house-fl-18",
+   "office": "house",
+   "state": "FL",
+   "district": "18",
+   "winner": "Scott Franklin",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Scott Franklin (R)",
+   "runner_up": "Curtis Gibson (D)",
+   "result": {
+    "winner_pct": null,
+    "runner_up_pct": null,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-11-04",
+    "source": "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Seat held by the incumbent party under Florida's 2026 mid-decade map.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf"
+   ],
+   "notes": "Vote totals not found in any source the fetch budget allowed; The Green Papers and Wikipedia pages were cut off before this district. Winner from GT Law's election overview."
+  },
+  {
+   "id": "house-fl-19",
+   "office": "house",
+   "state": "FL",
+   "district": "19",
+   "winner": "Jim Schwartzel",
+   "party": "R",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "[name withheld: site policy] (R), ran for governor",
+   "runner_up": "Victor Arias (D)",
+   "result": {
+    "winner_pct": null,
+    "runner_up_pct": null,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-11-04",
+    "source": "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Open Republican seat in Southwest Florida; Schwartzel, head of a media company, won a ten-way primary with 29.1% over the Trump-endorsed Catalina Lauf (22.0%), Jim Oberweis (15.7%) and former North Carolina congressman Madison Cawthorn (8.5%) (Roll Call; Florida Division of Elections primary page).",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
+    "https://rollcall.com/2026/08/18/florida-rep-cory-mills-loses-primary-as-wasserman-schultz-moskowitz-prevail/"
+   ],
+   "notes": "Vote totals not found in any source the fetch budget allowed; The Green Papers and Wikipedia pages were cut off before this district. Winner from GT Law's election overview. Previous holder's name withheld under site policy (he ran for governor). No victory statement or platform found; search budget used up."
+  },
+  {
+   "id": "house-fl-20",
+   "office": "house",
+   "state": "FL",
+   "district": "20",
+   "winner": "Debbie Wasserman Schultz",
+   "party": "D",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Sheila Cherfilus-McCormick (D), resigned in 2026 before facing Ethics Committee punishment, then ran in and lost the Democratic primary",
+   "runner_up": "Brent Andersen (R)",
+   "result": {
+    "winner_pct": null,
+    "runner_up_pct": null,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-11-04",
+    "source": "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf"
+   },
+   "special_circumstances": "Primary under the new map: Wasserman Schultz 45.3%, Dale Holness 23.1%, former Rep. Sheila Cherfilus-McCormick 9.2% (Florida Division of Elections primary page).",
+   "speech": {
+    "kind": "written statement",
+    "url": "https://www.wlrn.org/light/government-politics/2026-11-03/elections-congressional-dandiya-frankel-gimenez-mast-south-florida",
+    "date": "2026-11-03",
+    "quote": "Tonight, our winning campaign stands on the shoulders of hardworking families",
+    "quote_source": "https://www.wlrn.org/light/government-politics/2026-11-03/elections-congressional-dandiya-frankel-gimenez-mast-south-florida"
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Democratic hold; Wasserman Schultz moved from the old 25th district, which redistricting shifted to the right, and won a plurality-Black district's primary that Roll Call described as marked by racial tensions after redistricting.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
+    "https://www.wlrn.org/light/government-politics/2026-11-03/elections-congressional-dandiya-frankel-gimenez-mast-south-florida",
+    "https://rollcall.com/2026/08/18/florida-rep-cory-mills-loses-primary-as-wasserman-schultz-moskowitz-prevail/"
+   ],
+   "notes": "Vote totals not found in any source the fetch budget allowed; The Green Papers and Wikipedia pages were cut off before this district. Winner from GT Law's election overview. AP call 7:09 p.m. EST (WLRN). WLRN's background describes her as Florida's first Jewish congresswoman, a first from her 2004 election, not a 2026 first. Speech: X post quoted by WLRN. Roll Call (Aug 18, 2026) reports Cherfilus-McCormick resigned earlier in 2026 before facing Ethics Committee punishment; the seat may have been vacant at the election (not confirmed)."
+  },
+  {
+   "id": "house-fl-21",
+   "office": "house",
+   "state": "FL",
+   "district": "21",
+   "winner": "Brian Mast",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Brian Mast (R)",
+   "runner_up": "James T. Martin (D)",
+   "result": {
+    "winner_pct": null,
+    "runner_up_pct": null,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-11-04",
+    "source": "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "written statement",
+    "url": "https://www.wlrn.org/light/government-politics/2026-11-03/elections-congressional-dandiya-frankel-gimenez-mast-south-florida",
+    "date": "2026-11-03",
+    "quote": "Thank you to everyone who has entrusted me to serve",
+    "quote_source": "https://www.wlrn.org/light/government-politics/2026-11-03/elections-congressional-dandiya-frankel-gimenez-mast-south-florida"
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Seat held by the incumbent party under Florida's 2026 mid-decade map.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
+    "https://www.wlrn.org/light/government-politics/2026-11-03/elections-congressional-dandiya-frankel-gimenez-mast-south-florida"
+   ],
+   "notes": "Vote totals not found in any source the fetch budget allowed; The Green Papers and Wikipedia pages were cut off before this district. Winner from GT Law's election overview. AP call 8:13 p.m. EST (WLRN). Quote is the opening of a longer statement quoted by WLRN."
+  },
+  {
+   "id": "house-fl-22",
+   "office": "house",
+   "state": "FL",
+   "district": "22",
+   "winner": "Pia Dandiya",
+   "party": "D",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Lois Frankel (D), moved to the 23rd district",
+   "runner_up": "Casey Askar (R)",
+   "result": {
+    "winner_pct": null,
+    "runner_up_pct": null,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-11-04",
+    "source": "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.wlrn.org/light/government-politics/2026-11-03/elections-congressional-dandiya-frankel-gimenez-mast-south-florida",
+    "date": "2026-11-03",
+    "quote": "I'm not going to Washington to fight with people,",
+    "quote_source": "https://www.wlrn.org/light/government-politics/2026-11-03/elections-congressional-dandiya-frankel-gimenez-mast-south-florida"
+   },
+   "proposals": [
+    {
+     "text": "Work to lower the cost of living and to stand up to corruption in Washington (a stated priority, no specific bills named).",
+     "source": "https://www.wlrn.org/light/government-politics/2026-11-03/elections-congressional-dandiya-frankel-gimenez-mast-south-florida"
+    }
+   ],
+   "themes": [
+    "cost",
+    "corruption"
+   ],
+   "fit": "Democratic hold in a redrawn district Trump would have carried by 10 points in 2024 (Roll Call); one of four Democratic-held seats the new map was expected to flip (WGCU). Dandiya, an educator backed by the DCCC, beat Republican businessman Casey Askar.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
+    "https://www.wlrn.org/light/government-politics/2026-11-03/elections-congressional-dandiya-frankel-gimenez-mast-south-florida",
+    "https://rollcall.com/2026/08/18/florida-rep-cory-mills-loses-primary-as-wasserman-schultz-moskowitz-prevail/"
+   ],
+   "notes": "Vote totals not found in any source the fetch budget allowed; The Green Papers and Wikipedia pages were cut off before this district. Winner from GT Law's election overview. AP call 9:11 p.m. EST (WLRN). Won the Democratic primary 68.57% to 31.43% (Florida Division of Elections primary page). WLRN: her parents immigrated from India to Palm Beach County more than 40 years ago; full election-night line: 'I'm not going to Washington to fight with people,' ... 'I'm going to fight for people.' No campaign issues page was reached (Ballotpedia page failed to load; search budget used up)."
+  },
+  {
+   "id": "house-fl-23",
+   "office": "house",
+   "state": "FL",
+   "district": "23",
+   "winner": "Lois Frankel",
+   "party": "D",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Jared Moskowitz (D), moved to the 25th district",
+   "runner_up": "Deborah Adeimy (R)",
+   "result": {
+    "winner_pct": null,
+    "runner_up_pct": null,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-11-04",
+    "source": "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Democratic hold; Frankel, who represented the old 22nd district, ran in the renumbered 23rd (WLRN).",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
+    "https://www.wlrn.org/light/government-politics/2026-11-03/elections-congressional-dandiya-frankel-gimenez-mast-south-florida"
+   ],
+   "notes": "Vote totals not found in any source the fetch budget allowed; The Green Papers and Wikipedia pages were cut off before this district. Winner from GT Law's election overview. AP call 7:34 p.m. EST (WLRN). Won the Democratic primary with 74.72%."
+  },
+  {
+   "id": "house-fl-24",
+   "office": "house",
+   "state": "FL",
+   "district": "24",
+   "winner": "Oliver Gilbert III",
+   "party": "D",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Frederica Wilson (D), did not seek re-election",
+   "runner_up": "Te Mayonna Brown (R)",
+   "result": {
+    "winner_pct": null,
+    "runner_up_pct": null,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-11-04",
+    "source": "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf"
+   },
+   "special_circumstances": "Won a seven-way Democratic primary with 34.35% over state Sen. Shevrin Jones (31.98%) and former Rep. Kendrick Meek (17.32%) (Florida Division of Elections primary page).",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Open Democratic seat held; Gilbert, described on Wikipedia as a moderate Democrat, won a narrow seven-way primary in a district where the Democratic nomination is considered tantamount to election.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
+    "https://www.wlrn.org/light/government-politics/2026-11-03/elections-congressional-dandiya-frankel-gimenez-mast-south-florida",
+    "https://en.wikipedia.org/wiki/Oliver_Gilbert_III",
+    "https://rollcall.com/2026/08/18/florida-rep-cory-mills-loses-primary-as-wasserman-schultz-moskowitz-prevail/"
+   ],
+   "notes": "Vote totals not found in any source the fetch budget allowed; The Green Papers and Wikipedia pages were cut off before this district. Winner from GT Law's election overview. AP call 7:20 p.m. EST (WLRN). WLRN body text spells his name 'Oliver Gilbert II'; headline, GT Law and the state primary page give 'Oliver G. Gilbert III'. Gilbert is a Miami-Dade County commissioner and former commission chair (WLRN). No victory statement or proposals found in the sources reached; search budget used up before a dedicated search. Runner-up spelled 'Te Mayonna Brown' by GT Law and 'Mayonna Te Brown' by Wikipedia. Gilbert was endorsed by retiring Rep. Frederica Wilson (Wikipedia). Wikipedia reports no 2026 platform."
+  },
+  {
+   "id": "house-fl-25",
+   "office": "house",
+   "state": "FL",
+   "district": "25",
+   "winner": "Jared Moskowitz",
+   "party": "D",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Debbie Wasserman Schultz (D), moved to the 20th district",
+   "runner_up": "Scott Singer (R)",
+   "result": {
+    "winner_pct": null,
+    "runner_up_pct": null,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-11-04",
+    "source": "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "written statement",
+    "url": "https://www.wlrn.org/light/government-politics/2026-11-03/elections-congressional-dandiya-frankel-gimenez-mast-south-florida",
+    "date": "2026-11-03",
+    "quote": "voters want leaders who think for themselves, stand up to extremes",
+    "quote_source": "https://www.wlrn.org/light/government-politics/2026-11-03/elections-congressional-dandiya-frankel-gimenez-mast-south-florida"
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "One of four Democratic-held seats the new map targeted; Moskowitz held a redrawn district Trump won 54-45% in 2024, against the Republican mayor of Boca Raton (WLRN, WGCU).",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
+    "https://www.wlrn.org/light/government-politics/2026-11-03/elections-congressional-dandiya-frankel-gimenez-mast-south-florida",
+    "https://www.wgcu.org/elections/2026-11-04/democrats-hold-ground-in-redrawn-u-s-house-seats-but-gop-avoids-washout"
+   ],
+   "notes": "Vote totals not found in any source the fetch budget allowed; The Green Papers and Wikipedia pages were cut off before this district. Winner from GT Law's election overview. AP call 8:07 p.m. EST (WLRN). Quote is part of a longer statement quoted by WLRN."
+  },
+  {
+   "id": "house-fl-26",
+   "office": "house",
+   "state": "FL",
+   "district": "26",
+   "winner": "Mario Diaz-Balart",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Mario Diaz-Balart (R)",
+   "runner_up": "Nicole Locklin (D)",
+   "result": {
+    "winner_pct": 49.86,
+    "runner_up_pct": 49.12,
+    "winner_votes": 114578,
+    "runner_up_votes": 112874,
+    "status": "unofficial",
+    "as_of": "2026-11-09",
+    "source": "https://www.wlrn.org/light/government-politics/2026-11-09/rep-mario-diaz-balart-reelected-to-congress-in-unexpected-close-race-against-political-newcomer"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "written statement",
+    "url": "https://www.wlrn.org/light/government-politics/2026-11-09/rep-mario-diaz-balart-reelected-to-congress-in-unexpected-close-race-against-political-newcomer",
+    "date": "2026-11-09",
+    "quote": "Thank you",
+    "quote_source": "https://www.wlrn.org/light/government-politics/2026-11-09/rep-mario-diaz-balart-reelected-to-congress-in-unexpected-close-race-against-political-newcomer"
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Republican hold by under one point in late returns (49.9% to 49.1%), after a 70.9% win in 2024 under the earlier map (WGCU; Florida Division of Elections 2024 results).",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.wlrn.org/light/government-politics/2026-11-09/rep-mario-diaz-balart-reelected-to-congress-in-unexpected-close-race-against-political-newcomer",
+    "https://www.wgcu.org/elections/2026-11-04/democrats-hold-ground-in-redrawn-u-s-house-seats-but-gop-avoids-washout",
+    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf"
+   ],
+   "notes": "Figures are the Florida Division of Elections count as reported by WLRN on Nov 9, 2026, before certification; AP called the race Nov 9 at 4:32 p.m. Margin 1,704 votes (0.74%). Third: Deborah Ann Meidinger Hosey (no party) 1.02%. Speech: a post on X reported by WLRN."
+  },
+  {
+   "id": "house-fl-27",
+   "office": "house",
+   "state": "FL",
+   "district": "27",
+   "winner": "Maria Elvira Salazar",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Maria Elvira Salazar (R)",
+   "runner_up": "Eliott Rodriguez (D)",
+   "result": {
+    "winner_pct": null,
+    "runner_up_pct": null,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-11-04",
+    "source": "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Republican hold by about half a point in late returns (50.27% to 49.73%) (WGCU).",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
+    "https://www.wlrn.org/light/government-politics/2026-11-03/elections-congressional-dandiya-frankel-gimenez-mast-south-florida",
+    "https://www.wgcu.org/elections/2026-11-04/democrats-hold-ground-in-redrawn-u-s-house-seats-but-gop-avoids-washout"
+   ],
+   "notes": "Vote totals not found in any source the fetch budget allowed; The Green Papers and Wikipedia pages were cut off before this district. Winner from GT Law's election overview. WGCU reported 50.27% to 49.73% in late election-night returns; final totals not found."
+  },
+  {
+   "id": "house-fl-28",
+   "office": "house",
+   "state": "FL",
+   "district": "28",
+   "winner": "Carlos Gimenez",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Carlos Gimenez (R)",
+   "runner_up": "Phil Ehr (D)",
+   "result": {
+    "winner_pct": null,
+    "runner_up_pct": null,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-11-04",
+    "source": "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "written statement",
+    "url": "https://www.wlrn.org/light/government-politics/2026-11-03/elections-congressional-dandiya-frankel-gimenez-mast-south-florida",
+    "date": "2026-11-03",
+    "quote": "This victory belongs to EVERY single one of you.",
+    "quote_source": "https://www.wlrn.org/light/government-politics/2026-11-03/elections-congressional-dandiya-frankel-gimenez-mast-south-florida"
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Seat held by the incumbent party under Florida's 2026 mid-decade map.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
+    "https://www.wlrn.org/light/government-politics/2026-11-03/elections-congressional-dandiya-frankel-gimenez-mast-south-florida"
+   ],
+   "notes": "Vote totals not found in any source the fetch budget allowed; The Green Papers and Wikipedia pages were cut off before this district. Winner from GT Law's election overview. AP call 7:55 p.m. EST (WLRN)."
+  }
+ ],
+ "gaps": [
+  "Web search budget (shared across agents) ran out after the first few searches, and the shared WebFetch budget was exhausted repeatedly; most Tier 1 speech and proposal searches could not be made.",
+  "Florida House districts 15-28: winners and opponents confirmed from GT Law's post-election overview, WLRN and WGCU, but vote totals were not found for 15-25, 27 and 28 (the Wikipedia and Green Papers pages cut off before these districts; the Florida Division of Elections general-election federal page returned only primary or 2024 results). FL-26 has unofficial Nov 9 totals; FL-27 has only election-night percentages.",
+  "No record could be marked 'confirmed' except the Florida governor's race (read on the Florida Division of Elections 'Official Election Results' page). Alabama figures come from The Green Papers citing the Secretary of State's canvass certified Nov 23, 2026; the Alabama Secretary of State's site was not read.",
+  "FL-07: margin of 1,614 votes (0.497%) is inside Florida's 0.5% automatic machine-recount threshold; whether a recount was held and its result were not established.",
+  "Tier 1 records without a victory speech: governor-al (Tuberville), senate-al (Moore), house-al-01 (Carl), house-fl-02 (Rogers), house-fl-07 (Elijah), house-fl-11 (Strada), house-fl-16 (Gruters), house-fl-19 (Schwartzel), house-fl-24 (Gilbert). Governor-fl has none by site policy.",
+  "Tier 1 records without proposals: senate-fl-special (Moody: campaign site and victory release state only general aims), house-fl-02, house-fl-07, house-fl-11, house-fl-16, house-fl-19, house-fl-24; governor-fl has none by site policy.",
+  "Tier 2 victory-statement and priorities searches were not run for most re-elected incumbents (budget); quotes exist only for FL-20, FL-21, FL-25, FL-26 and FL-28 from WLRN.",
+  "All 28 Florida and 7 Alabama House seats have records (35 House, 2 Senate, 2 governor)."
+ ]
+}

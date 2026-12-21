@@ -1,0 +1,2393 @@
+{
+ "group": "g01-california",
+ "retrieved": "2026-12-21",
+ "states": [
+  "CA"
+ ],
+ "records": [
+  {
+   "id": "governor-ca",
+   "office": "governor",
+   "state": "CA",
+   "district": null,
+   "winner": "Xavier Becerra",
+   "party": "D",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": null,
+   "runner_up": "Steve Hilton (R)",
+   "result": {
+    "winner_pct": 65.7,
+    "runner_up_pct": 34.3,
+    "winner_votes": 8746867,
+    "runner_up_votes": 4574419,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/20-gov.pdf"
+   },
+   "special_circumstances": "Top-two general election",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Democratic hold of the governorship; Becerra beat Republican Steve Hilton 65.7% to 34.3% in the certified count.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": true,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/20-gov.pdf",
+    "https://www.sos.ca.gov/elections/prior-elections/statewide-election-results/general-election-november-3-2026/statement-vote",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election"
+   ],
+   "notes": "Already profiled on the site; speech and proposals not re-researched. previous_holder left null because no fetched page named the outgoing governor in this session; change 'hold' assumes the outgoing governor is a Democrat, which was not checked against a fetched page."
+  },
+  {
+   "id": "house-ca-01",
+   "office": "house",
+   "state": "CA",
+   "district": "1",
+   "winner": "Mike McGuire",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "James Gallagher (R)",
+   "runner_up": "James Gallagher (R)",
+   "result": {
+    "winner_pct": 59.0,
+    "runner_up_pct": 41.0,
+    "winner_votes": 171254,
+    "runner_up_votes": 119107,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": "Rematch of the 2026 special election that Gallagher won",
+   "speech": {
+    "kind": "written statement",
+    "url": "https://krcrtv.com/news/local/mike-mcguire-says-hes-ready-to-work-after-defeating-gallagher-in-1st-district-race",
+    "date": "2026-11-03",
+    "quote": "tired of the constant chaos and an economy that works against them",
+    "quote_source": "https://krcrtv.com/news/local/mike-mcguire-says-hes-ready-to-work-after-defeating-gallagher-in-1st-district-race"
+   },
+   "proposals": [],
+   "themes": [
+    "process"
+   ],
+   "fit": "McGuire unseated Republican James Gallagher, who had held the seat only since a 2026 special election; it is one of five Democratic gains in California under the Proposition 50 map, which Wikipedia says was expected to add about five Democratic seats.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California",
+    "https://norcalpublicmedia.org/20261104102323/news-feed/mike-mcguire-celebrates-north-coast-congressional-victory-in-santa-rosa",
+    "https://krcrtv.com/news/local/mike-mcguire-says-hes-ready-to-work-after-defeating-gallagher-in-1st-district-race",
+    "https://mendovoice.com/2026/11/mcguire-wins-congress-seat-carrying-inland-mendocino-with-63/",
+    "https://rollcall.com/2026/06/10/james-gallagher-sworn-in-to-finish-lamalfas-term-in-the-house/",
+    "https://news.ballotpedia.org/2026/06/15/james-gallagher-takes-office-ending-the-vacancy-in-californias-1st-congressional-district/"
+   ],
+   "notes": "Previous holder James Gallagher (R) won a 2026 special election to finish the term of the late Rep. Doug LaMalfa and was sworn in June 2026 (per Roll Call and Ballotpedia headlines; articles not read). Speech URL is a news report headlined as McGuire celebrating his victory in Santa Rosa (Nov 4); the page could not be read (fetch budget exhausted), so no quote and no proposals. A KRCR report headlined 'Mike McGuire says he's ready to work after defeating Gallagher' also exists, unread. Second pass (Dec 21): KRCR (Nov 3, 2026, 11:08 p.m. Pacific) quotes McGuire's election-night statement; the quote describes voters; he also said he is 'ready to put in the work to deliver for every community in every corner of the Northstate.' KRCR names no specific proposals, only general pledges (help working families, protect health care for millions). The NorCal Public Media page returned a client error and could not be read."
+  },
+  {
+   "id": "house-ca-02",
+   "office": "house",
+   "state": "CA",
+   "district": "2",
+   "winner": "Jared Huffman",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Jared Huffman (D)",
+   "runner_up": "Robin Littau (R)",
+   "result": {
+    "winner_pct": 66.6,
+    "runner_up_pct": 33.4,
+    "winner_votes": 215642,
+    "runner_up_votes": 108117,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+  },
+  {
+   "id": "house-ca-03",
+   "office": "house",
+   "state": "CA",
+   "district": "3",
+   "winner": "Ami Bera",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Ami Bera (D) (redistricted from the 6th district; the 3rd under the old map was held by Kevin Kiley)",
+   "runner_up": "Robb Tucker (R)",
+   "result": {
+    "winner_pct": 58.8,
+    "runner_up_pct": 41.2,
+    "winner_votes": 181785,
+    "runner_up_votes": 127313,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Re-elected incumbent, redistricted from the 6th district (Wikipedia). Under the old map the 3rd was Kevin Kiley's seat; Wikipedia treats this as a Bera hold, not a party change. Statement and priorities not searched (budget exhausted)."
+  },
+  {
+   "id": "house-ca-04",
+   "office": "house",
+   "state": "CA",
+   "district": "4",
+   "winner": "Eric Jones",
+   "party": "D",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Mike Thompson (D)",
+   "runner_up": "Mike Thompson (D)",
+   "result": {
+    "winner_pct": 52.5,
+    "runner_up_pct": 47.5,
+    "winner_votes": 136450,
+    "runner_up_votes": 123386,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": "Top-two general election between two Democrats; Decision Desk HQ projected the race around Nov 12 (headline), Ballotpedia reported it Nov 16",
+   "speech": {
+    "kind": "written statement",
+    "url": "https://davisvanguard.org/2026/11/jones-defeats-thompson-ca04/",
+    "date": "2026-11-14",
+    "quote": "The people of CA-04 have made their voices heard.",
+    "quote_source": "https://davisvanguard.org/2026/11/jones-defeats-thompson-ca04/"
+   },
+   "proposals": [
+    {
+     "text": "Lower utility bills and expand Medicare.",
+     "source": "https://davisvanguard.org/2026/11/jones-defeats-thompson-ca04/"
+    },
+    {
+     "text": "Build housing that working people can afford.",
+     "source": "https://davisvanguard.org/2026/11/jones-defeats-thompson-ca04/"
+    },
+    {
+     "text": "Bar members of Congress from trading individual stocks and set congressional term limits.",
+     "source": "https://kioncentralcoast.com/news/2026/12/08/eric-jones-discusses-priorities-after-victory-in-californias-4th-district-race/"
+    },
+    {
+     "text": "Pass a bipartisan farm bill and cut taxes for working- and middle-class Americans.",
+     "source": "https://kioncentralcoast.com/news/2026/12/08/eric-jones-discusses-priorities-after-victory-in-californias-4th-district-race/"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "cost",
+    "health",
+    "process"
+   ],
+   "fit": "Eric Jones beat a long-serving Democratic incumbent in a Democrat-versus-Democrat general election made possible by California's top-two system; Bloomberg Government reported Thompson as a senior Ways and Means member.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California",
+    "https://api.sos.ca.gov/returns/us-rep/district/4",
+    "https://news.ballotpedia.org/2026/11/16/eric-jones-d-defeated-incumbent-mike-thompson-d-in-the-general-election-for-californias-4th-congressional-district/",
+    "https://localnewsmatters.org/2026/11/14/jones-declares-victory-over-thompson-in-race-for-north-bay-congressional-seat/",
+    "https://news.bgov.com/bloomberg-government-news/senior-ways-and-means-member-thompson-loses-house-seat-ddhq",
+    "https://davisvanguard.org/2026/11/jones-defeats-thompson-ca04/",
+    "https://kioncentralcoast.com/news/2026/12/08/eric-jones-discusses-priorities-after-victory-in-californias-4th-district-race/"
+   ],
+   "notes": "Late call: about nine days after Election Day. Wikipedia (Dec 14 copy) still had no winner marked and listed Thompson as advancing; the certified Statement of Vote and SOS returns show Jones won 136,450 to 123,386. The Nov 9 SOS returns had Jones 90,623 to 82,683. Speech URL is a news report headlined 'Jones declares victory over Thompson' (Nov 14); not read. A Dec 8 KION report headlined 'Eric Jones discusses priorities after victory' exists but could not be read, so no proposals. Bloomberg Government headline describes Thompson as a 'Senior Ways and Means Member'. Second pass (Dec 21): Victory statement quoted by the Davis Vanguard (Nov. 14, 2026; race called Fri. Nov. 13); the article does not say where it was delivered. He also said he takes no corporate PAC, special-interest or foreign money. KION (Dec. 8) adds limits on corporate influence and action on partisan gerrymandering as part of 'the reform work that we have to do in government.' Local News Matters was blocked to the fetcher (robots), so it was not read."
+  },
+  {
+   "id": "house-ca-05",
+   "office": "house",
+   "state": "CA",
+   "district": "5",
+   "winner": "Tom McClintock",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Tom McClintock (R)",
+   "runner_up": "Michael Masuda (D)",
+   "result": {
+    "winner_pct": 55.6,
+    "runner_up_pct": 44.4,
+    "winner_votes": 165205,
+    "runner_up_votes": 132046,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+  },
+  {
+   "id": "house-ca-06",
+   "office": "house",
+   "state": "CA",
+   "district": "6",
+   "winner": "Richard Pan",
+   "party": "D",
+   "incumbent": false,
+   "change": "other",
+   "new_member": true,
+   "previous_holder": "Kevin Kiley (NPP/independent) (redistricted from the 3rd district)",
+   "runner_up": "Kevin Kiley (I)",
+   "result": {
+    "winner_pct": 58.9,
+    "runner_up_pct": 41.1,
+    "winner_votes": 164078,
+    "runner_up_votes": 114581,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [
+    "process"
+   ],
+   "fit": "Pan defeated Kevin Kiley, who ran without party preference after being redistricted from the 3rd district; Wikipedia records it as a Democratic gain under the Proposition 50 map.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California",
+    "https://api.sos.ca.gov/returns/us-rep/district/6"
+   ],
+   "notes": "change set to 'other': Wikipedia calls it a 'Democratic gain', but the defeated incumbent was on the ballot as No Party Preference (SOS returns) and listed as Independent by Wikipedia. Why Kiley ran as NPP, and whether he left the Republican Party, could not be checked (search budget exhausted). Speech and proposals not researched: the shared web search budget (200 per turn) and web fetch budget (400 per hour) ran out across all agents before this seat was reached."
+  },
+  {
+   "id": "house-ca-07",
+   "office": "house",
+   "state": "CA",
+   "district": "7",
+   "winner": "Doris Matsui",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Doris Matsui (D)",
+   "runner_up": "Mai Vang (D)",
+   "result": {
+    "winner_pct": 52.1,
+    "runner_up_pct": 47.9,
+    "winner_votes": 133564,
+    "runner_up_votes": 122591,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": "Top-two general election between two Democrats",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California",
+    "https://api.sos.ca.gov/returns/us-rep/district/7"
+   ],
+   "notes": "Top-two race between two Democrats; Wikipedia (Dec 14 copy) had no winner marked, certified results show Matsui won 52.1% to 47.9% over Mai Vang. Statement and priorities not searched (budget exhausted)."
+  },
+  {
+   "id": "house-ca-08",
+   "office": "house",
+   "state": "CA",
+   "district": "8",
+   "winner": "John Garamendi",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "John Garamendi (D)",
+   "runner_up": "Rudy Recile (R)",
+   "result": {
+    "winner_pct": 73.6,
+    "runner_up_pct": 26.4,
+    "winner_votes": 192695,
+    "runner_up_votes": 68960,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+  },
+  {
+   "id": "house-ca-09",
+   "office": "house",
+   "state": "CA",
+   "district": "9",
+   "winner": "Josh Harder",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Josh Harder (D)",
+   "runner_up": "John McBride (R)",
+   "result": {
+    "winner_pct": 67.3,
+    "runner_up_pct": 32.7,
+    "winner_votes": 145403,
+    "runner_up_votes": 70686,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+  },
+  {
+   "id": "house-ca-10",
+   "office": "house",
+   "state": "CA",
+   "district": "10",
+   "winner": "Mark DeSaulnier",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Mark DeSaulnier (D)",
+   "runner_up": "Jeff Frese (R)",
+   "result": {
+    "winner_pct": 69.8,
+    "runner_up_pct": 30.2,
+    "winner_votes": 219937,
+    "runner_up_votes": 95073,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+  },
+  {
+   "id": "house-ca-11",
+   "office": "house",
+   "state": "CA",
+   "district": "11",
+   "winner": "Scott Wiener",
+   "party": "D",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Nancy Pelosi (D) (retired)",
+   "runner_up": "Connie Chan (D)",
+   "result": {
+    "winner_pct": 53.3,
+    "runner_up_pct": 46.7,
+    "winner_votes": 161057,
+    "runner_up_votes": 141136,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": "Top-two general election between two Democrats",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [
+    "process"
+   ],
+   "fit": "Open seat after Nancy Pelosi retired; decided in a Democrat-versus-Democrat top-two general election.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Wikipedia lists Pelosi as retired. Speech and proposals not researched: the shared web search budget (200 per turn) and web fetch budget (400 per hour) ran out across all agents before this seat was reached."
+  },
+  {
+   "id": "house-ca-12",
+   "office": "house",
+   "state": "CA",
+   "district": "12",
+   "winner": "Lateefah Simon",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Lateefah Simon (D)",
+   "runner_up": "Jamie Joyce (D)",
+   "result": {
+    "winner_pct": 80.4,
+    "runner_up_pct": 19.6,
+    "winner_votes": 207333,
+    "runner_up_votes": 50519,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": "Top-two general election between two Democrats",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+  },
+  {
+   "id": "house-ca-13",
+   "office": "house",
+   "state": "CA",
+   "district": "13",
+   "winner": "Adam Gray",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Adam Gray (D)",
+   "runner_up": "Kevin Lincoln (R)",
+   "result": {
+    "winner_pct": 62.9,
+    "runner_up_pct": 37.1,
+    "winner_votes": 110254,
+    "runner_up_votes": 65137,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+  },
+  {
+   "id": "house-ca-14",
+   "office": "house",
+   "state": "CA",
+   "district": "14",
+   "winner": "Aisha Wahab",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Aisha Wahab (D)",
+   "runner_up": "Melissa Hernandez (D)",
+   "result": {
+    "winner_pct": 57.6,
+    "runner_up_pct": 42.4,
+    "winner_votes": 122451,
+    "runner_up_votes": 90268,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": "Top-two general election between two Democrats",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [
+    "process"
+   ],
+   "fit": "Wahab, first elected in a 2026 special election per Wikipedia, won a full term against another Democrat in the top-two general election.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Aisha Wahab is listed by Wikipedia as first elected in a 2026 special election; special election details not read. incumbent set true because she held the seat at the time of the election; tier set to 1 because she entered Congress in 2026. Speech and proposals not researched: the shared web search budget (200 per turn) and web fetch budget (400 per hour) ran out across all agents before this seat was reached."
+  },
+  {
+   "id": "house-ca-15",
+   "office": "house",
+   "state": "CA",
+   "district": "15",
+   "winner": "Kevin Mullin",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Kevin Mullin (D)",
+   "runner_up": "Charles Hoelter (R)",
+   "result": {
+    "winner_pct": 80.0,
+    "runner_up_pct": 20.0,
+    "winner_votes": 197189,
+    "runner_up_votes": 49435,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+  },
+  {
+   "id": "house-ca-16",
+   "office": "house",
+   "state": "CA",
+   "district": "16",
+   "winner": "Sam Liccardo",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Sam Liccardo (D)",
+   "runner_up": "Peter Sundin Soulé (R)",
+   "result": {
+    "winner_pct": 78.0,
+    "runner_up_pct": 22.0,
+    "winner_votes": 219865,
+    "runner_up_votes": 62052,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+  },
+  {
+   "id": "house-ca-17",
+   "office": "house",
+   "state": "CA",
+   "district": "17",
+   "winner": "Ro Khanna",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Ro Khanna (D)",
+   "runner_up": "Ritesh Tandon (R)",
+   "result": {
+    "winner_pct": 72.8,
+    "runner_up_pct": 27.2,
+    "winner_votes": 154671,
+    "runner_up_votes": 57881,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+  },
+  {
+   "id": "house-ca-18",
+   "office": "house",
+   "state": "CA",
+   "district": "18",
+   "winner": "Zoe Lofgren",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Zoe Lofgren (D)",
+   "runner_up": "Shane Lewis (R)",
+   "result": {
+    "winner_pct": 73.1,
+    "runner_up_pct": 26.9,
+    "winner_votes": 146385,
+    "runner_up_votes": 53856,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+  },
+  {
+   "id": "house-ca-19",
+   "office": "house",
+   "state": "CA",
+   "district": "19",
+   "winner": "Jimmy Panetta",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Jimmy Panetta (D)",
+   "runner_up": "Peter Coe Verbica (R)",
+   "result": {
+    "winner_pct": 72.1,
+    "runner_up_pct": 27.9,
+    "winner_votes": 225646,
+    "runner_up_votes": 87508,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+  },
+  {
+   "id": "house-ca-20",
+   "office": "house",
+   "state": "CA",
+   "district": "20",
+   "winner": "Vince Fong",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Vince Fong (R)",
+   "runner_up": "Sandra Van Scotter (D)",
+   "result": {
+    "winner_pct": 61.0,
+    "runner_up_pct": 39.0,
+    "winner_votes": 154547,
+    "runner_up_votes": 98765,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+  },
+  {
+   "id": "house-ca-21",
+   "office": "house",
+   "state": "CA",
+   "district": "21",
+   "winner": "Jim Costa",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Jim Costa (D)",
+   "runner_up": "Kyle Kirkland (R)",
+   "result": {
+    "winner_pct": 65.1,
+    "runner_up_pct": 34.9,
+    "winner_votes": 111199,
+    "runner_up_votes": 59547,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+  },
+  {
+   "id": "house-ca-22",
+   "office": "house",
+   "state": "CA",
+   "district": "22",
+   "winner": "Randy Villegas",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "David G. Valadao (R)",
+   "runner_up": "David G. Valadao (R)",
+   "result": {
+    "winner_pct": 68.2,
+    "runner_up_pct": 31.8,
+    "winner_votes": 103976,
+    "runner_up_votes": 48471,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": "AP called the race Nov 4",
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.kqed.org/news/12108542/randy-villegas-flips-highly-contested-central-valley-congressional-seat",
+    "date": null,
+    "quote": "A lot of people wrote us off.",
+    "quote_source": "https://www.kqed.org/news/12108542/randy-villegas-flips-highly-contested-central-valley-congressional-seat"
+   },
+   "proposals": [
+    {
+     "text": "Work to reverse the health-care cuts in the 2025 federal budget law and restore funding for Medicaid, SNAP and WIC.",
+     "source": "https://www.kqed.org/news/12108542/randy-villegas-flips-highly-contested-central-valley-congressional-seat"
+    },
+    {
+     "text": "Refuse campaign money from corporate political action committees.",
+     "source": "https://www.kqed.org/news/12108542/randy-villegas-flips-highly-contested-central-valley-congressional-seat"
+    },
+    {
+     "text": "Push for health care for all, lower costs and changes to immigration policy.",
+     "source": "https://www.kqed.org/news/12108542/randy-villegas-flips-highly-contested-central-valley-congressional-seat"
+    }
+   ],
+   "themes": [
+    "health",
+    "left",
+    "process"
+   ],
+   "fit": "A Democratic flip of a seat redrawn under Proposition 50; Ballotpedia, citing Inside Elections, says the new district voted for Trump by 2 points in 2024. KQED reports Villegas, a political newcomer endorsed by Bernie Sanders and Alexandria Ocasio-Cortez, beat a Republican backed by Speaker Mike Johnson.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California",
+    "https://api.sos.ca.gov/returns/us-rep/district/22",
+    "https://www.kqed.org/news/12108542/randy-villegas-flips-highly-contested-central-valley-congressional-seat",
+    "https://news.ballotpedia.org/2026/11/06/randy-villegas-d-defeated-incumbent-david-valadao-r-in-the-general-election-for-californias-22nd-congressional-district/",
+    "https://abc30.com/post/randy-villegas-defeats-david-valadao-californias-22nd-congressional-district/20016270/",
+    "https://www.aljazeera.com/news/2026/11/4/democratic-progressive-wing-notches-win-in-california-central-valley",
+    "https://gvwire.com/2026/11/04/randy-villegas-a-progressive-democrat-ousts-a-gop-incumbent-in-california/"
+   ],
+   "notes": "Quote is from KQED's report of his remarks to supporters; KQED does not give the date of the remarks (article dated Nov 5). The 68.2% to 31.8% certified margin is much wider than a district Ballotpedia describes as Trump +2 in 2024; the SOS district returns (100% reporting, Dec 3) and the certified Statement of Vote agree on 103,976 to 48,471, so the figure is recorded as certified, but it is worth a second look. Al Jazeera headline frames it as a win for the Democratic progressive wing. Ballotpedia reports fundraising of $6.33M (Valadao) and $5.94M (Villegas) as of Nov 2."
+  },
+  {
+   "id": "house-ca-23",
+   "office": "house",
+   "state": "CA",
+   "district": "23",
+   "winner": "Jay Obernolte",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Jay Obernolte (R)",
+   "runner_up": "Tessa Lynn Hodge (D)",
+   "result": {
+    "winner_pct": 50.7,
+    "runner_up_pct": 49.3,
+    "winner_votes": 110243,
+    "runner_up_votes": 107332,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": "Closest California House race: margin 2,911 votes",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California",
+    "https://api.sos.ca.gov/returns/us-rep/district/23"
+   ],
+   "notes": "Republican hold by 50.7% to 49.3%; Wikipedia (Dec 14 copy) had no winner marked. Statement and priorities not searched (budget exhausted)."
+  },
+  {
+   "id": "house-ca-24",
+   "office": "house",
+   "state": "CA",
+   "district": "24",
+   "winner": "Salud Carbajal",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Salud Carbajal (D)",
+   "runner_up": "Bob Smith (R)",
+   "result": {
+    "winner_pct": 66.6,
+    "runner_up_pct": 33.4,
+    "winner_votes": 199086,
+    "runner_up_votes": 100038,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+  },
+  {
+   "id": "house-ca-25",
+   "office": "house",
+   "state": "CA",
+   "district": "25",
+   "winner": "Raul Ruiz",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Raul Ruiz (D)",
+   "runner_up": "Joe Males (R)",
+   "result": {
+    "winner_pct": 66.2,
+    "runner_up_pct": 33.8,
+    "winner_votes": 147841,
+    "runner_up_votes": 75646,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+  },
+  {
+   "id": "house-ca-26",
+   "office": "house",
+   "state": "CA",
+   "district": "26",
+   "winner": "Jacqui Irwin",
+   "party": "D",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Julia Brownley (D) (retired)",
+   "runner_up": "Sam Gallucci (R)",
+   "result": {
+    "winner_pct": 63.5,
+    "runner_up_pct": 36.5,
+    "winner_votes": 178908,
+    "runner_up_votes": 102880,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Open Democratic seat after Julia Brownley retired; held by the Democrats.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California",
+    "https://en.wikipedia.org/wiki/Jacqui_Irwin",
+    "https://keyt.com/news/ventura-county/2026/01/08/assemblymember-jacqui-irwin-announces-congressional-campaign-thursday/"
+   ],
+   "notes": "Wikipedia lists Brownley as retired. Speech and proposals not researched: the shared web search budget (200 per turn) and web fetch budget (400 per hour) ran out across all agents before this seat was reached. Second pass (Dec 21): No victory statement or specific proposals found. KEYT's launch story (Jan. 2026) gives only general aims: public safety, affordability, Ventura County needs, and opposing the Trump administration. CHECK THE RUNNER-UP: Wikipedia's Jacqui Irwin article says she faced Republican Sam Gallucci in November, but its general-election table lists Ted Nordblum (R) with 102,880 votes (36.51%) to Irwin's 178,908 (63.49%). Confirm against the Secretary of State's Statement of Vote before publishing."
+  },
+  {
+   "id": "house-ca-27",
+   "office": "house",
+   "state": "CA",
+   "district": "27",
+   "winner": "George Whitesides",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "George Whitesides (D)",
+   "runner_up": "Jason Gibbs (R)",
+   "result": {
+    "winner_pct": 64.2,
+    "runner_up_pct": 35.8,
+    "winner_votes": 149275,
+    "runner_up_votes": 83173,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+  },
+  {
+   "id": "house-ca-28",
+   "office": "house",
+   "state": "CA",
+   "district": "28",
+   "winner": "Judy Chu",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Judy Chu (D)",
+   "runner_up": "April A. Verlato (R)",
+   "result": {
+    "winner_pct": 69.6,
+    "runner_up_pct": 30.4,
+    "winner_votes": 181814,
+    "runner_up_votes": 79434,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+  },
+  {
+   "id": "house-ca-29",
+   "office": "house",
+   "state": "CA",
+   "district": "29",
+   "winner": "Luz Maria Rivas",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Luz Maria Rivas (D)",
+   "runner_up": "Angélica María Dueñas (D)",
+   "result": {
+    "winner_pct": 57.3,
+    "runner_up_pct": 42.7,
+    "winner_votes": 100276,
+    "runner_up_votes": 74848,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": "Top-two general election between two Democrats",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+  },
+  {
+   "id": "house-ca-30",
+   "office": "house",
+   "state": "CA",
+   "district": "30",
+   "winner": "Laura Friedman",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Laura Friedman (D)",
+   "runner_up": "Scott Alan Meyers (R)",
+   "result": {
+    "winner_pct": 77.6,
+    "runner_up_pct": 22.4,
+    "winner_votes": 201946,
+    "runner_up_votes": 58184,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+  },
+  {
+   "id": "house-ca-31",
+   "office": "house",
+   "state": "CA",
+   "district": "31",
+   "winner": "Gil Cisneros",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Gil Cisneros (D)",
+   "runner_up": "Eric Ching (R)",
+   "result": {
+    "winner_pct": 66.4,
+    "runner_up_pct": 33.6,
+    "winner_votes": 158697,
+    "runner_up_votes": 80246,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+  },
+  {
+   "id": "house-ca-32",
+   "office": "house",
+   "state": "CA",
+   "district": "32",
+   "winner": "Brad Sherman",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Brad Sherman (D)",
+   "runner_up": "Larry Thompson (R)",
+   "result": {
+    "winner_pct": 67.1,
+    "runner_up_pct": 32.9,
+    "winner_votes": 185497,
+    "runner_up_votes": 90851,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+  },
+  {
+   "id": "house-ca-33",
+   "office": "house",
+   "state": "CA",
+   "district": "33",
+   "winner": "Pete Aguilar",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Pete Aguilar (D)",
+   "runner_up": "Stephanie M. Vargas (R)",
+   "result": {
+    "winner_pct": 69.1,
+    "runner_up_pct": 30.9,
+    "winner_votes": 141703,
+    "runner_up_votes": 63464,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+  },
+  {
+   "id": "house-ca-34",
+   "office": "house",
+   "state": "CA",
+   "district": "34",
+   "winner": "Angela Gonzales-Torres",
+   "party": "D",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Jimmy Gomez (D)",
+   "runner_up": "Jimmy Gomez (D)",
+   "result": {
+    "winner_pct": 62.2,
+    "runner_up_pct": 37.8,
+    "winner_votes": 108818,
+    "runner_up_votes": 66121,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": "Top-two general election between two Democrats",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [
+    "process"
+   ],
+   "fit": "Angela Gonzales-Torres unseated Democratic incumbent Jimmy Gomez in a Democrat-versus-Democrat top-two general election, winning 62.2% to 37.8%.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Speech and proposals not researched: the shared web search budget (200 per turn) and web fetch budget (400 per hour) ran out across all agents before this seat was reached."
+  },
+  {
+   "id": "house-ca-35",
+   "office": "house",
+   "state": "CA",
+   "district": "35",
+   "winner": "Norma J. Torres",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Norma J. Torres (D)",
+   "runner_up": "Mike Cargile (R)",
+   "result": {
+    "winner_pct": 66.9,
+    "runner_up_pct": 33.1,
+    "winner_votes": 142175,
+    "runner_up_votes": 70313,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+  },
+  {
+   "id": "house-ca-36",
+   "office": "house",
+   "state": "CA",
+   "district": "36",
+   "winner": "Ted W. Lieu",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Ted W. Lieu (D)",
+   "runner_up": "Houston Brignano (R)",
+   "result": {
+    "winner_pct": 73.0,
+    "runner_up_pct": 27.0,
+    "winner_votes": 224286,
+    "runner_up_votes": 82807,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+  },
+  {
+   "id": "house-ca-37",
+   "office": "house",
+   "state": "CA",
+   "district": "37",
+   "winner": "Sydney Kamlager-Dove",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Sydney Kamlager-Dove (D)",
+   "runner_up": "Samantha Mota (D)",
+   "result": {
+    "winner_pct": 60.8,
+    "runner_up_pct": 39.2,
+    "winner_votes": 111732,
+    "runner_up_votes": 72112,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": "Top-two general election between two Democrats",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+  },
+  {
+   "id": "house-ca-38",
+   "office": "house",
+   "state": "CA",
+   "district": "38",
+   "winner": "Hilda Solis",
+   "party": "D",
+   "incumbent": false,
+   "change": "other",
+   "new_member": true,
+   "previous_holder": null,
+   "runner_up": "Pedro Antonio Casas (R)",
+   "result": {
+    "winner_pct": 67.5,
+    "runner_up_pct": 32.5,
+    "winner_votes": 145577,
+    "runner_up_votes": 70233,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [
+    "process"
+   ],
+   "fit": "Wikipedia lists the 38th as a new seat under the Proposition 50 map with no incumbent, recorded as a Democratic gain.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "change set to 'other': no incumbent ('None (new seat)' per Wikipedia); Wikipedia calls it a Democratic gain. Linda Sánchez, who held the old 38th, ran in the 41st. Speech and proposals not researched: the shared web search budget (200 per turn) and web fetch budget (400 per hour) ran out across all agents before this seat was reached."
+  },
+  {
+   "id": "house-ca-39",
+   "office": "house",
+   "state": "CA",
+   "district": "39",
+   "winner": "Mark Takano",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Mark Takano (D)",
+   "runner_up": "Steve Manos (R)",
+   "result": {
+    "winner_pct": 69.5,
+    "runner_up_pct": 30.5,
+    "winner_votes": 138279,
+    "runner_up_votes": 60690,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+  },
+  {
+   "id": "house-ca-40",
+   "office": "house",
+   "state": "CA",
+   "district": "40",
+   "winner": "Ken Calvert",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Young Kim (R) (Ken Calvert was redistricted here from the 41st district; member-versus-member race)",
+   "runner_up": "Young Kim (R)",
+   "result": {
+    "winner_pct": 52.5,
+    "runner_up_pct": 47.5,
+    "winner_votes": 132519,
+    "runner_up_votes": 120100,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": "Member-versus-member race between two Republican incumbents after redistricting",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Two Republican incumbents were drawn into one district by the Proposition 50 map; Calvert beat Young Kim 52.5% to 47.5%.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California",
+    "https://api.sos.ca.gov/returns/us-rep/district/40"
+   ],
+   "notes": "Calvert was redistricted from the 41st (Wikipedia). incumbent=true because he was a sitting member; the old 40th was Young Kim's seat. Wikipedia's Dec 14 copy lists this race in two inconsistent rows. Statement and priorities not searched (budget exhausted)."
+  },
+  {
+   "id": "house-ca-41",
+   "office": "house",
+   "state": "CA",
+   "district": "41",
+   "winner": "Linda Sánchez",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Linda Sánchez (D) (redistricted from the 38th district)",
+   "runner_up": "Mitch Clemmons (R)",
+   "result": {
+    "winner_pct": 67.6,
+    "runner_up_pct": 32.4,
+    "winner_votes": 171380,
+    "runner_up_votes": 82171,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Re-elected incumbent, redistricted from the 38th district (Wikipedia). Under the old map the 41st was Ken Calvert's seat. Statement and priorities not searched (budget exhausted)."
+  },
+  {
+   "id": "house-ca-42",
+   "office": "house",
+   "state": "CA",
+   "district": "42",
+   "winner": "Robert Garcia",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Robert Garcia (D)",
+   "runner_up": "Brian Burley (R)",
+   "result": {
+    "winner_pct": 62.0,
+    "runner_up_pct": 38.0,
+    "winner_votes": 175594,
+    "runner_up_votes": 107784,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+  },
+  {
+   "id": "house-ca-43",
+   "office": "house",
+   "state": "CA",
+   "district": "43",
+   "winner": "Maxine Waters",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Maxine Waters (D)",
+   "runner_up": "Cristian Morales (R)",
+   "result": {
+    "winner_pct": 83.0,
+    "runner_up_pct": 17.0,
+    "winner_votes": 156332,
+    "runner_up_votes": 32080,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+  },
+  {
+   "id": "house-ca-44",
+   "office": "house",
+   "state": "CA",
+   "district": "44",
+   "winner": "Nanette Diaz Barragán",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Nanette Diaz Barragán (D)",
+   "runner_up": "Genevieve Angel (R)",
+   "result": {
+    "winner_pct": 81.8,
+    "runner_up_pct": 18.2,
+    "winner_votes": 149033,
+    "runner_up_votes": 33216,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+  },
+  {
+   "id": "house-ca-45",
+   "office": "house",
+   "state": "CA",
+   "district": "45",
+   "winner": "Derek Tran",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Derek Tran (D)",
+   "runner_up": "Chuong V. Vo (R)",
+   "result": {
+    "winner_pct": 61.0,
+    "runner_up_pct": 39.0,
+    "winner_votes": 152017,
+    "runner_up_votes": 97111,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+  },
+  {
+   "id": "house-ca-46",
+   "office": "house",
+   "state": "CA",
+   "district": "46",
+   "winner": "Lou Correa",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Lou Correa (D)",
+   "runner_up": "David Pan (R)",
+   "result": {
+    "winner_pct": 71.6,
+    "runner_up_pct": 28.4,
+    "winner_votes": 139833,
+    "runner_up_votes": 55585,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+  },
+  {
+   "id": "house-ca-47",
+   "office": "house",
+   "state": "CA",
+   "district": "47",
+   "winner": "Dave Min",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Dave Min (D)",
+   "runner_up": "Jenny Rae Le Roux (R)",
+   "result": {
+    "winner_pct": 58.6,
+    "runner_up_pct": 41.4,
+    "winner_votes": 167221,
+    "runner_up_votes": 118186,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+  },
+  {
+   "id": "house-ca-48",
+   "office": "house",
+   "state": "CA",
+   "district": "48",
+   "winner": "Marni von Wilpert",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Darrell Issa (R) (retired)",
+   "runner_up": "Jim Desmond (R)",
+   "result": {
+    "winner_pct": 59.9,
+    "runner_up_pct": 40.1,
+    "winner_votes": 168837,
+    "runner_up_votes": 113040,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Stop the proposed Golden Pacific Powerlink project.",
+     "source": "https://marnivonwilpert.com/"
+    },
+    {
+     "text": "Repeal the Trump administration's tariffs.",
+     "source": "https://marnivonwilpert.com/"
+    },
+    {
+     "text": "Lower the cost of food, fuel and housing, and protect Social Security and affordable health care.",
+     "source": "https://marnivonwilpert.com/"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "cost",
+    "health",
+    "process"
+   ],
+   "fit": "Open Republican seat after Darrell Issa retired; a Democratic gain under the Proposition 50 map.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California",
+    "https://marnivonwilpert.com/",
+    "https://www.marnivonwilpert.com/issues"
+   ],
+   "notes": "Wikipedia: 'Incumbent retired. Democratic gain.' Speech and proposals not researched: the shared web search budget (200 per turn) and web fetch budget (400 per hour) ran out across all agents before this seat was reached. Second pass (Dec 21): Proposals are the priority list on her campaign home page (latest dated items there are Sept-Oct 2026 press releases); the page names no bills and the issues page (www.marnivonwilpert.com/issues) was not opened. No victory statement on the campaign site. Wikipedia and Ballotpedia stored copies predate the election (Ballotpedia: no Candidate Connection survey). Wikipedia lists an LGBTQ+ Victory Fund endorsement in the primary; no 'first' was stated in any page read, so none is claimed."
+  },
+  {
+   "id": "house-ca-49",
+   "office": "house",
+   "state": "CA",
+   "district": "49",
+   "winner": "Mike Levin",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Mike Levin (D)",
+   "runner_up": "Armen Kurdian (R)",
+   "result": {
+    "winner_pct": 59.6,
+    "runner_up_pct": 40.4,
+    "winner_votes": 193328,
+    "runner_up_votes": 131103,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+  },
+  {
+   "id": "house-ca-50",
+   "office": "house",
+   "state": "CA",
+   "district": "50",
+   "winner": "Scott Peters",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Scott Peters (D)",
+   "runner_up": "Steve Cohen (R)",
+   "result": {
+    "winner_pct": 63.8,
+    "runner_up_pct": 36.2,
+    "winner_votes": 198487,
+    "runner_up_votes": 112655,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+  },
+  {
+   "id": "house-ca-51",
+   "office": "house",
+   "state": "CA",
+   "district": "51",
+   "winner": "Sara Jacobs",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Sara Jacobs (D)",
+   "runner_up": "Ricardo Cabrera (R)",
+   "result": {
+    "winner_pct": 66.3,
+    "runner_up_pct": 33.7,
+    "winner_votes": 193383,
+    "runner_up_votes": 98421,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+  },
+  {
+   "id": "house-ca-52",
+   "office": "house",
+   "state": "CA",
+   "district": "52",
+   "winner": "Juan Vargas",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Juan Vargas (D)",
+   "runner_up": "Jeff Belle (R)",
+   "result": {
+    "winner_pct": 71.9,
+    "runner_up_pct": 28.1,
+    "winner_votes": 159362,
+    "runner_up_votes": 62400,
+    "status": "certified",
+    "as_of": "2026-12-11",
+    "source": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
+    "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+   ],
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+  }
+ ],
+ "gaps": [
+  "Web search budget (200 per turn, shared by all agents) and web fetch budget (400 per hour, shared) ran out early in this run. Only the certified results, a few SOS district returns, Wikipedia's district table, and two news articles (KQED and Ballotpedia on CA-22) were read.",
+  "Tier 1 records missing speech and proposals: CA-1 McGuire, CA-4 Jones (URLs of unread reports given), CA-6 Pan, CA-11 Wiener, CA-14 Wahab, CA-26 Irwin, CA-34 Gonzales-Torres, CA-38 Solis, CA-48 von Wilpert. Only CA-22 Villegas has a quote and proposals.",
+  "No Tier 2 victory statements or priorities were searched (42 seats).",
+  "No historic firsts were checked; none recorded.",
+  "No U.S. Senate race in California in 2026: the Secretary of State's certified Statement of Vote lists results for governor, other statewide offices, U.S. Representative, legislature and ballot measures, and no U.S. Senate contest. No senate record written.",
+  "Kevin Kiley's change to No Party Preference (CA-6) is not explained by any page read.",
+  "Outgoing governor (previous_holder for governor-ca) not confirmed from a fetched page.",
+  "The certified PDF's district labels are printed out of order in extracted text; candidate pairs were matched to district numbers using Wikipedia's table and confirmed against SOS district returns for districts 4, 6, 7, 22, 23 and 40. Other districts rely on the candidate pairing matching Wikipedia.",
+  "All 52 House seats have a record (52 of 52)."
+ ]
+}

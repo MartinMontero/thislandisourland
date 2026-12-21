@@ -1,0 +1,1926 @@
+{
+ "group": "g08-ga-nc-sc",
+ "retrieved": "2026-12-21",
+ "states": [
+  "GA",
+  "NC",
+  "SC"
+ ],
+ "records": [
+  {
+   "id": "house-ga-01",
+   "office": "house",
+   "state": "GA",
+   "district": "1",
+   "winner": "Jim Kingston",
+   "party": "R",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Buddy Carter (R)",
+   "runner_up": "Amanda Hollowell (D)",
+   "result": {
+    "winner_pct": 51.4,
+    "runner_up_pct": 48.6,
+    "winner_votes": 140266,
+    "runner_up_votes": 132611,
+    "status": "certified",
+    "as_of": "2026-11-20",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia"
+   },
+   "special_circumstances": "Opponent Amanda Hollowell won the June 16, 2026 Democratic primary runoff.",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Open seat left by Buddy Carter (R), who ran for Senate; Republicans held it with about 51.4% (Wikipedia figures), one of the closer Georgia results. Democrat Amanda Hollowell won a June 16 primary runoff to be the nominee.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia",
+    "https://www.fox5atlanta.com/news/map-u-s-house-races-georgia-election-results-ap",
+    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/"
+   ],
+   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. AP call recorded by FOX 5 Atlanta. Open seat. Victory speech and proposals not researched: this session's shared web-fetch and web-search budgets ran out (see gaps)."
+  },
+  {
+   "id": "house-ga-02",
+   "office": "house",
+   "state": "GA",
+   "district": "2",
+   "winner": "Sanford Bishop",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Sanford Bishop (D)",
+   "runner_up": "Matt Day (R)",
+   "result": {
+    "winner_pct": 60.81,
+    "runner_up_pct": 39.19,
+    "winner_votes": 148422,
+    "runner_up_votes": 95638,
+    "status": "certified",
+    "as_of": "2026-11-20",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Georgia's 14 seats kept the same 9 R, 5 D split in 2026 (FOX 5 Atlanta, citing AP), even as Democrats won the governor's and Senate races and gained House seats nationally.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia",
+    "https://www.fox5atlanta.com/news/map-u-s-house-races-georgia-election-results-ap",
+    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/"
+   ],
+   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. AP call recorded by FOX 5 Atlanta."
+  },
+  {
+   "id": "house-ga-03",
+   "office": "house",
+   "state": "GA",
+   "district": "3",
+   "winner": "Brian Jack",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Brian Jack (R)",
+   "runner_up": "Maura Keller (D)",
+   "result": {
+    "winner_pct": 58.6,
+    "runner_up_pct": 41.4,
+    "winner_votes": 188624,
+    "runner_up_votes": 133240,
+    "status": "certified",
+    "as_of": "2026-11-20",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Georgia's 14 seats kept the same 9 R, 5 D split in 2026 (FOX 5 Atlanta, citing AP), even as Democrats won the governor's and Senate races and gained House seats nationally.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia",
+    "https://www.fox5atlanta.com/news/map-u-s-house-races-georgia-election-results-ap",
+    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/"
+   ],
+   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. AP call recorded by FOX 5 Atlanta."
+  },
+  {
+   "id": "house-ga-04",
+   "office": "house",
+   "state": "GA",
+   "district": "4",
+   "winner": "Hank Johnson",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Hank Johnson (D)",
+   "runner_up": "James Duffie (R)",
+   "result": {
+    "winner_pct": 82.64,
+    "runner_up_pct": 17.36,
+    "winner_votes": 217340,
+    "runner_up_votes": 45644,
+    "status": "certified",
+    "as_of": "2026-11-20",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Georgia's 14 seats kept the same 9 R, 5 D split in 2026 (FOX 5 Atlanta, citing AP), even as Democrats won the governor's and Senate races and gained House seats nationally.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia",
+    "https://www.fox5atlanta.com/news/map-u-s-house-races-georgia-election-results-ap",
+    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/"
+   ],
+   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. AP call recorded by FOX 5 Atlanta."
+  },
+  {
+   "id": "house-ga-05",
+   "office": "house",
+   "state": "GA",
+   "district": "5",
+   "winner": "Nikema Williams",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Nikema Williams (D)",
+   "runner_up": "John Salvesen (R)",
+   "result": {
+    "winner_pct": 90.2,
+    "runner_up_pct": 9.8,
+    "winner_votes": 274922,
+    "runner_up_votes": 29862,
+    "status": "certified",
+    "as_of": "2026-11-20",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Georgia's 14 seats kept the same 9 R, 5 D split in 2026 (FOX 5 Atlanta, citing AP), even as Democrats won the governor's and Senate races and gained House seats nationally.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia",
+    "https://www.fox5atlanta.com/news/map-u-s-house-races-georgia-election-results-ap",
+    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/"
+   ],
+   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. AP call recorded by FOX 5 Atlanta."
+  },
+  {
+   "id": "house-ga-06",
+   "office": "house",
+   "state": "GA",
+   "district": "6",
+   "winner": "Lucy McBath",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Lucy McBath (D)",
+   "runner_up": "Kevin Martin (R)",
+   "result": {
+    "winner_pct": 80.89,
+    "runner_up_pct": 19.11,
+    "winner_votes": 264024,
+    "runner_up_votes": 62379,
+    "status": "certified",
+    "as_of": "2026-11-20",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Georgia's 14 seats kept the same 9 R, 5 D split in 2026 (FOX 5 Atlanta, citing AP), even as Democrats won the governor's and Senate races and gained House seats nationally.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia",
+    "https://www.fox5atlanta.com/news/map-u-s-house-races-georgia-election-results-ap",
+    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/"
+   ],
+   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. AP call recorded by FOX 5 Atlanta."
+  },
+  {
+   "id": "house-ga-07",
+   "office": "house",
+   "state": "GA",
+   "district": "7",
+   "winner": "Rich McCormick",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Rich McCormick (R)",
+   "runner_up": "Anthony Kozycki (D)",
+   "result": {
+    "winner_pct": 56.18,
+    "runner_up_pct": 43.82,
+    "winner_votes": 191625,
+    "runner_up_votes": 149457,
+    "status": "certified",
+    "as_of": "2026-11-20",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Georgia's 14 seats kept the same 9 R, 5 D split in 2026 (FOX 5 Atlanta, citing AP), even as Democrats won the governor's and Senate races and gained House seats nationally.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia",
+    "https://www.fox5atlanta.com/news/map-u-s-house-races-georgia-election-results-ap",
+    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/"
+   ],
+   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. AP call recorded by FOX 5 Atlanta."
+  },
+  {
+   "id": "house-ga-08",
+   "office": "house",
+   "state": "GA",
+   "district": "8",
+   "winner": "Austin Scott",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Austin Scott (R)",
+   "runner_up": "Kelly Esti (D)",
+   "result": {
+    "winner_pct": 60.4,
+    "runner_up_pct": 39.6,
+    "winner_votes": 160171,
+    "runner_up_votes": 105008,
+    "status": "certified",
+    "as_of": "2026-11-20",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Georgia's 14 seats kept the same 9 R, 5 D split in 2026 (FOX 5 Atlanta, citing AP), even as Democrats won the governor's and Senate races and gained House seats nationally.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia",
+    "https://www.fox5atlanta.com/news/map-u-s-house-races-georgia-election-results-ap",
+    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/"
+   ],
+   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. AP call recorded by FOX 5 Atlanta."
+  },
+  {
+   "id": "house-ga-09",
+   "office": "house",
+   "state": "GA",
+   "district": "9",
+   "winner": "Andrew Clyde",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Andrew Clyde (R)",
+   "runner_up": "Caitlyn Gegan (D)",
+   "result": {
+    "winner_pct": 59.29,
+    "runner_up_pct": 40.71,
+    "winner_votes": 182986,
+    "runner_up_votes": 125653,
+    "status": "certified",
+    "as_of": "2026-11-20",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Georgia's 14 seats kept the same 9 R, 5 D split in 2026 (FOX 5 Atlanta, citing AP), even as Democrats won the governor's and Senate races and gained House seats nationally.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia",
+    "https://www.fox5atlanta.com/news/map-u-s-house-races-georgia-election-results-ap",
+    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/"
+   ],
+   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. AP call recorded by FOX 5 Atlanta."
+  },
+  {
+   "id": "house-ga-10",
+   "office": "house",
+   "state": "GA",
+   "district": "10",
+   "winner": "Houston Gaines",
+   "party": "R",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Mike Collins (R)",
+   "runner_up": "Pamela DeLancy (D)",
+   "result": {
+    "winner_pct": 53.64,
+    "runner_up_pct": 46.36,
+    "winner_votes": 174845,
+    "runner_up_votes": 151125,
+    "status": "certified",
+    "as_of": "2026-11-20",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Open seat left by Mike Collins (R), who ran for Senate and lost to Jon Ossoff; Republicans held it with about 53.6%.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia",
+    "https://www.fox5atlanta.com/news/map-u-s-house-races-georgia-election-results-ap",
+    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/"
+   ],
+   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. AP call recorded by FOX 5 Atlanta. Open seat. Victory speech and proposals not researched: this session's shared web-fetch and web-search budgets ran out (see gaps)."
+  },
+  {
+   "id": "house-ga-11",
+   "office": "house",
+   "state": "GA",
+   "district": "11",
+   "winner": "John Cowan",
+   "party": "R",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Barry Loudermilk (R)",
+   "runner_up": "Chris Harden (D)",
+   "result": {
+    "winner_pct": 55.36,
+    "runner_up_pct": 44.64,
+    "winner_votes": 182230,
+    "runner_up_votes": 146967,
+    "status": "certified",
+    "as_of": "2026-11-20",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia"
+   },
+   "special_circumstances": "Won June 16, 2026 Republican primary runoff (65.0% to 35.0%).",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Open seat; Republicans held it with about 55.4%. John Cowan won the June 16 Republican runoff with 65.0%.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia",
+    "https://www.fox5atlanta.com/news/map-u-s-house-races-georgia-election-results-ap",
+    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/",
+    "https://cowanforcongress.com/"
+   ],
+   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. AP call recorded by FOX 5 Atlanta. Open seat. Victory speech and proposals not researched: this session's shared web-fetch and web-search budgets ran out (see gaps). Wikipedia does not say why Barry Loudermilk is not on the ballot; whether he retired or sought another office was not established. Second pass (Dec 21): Campaign site (cowanforcongress.com) read: slogans only, no specific pledges and no post-election statement on the home page; its Issues page was not opened. Ballotpedia stored copy: no Candidate Connection survey. Speech and proposals still not found."
+  },
+  {
+   "id": "house-ga-12",
+   "office": "house",
+   "state": "GA",
+   "district": "12",
+   "winner": "Rick Allen",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Rick Allen (R)",
+   "runner_up": "Ceretta Smith (D)",
+   "result": {
+    "winner_pct": 52.08,
+    "runner_up_pct": 47.92,
+    "winner_votes": 140905,
+    "runner_up_votes": 129637,
+    "status": "certified",
+    "as_of": "2026-11-20",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Republican hold at about 52.1%, the closest of Georgia's incumbent-held seats in the Wikipedia figures.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia",
+    "https://www.fox5atlanta.com/news/map-u-s-house-races-georgia-election-results-ap",
+    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/"
+   ],
+   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. AP call recorded by FOX 5 Atlanta."
+  },
+  {
+   "id": "house-ga-13",
+   "office": "house",
+   "state": "GA",
+   "district": "13",
+   "winner": "Jasmine Clark",
+   "party": "D",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "David Scott (D), died April 22, 2026 (see notes)",
+   "runner_up": "Jonathan Chavez (R)",
+   "result": {
+    "winner_pct": 79.83,
+    "runner_up_pct": 20.17,
+    "winner_votes": 248094,
+    "runner_up_votes": 62680,
+    "status": "certified",
+    "as_of": "2026-11-20",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia"
+   },
+   "special_circumstances": "Previous holder David Scott (D) died April 22, 2026 (per Wikipedia).",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Safe Democratic seat in metro Atlanta; Democrats held it with a new member after the death of longtime Rep. David Scott.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia",
+    "https://www.fox5atlanta.com/news/map-u-s-house-races-georgia-election-results-ap",
+    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/"
+   ],
+   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. SOURCE CONFLICT: Wikipedia's page names David Scott (died April 22, 2026) as previous holder and also says Everton Blair is the incumbent after winning a special election, yet lists Jasmine Clark as the regular-election winner. Rough Draft Atlanta calls Clark a newcomer. Whether a special election was held and who won it was not resolved. Victory speech and proposals not researched: budget ran out."
+  },
+  {
+   "id": "house-ga-14",
+   "office": "house",
+   "state": "GA",
+   "district": "14",
+   "winner": "Clay Fuller",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Clay Fuller (R); seat previously held by Marjorie Taylor Greene (R), who resigned Jan. 5, 2026",
+   "runner_up": "Shawn Harris (D)",
+   "result": {
+    "winner_pct": 58.77,
+    "runner_up_pct": 41.23,
+    "winner_votes": 168830,
+    "runner_up_votes": 118446,
+    "status": "certified",
+    "as_of": "2026-11-20",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia"
+   },
+   "special_circumstances": "Marjorie Taylor Greene (R) resigned Jan. 5, 2026; Clay Fuller won the seat in a 2026 special election before the November race (per Wikipedia).",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Georgia's 14 seats kept the same 9 R, 5 D split in 2026 (FOX 5 Atlanta, citing AP), even as Democrats won the governor's and Senate races and gained House seats nationally.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia",
+    "https://www.fox5atlanta.com/news/map-u-s-house-races-georgia-election-results-ap",
+    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/"
+   ],
+   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. Clay Fuller is new to Congress in 2026 but was the sitting member at the general election, so treated as an incumbent (Tier 2). Date of the special election not established."
+  },
+  {
+   "id": "senate-ga",
+   "office": "senate",
+   "state": "GA",
+   "district": null,
+   "winner": "Jon Ossoff",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Jon Ossoff (D)",
+   "runner_up": "Mike Collins (R)",
+   "result": {
+    "winner_pct": 59.02,
+    "runner_up_pct": 41.0,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-11-20",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_Senate_elections"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.fox5atlanta.com/news/historic-election-reshapes-georgias-political-future-heres-what-happened.amp",
+    "date": "2026-11-03",
+    "quote": "Tonight, we celebrate this victory, and tomorrow we get back to work,",
+    "quote_source": "https://www.fox5atlanta.com/news/historic-election-reshapes-georgias-political-future-heres-what-happened.amp"
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Democratic incumbent re-elected over a sitting Republican congressman; FOX 5 Atlanta says the race was called less than an hour after polls closed.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": true,
+   "verification": "reported",
+   "sources": [
+    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/",
+    "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Georgia",
+    "https://www.bhfs.com/wp-content/uploads/2026/11/Georgia-2026-Election-Results-and-Analysis.pdf",
+    "https://www.fox5atlanta.com/news/historic-election-reshapes-georgias-political-future-heres-what-happened.amp"
+   ],
+   "notes": "Already profiled on site. Percentages (54 to 47, rounded, as printed) from a Brownstein Hyatt Farber Schreck client alert dated Nov. 4, 2026, i.e. unofficial; results were later certified by the Secretary of State (Rough Draft Atlanta). Certified totals not obtained. Recheck (Dec 21): Shares from Wikipedia’s Senate overview (Dec. 14 copy), which match the figures already on the site’s Ossoff profile; the 54%/47% figure in the first pass came from a rounded law-firm alert on election night and is superseded. Georgia certified on Nov. 20; certified totals were not read."
+  },
+  {
+   "id": "governor-ga",
+   "office": "governor",
+   "state": "GA",
+   "district": null,
+   "winner": "Keisha Lance Bottoms",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Brian Kemp (R), term-limited (not re-verified from a fetched page)",
+   "runner_up": "Rick Jackson (R)",
+   "result": {
+    "winner_pct": 54.33,
+    "runner_up_pct": 45.65,
+    "winner_votes": 2273918,
+    "runner_up_votes": 1910926,
+    "status": "unofficial",
+    "as_of": "2026-11-20",
+    "source": "https://en.wikipedia.org/wiki/2026_Georgia_gubernatorial_election"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.fox5atlanta.com/news/historic-election-reshapes-georgias-political-future-heres-what-happened.amp",
+    "date": "2026-11-03",
+    "quote": "I will be a governor for everyone in this state.",
+    "quote_source": "https://www.fox5atlanta.com/news/historic-election-reshapes-georgias-political-future-heres-what-happened.amp"
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Democratic flip of the governor's office, part of a statewide sweep FOX 5 Atlanta calls historic: Democrats also won lieutenant governor, secretary of state (Penny Brown Reynolds, first Black woman in the post) and attorney general (Tonya Miller, first woman in the post).",
+   "firsts": [
+    {
+     "text": "Georgia's first female governor (as reported).",
+     "source": "https://www.fox5atlanta.com/news/historic-election-reshapes-georgias-political-future-heres-what-happened.amp"
+    },
+    {
+     "text": "First Black woman elected governor in U.S. history (as reported).",
+     "source": "https://www.fox5atlanta.com/news/historic-election-reshapes-georgias-political-future-heres-what-happened.amp"
+    },
+    {
+     "text": "First Democrat to win Georgia's governorship since Roy Barnes in 1998 (as reported).",
+     "source": "https://www.fox5atlanta.com/news/historic-election-reshapes-georgias-political-future-heres-what-happened.amp"
+    }
+   ],
+   "tier": 1,
+   "profiled_on_site": true,
+   "verification": "reported",
+   "sources": [
+    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/",
+    "https://www.fox5atlanta.com/news/historic-election-reshapes-georgias-political-future-heres-what-happened.amp",
+    "https://www.bhfs.com/wp-content/uploads/2026/11/Georgia-2026-Election-Results-and-Analysis.pdf"
+   ],
+   "notes": "Already profiled on site. Opponent is billionaire businessman Rick Jackson (BHFS alert; FOX 5 names him as the Republican). SOURCE CONFLICT on margin: FOX 5 Atlanta gives 54% to 46% as of Wednesday morning (unverified against official returns), while the BHFS alert says Bottoms 'narrowly defeated' Jackson. Results certified by the Secretary of State (Rough Draft Atlanta); certified totals not obtained. Previous holder Brian Kemp was not re-verified from a fetched page. Recheck (Dec 21): Final count from Wikipedia citing NBC News (Dec. 14 copy). Georgia certified on Nov. 20 after risk-limiting audits; certified totals were not read on the state page."
+  },
+  {
+   "id": "house-nc-01",
+   "office": "house",
+   "state": "NC",
+   "district": "1",
+   "winner": "Don Davis",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Don Davis (D)",
+   "runner_up": "Laurie Buckhout (R)",
+   "result": {
+    "winner_pct": 50.0,
+    "runner_up_pct": 46.7,
+    "winner_votes": 156572,
+    "runner_up_votes": 146287,
+    "status": "certified",
+    "as_of": "2026-11-24",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_North_Carolina"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "NC Newsline describes Davis as a moderate who backed more crop insurance funding and opposed job cuts at Seymour Johnson Air Force Base.",
+     "source": "https://ncnewsline.com/2026/11/10/meet-north-carolinas-us-house-members-for-the-120th-congress/"
+    }
+   ],
+   "themes": [
+    "process"
+   ],
+   "fit": "Democratic incumbent held a district Republicans redrew in October 2025 to favor their party, winning by 10,285 votes (unofficial), a wider margin than in 2024 (NC Newsline).",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_North_Carolina",
+    "https://ncnewsline.com/2026/11/10/meet-north-carolinas-us-house-members-for-the-120th-congress/",
+    "https://abc11.com/post/vote-2026-nc-midterm-election-results-certified-unanimously-state-board-elections/20075312/",
+    "https://www.wect.com/2026/11/24/north-carolina-state-board-certifies-midterm-results-with-2-races-still-under-recount/?outputType=amp"
+   ],
+   "notes": "The NC State Board of Elections unanimously certified the 2026 results on Nov. 24, 2026 (ABC11, WECT). Vote figures are from Wikipedia and match the unofficial margins NC Newsline reported on Nov. 10; the official canvass detail (er.ncsbe.gov) could not be read from this environment, so final certified totals may differ slightly. Libertarian Tom Bailey 9,881 (3.1%). Context (WRAL): seven of the eight seats Democrats flipped or might flip in NC went for Trump by double digits in 2024; state party chair Anderson Clayton cited gas prices and health-care cuts. National Law Review's Nov. 6 recount table conflicts with itself on NC-1 (lists Greg Murphy as leader); disregarded."
+  },
+  {
+   "id": "house-nc-02",
+   "office": "house",
+   "state": "NC",
+   "district": "2",
+   "winner": "Deborah Ross",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Deborah Ross (D)",
+   "runner_up": "Eugene Douglass (R)",
+   "result": {
+    "winner_pct": 75.0,
+    "runner_up_pct": 23.4,
+    "winner_votes": 245402,
+    "runner_up_votes": 76763,
+    "status": "certified",
+    "as_of": "2026-11-24",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_North_Carolina"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "North Carolina's delegation moved from 10 R, 4 D to 11 D, 3 R (NC Newsline count) under the map the General Assembly redrew in October 2025.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_North_Carolina",
+    "https://ncnewsline.com/2026/11/10/meet-north-carolinas-us-house-members-for-the-120th-congress/",
+    "https://abc11.com/post/vote-2026-nc-midterm-election-results-certified-unanimously-state-board-elections/20075312/",
+    "https://www.wect.com/2026/11/24/north-carolina-state-board-certifies-midterm-results-with-2-races-still-under-recount/?outputType=amp"
+   ],
+   "notes": "The NC State Board of Elections unanimously certified the 2026 results on Nov. 24, 2026 (ABC11, WECT). Vote figures are from Wikipedia and match the unofficial margins NC Newsline reported on Nov. 10; the official canvass detail (er.ncsbe.gov) could not be read from this environment, so final certified totals may differ slightly."
+  },
+  {
+   "id": "house-nc-03",
+   "office": "house",
+   "state": "NC",
+   "district": "3",
+   "winner": "Raymond Smith Jr.",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Greg Murphy (R)",
+   "runner_up": "Greg Murphy (R)",
+   "result": {
+    "winner_pct": null,
+    "runner_up_pct": null,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "certified",
+    "as_of": "2026-11-24",
+    "source": "https://abc11.com/post/vote-2026-rep-greg-murphy-concedes-nc-3-race-raymond-smith-county-canvass-approaches/20033978/"
+   },
+   "special_circumstances": "Murphy led by 233 votes on election night; after provisional and absentee ballots were counted Nov. 10, Smith led by 293 (unofficial). Murphy conceded Nov. 11.",
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://abc11.com/post/vote-2026-rep-greg-murphy-concedes-nc-3-race-raymond-smith-county-canvass-approaches/20033978/",
+    "date": "2026-11-11",
+    "quote": "I never entered the race thinking I could not win,",
+    "quote_source": "https://abc11.com/post/vote-2026-rep-greg-murphy-concedes-nc-3-race-raymond-smith-county-canvass-approaches/20033978/"
+   },
+   "proposals": [
+    {
+     "text": "Smith says education is his top priority in Washington, building on his push in the legislature for more money for public schools, teachers and North Carolina's HBCUs.",
+     "source": "https://ncnewsline.com/2026/11/23/dummymander-helps-propel-rep-elect-smith-to-congress-in-nc-03-victory/"
+    },
+    {
+     "text": "He plans to seek a seat on the House Armed Services Committee to give armed services more attention.",
+     "source": "https://ncnewsline.com/2026/11/23/dummymander-helps-propel-rep-elect-smith-to-congress-in-nc-03-victory/"
+    }
+   ],
+   "themes": [
+    "schools",
+    "process"
+   ],
+   "fit": "A Republican-drawn seat flipped: NC Newsline says the October 2025 redraw moved Republican voters out of the 3rd and backfired (a 'dummymander'), and a sitting Republican lost by a few hundred votes.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_North_Carolina",
+    "https://ncnewsline.com/2026/11/10/meet-north-carolinas-us-house-members-for-the-120th-congress/",
+    "https://abc11.com/post/vote-2026-rep-greg-murphy-concedes-nc-3-race-raymond-smith-county-canvass-approaches/20033978/",
+    "https://ncnewsline.com/2026/11/23/dummymander-helps-propel-rep-elect-smith-to-congress-in-nc-03-victory/",
+    "https://abc11.com/post/vote-2026-nc-midterm-election-results-certified-unanimously-state-board-elections/20075312/"
+   ],
+   "notes": "SOURCE CONFLICT: Wikipedia (stored copy, retrieved Dec. 14) still shows the election-night count, Murphy 117,583 (49.4%) to Smith 117,350 (49.3%), which is outdated. ABC11 and NC Newsline report Smith ahead by 293 after the Nov. 10 count and Murphy's concession. Final certified vote totals were not obtained; no source found says a recount was held. Smith is a former NC House member (2019-2023) and Army veteran (NC Newsline). Context (WRAL): seven of the eight seats Democrats flipped or might flip in NC went for Trump by double digits in 2024; state party chair Anderson Clayton cited gas prices and health-care cuts."
+  },
+  {
+   "id": "house-nc-04",
+   "office": "house",
+   "state": "NC",
+   "district": "4",
+   "winner": "Valerie Foushee",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Valerie Foushee (D)",
+   "runner_up": "Max Ganorkar (R)",
+   "result": {
+    "winner_pct": 79.1,
+    "runner_up_pct": 18.9,
+    "winner_votes": 283255,
+    "runner_up_votes": 67799,
+    "status": "certified",
+    "as_of": "2026-11-24",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_North_Carolina"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "North Carolina's delegation moved from 10 R, 4 D to 11 D, 3 R (NC Newsline count) under the map the General Assembly redrew in October 2025.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_North_Carolina",
+    "https://ncnewsline.com/2026/11/10/meet-north-carolinas-us-house-members-for-the-120th-congress/",
+    "https://abc11.com/post/vote-2026-nc-midterm-election-results-certified-unanimously-state-board-elections/20075312/",
+    "https://www.wect.com/2026/11/24/north-carolina-state-board-certifies-midterm-results-with-2-races-still-under-recount/?outputType=amp"
+   ],
+   "notes": "The NC State Board of Elections unanimously certified the 2026 results on Nov. 24, 2026 (ABC11, WECT). Vote figures are from Wikipedia and match the unofficial margins NC Newsline reported on Nov. 10; the official canvass detail (er.ncsbe.gov) could not be read from this environment, so final certified totals may differ slightly."
+  },
+  {
+   "id": "house-nc-05",
+   "office": "house",
+   "state": "NC",
+   "district": "5",
+   "winner": "Chuck Hubbard",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Virginia Foxx (R)",
+   "runner_up": "Virginia Foxx (R)",
+   "result": {
+    "winner_pct": null,
+    "runner_up_pct": null,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "certified",
+    "as_of": "2026-11-22",
+    "source": "https://www.cbs17.com/news/your-local-election-hq/nc-democrat-hubbard-wins-final-us-house-race-that-lingered-after-election/amp/"
+   },
+   "special_circumstances": "Recount requested by Foxx; Hubbard won the recount by 330 votes per the NC State Board of Elections (CBS17, Nov. 22, 2026). He led by 99 on election night and 335 after provisional ballots.",
+   "speech": {
+    "kind": "video",
+    "url": "https://www.cnn.com/2026/11/23/politics/video/rep-elect-chris-hubbard-on-securing-major-dem-flip-nobody-gets-to-pick-on-my-daughter",
+    "date": "2026-11-23",
+    "quote": "Nobody gets to pick on my daughter",
+    "quote_source": "https://hubbardforcongress.com"
+   },
+   "proposals": [
+    {
+     "text": "Ban members of Congress from trading stocks.",
+     "source": "https://hubbardforcongress.com/platform"
+    },
+    {
+     "text": "Create a government health-care option to support rural health infrastructure and keep prices low.",
+     "source": "https://hubbardforcongress.com/platform"
+    },
+    {
+     "text": "Codify abortion rights in national law.",
+     "source": "https://hubbardforcongress.com/platform"
+    },
+    {
+     "text": "Press FEMA to account for Hurricane Helene recovery money and deliver the disaster funding promised to the region.",
+     "source": "https://hubbardforcongress.com/platform"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "cost",
+    "health",
+    "schools"
+   ],
+   "fit": "Unseated longtime Republican Rep. Virginia Foxx, chair of the House Rules Committee, by about 330 votes (roughly 0.1 point) after a recount; the race was called 19 days after Election Day and, per the same report, brought Democrats to at least 258 House seats, their most since 1992.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_North_Carolina",
+    "https://ncnewsline.com/2026/11/10/meet-north-carolinas-us-house-members-for-the-120th-congress/",
+    "https://www.cbs17.com/news/your-local-election-hq/nc-democrat-hubbard-wins-final-us-house-race-that-lingered-after-election/amp/",
+    "https://abc11.com/post/vote-2026-nc-midterm-election-results-certified-unanimously-state-board-elections/20075312/",
+    "https://newschannel9.com/news/nation-world/democrat-chuck-hubbard-unseats-longtime-gop-rep-virginia-foxx-after-recount",
+    "https://hubbardforcongress.com/platform",
+    "https://www.washingtonpost.com/politics/2026/11/23/this-proud-dad-lesbian-just-defeated-powerful-gop-congresswoman/"
+   ],
+   "notes": "Wikipedia's election-night figures (Hubbard 139,034, 48.7%; Foxx 138,935, 48.6%) are superseded by the recount; final totals not obtained. Hubbard is a former journalist and newspaper publisher from Wilkesboro (NC Newsline). Hubbard lost to Foxx by nearly 10 points in 2024 (National Desk/News Channel 9). No victory quote found: CBS17 and News Channel 9 reports carry none. Context (WRAL): seven of the eight seats Democrats flipped or might flip in NC went for Trump by double digits in 2024; state party chair Anderson Clayton cited gas prices and health-care cuts. Second pass (Dec 21): The quote is from a CNN video headline (Nov 23, 2026, the day the recount result came in), as listed on hubbardforcongress.com: 'Rep.-elect Chuck Hubbard on securing major Dem flip: \"Nobody gets to pick on my daughter\"'. The CNN page itself was blocked, so the wording was read only as the campaign site reproduces the headline. The Washington Post the same day headlined 'A dad who bluntly defended his gay daughter just unseated a powerful Republican' (page could not be fetched). This is a post-call interview, not an election-night speech. Platform page also calls for raising the minimum wage, overturning Citizens United and an independent investigation of the Epstein files. The existing NC Newsline proposal is a theme, not a specific proposal; the site may replace it with these."
+  },
+  {
+   "id": "house-nc-06",
+   "office": "house",
+   "state": "NC",
+   "district": "6",
+   "winner": "Cyril Jefferson",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Addison McDowell (R)",
+   "runner_up": "Addison McDowell (R)",
+   "result": {
+    "winner_pct": 51.4,
+    "runner_up_pct": 48.8,
+    "winner_votes": 140001,
+    "runner_up_votes": 133737,
+    "status": "certified",
+    "as_of": "2026-11-24",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_North_Carolina"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "written statement",
+    "url": "https://www.cyrilforcongress.com/",
+    "date": null,
+    "quote": "This Victory Was Never About One Person.",
+    "quote_source": "https://www.cyrilforcongress.com/"
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Beat a first-term Republican in a district drawn as a safe Republican seat, by 6,264 votes (NC Newsline). The Republican won this district by more than 38 points in 2024, the least competitive of the four seats NHPR covered (NHPR).",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_North_Carolina",
+    "https://ncnewsline.com/2026/11/10/meet-north-carolinas-us-house-members-for-the-120th-congress/",
+    "https://abc11.com/post/vote-2026-nc-midterm-election-results-certified-unanimously-state-board-elections/20075312/",
+    "https://www.wect.com/2026/11/24/north-carolina-state-board-certifies-midterm-results-with-2-races-still-under-recount/?outputType=amp",
+    "https://www.wral.com/news/nccapitol/north-carolina-democrats-flip-republican-us-house-nc-midterm-november-2026/",
+    "https://www.nhpr.org/2026-11-05/how-north-carolina-democrats-flipped-several-house-seats-in-historically-gop-districts",
+    "https://www.cyrilforcongress.com/"
+   ],
+   "notes": "The NC State Board of Elections unanimously certified the 2026 results on Nov. 24, 2026 (ABC11, WECT). Vote figures are from Wikipedia and match the unofficial margins NC Newsline reported on Nov. 10; the official canvass detail (er.ncsbe.gov) could not be read from this environment, so final certified totals may differ slightly. Jefferson is mayor of High Point, the youngest in the city's history, and helped launch Thrive High Point (NC Newsline). Speech and specific proposals not found before budget ran out. Context (WRAL): seven of the eight seats Democrats flipped or might flip in NC went for Trump by double digits in 2024; state party chair Anderson Clayton cited gas prices and health-care cuts. Second pass (Dec 21): His campaign homepage carries a victory message headed 'A Historic Victory. A Brighter Future for NC-06.'; no date shown. The site lists six priority areas (affordability and cost of living; health care and hunger relief; education and workforce development; public safety; economic development and infrastructure; national security and immigration) but the homepage names no specific bills or pledges. The issues page (https://www.cyrilforcongress.com/issues) could not be read (fetch budget). Ballotpedia has no 2026 campaign themes for him."
+  },
+  {
+   "id": "house-nc-07",
+   "office": "house",
+   "state": "NC",
+   "district": "7",
+   "winner": "David Rouzer",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "David Rouzer (R)",
+   "runner_up": "Kimberly Hardy (D)",
+   "result": {
+    "winner_pct": 49.9,
+    "runner_up_pct": 49.1,
+    "winner_votes": 159985,
+    "runner_up_votes": 157560,
+    "status": "certified",
+    "as_of": "2026-11-24",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_North_Carolina"
+   },
+   "special_circumstances": "Won by 2,425 votes (0.76 points); NC Newsline said on Nov. 10 the race 'could be subject to a recount'. No source found reporting that a recount took place.",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Republican hold by under one point in a strong Democratic year in North Carolina.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_North_Carolina",
+    "https://ncnewsline.com/2026/11/10/meet-north-carolinas-us-house-members-for-the-120th-congress/",
+    "https://abc11.com/post/vote-2026-nc-midterm-election-results-certified-unanimously-state-board-elections/20075312/",
+    "https://www.wect.com/2026/11/24/north-carolina-state-board-certifies-midterm-results-with-2-races-still-under-recount/?outputType=amp"
+   ],
+   "notes": "The NC State Board of Elections unanimously certified the 2026 results on Nov. 24, 2026 (ABC11, WECT). Vote figures are from Wikipedia and match the unofficial margins NC Newsline reported on Nov. 10; the official canvass detail (er.ncsbe.gov) could not be read from this environment, so final certified totals may differ slightly. Libertarian Maad Abu-Ghazalah 3,135 (0.9%)."
+  },
+  {
+   "id": "house-nc-08",
+   "office": "house",
+   "state": "NC",
+   "district": "8",
+   "winner": "Mark Harris",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Mark Harris (R)",
+   "runner_up": "Colby Watson (D)",
+   "result": {
+    "winner_pct": 50.4,
+    "runner_up_pct": 48.6,
+    "winner_votes": 147094,
+    "runner_up_votes": 141915,
+    "status": "certified",
+    "as_of": "2026-11-24",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_North_Carolina"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "NC Newsline lists his platform as cutting federal spending and rooting out waste, fraud and abuse.",
+     "source": "https://ncnewsline.com/2026/11/10/meet-north-carolinas-us-house-members-for-the-120th-congress/"
+    }
+   ],
+   "themes": [],
+   "fit": "Republican first-term incumbent held by 5,179 votes (1.77 points).",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_North_Carolina",
+    "https://ncnewsline.com/2026/11/10/meet-north-carolinas-us-house-members-for-the-120th-congress/",
+    "https://abc11.com/post/vote-2026-nc-midterm-election-results-certified-unanimously-state-board-elections/20075312/",
+    "https://www.wect.com/2026/11/24/north-carolina-state-board-certifies-midterm-results-with-2-races-still-under-recount/?outputType=amp"
+   ],
+   "notes": "The NC State Board of Elections unanimously certified the 2026 results on Nov. 24, 2026 (ABC11, WECT). Vote figures are from Wikipedia and match the unofficial margins NC Newsline reported on Nov. 10; the official canvass detail (er.ncsbe.gov) could not be read from this environment, so final certified totals may differ slightly."
+  },
+  {
+   "id": "house-nc-09",
+   "office": "house",
+   "state": "NC",
+   "district": "9",
+   "winner": "Richard Ojeda",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Richard Hudson (R)",
+   "runner_up": "Richard Hudson (R)",
+   "result": {
+    "winner_pct": 51.5,
+    "runner_up_pct": 48.9,
+    "winner_votes": 138707,
+    "runner_up_votes": 132692,
+    "status": "certified",
+    "as_of": "2026-11-24",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_North_Carolina"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.wral.com/news/nccapitol/north-carolina-democrats-flip-republican-us-house-nc-midterm-november-2026/",
+    "date": "2026-11-04",
+    "quote": "It's time for us to do something for the working-class people,",
+    "quote_source": "https://www.wral.com/news/nccapitol/north-carolina-democrats-flip-republican-us-house-nc-midterm-november-2026/"
+   },
+   "proposals": [
+    {
+     "text": "Expand Medicaid and protect the Affordable Care Act.",
+     "source": "https://en.wikipedia.org/wiki/Richard_Ojeda"
+    },
+    {
+     "text": "Expand veterans' benefits, especially mental health care, and oppose cuts to VA services.",
+     "source": "https://en.wikipedia.org/wiki/Richard_Ojeda"
+    },
+    {
+     "text": "Change federal immigration policy, which he called his top priority, and end ICE raids of the kind he criticized.",
+     "source": "https://en.wikipedia.org/wiki/Richard_Ojeda"
+    }
+   ],
+   "themes": [
+    "cost",
+    "health",
+    "immigration",
+    "left"
+   ],
+   "fit": "Unseated Richard Hudson, a Republican in office since 2013 and chair of the National Republican Congressional Committee, by 6,015 votes in a district drawn as safe Republican (NC Newsline).",
+   "firsts": [
+    {
+     "text": "Will be North Carolina's first Hispanic member of Congress (as reported).",
+     "source": "https://ncnewsline.com/2026/11/10/meet-north-carolinas-us-house-members-for-the-120th-congress/"
+    }
+   ],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_North_Carolina",
+    "https://ncnewsline.com/2026/11/10/meet-north-carolinas-us-house-members-for-the-120th-congress/",
+    "https://abc11.com/post/vote-2026-nc-midterm-election-results-certified-unanimously-state-board-elections/20075312/",
+    "https://www.wect.com/2026/11/24/north-carolina-state-board-certifies-midterm-results-with-2-races-still-under-recount/?outputType=amp",
+    "https://www.wral.com/news/nccapitol/north-carolina-democrats-flip-republican-us-house-nc-midterm-november-2026/",
+    "https://www.nhpr.org/2026-11-05/how-north-carolina-democrats-flipped-several-house-seats-in-historically-gop-districts",
+    "https://en.wikipedia.org/wiki/Richard_Ojeda"
+   ],
+   "notes": "The NC State Board of Elections unanimously certified the 2026 results on Nov. 24, 2026 (ABC11, WECT). Vote figures are from Wikipedia and match the unofficial margins NC Newsline reported on Nov. 10; the official canvass detail (er.ncsbe.gov) could not be read from this environment, so final certified totals may differ slightly. Ojeda is a retired Army major and former West Virginia state senator who played a prominent role in the 2018 West Virginia teacher strike (NC Newsline). WRAL reports pro-labor and anti-war messaging; he said the Iran war 'played a huge role' in his win and that he would represent Fort Bragg and surrounding areas. No specific legislation found. Quote is from a post-win interview with WRAL, not a formal speech. Context (WRAL): seven of the eight seats Democrats flipped or might flip in NC went for Trump by double digits in 2024; state party chair Anderson Clayton cited gas prices and health-care cuts. Second pass (Dec 21): Proposals read on Wikipedia's Ojeda article (stored copy Dec 14), which cites the News & Observer (newsobserver.com article314548430) and Enlace Latino NC; those articles were not fetched directly. Wikipedia says his campaign gathered 90,000 signatures opposing VA service cuts made under DOGE. No specific bills named. Existing WRAL quote kept."
+  },
+  {
+   "id": "house-nc-10",
+   "office": "house",
+   "state": "NC",
+   "district": "10",
+   "winner": "Pat Harrigan",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Pat Harrigan (R)",
+   "runner_up": "Ashley Bell (D)",
+   "result": {
+    "winner_pct": 49.7,
+    "runner_up_pct": 48.6,
+    "winner_votes": 146166,
+    "runner_up_votes": 143137,
+    "status": "certified",
+    "as_of": "2026-11-24",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_North_Carolina"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "NC Newsline lists his priorities as enforcing immigration laws, strengthening border security and combating human trafficking and drug smuggling.",
+     "source": "https://ncnewsline.com/2026/11/10/meet-north-carolinas-us-house-members-for-the-120th-congress/"
+    }
+   ],
+   "themes": [],
+   "fit": "Republican first-term incumbent held by 3,029 votes (1.03 points).",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_North_Carolina",
+    "https://ncnewsline.com/2026/11/10/meet-north-carolinas-us-house-members-for-the-120th-congress/",
+    "https://abc11.com/post/vote-2026-nc-midterm-election-results-certified-unanimously-state-board-elections/20075312/",
+    "https://www.wect.com/2026/11/24/north-carolina-state-board-certifies-midterm-results-with-2-races-still-under-recount/?outputType=amp"
+   ],
+   "notes": "The NC State Board of Elections unanimously certified the 2026 results on Nov. 24, 2026 (ABC11, WECT). Vote figures are from Wikipedia and match the unofficial margins NC Newsline reported on Nov. 10; the official canvass detail (er.ncsbe.gov) could not be read from this environment, so final certified totals may differ slightly. Libertarian Steve Feldman 4,673 (1.6%)."
+  },
+  {
+   "id": "house-nc-11",
+   "office": "house",
+   "state": "NC",
+   "district": "11",
+   "winner": "Jamie Ager",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Chuck Edwards (R), withdrew Aug. 5, 2026",
+   "runner_up": "Jennifer Balkcom (R)",
+   "result": {
+    "winner_pct": 57.1,
+    "runner_up_pct": 41.3,
+    "winner_votes": 195637,
+    "runner_up_votes": 141427,
+    "status": "certified",
+    "as_of": "2026-11-24",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_North_Carolina"
+   },
+   "special_circumstances": "Republican incumbent Chuck Edwards withdrew Aug. 5, 2026 after an Ethics Committee censure recommendation (Wikipedia); state Rep. Jennifer Balkcom replaced him as the Republican nominee.",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [
+    "corruption"
+   ],
+   "fit": "A Republican seat flipped by nearly 16 points after the incumbent withdrew; Ager, who calls himself a 'Mountain Democrat', ran as a centrist (NC Newsline).",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_North_Carolina",
+    "https://ncnewsline.com/2026/11/10/meet-north-carolinas-us-house-members-for-the-120th-congress/",
+    "https://abc11.com/post/vote-2026-nc-midterm-election-results-certified-unanimously-state-board-elections/20075312/",
+    "https://www.wect.com/2026/11/24/north-carolina-state-board-certifies-midterm-results-with-2-races-still-under-recount/?outputType=amp",
+    "https://www.wral.com/news/nccapitol/north-carolina-democrats-flip-republican-us-house-nc-midterm-november-2026/",
+    "https://www.nhpr.org/2026-11-05/how-north-carolina-democrats-flipped-several-house-seats-in-historically-gop-districts"
+   ],
+   "notes": "The NC State Board of Elections unanimously certified the 2026 results on Nov. 24, 2026 (ABC11, WECT). Vote figures are from Wikipedia and match the unofficial margins NC Newsline reported on Nov. 10; the official canvass detail (er.ncsbe.gov) could not be read from this environment, so final certified totals may differ slightly. Ager is a fourth-generation farmer (Hickory Nut Gap Farm); his grandfather Jamie Clarke held the seat in the 1980s and early 1990s (NC Newsline). Theme 'corruption' reflects the incumbent's ethics-driven withdrawal, not a stated Ager platform. Speech and specific proposals not found before budget ran out. Context (WRAL): seven of the eight seats Democrats flipped or might flip in NC went for Trump by double digits in 2024; state party chair Anderson Clayton cited gas prices and health-care cuts."
+  },
+  {
+   "id": "house-nc-12",
+   "office": "house",
+   "state": "NC",
+   "district": "12",
+   "winner": "Alma Adams",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Alma Adams (D)",
+   "runner_up": "Jack Codiga (R)",
+   "result": {
+    "winner_pct": 81.2,
+    "runner_up_pct": 18.8,
+    "winner_votes": 219672,
+    "runner_up_votes": 50864,
+    "status": "certified",
+    "as_of": "2026-11-24",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_North_Carolina"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Safe Democratic hold; with Foxx's defeat, Adams becomes the longest-serving member of North Carolina's delegation (NC Newsline).",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_North_Carolina",
+    "https://ncnewsline.com/2026/11/10/meet-north-carolinas-us-house-members-for-the-120th-congress/",
+    "https://abc11.com/post/vote-2026-nc-midterm-election-results-certified-unanimously-state-board-elections/20075312/",
+    "https://www.wect.com/2026/11/24/north-carolina-state-board-certifies-midterm-results-with-2-races-still-under-recount/?outputType=amp"
+   ],
+   "notes": "The NC State Board of Elections unanimously certified the 2026 results on Nov. 24, 2026 (ABC11, WECT). Vote figures are from Wikipedia and match the unofficial margins NC Newsline reported on Nov. 10; the official canvass detail (er.ncsbe.gov) could not be read from this environment, so final certified totals may differ slightly."
+  },
+  {
+   "id": "house-nc-13",
+   "office": "house",
+   "state": "NC",
+   "district": "13",
+   "winner": "Paul Barringer",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Brad Knott (R)",
+   "runner_up": "Brad Knott (R)",
+   "result": {
+    "winner_pct": 50.5,
+    "runner_up_pct": 48.1,
+    "winner_votes": 159981,
+    "runner_up_votes": 152329,
+    "status": "certified",
+    "as_of": "2026-11-24",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_North_Carolina"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Fully fund the Land and Water Conservation Fund.",
+     "source": "https://ballotpedia.org/Paul_Barringer"
+    },
+    {
+     "text": "Expand re-entry programs to reduce repeat offending.",
+     "source": "https://ballotpedia.org/Paul_Barringer"
+    },
+    {
+     "text": "Simplify Medicaid administration and strengthen its oversight to lower health-care costs.",
+     "source": "https://ballotpedia.org/Paul_Barringer"
+    }
+   ],
+   "themes": [
+    "health"
+   ],
+   "fit": "Beat first-term Republican Brad Knott by 7,652 votes (2.41 points), reversing a seat Republicans had flipped in 2024 (NC Newsline; Wikipedia).",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_North_Carolina",
+    "https://ncnewsline.com/2026/11/10/meet-north-carolinas-us-house-members-for-the-120th-congress/",
+    "https://abc11.com/post/vote-2026-nc-midterm-election-results-certified-unanimously-state-board-elections/20075312/",
+    "https://www.wect.com/2026/11/24/north-carolina-state-board-certifies-midterm-results-with-2-races-still-under-recount/?outputType=amp",
+    "https://www.wral.com/news/nccapitol/north-carolina-democrats-flip-republican-us-house-nc-midterm-november-2026/",
+    "https://www.nhpr.org/2026-11-05/how-north-carolina-democrats-flipped-several-house-seats-in-historically-gop-districts",
+    "https://ballotpedia.org/Paul_Barringer"
+   ],
+   "notes": "The NC State Board of Elections unanimously certified the 2026 results on Nov. 24, 2026 (ABC11, WECT). Vote figures are from Wikipedia and match the unofficial margins NC Newsline reported on Nov. 10; the official canvass detail (er.ncsbe.gov) could not be read from this environment, so final certified totals may differ slightly. Barringer is a health-care consultant and attorney described as a moderate (NC Newsline). Libertarian Steven Swinton 4,479 (1.4%). Speech and specific proposals not found before budget ran out. Context (WRAL): seven of the eight seats Democrats flipped or might flip in NC went for Trump by double digits in 2024; state party chair Anderson Clayton cited gas prices and health-care cuts. Second pass (Dec 21): Proposals are from Barringer's Ballotpedia Candidate Connection survey and campaign-website text quoted on Ballotpedia (page still shows the March 3 primary). He describes himself as independent of party leadership and donors and lists a balanced budget, opposition to broad tariffs and a modernized legal immigration system as positions. No victory statement found."
+  },
+  {
+   "id": "house-nc-14",
+   "office": "house",
+   "state": "NC",
+   "district": "14",
+   "winner": "LaKesha Womack",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Tim Moore (R)",
+   "runner_up": "Tim Moore (R)",
+   "result": {
+    "winner_pct": 51.1,
+    "runner_up_pct": 48.9,
+    "winner_votes": 147388,
+    "runner_up_votes": 140973,
+    "status": "certified",
+    "as_of": "2026-11-24",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_North_Carolina"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Beat first-term Republican Tim Moore, a former NC House Speaker, by 6,415 votes (2.22 points), reversing a seat Republicans flipped in 2024; NC Newsline called it a 'massive upset'. NHPR says the Republican won here by about 16 points in 2024.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_North_Carolina",
+    "https://ncnewsline.com/2026/11/10/meet-north-carolinas-us-house-members-for-the-120th-congress/",
+    "https://abc11.com/post/vote-2026-nc-midterm-election-results-certified-unanimously-state-board-elections/20075312/",
+    "https://www.wect.com/2026/11/24/north-carolina-state-board-certifies-midterm-results-with-2-races-still-under-recount/?outputType=amp",
+    "https://www.wral.com/news/nccapitol/north-carolina-democrats-flip-republican-us-house-nc-midterm-november-2026/",
+    "https://www.nhpr.org/2026-11-05/how-north-carolina-democrats-flipped-several-house-seats-in-historically-gop-districts"
+   ],
+   "notes": "The NC State Board of Elections unanimously certified the 2026 results on Nov. 24, 2026 (ABC11, WECT). Vote figures are from Wikipedia and match the unofficial margins NC Newsline reported on Nov. 10; the official canvass detail (er.ncsbe.gov) could not be read from this environment, so final certified totals may differ slightly. NC Newsline reports Womack ended the campaign with $4,792.77 cash on hand, that she and her son were once unhoused, and an outstanding 2019 felony charge over a late rental-car return; the page's sidebar shows a later headline that the Mecklenburg DA dismissed the charge (not read). Speech and specific proposals not found before budget ran out. Context (WRAL): seven of the eight seats Democrats flipped or might flip in NC went for Trump by double digits in 2024; state party chair Anderson Clayton cited gas prices and health-care cuts."
+  },
+  {
+   "id": "senate-nc",
+   "office": "senate",
+   "state": "NC",
+   "district": null,
+   "winner": "Roy Cooper",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Thom Tillis (R), did not seek re-election",
+   "runner_up": "Michael Whatley (R)",
+   "result": {
+    "winner_pct": 58.7,
+    "runner_up_pct": 39.1,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-11-06",
+    "source": "https://natlawreview.com/article/old-north-state-report-november-6-2026"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Democratic flip of the seat held by retiring Republican Thom Tillis (National Law Review); Wikipedia's pre-election page notes Democrats had not won a North Carolina Senate race since 2008. WRAL reports Ojeda's affordability message echoed Cooper's.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": true,
+   "verification": "reported",
+   "sources": [
+    "https://natlawreview.com/article/old-north-state-report-november-6-2026",
+    "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_North_Carolina",
+    "https://abc11.com/post/vote-2026-nc-midterm-election-results-certified-unanimously-state-board-elections/20075312/"
+   ],
+   "notes": "Already profiled on site. Result and percentages (about 58.7% to 39.1%) from National Law Review's 'Old North State Report - November 6, 2026' (unofficial). The state certified all results Nov. 24 (ABC11), but certified Senate totals were not obtained."
+  },
+  {
+   "id": "house-sc-01",
+   "office": "house",
+   "state": "SC",
+   "district": "1",
+   "winner": "Nancy Lacore",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Nancy Mace (R), ran for governor",
+   "runner_up": "Jenny Costa Honeycutt (R)",
+   "result": {
+    "winner_pct": 49.7,
+    "runner_up_pct": null,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "certified",
+    "as_of": "2026-11-11",
+    "source": "https://www.wtoc.com/2026/11/04/live-election-results/?outputType=amp"
+   },
+   "special_circumstances": "Margin about 3,300 votes (1.01 points), just above South Carolina's automatic recount threshold; AP called it Nov. 6 at 6:51 p.m. after counties certified.",
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://scdailygazette.com/2026/11/04/nancy-lacore-declares-victory-in-scs-1st-congressional-district/",
+    "date": "2026-11-04",
+    "quote": "South Carolinians are frustrated, tired, and looking for some change.",
+    "quote_source": "https://scdailygazette.com/2026/11/04/nancy-lacore-declares-victory-in-scs-1st-congressional-district/"
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A Democratic flip in a district Republicans held for nearly 40 years before 2018 and redrew after the 2020 census to favor Republicans; SC Daily Gazette counts it among at least 32 House seats Democrats gained nationwide.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://scdailygazette.com/2026/11/04/nancy-lacore-declares-victory-in-scs-1st-congressional-district/",
+    "https://www.wtoc.com/2026/11/04/live-election-results/?outputType=amp",
+    "https://abcnews4.com/news/local/williamsburg-county/south-carolina-voters-set-to-decide-senate-governor-and-statewide-races-on-election-day",
+    "https://abcnews4.com/news/local/2026-11-16-south-carolina-certifies-2026-election-results-with-more-than-2-million-votes-cast-early-voting",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_South_Carolina",
+    "https://www.live5news.com/2026/11/04/lacore-claims-sc-01-victory-says-costa-honeycutt-conceded-race/"
+   ],
+   "notes": "SC State Election Commission certified statewide results (ABC News 4, Nov. 16, 2026; SC Daily Gazette says certification was Wednesday, Nov. 11). The official results site (enr-scvotes.org) could not be read; district vote totals not obtained. WTOC shows Lacore at 49.7% when AP called it; Libertarian Bill Reese 1.6% (SC Daily Gazette). Lacore, a retired vice admiral who led the Navy Reserve, was removed from that post by Defense Secretary Pete Hegseth with no reason given (SC Daily Gazette). Lacore said Honeycutt's campaign emailed a concession; Honeycutt's campaign did not confirm it at the time. SC Daily Gazette reports no specific policy proposals; none found. Second pass (Dec 21): Live 5 News (Nov. 4) carries her morning-after statement, including: 'I am grateful and humbled by the Lowcountry's trust in me,' and that she will work with anyone serious about 'cleaning up Congress'. It reports no specific bills or policies; proposals still not found. Existing SC Daily Gazette quote kept."
+  },
+  {
+   "id": "house-sc-02",
+   "office": "house",
+   "state": "SC",
+   "district": "2",
+   "winner": "Joe Wilson",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Joe Wilson (R)",
+   "runner_up": "Zyon Khalifa (D)",
+   "result": {
+    "winner_pct": null,
+    "runner_up_pct": null,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "certified",
+    "as_of": "2026-11-11",
+    "source": "https://scdailygazette.com/2026/11/10/rep-joe-wilson-heads-to-recount-against-25-year-old-first-time-candidate/"
+   },
+   "special_circumstances": "Automatic recount ordered Nov. 10, 2026 (lead under 1 point); Wilson's margin shrank by 86 votes to 2,840 of almost 297,000 ballots (0.95 points). Wilson received about 148,000 votes.",
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://scdailygazette.com/2026/11/10/rep-joe-wilson-heads-to-recount-against-25-year-old-first-time-candidate/",
+    "date": "2026-11-10",
+    "quote": "I've always had faith in the voters.",
+    "quote_source": "https://scdailygazette.com/2026/11/10/rep-joe-wilson-heads-to-recount-against-25-year-old-first-time-candidate/"
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A long-serving Republican who won by more than 20 points in the last midterm held on by under one point against a 25-year-old first-time candidate.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://scdailygazette.com/2026/11/10/rep-joe-wilson-heads-to-recount-against-25-year-old-first-time-candidate/",
+    "https://abcnews4.com/news/local/williamsburg-county/south-carolina-voters-set-to-decide-senate-governor-and-statewide-races-on-election-day",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_South_Carolina"
+   ],
+   "notes": "SC State Election Commission certified statewide results (ABC News 4, Nov. 16, 2026; SC Daily Gazette says certification was Wednesday, Nov. 11). The official results site (enr-scvotes.org) could not be read; district vote totals not obtained. Winner per AP as reported by ABC News 4; nominees per Wikipedia."
+  },
+  {
+   "id": "house-sc-03",
+   "office": "house",
+   "state": "SC",
+   "district": "3",
+   "winner": "Sheri Biggs",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Sheri Biggs (R)",
+   "runner_up": "Eunice Lehmacher (D)",
+   "result": {
+    "winner_pct": null,
+    "runner_up_pct": null,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "certified",
+    "as_of": "2026-11-11",
+    "source": "https://abcnews4.com/news/local/williamsburg-county/south-carolina-voters-set-to-decide-senate-governor-and-statewide-races-on-election-day"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "South Carolina's delegation went from 6 R, 1 D to 5 R, 2 D, with the 1st District the only flip.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://abcnews4.com/news/local/williamsburg-county/south-carolina-voters-set-to-decide-senate-governor-and-statewide-races-on-election-day",
+    "https://abcnews4.com/news/local/2026-11-16-south-carolina-certifies-2026-election-results-with-more-than-2-million-votes-cast-early-voting",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_South_Carolina"
+   ],
+   "notes": "SC State Election Commission certified statewide results (ABC News 4, Nov. 16, 2026; SC Daily Gazette says certification was Wednesday, Nov. 11). The official results site (enr-scvotes.org) could not be read; district vote totals not obtained. Winner per AP as reported by ABC News 4; nominees per Wikipedia."
+  },
+  {
+   "id": "house-sc-04",
+   "office": "house",
+   "state": "SC",
+   "district": "4",
+   "winner": "William Timmons",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "William Timmons (R)",
+   "runner_up": "Courtney McClain (D)",
+   "result": {
+    "winner_pct": null,
+    "runner_up_pct": null,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "certified",
+    "as_of": "2026-11-11",
+    "source": "https://abcnews4.com/news/local/williamsburg-county/south-carolina-voters-set-to-decide-senate-governor-and-statewide-races-on-election-day"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "South Carolina's delegation went from 6 R, 1 D to 5 R, 2 D, with the 1st District the only flip.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://abcnews4.com/news/local/williamsburg-county/south-carolina-voters-set-to-decide-senate-governor-and-statewide-races-on-election-day",
+    "https://abcnews4.com/news/local/2026-11-16-south-carolina-certifies-2026-election-results-with-more-than-2-million-votes-cast-early-voting",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_South_Carolina"
+   ],
+   "notes": "SC State Election Commission certified statewide results (ABC News 4, Nov. 16, 2026; SC Daily Gazette says certification was Wednesday, Nov. 11). The official results site (enr-scvotes.org) could not be read; district vote totals not obtained. Winner per AP as reported by ABC News 4; nominees per Wikipedia."
+  },
+  {
+   "id": "house-sc-05",
+   "office": "house",
+   "state": "SC",
+   "district": "5",
+   "winner": "Wes Climer",
+   "party": "R",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Ralph Norman (R)",
+   "runner_up": "Mallory Dittmer (D)",
+   "result": {
+    "winner_pct": null,
+    "runner_up_pct": null,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "certified",
+    "as_of": "2026-11-11",
+    "source": "https://abcnews4.com/news/local/williamsburg-county/south-carolina-voters-set-to-decide-senate-governor-and-statewide-races-on-election-day"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Open seat left by Ralph Norman (R), who ran for statewide office; Republicans held it.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://abcnews4.com/news/local/williamsburg-county/south-carolina-voters-set-to-decide-senate-governor-and-statewide-races-on-election-day",
+    "https://abcnews4.com/news/local/2026-11-16-south-carolina-certifies-2026-election-results-with-more-than-2-million-votes-cast-early-voting",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_South_Carolina"
+   ],
+   "notes": "SC State Election Commission certified statewide results (ABC News 4, Nov. 16, 2026; SC Daily Gazette says certification was Wednesday, Nov. 11). The official results site (enr-scvotes.org) could not be read; district vote totals not obtained. Winner per AP as reported by ABC News 4. Victory speech, proposals and vote totals not found before budget ran out. Wikipedia's House page says Norman ran for governor, while its Senate page shows Norman losing an Aug. 25 Republican special Senate runoff to Darline Graham; which race he ended in was not reconciled."
+  },
+  {
+   "id": "house-sc-06",
+   "office": "house",
+   "state": "SC",
+   "district": "6",
+   "winner": "Jim Clyburn",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Jim Clyburn (D)",
+   "runner_up": "John Peterson (R)",
+   "result": {
+    "winner_pct": null,
+    "runner_up_pct": null,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "certified",
+    "as_of": "2026-11-11",
+    "source": "https://abcnews4.com/news/local/williamsburg-county/south-carolina-voters-set-to-decide-senate-governor-and-statewide-races-on-election-day"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Safe Democratic hold.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://abcnews4.com/news/local/williamsburg-county/south-carolina-voters-set-to-decide-senate-governor-and-statewide-races-on-election-day",
+    "https://abcnews4.com/news/local/2026-11-16-south-carolina-certifies-2026-election-results-with-more-than-2-million-votes-cast-early-voting",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_South_Carolina"
+   ],
+   "notes": "SC State Election Commission certified statewide results (ABC News 4, Nov. 16, 2026; SC Daily Gazette says certification was Wednesday, Nov. 11). The official results site (enr-scvotes.org) could not be read; district vote totals not obtained. AP called the race at 8:37 p.m. on Nov. 3 (ABC News 4). Clyburn is now one of two Democrats in the delegation."
+  },
+  {
+   "id": "house-sc-07",
+   "office": "house",
+   "state": "SC",
+   "district": "7",
+   "winner": "Russell Fry",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Russell Fry (R)",
+   "runner_up": "John Vincent (D)",
+   "result": {
+    "winner_pct": null,
+    "runner_up_pct": null,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "certified",
+    "as_of": "2026-11-11",
+    "source": "https://abcnews4.com/news/local/williamsburg-county/south-carolina-voters-set-to-decide-senate-governor-and-statewide-races-on-election-day"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "South Carolina's delegation went from 6 R, 1 D to 5 R, 2 D, with the 1st District the only flip.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://abcnews4.com/news/local/williamsburg-county/south-carolina-voters-set-to-decide-senate-governor-and-statewide-races-on-election-day",
+    "https://abcnews4.com/news/local/2026-11-16-south-carolina-certifies-2026-election-results-with-more-than-2-million-votes-cast-early-voting",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_South_Carolina"
+   ],
+   "notes": "SC State Election Commission certified statewide results (ABC News 4, Nov. 16, 2026; SC Daily Gazette says certification was Wednesday, Nov. 11). The official results site (enr-scvotes.org) could not be read; district vote totals not obtained. Winner per AP as reported by ABC News 4; nominees per Wikipedia."
+  },
+  {
+   "id": "governor-sc",
+   "office": "governor",
+   "state": "SC",
+   "district": null,
+   "winner": "Alan Wilson",
+   "party": "R",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Henry McMaster (R)",
+   "runner_up": "Jermaine Johnson (D)",
+   "result": {
+    "winner_pct": 52,
+    "runner_up_pct": null,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-11-03",
+    "source": "https://scdailygazette.com/2026/11/03/alan-wilson-declares-victory-in-sc-governors-race-johnson-concedes/"
+   },
+   "special_circumstances": "Won the June 23 Republican runoff over Lt. Gov. Pamela Evette by 37 points (SC Daily Gazette).",
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://scdailygazette.com/2026/11/03/alan-wilson-declares-victory-in-sc-governors-race-johnson-concedes/",
+    "date": "2026-11-03",
+    "quote": "As your governor, I aspire to be a transformational governor, not a transitional governor,",
+    "quote_source": "https://scdailygazette.com/2026/11/03/alan-wilson-declares-victory-in-sc-governors-race-johnson-concedes/"
+   },
+   "proposals": [
+    {
+     "text": "In his victory remarks Wilson said he would lower taxes.",
+     "source": "https://scdailygazette.com/2026/11/03/alan-wilson-declares-victory-in-sc-governors-race-johnson-concedes/"
+    },
+    {
+     "text": "He pledged to expand school choice.",
+     "source": "https://scdailygazette.com/2026/11/03/alan-wilson-declares-victory-in-sc-governors-race-johnson-concedes/"
+    },
+    {
+     "text": "He said he would continue to support law enforcement ('back the blue').",
+     "source": "https://scdailygazette.com/2026/11/03/alan-wilson-declares-victory-in-sc-governors-race-johnson-concedes/"
+    }
+   ],
+   "themes": [
+    "cost",
+    "schools"
+   ],
+   "fit": "Republican hold of an open seat (first open governor's race since 2010) by about 4 points (MultiState) while a Democrat won the state's Senate race on the same ballot.",
+   "firsts": [
+    {
+     "text": "Running mate Mike Reichenbach becomes South Carolina's first Black lieutenant governor since Reconstruction (as reported).",
+     "source": "https://scdailygazette.com/2026/11/03/alan-wilson-declares-victory-in-sc-governors-race-johnson-concedes/"
+    }
+   ],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://scdailygazette.com/2026/11/03/alan-wilson-declares-victory-in-sc-governors-race-johnson-concedes/",
+    "https://abcnews4.com/news/local/williamsburg-county/south-carolina-voters-set-to-decide-senate-governor-and-statewide-races-on-election-day",
+    "https://www.multistate.us/elections/results/south-carolina-2026",
+    "https://abcnews4.com/news/local/2026-11-16-south-carolina-certifies-2026-election-results-with-more-than-2-million-votes-cast-early-voting"
+   ],
+   "notes": "About 52% per unofficial results (SC Daily Gazette); MultiState gives a margin of about 4 points; certified totals not obtained. Johnson conceded at 10:31 p.m. Nov. 3; AP called it 12:35 a.m. Nov. 4. Johnson is the state's second Black gubernatorial nominee. Quote confirmed in a second verbatim read of the SC Daily Gazette page. The proposals are broad stated priorities, not detailed plans."
+  },
+  {
+   "id": "senate-sc",
+   "office": "senate",
+   "state": "SC",
+   "district": null,
+   "winner": "Annie Andrews",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Darline Graham (R), appointed July 2026 after Lindsey Graham (R) died July 11, 2026",
+   "runner_up": "Darline Graham (R)",
+   "result": {
+    "winner_pct": 51.1,
+    "runner_up_pct": 46.6,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "certified",
+    "as_of": "2026-11-11",
+    "source": "https://www.opb.org/article/2026/11/03/democrat-annie-andrews-wins-us-senate-election-in-south-carolina-over-republican-darline-graham/"
+   },
+   "special_circumstances": "Lindsey Graham won the June 9 Republican primary, died July 11, 2026; his sister Darline Graham was appointed (sworn in July 14) and won an Aug. 25 special Republican runoff (per Wikipedia).",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A Democratic Senate flip in a state where Republicans also won the governor's race the same night, showing split-ticket voting.",
+   "firsts": [
+    {
+     "text": "First woman elected to represent South Carolina in the U.S. Senate (as reported).",
+     "source": "https://www.opb.org/article/2026/11/03/democrat-annie-andrews-wins-us-senate-election-in-south-carolina-over-republican-darline-graham/"
+    },
+    {
+     "text": "First Democrat elected to the U.S. Senate from South Carolina since Fritz Hollings in 1998 (as reported).",
+     "source": "https://www.opb.org/article/2026/11/03/democrat-annie-andrews-wins-us-senate-election-in-south-carolina-over-republican-darline-graham/"
+    }
+   ],
+   "tier": 1,
+   "profiled_on_site": true,
+   "verification": "reported",
+   "sources": [
+    "https://www.opb.org/article/2026/11/03/democrat-annie-andrews-wins-us-senate-election-in-south-carolina-over-republican-darline-graham/",
+    "https://abcnews4.com/news/local/williamsburg-county/south-carolina-voters-set-to-decide-senate-governor-and-statewide-races-on-election-day",
+    "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_South_Carolina",
+    "https://abcnews4.com/news/local/2026-11-16-south-carolina-certifies-2026-election-results-with-more-than-2-million-votes-cast-early-voting"
+   ],
+   "notes": "Already profiled on site. Vote totals not obtained. Andrews is a pediatrician who had never held office (OPB). Recheck (Dec 21): Shares from the AP count on the site’s Andrews profile; certified totals not read."
+  }
+ ],
+ "gaps": [
+  "No record is 'confirmed': the official results sites (results.sos.ga.gov, er.ncsbe.gov, enr-scvotes.org) could not be read from this environment (JavaScript apps or host blocked). Certification of each state's results is established from news reports; vote totals come from Wikipedia (GA, most NC) or news.",
+  "The session's shared web-search budget (200 per turn) and web-fetch budget (400 per hour) ran out partway through; Tier 1 speech/proposal searches for GA-1, GA-10, GA-11, GA-13, NC-6, NC-11, NC-13, NC-14 and SC-5 could not be run. A follow-up pass is needed.",
+  "South Carolina House vote totals were not obtained for any district; winners are from AP calls reported by ABC News 4.",
+  "All 35 House seats have a record (GA 14, NC 14, SC 7).",
+  "house-ga-01: new member; victory speech and proposals not found (fetch/search budget exhausted).",
+  "house-ga-10: new member; victory speech and proposals not found (fetch/search budget exhausted).",
+  "house-ga-11: new member; victory speech and proposals not found (fetch/search budget exhausted).",
+  "house-ga-13: new member; speech and proposals not found; special-election conflict (Everton Blair) unresolved.",
+  "house-nc-05: no victory quote or campaign-site proposals found before budget ran out; final recount vote totals not obtained.",
+  "house-nc-06: victory speech and proposals not found (budget exhausted).",
+  "house-nc-11: victory speech and proposals not found (budget exhausted).",
+  "house-nc-13: victory speech and proposals not found (budget exhausted).",
+  "house-nc-14: victory speech and proposals not found (budget exhausted).",
+  "house-sc-01: specific proposals not found.",
+  "house-sc-05: vote totals, victory speech and proposals not found (budget exhausted).",
+  "senate-sc: vote totals not obtained.",
+  "senate-ga: only rounded unofficial percentages (54-47); certified totals not obtained.",
+  "governor-ga: certified totals not obtained; sources disagree on how close the margin was (FOX 5: 54-46; BHFS: 'narrowly').",
+  "senate-nc: only unofficial percentages (58.7-39.1) from a law-firm newsletter; certified totals not obtained.",
+  "governor-sc: certified vote totals not obtained (about 52% unofficial).",
+  "house-nc-09: no specific legislative proposals found."
+ ]
+}

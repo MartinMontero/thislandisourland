@@ -1,0 +1,91 @@
+[
+ {
+  "id": "house-ca-01",
+  "speech": {
+   "kind": "written statement",
+   "url": "https://krcrtv.com/news/local/mike-mcguire-says-hes-ready-to-work-after-defeating-gallagher-in-1st-district-race",
+   "date": "2026-11-03",
+   "quote": "tired of the constant chaos and an economy that works against them",
+   "quote_source": "https://krcrtv.com/news/local/mike-mcguire-says-hes-ready-to-work-after-defeating-gallagher-in-1st-district-race"
+  },
+  "add_sources": [
+   "https://krcrtv.com/news/local/mike-mcguire-says-hes-ready-to-work-after-defeating-gallagher-in-1st-district-race"
+  ],
+  "note": "KRCR (Nov 3, 2026, 11:08 p.m. Pacific) quotes McGuire's election-night statement; the quote describes voters; he also said he is 'ready to put in the work to deliver for every community in every corner of the Northstate.' KRCR names no specific proposals, only general pledges (help working families, protect health care for millions). The NorCal Public Media page returned a client error and could not be read."
+ },
+ {
+  "id": "house-pa-08",
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://penncapital-star.com/election-2026/democrat-flips-nepa-congressional-seat-a-key-pick-up-in-battle-for-control-of-us-house/",
+   "date": "2026-11-03",
+   "quote": "Tonight, Northeastern Pennsylvania sent an unmistakable message.",
+   "quote_source": "https://penncapital-star.com/election-2026/democrat-flips-nepa-congressional-seat-a-key-pick-up-in-battle-for-control-of-us-house/"
+  },
+  "proposals": [
+   {
+    "text": "Ban members of Congress from trading individual stocks while in office.",
+    "source": "https://www.wvia.org/news/local/2026-07-09/cognetti-proposes-stock-trade-ban-term-limits-and-other-reforms-to-fuel-campaign-for-congress"
+   },
+   {
+    "text": "Limit members of Congress and Supreme Court justices to 18 years in office.",
+    "source": "https://www.wvia.org/news/local/2026-07-09/cognetti-proposes-stock-trade-ban-term-limits-and-other-reforms-to-fuel-campaign-for-congress"
+   },
+   {
+    "text": "Bar corporate PACs from giving to congressional candidates and bar former members from lobbying their old colleagues.",
+    "source": "https://www.wvia.org/news/local/2026-07-09/cognetti-proposes-stock-trade-ban-term-limits-and-other-reforms-to-fuel-campaign-for-congress"
+   },
+   {
+    "text": "Withhold pay from members of Congress until they adopt a budget, and ban members and staff from betting on prediction markets about war, elections and government action.",
+    "source": "https://www.wvia.org/news/local/2026-07-09/cognetti-proposes-stock-trade-ban-term-limits-and-other-reforms-to-fuel-campaign-for-congress"
+   }
+  ],
+  "themes": [
+   "corruption",
+   "oligarchy"
+  ],
+  "add_sources": [
+   "https://penncapital-star.com/election-2026/democrat-flips-nepa-congressional-seat-a-key-pick-up-in-battle-for-control-of-us-house/",
+   "https://www.wvia.org/news/local/2026-07-09/cognetti-proposes-stock-trade-ban-term-limits-and-other-reforms-to-fuel-campaign-for-congress"
+  ],
+  "note": "Election-night remarks after the AP call at 10:41 p.m. Nov. 3 (Penn Capital-Star; venue not named). She also said 'We are ready to take on Washington corruption' and told non-supporters 'I'm going to work just as hard for you.' Penn Capital-Star reports she vowed to tackle high health-care costs, halt Trump tariffs and end the war in Iran (citing her X post). Proposals are from her eight-point anti-corruption plan (WVIA, July 9, 2026), which also included a ban on members sitting on corporate boards and mandatory agency audits with penalties."
+ },
+ {
+  "id": "house-ca-04",
+  "speech": {
+   "kind": "written statement",
+   "url": "https://davisvanguard.org/2026/11/jones-defeats-thompson-ca04/",
+   "date": "2026-11-14",
+   "quote": "The people of CA-04 have made their voices heard.",
+   "quote_source": "https://davisvanguard.org/2026/11/jones-defeats-thompson-ca04/"
+  },
+  "proposals": [
+   {
+    "text": "Lower utility bills and expand Medicare.",
+    "source": "https://davisvanguard.org/2026/11/jones-defeats-thompson-ca04/"
+   },
+   {
+    "text": "Build housing that working people can afford.",
+    "source": "https://davisvanguard.org/2026/11/jones-defeats-thompson-ca04/"
+   },
+   {
+    "text": "Bar members of Congress from trading individual stocks and set congressional term limits.",
+    "source": "https://kioncentralcoast.com/news/2026/12/08/eric-jones-discusses-priorities-after-victory-in-californias-4th-district-race/"
+   },
+   {
+    "text": "Pass a bipartisan farm bill and cut taxes for working- and middle-class Americans.",
+    "source": "https://kioncentralcoast.com/news/2026/12/08/eric-jones-discusses-priorities-after-victory-in-californias-4th-district-race/"
+   }
+  ],
+  "themes": [
+   "cost",
+   "health",
+   "corruption"
+  ],
+  "add_sources": [
+   "https://davisvanguard.org/2026/11/jones-defeats-thompson-ca04/",
+   "https://kioncentralcoast.com/news/2026/12/08/eric-jones-discusses-priorities-after-victory-in-californias-4th-district-race/"
+  ],
+  "note": "Victory statement quoted by the Davis Vanguard (Nov. 14, 2026; race called Fri. Nov. 13); the article does not say where it was delivered. He also said he takes no corporate PAC, special-interest or foreign money. KION (Dec. 8) adds limits on corporate influence and action on partisan gerrymandering as part of 'the reform work that we have to do in government.' Local News Matters was blocked to the fetcher (robots), so it was not read."
+ }
+]

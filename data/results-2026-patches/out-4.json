@@ -1,0 +1,220 @@
+[
+ {
+  "id": "governor-pa",
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://www.spotlightpa.org/news/2026/11/election-results-pennsylvania-governor-josh-shapiro-stacy-garrity-elections/",
+   "date": "2026-11-03",
+   "quote": "This is a good night for our commonwealth,",
+   "quote_source": "https://www.spotlightpa.org/news/2026/11/election-results-pennsylvania-governor-josh-shapiro-stacy-garrity-elections/"
+  },
+  "proposals": [
+   {
+    "text": "Raise Pennsylvania's minimum wage to $15 an hour.",
+    "source": "https://www.spotlightpa.org/news/2026/11/election-results-pennsylvania-governor-josh-shapiro-stacy-garrity-elections/"
+   },
+   {
+    "text": "Build more housing and strengthen the state's infrastructure.",
+    "source": "https://www.spotlightpa.org/news/2026/11/election-results-pennsylvania-governor-josh-shapiro-stacy-garrity-elections/"
+   },
+   {
+    "text": "Enshrine abortion rights in the Pennsylvania constitution.",
+    "source": "https://www.spotlightpa.org/news/2026/11/election-results-pennsylvania-governor-josh-shapiro-stacy-garrity-elections/"
+   }
+  ],
+  "themes": [
+   "cost",
+   "health"
+  ],
+  "add_sources": [
+   "https://www.spotlightpa.org/news/2026/11/election-results-pennsylvania-governor-josh-shapiro-stacy-garrity-elections/"
+  ],
+  "note": "Spotlight PA (Nov 3, 2026) reports Shapiro spoke at his victory party at a hotel outside Harrisburg and quotes him listing what voters want: a $15 minimum wage, more housing, infrastructure, investment in 'our kids, our cops, and our communities', and abortion rights in the state constitution. Spotlight PA also reports that Democrats now control both legislative chambers (reporters' analysis). Gun laws, transit funding and marijuana legalization are described there as past priorities blocked by Republicans, not second-term pledges, so they are left out."
+ },
+ {
+  "id": "governor-ia",
+  "speech": {
+   "kind": "video",
+   "url": "https://robsand.com/news/rob-sand-full-election-night-remarks",
+   "date": "2026-11-03",
+   "quote": null,
+   "quote_source": null
+  },
+  "proposals": [
+   {
+    "text": "Reverse Iowa's privatization of Medicaid by executive order.",
+    "source": "https://robsand.com/priorities"
+   },
+   {
+    "text": "Pay for universal all-day pre-K by ending state payments for private school tuition for wealthy families, and add oversight of the voucher program.",
+    "source": "https://robsand.com/priorities"
+   },
+   {
+    "text": "Restore the State Auditor's authority to find misspent tax dollars.",
+    "source": "https://robsand.com/priorities"
+   },
+   {
+    "text": "Create a statewide program letting state employees work from anywhere in Iowa.",
+    "source": "https://robsand.com/priorities"
+   }
+  ],
+  "themes": [
+   "health",
+   "schools",
+   "corruption"
+  ],
+  "add_sources": [
+   "https://robsand.com/news/rob-sand-full-election-night-remarks",
+   "https://robsand.com/priorities",
+   "https://www.c-span.org/program/campaign-2026/candidate-for-governor-rob-sand-delivers-victory-speech-on-election-night/687394"
+  ],
+  "note": "The campaign's press release 'Rob Sand Full Election Night Remarks' (Nov 3, 2026) links a C-SPAN video titled 'Candidate for Governor Rob Sand Delivers Victory Speech on Election Night'; the C-SPAN page could not be fetched and no transcript was found, so no quote. Proposals are from robsand.com/priorities (stored copy Dec 17, 2026). The same page backs a top-four open primary and approval voting as positions, not governor's actions; left out of proposals."
+ },
+ {
+  "id": "house-pa-10",
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://penncapital-star.com/election-2026/democrat-janelle-stelson-topples-gop-rep-scott-perry-in-pennsylvanias-10th-district/",
+   "date": "2026-11-03",
+   "quote": "Our campaign has never been about a single party,",
+   "quote_source": "https://penncapital-star.com/election-2026/democrat-janelle-stelson-topples-gop-rep-scott-perry-in-pennsylvanias-10th-district/"
+  },
+  "proposals": [
+   {
+    "text": "Push first for ending the war in Iran, saying the troops should come home.",
+    "source": "https://penncapital-star.com/election-2026/democrat-janelle-stelson-topples-gop-rep-scott-perry-in-pennsylvanias-10th-district/"
+   },
+   {
+    "text": "Repeal the Trump administration's tariffs.",
+    "source": "https://penncapital-star.com/election-2026/democrat-janelle-stelson-topples-gop-rep-scott-perry-in-pennsylvanias-10th-district/"
+   },
+   {
+    "text": "Set term limits for members of Congress and Supreme Court justices.",
+    "source": "https://penncapital-star.com/election-2026/democrat-janelle-stelson-topples-gop-rep-scott-perry-in-pennsylvanias-10th-district/"
+   },
+   {
+    "text": "Ban stock trading by members of Congress and close the revolving door to lobbying.",
+    "source": "https://penncapital-star.com/election-2026/democrat-janelle-stelson-topples-gop-rep-scott-perry-in-pennsylvanias-10th-district/"
+   }
+  ],
+  "themes": [
+   "cost",
+   "corruption",
+   "health"
+  ],
+  "add_sources": [
+   "https://penncapital-star.com/election-2026/democrat-janelle-stelson-topples-gop-rep-scott-perry-in-pennsylvanias-10th-district/"
+  ],
+  "note": "Penn Capital-Star (Nov 3, 2026) quotes Stelson's election-night remarks in Hummelstown and Elizabethtown, including 'It's been about listening, it's been about decency, it's been about common sense.' and 'We need to bring our military women and men home,'. Proposals are the paper's paraphrase of what she said she would push for; it also lists lowering drug prices and making Medicaid more affordable. The article mentions a 12-year maximum in connection with term limits, but whether that is a pledge to limit her own service was not clear from the summary, so it is left out."
+ },
+ {
+  "id": "house-tx-23",
+  "proposals": [
+   {
+    "text": "Push for major federal investment in universal pre-kindergarten.",
+    "source": "https://ballotpedia.org/Katy_Padilla_Stout"
+   },
+   {
+    "text": "Require paid parental leave, funded through existing unemployment insurance programs.",
+    "source": "https://ballotpedia.org/Katy_Padilla_Stout"
+   }
+  ],
+  "themes": [
+   "schools",
+   "cost"
+  ],
+  "add_sources": [
+   "https://ballotpedia.org/Katy_Padilla_Stout",
+   "https://katyforcongress.com"
+  ],
+  "note": "Proposals are from Ballotpedia's summary of her Jan 8, 2026 San Antonio Report interview; she did not complete Ballotpedia's survey. No victory statement found: her campaign homepage (katyforcongress.com) still showed pre-election text. SURPRISE, NEEDS CHECKING: the homepage's December 2026 posts were described as calling TX-23 'without representation in Congress' and mentioning a 'Rep.-elect Johnny Garcia'; the site also links an Axios story (July 2026) about a special election for Tony Gonzales's old seat. This may refer to a special election for the rest of the current term, but it was not confirmed; the record's winner should be re-checked against the Texas SOS canvass. The issues page (katyforcongress.com/issues/) failed to load."
+ },
+ {
+  "id": "house-oh-15",
+  "proposals": [
+   {
+    "text": "Cut out-of-pocket costs of private health insurance in half and make a public option available to all Americans.",
+    "source": "https://ballotpedia.org/Don_Leonard"
+   },
+   {
+    "text": "Create a 21st-century GI Bill for building starter homes.",
+    "source": "https://ballotpedia.org/Don_Leonard"
+   },
+   {
+    "text": "Expand Head Start and subsidize private child care.",
+    "source": "https://ballotpedia.org/Don_Leonard"
+   }
+  ],
+  "themes": [
+   "cost",
+   "health",
+   "corruption"
+  ],
+  "add_sources": [
+   "https://ballotpedia.org/Don_Leonard"
+  ],
+  "note": "Proposals are from Leonard's own answers to Ballotpedia's Candidate Connection survey (page still shows the May 5, 2026 primary). He states a goal that Congress 'can put $1000/mo back in the pockets of working families' and also names getting money out of politics (overturning Citizens United) and support for family caregivers."
+ },
+ {
+  "id": "house-nc-05",
+  "speech": {
+   "kind": "video",
+   "url": "https://www.cnn.com/2026/11/23/politics/video/rep-elect-chris-hubbard-on-securing-major-dem-flip-nobody-gets-to-pick-on-my-daughter",
+   "date": "2026-11-23",
+   "quote": "Nobody gets to pick on my daughter",
+   "quote_source": "https://hubbardforcongress.com"
+  },
+  "proposals": [
+   {
+    "text": "Ban members of Congress from trading stocks.",
+    "source": "https://hubbardforcongress.com/platform"
+   },
+   {
+    "text": "Create a government health-care option to support rural health infrastructure and keep prices low.",
+    "source": "https://hubbardforcongress.com/platform"
+   },
+   {
+    "text": "Codify abortion rights in national law.",
+    "source": "https://hubbardforcongress.com/platform"
+   },
+   {
+    "text": "Press FEMA to account for Hurricane Helene recovery money and deliver the disaster funding promised to the region.",
+    "source": "https://hubbardforcongress.com/platform"
+   }
+  ],
+  "themes": [
+   "corruption",
+   "health",
+   "cost"
+  ],
+  "add_sources": [
+   "https://hubbardforcongress.com/platform",
+   "https://www.washingtonpost.com/politics/2026/11/23/this-proud-dad-lesbian-just-defeated-powerful-gop-congresswoman/"
+  ],
+  "note": "The quote is from a CNN video headline (Nov 23, 2026, the day the recount result came in), as listed on hubbardforcongress.com: 'Rep.-elect Chuck Hubbard on securing major Dem flip: \"Nobody gets to pick on my daughter\"'. The CNN page itself was blocked, so the wording was read only as the campaign site reproduces the headline. The Washington Post the same day headlined 'A dad who bluntly defended his gay daughter just unseated a powerful Republican' (page could not be fetched). This is a post-call interview, not an election-night speech. Platform page also calls for raising the minimum wage, overturning Citizens United and an independent investigation of the Epstein files. The existing NC Newsline proposal is a theme, not a specific proposal; the site may replace it with these."
+ },
+ {
+  "id": "house-nc-13",
+  "proposals": [
+   {
+    "text": "Fully fund the Land and Water Conservation Fund.",
+    "source": "https://ballotpedia.org/Paul_Barringer"
+   },
+   {
+    "text": "Expand re-entry programs to reduce repeat offending.",
+    "source": "https://ballotpedia.org/Paul_Barringer"
+   },
+   {
+    "text": "Simplify Medicaid administration and strengthen its oversight to lower health-care costs.",
+    "source": "https://ballotpedia.org/Paul_Barringer"
+   }
+  ],
+  "themes": [
+   "health"
+  ],
+  "add_sources": [
+   "https://ballotpedia.org/Paul_Barringer"
+  ],
+  "note": "Proposals are from Barringer's Ballotpedia Candidate Connection survey and campaign-website text quoted on Ballotpedia (page still shows the March 3 primary). He describes himself as independent of party leadership and donors and lists a balanced budget, opposition to broad tariffs and a modernized legal immigration system as positions. No victory statement found."
+ }
+]

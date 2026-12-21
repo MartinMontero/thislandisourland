@@ -1,0 +1,1808 @@
+{
+ "group": "g09-tn-ky-va-wv-ar",
+ "retrieved": "2026-12-21",
+ "states": [
+  "TN",
+  "KY",
+  "VA",
+  "WV",
+  "AR"
+ ],
+ "records": [
+  {
+   "id": "house-tn-01",
+   "office": "house",
+   "state": "TN",
+   "district": "1",
+   "winner": "Diana Harshbarger",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Diana Harshbarger (R)",
+   "runner_up": "Kristi Burke (D)",
+   "result": {
+    "winner_pct": 67.4,
+    "runner_up_pct": 29.47,
+    "winner_votes": 141163,
+    "runner_up_votes": 61716,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://www.thegreenpapers.com/G26/TN"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/TN",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee",
+    "https://www.elections.tn.gov/district/congressional"
+   ],
+   "notes": "Certified totals as listed by The Green Papers, which cites the Tennessee Division of Elections returns and says non-gubernatorial offices were certified 1 December 2026. The state's own results site (elections.tn.gov) still labels the races 'Final Unofficial Results' and its candidate tables did not render for this fetch, so the numbers were not read from the state page itself. Wikipedia notes her share fell from 78.1% in 2024."
+  },
+  {
+   "id": "house-tn-02",
+   "office": "house",
+   "state": "TN",
+   "district": "2",
+   "winner": "Tim Burchett",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Tim Burchett (R)",
+   "runner_up": "Michaela Barnett (D)",
+   "result": {
+    "winner_pct": 57.73,
+    "runner_up_pct": 41.16,
+    "winner_votes": 144945,
+    "runner_up_votes": 103354,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://www.thegreenpapers.com/G26/TN"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/TN",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee",
+    "https://www.elections.tn.gov/district/congressional"
+   ],
+   "notes": "Certified totals as listed by The Green Papers, which cites the Tennessee Division of Elections returns and says non-gubernatorial offices were certified 1 December 2026. The state's own results site (elections.tn.gov) still labels the races 'Final Unofficial Results' and its candidate tables did not render for this fetch, so the numbers were not read from the state page itself. Wikipedia notes his share fell from 69.3% in 2024."
+  },
+  {
+   "id": "house-tn-03",
+   "office": "house",
+   "state": "TN",
+   "district": "3",
+   "winner": "Chuck Fleischmann",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Chuck Fleischmann (R)",
+   "runner_up": "Anna Golladay (D)",
+   "result": {
+    "winner_pct": 57.58,
+    "runner_up_pct": 40.22,
+    "winner_votes": 136164,
+    "runner_up_votes": 95103,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://www.thegreenpapers.com/G26/TN"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/TN",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee",
+    "https://www.elections.tn.gov/district/congressional"
+   ],
+   "notes": "Certified totals as listed by The Green Papers, which cites the Tennessee Division of Elections returns and says non-gubernatorial offices were certified 1 December 2026. The state's own results site (elections.tn.gov) still labels the races 'Final Unofficial Results' and its candidate tables did not render for this fetch, so the numbers were not read from the state page itself. Wikipedia notes his share fell from 67.5% in 2024."
+  },
+  {
+   "id": "house-tn-04",
+   "office": "house",
+   "state": "TN",
+   "district": "4",
+   "winner": "Victoria Broderick",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Scott DesJarlais (R)",
+   "runner_up": "Scott DesJarlais (R)",
+   "result": {
+    "winner_pct": 48.89,
+    "runner_up_pct": 48.71,
+    "winner_votes": 95722,
+    "runner_up_votes": 95363,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://www.thegreenpapers.com/G26/TN"
+   },
+   "special_circumstances": "Too close to call on election night; provisional ballots counted afterwards. DesJarlais conceded 16 November 2026.",
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://tennesseelookout.com/2026/11/16/desjarlais-concedes-tennessee-4th-congressional-district-to-democrat-victoria-broderick/",
+    "date": "2026-11-16",
+    "quote": "I want you to know that I will be your representative",
+    "quote_source": "https://tennesseelookout.com/2026/11/16/desjarlais-concedes-tennessee-4th-congressional-district-to-democrat-victoria-broderick/"
+   },
+   "proposals": [],
+   "themes": [
+    "cost"
+   ],
+   "fit": "A Democratic flip of a seat DesJarlais won with 70% in 2024, in a district reshaped by Tennessee's May 2026 mid-decade redistricting. NBC (via WSMV) reported a 24.42-point shift toward Democrats from 2024, with all 11 counties moving left.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/TN",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee",
+    "https://www.elections.tn.gov/district/congressional",
+    "https://tennesseelookout.com/2026/11/16/desjarlais-concedes-tennessee-4th-congressional-district-to-democrat-victoria-broderick/",
+    "https://www.wsmv.com/2026/11/04/how-democrat-victoria-broderick-overcame-redistricting-become-one-tennessees-new-us-representatives/",
+    "https://www.wsmv.com/2026/11/04/2026-midterms-were-first-election-under-new-congressional-map-tennessee-here-are-results-those-races/"
+   ],
+   "notes": "Certified totals as listed by The Green Papers, which cites the Tennessee Division of Elections returns and says non-gubernatorial offices were certified 1 December 2026. The state's own results site (elections.tn.gov) still labels the races 'Final Unofficial Results' and its candidate tables did not render for this fetch, so the numbers were not read from the state page itself. Speech record is her statement after DesJarlais conceded on 16 November (Tennessee Lookout); on election night she claimed victory but no remarks were quoted. Per WSMV, the new map put her outside the district she had been campaigning in; Tennessee waived the residency requirement for congressional races this year, and she says she was outspent 12.5 to 1. Certified margin is 359 votes (95,722 to 95,363). Wikipedia text elsewhere says 280 votes, and Tennessee Lookout reported a 285-vote lead after Election Day with about 700 provisional ballots outstanding. The 280/285 figures predate the final count. Wikipedia text says Broderick is the only Democrat to win a district Trump carried by 20+ points in 2024; that claim was not checked against a second source. Broderick won only Davidson and Rutherford counties of the 11. Proposals: Tennessee Lookout and WSMV describe her campaign as about affordability but name no specific proposals."
+  },
+  {
+   "id": "house-tn-05",
+   "office": "house",
+   "state": "TN",
+   "district": "5",
+   "winner": "Charlie Hatcher",
+   "party": "R",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Andy Ogles (R)",
+   "runner_up": "Chaz Molder (D)",
+   "result": {
+    "winner_pct": 51.66,
+    "runner_up_pct": 46.72,
+    "winner_votes": 110440,
+    "runner_up_votes": 99880,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://www.thegreenpapers.com/G26/TN"
+   },
+   "special_circumstances": "Incumbent Andy Ogles lost the August 6, 2026 Republican primary to Hatcher, 53.24% to 46.76% (per Wikipedia).",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [
+    "process"
+   ],
+   "fit": "A Republican hold after a primary defeat of the incumbent, in a district changed by the May 2026 redistricting that split Memphis among the 5th, 8th and 9th districts (per WSMV).",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/TN",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee",
+    "https://www.elections.tn.gov/district/congressional"
+   ],
+   "notes": "Certified totals as listed by The Green Papers, which cites the Tennessee Division of Elections returns and says non-gubernatorial offices were certified 1 December 2026. The state's own results site (elections.tn.gov) still labels the races 'Final Unofficial Results' and its candidate tables did not render for this fetch, so the numbers were not read from the state page itself. Hatcher is a former state agriculture commissioner; Molder is mayor of Columbia (per Wikipedia). No victory statement or issues page was fetched for Hatcher (search and fetch budgets ran out)."
+  },
+  {
+   "id": "house-tn-06",
+   "office": "house",
+   "state": "TN",
+   "district": "6",
+   "winner": "Johnny Garrett",
+   "party": "R",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "John Rose (R)",
+   "runner_up": "Mike Croley (D)",
+   "result": {
+    "winner_pct": 50.76,
+    "runner_up_pct": 47.52,
+    "winner_votes": 121056,
+    "runner_up_votes": 113345,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://www.thegreenpapers.com/G26/TN"
+   },
+   "special_circumstances": "Open seat: John Rose ran for governor instead of re-election. Garrett won the Republican primary with 43.63% (per Wikipedia).",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "An open-seat Republican hold by about three points, far closer than the district's recent results.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/TN",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee",
+    "https://www.elections.tn.gov/district/congressional"
+   ],
+   "notes": "Certified totals as listed by The Green Papers, which cites the Tennessee Division of Elections returns and says non-gubernatorial offices were certified 1 December 2026. The state's own results site (elections.tn.gov) still labels the races 'Final Unofficial Results' and its candidate tables did not render for this fetch, so the numbers were not read from the state page itself. Some news copy spells the name 'Garret' (WSMV). No victory statement or issues page was fetched (search and fetch budgets ran out)."
+  },
+  {
+   "id": "house-tn-07",
+   "office": "house",
+   "state": "TN",
+   "district": "7",
+   "winner": "Matt Van Epps",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Matt Van Epps (R)",
+   "runner_up": "Darden Copeland (D)",
+   "result": {
+    "winner_pct": 50.27,
+    "runner_up_pct": 48.11,
+    "winner_votes": 121170,
+    "runner_up_votes": 115962,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://www.thegreenpapers.com/G26/TN"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/TN",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee",
+    "https://www.elections.tn.gov/district/congressional"
+   ],
+   "notes": "Certified totals as listed by The Green Papers, which cites the Tennessee Division of Elections returns and says non-gubernatorial offices were certified 1 December 2026. The state's own results site (elections.tn.gov) still labels the races 'Final Unofficial Results' and its candidate tables did not render for this fetch, so the numbers were not read from the state page itself. Van Epps won a 2025 special election after Mark Green resigned; the district was substantially redrawn in May 2026 (per Wikipedia). Re-elected by about two points."
+  },
+  {
+   "id": "house-tn-08",
+   "office": "house",
+   "state": "TN",
+   "district": "8",
+   "winner": "David Kustoff",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "David Kustoff (R)",
+   "runner_up": "Heidi Kuhn (D)",
+   "result": {
+    "winner_pct": 51.62,
+    "runner_up_pct": 46.36,
+    "winner_votes": 114063,
+    "runner_up_votes": 102436,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee",
+    "https://www.elections.tn.gov/district/congressional"
+   ],
+   "notes": "The Green Papers page was cut off before TN-8 and TN-9; totals here are from Wikipedia (stored copy of 14 Dec 2026), which matches The Green Papers for TN-1 to TN-7. Certification status not confirmed from a page for this district. Sixth term per Wikipedia. The 8th now includes part of Memphis after the May 2026 redistricting (per WSMV)."
+  },
+  {
+   "id": "house-tn-09",
+   "office": "house",
+   "state": "TN",
+   "district": "9",
+   "winner": "Brent Taylor",
+   "party": "R",
+   "incumbent": false,
+   "change": "flip-to-R",
+   "new_member": true,
+   "previous_holder": "Steve Cohen (D)",
+   "runner_up": "Justin J. Pearson (D)",
+   "result": {
+    "winner_pct": 49.62,
+    "runner_up_pct": 48.51,
+    "winner_votes": 111982,
+    "runner_up_votes": 109472,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee"
+   },
+   "special_circumstances": "Seat redrawn by Tennessee's May 2026 mid-decade redistricting, which dismantled the state's only majority-Black district and divided Memphis among three districts. Cohen withdrew after redistricting.",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [
+    "process"
+   ],
+   "fit": "A Republican gain created by mid-decade redistricting; NBC (via WSMV) reported the redrawn district still moved 20.3 points toward Democrats compared with 2024.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee",
+    "https://www.elections.tn.gov/district/congressional"
+   ],
+   "notes": "The Green Papers page was cut off before TN-8 and TN-9; totals here are from Wikipedia (stored copy of 14 Dec 2026), which matches The Green Papers for TN-1 to TN-7. Certification status not confirmed from a page for this district. WSMV reported 49.63% to 48.50% on election night. A federal court denied a temporary injunction against the map (per WSMV). Wikipedia notes Taylor acknowledged sending unsolicited nude photographs to women in 2021, which drew criticism during the campaign. Taylor quote in WSMV: 'all we did was make it more competitive' (his description of the redrawn seat, not a victory speech). No victory statement or issues page fetched (budgets ran out)."
+  },
+  {
+   "id": "senate-tn",
+   "office": "senate",
+   "state": "TN",
+   "district": null,
+   "winner": "Bill Hagerty",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Bill Hagerty (R)",
+   "runner_up": "Marquita Bradshaw (D)",
+   "result": {
+    "winner_pct": 55.07,
+    "runner_up_pct": 42.92,
+    "winner_votes": 1138901,
+    "runner_up_votes": 887622,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://www.thegreenpapers.com/G26/TN"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Hagerty said he would fight wasteful federal spending, make homeownership more affordable and help paychecks go further.",
+     "source": "https://www.wsmv.com/2026/11/04/hagerty-serve-second-us-senate-term-after-defeating-democrat-bradshaw/"
+    },
+    {
+     "text": "He campaigned on securing the southern border, lowering taxes and energy independence.",
+     "source": "https://www.wsmv.com/2026/11/04/hagerty-serve-second-us-senate-term-after-defeating-democrat-bradshaw/"
+    }
+   ],
+   "themes": [
+    "cost",
+    "immigration"
+   ],
+   "fit": "A Republican hold in a 2020 rematch with Bradshaw; the margin narrowed from his 2020 result of 62.2% (per Wikipedia).",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/TN",
+    "https://www.wsmv.com/2026/11/04/hagerty-serve-second-us-senate-term-after-defeating-democrat-bradshaw/",
+    "https://political.org/2026/11/03/hagerty-wins-second-senate-term-in-tennessee/",
+    "https://fox17.com/news/beyond-the-podium/tennessee-us-senate-election-2026-bill-hagerty-projected-to-win-reelection-against-democrat-marquita-bradshaw-and-independent-candidates",
+    "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Tennessee"
+   ],
+   "notes": "Certified totals as listed by The Green Papers, which cites the Tennessee Division of Elections returns and says non-gubernatorial offices were certified 1 December 2026. The state's own results site (elections.tn.gov) still labels the races 'Final Unofficial Results' and its candidate tables did not render for this fetch, so the numbers were not read from the state page itself. WSMV, political.org and Fox 17 carried no victory remarks from Hagerty, so the speech is recorded as none found. Political.org notes his first-term stablecoin legislation. WSMV carried no victory statement, only a campaign line that he is 'committed to lowering the cost of living for Tennessee families'. The proposals listed are general campaign priorities as reported, not detailed plans. Separately: Blackburn's Class 1 Senate seat will be filled by her appointment after she becomes governor; NewsChannel 5 reports the appointee would serve until a special election in November 2028. That is not a 2026 race and has no record here."
+  },
+  {
+   "id": "governor-tn",
+   "office": "governor",
+   "state": "TN",
+   "district": null,
+   "winner": "Marsha Blackburn",
+   "party": "R",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Bill Lee (R), term-limited",
+   "runner_up": "Jerri Green (D)",
+   "result": {
+    "winner_pct": 45.52,
+    "runner_up_pct": 42.95,
+    "winner_votes": 957136,
+    "runner_up_votes": 902953,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.thegreenpapers.com/G26/TN"
+   },
+   "special_circumstances": "Under Tennessee law the governor's race is certified by the General Assembly; The Green Papers says it becomes official in January 2027. Independent David Hatley took 9.30%.",
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://tennesseelookout.com/2026/11/03/u-s-sen-marsha-blackburn-ekes-out-tennessee-governors-seat/",
+    "date": "2026-11-03",
+    "quote": "Tennessee did not just elect a governor, it chose a direction.",
+    "quote_source": "https://tennesseelookout.com/2026/11/03/u-s-sen-marsha-blackburn-ekes-out-tennessee-governors-seat/"
+   },
+   "proposals": [
+    {
+     "text": "Ask the General Assembly to limit how much property taxes can rise, and possibly cap property taxes for seniors.",
+     "source": "https://www.newschannel5.com/news/politics/elections/election-2026/tennessee-elects-first-female-governor-blackburn-outlines-plans-for-cost-of-living-infrastructure"
+    },
+    {
+     "text": "Offer tax abatements for first-time homebuyers and use unused government property for workforce housing.",
+     "source": "https://www.newschannel5.com/news/politics/elections/election-2026/tennessee-elects-first-female-governor-blackburn-outlines-plans-for-cost-of-living-infrastructure"
+    },
+    {
+     "text": "Create a state version of DOGE to find government waste, with savings aimed at roads and education.",
+     "source": "https://www.newschannel5.com/news/politics/elections/election-2026/tennessee-elects-first-female-governor-blackburn-outlines-plans-for-cost-of-living-infrastructure"
+    },
+    {
+     "text": "Expand the Education Freedom Scholarship voucher program to all Tennessee families.",
+     "source": "https://chalkbeat.org/tennessee/2026/11/04/marsha-blackburn-elected-governor-education-policy/"
+    }
+   ],
+   "themes": [
+    "cost",
+    "schools"
+   ],
+   "fit": "A Republican hold by 2.5 points, which NewsChannel 5 reports as the closest Tennessee governor's race margin in 130 years; Chalkbeat calls it the smallest margin in more than a century.",
+   "firsts": [
+    {
+     "text": "First woman elected governor of Tennessee (as reported).",
+     "source": "https://tennesseelookout.com/2026/11/03/u-s-sen-marsha-blackburn-ekes-out-tennessee-governors-seat/"
+    }
+   ],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/TN",
+    "https://tennesseelookout.com/2026/11/03/u-s-sen-marsha-blackburn-ekes-out-tennessee-governors-seat/",
+    "https://www.newschannel5.com/news/politics/elections/election-2026/tennessee-elects-first-female-governor-blackburn-outlines-plans-for-cost-of-living-infrastructure",
+    "https://chalkbeat.org/tennessee/2026/11/04/marsha-blackburn-elected-governor-education-policy/",
+    "https://www.wsmv.com/2026/11/04/marsha-blackburn-becomes-first-woman-elected-tennessee-governors-office-per-secretary-state/"
+   ],
+   "notes": "Victory speech at The Pinnacle in downtown Nashville around 10 p.m. Tennessee Lookout reported 45.6% to 43% on election night; Chalkbeat 45.5% to nearly 43%. Green conceded. NewsChannel 5 also quotes: 'Tennesseans are struggling right now, we all are.' Blackburn will appoint her own U.S. Senate successor (per NewsChannel 5 and WKRN). Status set to unofficial because the gubernatorial count awaits General Assembly certification."
+  },
+  {
+   "id": "house-ky-01",
+   "office": "house",
+   "state": "KY",
+   "district": "1",
+   "winner": "James Comer",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "James Comer (R)",
+   "runner_up": "John \"Drew\" Williams (D)",
+   "result": {
+    "winner_pct": 67.6,
+    "runner_up_pct": 32.4,
+    "winner_votes": 154910,
+    "runner_up_votes": 74260,
+    "status": "certified",
+    "as_of": "2026-12-21",
+    "source": "https://www.thegreenpapers.com/G26/KY"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/KY",
+    "https://vrsws.sos.ky.gov/liveresults/Statewide",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Kentucky"
+   ],
+   "notes": "Totals from The Green Papers, which labels them certified by the Kentucky State Board of Elections but gives no date. The Kentucky Secretary of State's live results page was also read; it labels all results unofficial and its totals match within one vote."
+  },
+  {
+   "id": "house-ky-02",
+   "office": "house",
+   "state": "KY",
+   "district": "2",
+   "winner": "Brett Guthrie",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Brett Guthrie (R)",
+   "runner_up": "Megan Wingfield (D)",
+   "result": {
+    "winner_pct": 62.81,
+    "runner_up_pct": 35.1,
+    "winner_votes": 145139,
+    "runner_up_votes": 81112,
+    "status": "certified",
+    "as_of": "2026-12-21",
+    "source": "https://www.thegreenpapers.com/G26/KY"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/KY",
+    "https://vrsws.sos.ky.gov/liveresults/Statewide",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Kentucky"
+   ],
+   "notes": "Totals from The Green Papers, which labels them certified by the Kentucky State Board of Elections but gives no date. The Kentucky Secretary of State's live results page was also read; it labels all results unofficial and its totals match within one vote."
+  },
+  {
+   "id": "house-ky-03",
+   "office": "house",
+   "state": "KY",
+   "district": "3",
+   "winner": "Morgan McGarvey",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Morgan McGarvey (D)",
+   "runner_up": "Maria Teresa Rodriguez (R)",
+   "result": {
+    "winner_pct": 70.33,
+    "runner_up_pct": 29.67,
+    "winner_votes": 174781,
+    "runner_up_votes": 73719,
+    "status": "certified",
+    "as_of": "2026-12-21",
+    "source": "https://www.thegreenpapers.com/G26/KY"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/KY",
+    "https://vrsws.sos.ky.gov/liveresults/Statewide",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Kentucky"
+   ],
+   "notes": "Totals from The Green Papers, which labels them certified by the Kentucky State Board of Elections but gives no date. The Kentucky Secretary of State's live results page was also read; it labels all results unofficial and its totals match within one vote."
+  },
+  {
+   "id": "house-ky-04",
+   "office": "house",
+   "state": "KY",
+   "district": "4",
+   "winner": "Ed Gallrein",
+   "party": "R",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Thomas Massie (R)",
+   "runner_up": "Melissa Claire Strange (D)",
+   "result": {
+    "winner_pct": 54.17,
+    "runner_up_pct": 40.82,
+    "winner_votes": 137624,
+    "runner_up_votes": 103713,
+    "status": "certified",
+    "as_of": "2026-12-21",
+    "source": "https://www.thegreenpapers.com/G26/KY"
+   },
+   "special_circumstances": "Gallrein, endorsed by President Trump, defeated incumbent Thomas Massie in the Republican primary, 54.9% to 45.1% (per Wikipedia), described there as the most expensive U.S. House primary in history.",
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.wcpo.com/news/northern-kentucky/gallrein-and-barr-hold-the-line-for-republicans-currin-surprises-on-election-night-in-northern-kentucky",
+    "date": "2026-11-03",
+    "quote": "I'm going to Washington, D.C. for good governance, not for politics",
+    "quote_source": "https://www.wcpo.com/news/northern-kentucky/gallrein-and-barr-hold-the-line-for-republicans-currin-surprises-on-election-night-in-northern-kentucky"
+   },
+   "proposals": [],
+   "themes": [
+    "process"
+   ],
+   "fit": "A Republican hold decided in the primary, where a Trump-backed challenger removed the incumbent.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/KY",
+    "https://vrsws.sos.ky.gov/liveresults/Statewide",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Kentucky"
+   ],
+   "notes": "Totals from The Green Papers, which labels them certified by the Kentucky State Board of Elections but gives no date. The Kentucky Secretary of State's live results page was also read; it labels all results unofficial and its totals match within one vote. WCPO dates the primary to March; Wikipedia gives May 19, 2026. Treat the date as unresolved. Gallrein also said 'The first thing I have to do is build relationships across the aisle' (WCPO). No specific proposals found in sources fetched; issues page not fetched (budgets ran out)."
+  },
+  {
+   "id": "house-ky-05",
+   "office": "house",
+   "state": "KY",
+   "district": "5",
+   "winner": "Hal Rogers",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Hal Rogers (R)",
+   "runner_up": "Ned Pillersdorf (D)",
+   "result": {
+    "winner_pct": 71.15,
+    "runner_up_pct": 25.35,
+    "winner_votes": 139808,
+    "runner_up_votes": 49805,
+    "status": "certified",
+    "as_of": "2026-12-21",
+    "source": "https://www.thegreenpapers.com/G26/KY"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/KY",
+    "https://vrsws.sos.ky.gov/liveresults/Statewide",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Kentucky"
+   ],
+   "notes": "Totals from The Green Papers, which labels them certified by the Kentucky State Board of Elections but gives no date. The Kentucky Secretary of State's live results page was also read; it labels all results unofficial and its totals match within one vote."
+  },
+  {
+   "id": "house-ky-06",
+   "office": "house",
+   "state": "KY",
+   "district": "6",
+   "winner": "Zach Dembo",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Andy Barr (R)",
+   "runner_up": "Ralph Alvarado (R)",
+   "result": {
+    "winner_pct": 52.65,
+    "runner_up_pct": 43.26,
+    "winner_votes": 138777,
+    "runner_up_votes": 114030,
+    "status": "certified",
+    "as_of": "2026-12-21",
+    "source": "https://www.thegreenpapers.com/G26/KY"
+   },
+   "special_circumstances": "Open seat: Andy Barr ran for the U.S. Senate.",
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.wsmv.com/2026/11/04/dembo-turns-kentucky-6th-congressional-district-seat-blue/",
+    "date": "2026-11-03",
+    "quote": "Washington is broken, and we need outsiders to fix it",
+    "quote_source": "https://www.wsmv.com/2026/11/04/dembo-turns-kentucky-6th-congressional-district-seat-blue/"
+   },
+   "proposals": [
+    {
+     "text": "Restore the enhanced Affordable Care Act premium tax credits that expired at the end of 2025.",
+     "source": "https://www.ibtimes.co.uk/zach-dembo-flips-kentucky-sixth-district-1830060"
+    },
+    {
+     "text": "Establish a public health insurance option.",
+     "source": "https://www.ibtimes.co.uk/zach-dembo-flips-kentucky-sixth-district-1830060"
+    },
+    {
+     "text": "Oppose the Medicaid cuts and tax provisions in the 2025 federal budget law.",
+     "source": "https://www.ibtimes.co.uk/zach-dembo-flips-kentucky-sixth-district-1830060"
+    },
+    {
+     "text": "Press to end the war in Iran, which he argues would ease gasoline prices.",
+     "source": "https://www.ibtimes.co.uk/zach-dembo-flips-kentucky-sixth-district-1830060"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "cost",
+    "health"
+   ],
+   "fit": "A Democratic flip of an open Republican seat; WSMV reports it is the first time in over a decade the district has gone Democratic, and Dembo beat a Trump-backed opponent (per IBTimes headline).",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/KY",
+    "https://vrsws.sos.ky.gov/liveresults/Statewide",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Kentucky"
+   ],
+   "notes": "Totals from The Green Papers, which labels them certified by the Kentucky State Board of Elections but gives no date. The Kentucky Secretary of State's live results page was also read; it labels all results unofficial and its totals match within one vote. Dembo is a former federal prosecutor and Navy JAG veteran who left the Justice Department in May 2025 and was in the DCCC Red to Blue program (IBTimes). Proposals are as summarized by IBTimes, not from his campaign site. Dembo also said 'we've shifted power away from the Washington insiders whose corruption costs us so much' (WSMV). He pointed to families choosing between gas and prescriptions (WSMV)."
+  },
+  {
+   "id": "senate-ky",
+   "office": "senate",
+   "state": "KY",
+   "district": null,
+   "winner": "Andy Barr",
+   "party": "R",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Mitch McConnell (R), retired",
+   "runner_up": "Charles Booker (D)",
+   "result": {
+    "winner_pct": 54.99,
+    "runner_up_pct": 42.9,
+    "winner_votes": 784870,
+    "runner_up_votes": 612357,
+    "status": "certified",
+    "as_of": "2026-12-21",
+    "source": "https://www.thegreenpapers.com/G26/KY"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://spectrumnews1.com/ky/lexington/news/2026/11/04/andy-barr-wins-senate-seat",
+    "date": "2026-11-03",
+    "quote": "This election result is a victory for the people of Kentucky",
+    "quote_source": "https://spectrumnews1.com/ky/lexington/news/2026/11/04/andy-barr-wins-senate-seat"
+   },
+   "proposals": [
+    {
+     "text": "Barr named job creation, smaller government, reducing crime and expanding energy production, including coal, as his priorities.",
+     "source": "https://spectrumnews1.com/ky/lexington/news/2026/11/04/andy-barr-wins-senate-seat"
+    }
+   ],
+   "themes": [],
+   "fit": "A Republican hold of the open seat McConnell held since 1985; Spectrum News notes it stayed Republican while Democrats flipped seats elsewhere that night.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/KY",
+    "https://vrsws.sos.ky.gov/liveresults/Statewide",
+    "https://spectrumnews1.com/ky/lexington/news/2026/11/04/andy-barr-wins-senate-seat",
+    "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Kentucky"
+   ],
+   "notes": "Totals from The Green Papers, which labels them certified by the Kentucky State Board of Elections but gives no date. The Kentucky Secretary of State's live results page was also read; it labels all results unofficial and its totals match within one vote. Independent Christopher Campbell took 2.09%. Barr won the May primary over Daniel Cameron with 60.5% (Wikipedia). Only general priorities, not detailed plans, were found."
+  },
+  {
+   "id": "house-va-01",
+   "office": "house",
+   "state": "VA",
+   "district": "1",
+   "winner": "Shannon Taylor",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Rob Wittman (R)",
+   "runner_up": "Rob Wittman (R)",
+   "result": {
+    "winner_pct": 51.34,
+    "runner_up_pct": 48.41,
+    "winner_votes": 212154,
+    "runner_up_votes": 200047,
+    "status": "certified",
+    "as_of": "2026-12-07",
+    "source": "https://www.thegreenpapers.com/G26/VA"
+   },
+   "special_circumstances": "Too close to call on election night; resolved the next morning (Virginia Mercury).",
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.dailysignal.com/2026/11/04/democrats-gain-two-house-seats-in-virginia-easily-retain-senate-seat/",
+    "date": "2026-11-03",
+    "quote": "Corporate special interests have captured our federal government",
+    "quote_source": "https://www.dailysignal.com/2026/11/04/democrats-gain-two-house-seats-in-virginia-easily-retain-senate-seat/"
+   },
+   "proposals": [
+    {
+     "text": "Taylor vowed to work to ban stock trading by members of Congress.",
+     "source": "https://www.dailysignal.com/2026/11/04/democrats-gain-two-house-seats-in-virginia-easily-retain-senate-seat/"
+    }
+   ],
+   "themes": [
+    "corruption"
+   ],
+   "fit": "A Democratic flip defeating a Republican who had held the seat since 2007, in a district Trump narrowly carried in 2024 (per Wikipedia). Virginia's April 2026 redistricting amendment was voided by the Supreme Court of Virginia on May 8, 2026, so the 2021 map remained in use (per Wikipedia).",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/VA",
+    "https://virginiamercury.com/2026/11/03/warner-wins-fourth-term-luria-ousts-kiggans-in-va-02-taylor-triumphs-in-va-01/",
+    "https://www.wdbj7.com/2026/12/07/virginia-board-elections-certifies-2026-midterm-election-results/",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia",
+    "https://www.dailysignal.com/2026/11/04/democrats-gain-two-house-seats-in-virginia-easily-retain-senate-seat/"
+   ],
+   "notes": "Certified totals as listed by The Green Papers, citing the Virginia Department of Elections, certified 7 December 2026 (the State Board of Elections certification meeting is also reported by WDBJ). The state's results site could not be read (it is a script-rendered page and direct access was refused), so verification is 'reported'. Wikipedia lists Taylor as the Democratic nominee with 52.8% in the primary. The Daily Signal attributes Virginia's two flips to a national Democratic wave. Only one proposal was found in sources fetched."
+  },
+  {
+   "id": "house-va-02",
+   "office": "house",
+   "state": "VA",
+   "district": "2",
+   "winner": "Elaine Luria",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Jen Kiggans (R)",
+   "runner_up": "Jen Kiggans (R)",
+   "result": {
+    "winner_pct": 53.25,
+    "runner_up_pct": 44.28,
+    "winner_votes": 182933,
+    "runner_up_votes": 152130,
+    "status": "certified",
+    "as_of": "2026-12-07",
+    "source": "https://www.thegreenpapers.com/G26/VA"
+   },
+   "special_circumstances": "Rematch: Luria held the seat 2019-2023 and lost it to Kiggans in 2022.",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A Democratic flip that returns a former member to the seat; forecasters had rated it a lean Democratic pickup. Virginia's April 2026 redistricting amendment was voided by the Supreme Court of Virginia on May 8, 2026, so the 2021 map remained in use (per Wikipedia).",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/VA",
+    "https://virginiamercury.com/2026/11/03/warner-wins-fourth-term-luria-ousts-kiggans-in-va-02-taylor-triumphs-in-va-01/",
+    "https://www.wdbj7.com/2026/12/07/virginia-board-elections-certifies-2026-midterm-election-results/",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia",
+    "https://www.dailysignal.com/2026/11/04/democrats-gain-two-house-seats-in-virginia-easily-retain-senate-seat/"
+   ],
+   "notes": "Certified totals as listed by The Green Papers, citing the Virginia Department of Elections, certified 7 December 2026 (the State Board of Elections certification meeting is also reported by WDBJ). The state's results site could not be read (it is a script-rendered page and direct access was refused), so verification is 'reported'. new_member is true because she did not hold the seat going into the election; she served in the House 2019-2023. No victory quote or issues page found in sources fetched (budgets ran out)."
+  },
+  {
+   "id": "house-va-03",
+   "office": "house",
+   "state": "VA",
+   "district": "3",
+   "winner": "Bobby Scott",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Bobby Scott (D)",
+   "runner_up": "Edwin Rivera Jr. (R)",
+   "result": {
+    "winner_pct": 72.91,
+    "runner_up_pct": 23.64,
+    "winner_votes": 186251,
+    "runner_up_votes": 60387,
+    "status": "certified",
+    "as_of": "2026-12-07",
+    "source": "https://www.thegreenpapers.com/G26/VA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/VA",
+    "https://virginiamercury.com/2026/11/03/warner-wins-fourth-term-luria-ousts-kiggans-in-va-02-taylor-triumphs-in-va-01/",
+    "https://www.wdbj7.com/2026/12/07/virginia-board-elections-certifies-2026-midterm-election-results/",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia"
+   ],
+   "notes": "Certified totals as listed by The Green Papers, citing the Virginia Department of Elections, certified 7 December 2026 (the State Board of Elections certification meeting is also reported by WDBJ). The state's results site could not be read (it is a script-rendered page and direct access was refused), so verification is 'reported'. The state ran its risk-limiting audit in District 3 (WDBJ)."
+  },
+  {
+   "id": "house-va-04",
+   "office": "house",
+   "state": "VA",
+   "district": "4",
+   "winner": "Jennifer McClellan",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Jennifer McClellan (D)",
+   "runner_up": "Robert Murray Jr. (R)",
+   "result": {
+    "winner_pct": 72.64,
+    "runner_up_pct": 25.77,
+    "winner_votes": 230609,
+    "runner_up_votes": 81794,
+    "status": "certified",
+    "as_of": "2026-12-07",
+    "source": "https://www.thegreenpapers.com/G26/VA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/VA",
+    "https://virginiamercury.com/2026/11/03/warner-wins-fourth-term-luria-ousts-kiggans-in-va-02-taylor-triumphs-in-va-01/",
+    "https://www.wdbj7.com/2026/12/07/virginia-board-elections-certifies-2026-midterm-election-results/",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia"
+   ],
+   "notes": "Certified totals as listed by The Green Papers, citing the Virginia Department of Elections, certified 7 December 2026 (the State Board of Elections certification meeting is also reported by WDBJ). The state's results site could not be read (it is a script-rendered page and direct access was refused), so verification is 'reported'."
+  },
+  {
+   "id": "house-va-05",
+   "office": "house",
+   "state": "VA",
+   "district": "5",
+   "winner": "John McGuire",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "John McGuire (R)",
+   "runner_up": "Tom Perriello (D)",
+   "result": {
+    "winner_pct": 49.86,
+    "runner_up_pct": 48.31,
+    "winner_votes": 184142,
+    "runner_up_votes": 178403,
+    "status": "certified",
+    "as_of": "2026-12-07",
+    "source": "https://www.thegreenpapers.com/G26/VA"
+   },
+   "special_circumstances": "Close race: McGuire declared victory on election night; the AP called it for him on November 5 (Virginia Mercury).",
+   "speech": {
+    "kind": "written statement",
+    "url": "https://virginiamercury.com/2026/11/04/spanberger-saw-a-path-to-four-house-flips-democrats-have-won-two/",
+    "date": "2026-11-03",
+    "quote": "This was a tough race, but by the grace of God we won!",
+    "quote_source": "https://virginiamercury.com/2026/11/04/spanberger-saw-a-path-to-four-house-flips-democrats-have-won-two/"
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/VA",
+    "https://virginiamercury.com/2026/11/03/warner-wins-fourth-term-luria-ousts-kiggans-in-va-02-taylor-triumphs-in-va-01/",
+    "https://www.wdbj7.com/2026/12/07/virginia-board-elections-certifies-2026-midterm-election-results/",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia"
+   ],
+   "notes": "Certified totals as listed by The Green Papers, citing the Virginia Department of Elections, certified 7 December 2026 (the State Board of Elections certification meeting is also reported by WDBJ). The state's results site could not be read (it is a script-rendered page and direct access was refused), so verification is 'reported'. Margin about 5,700 votes. Perriello is a former U.S. representative (2009-2011)."
+  },
+  {
+   "id": "house-va-06",
+   "office": "house",
+   "state": "VA",
+   "district": "6",
+   "winner": "Ben Cline",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Ben Cline (R)",
+   "runner_up": "Beth Macy (D)",
+   "result": {
+    "winner_pct": 55.02,
+    "runner_up_pct": 44.78,
+    "winner_votes": 177180,
+    "runner_up_votes": 144195,
+    "status": "certified",
+    "as_of": "2026-12-07",
+    "source": "https://www.thegreenpapers.com/G26/VA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/VA",
+    "https://virginiamercury.com/2026/11/03/warner-wins-fourth-term-luria-ousts-kiggans-in-va-02-taylor-triumphs-in-va-01/",
+    "https://www.wdbj7.com/2026/12/07/virginia-board-elections-certifies-2026-midterm-election-results/",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia"
+   ],
+   "notes": "Certified totals as listed by The Green Papers, citing the Virginia Department of Elections, certified 7 December 2026 (the State Board of Elections certification meeting is also reported by WDBJ). The state's results site could not be read (it is a script-rendered page and direct access was refused), so verification is 'reported'. The DCCC added the seat to its target list on October 2 (Wikipedia)."
+  },
+  {
+   "id": "house-va-07",
+   "office": "house",
+   "state": "VA",
+   "district": "7",
+   "winner": "Eugene Vindman",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Eugene Vindman (D)",
+   "runner_up": "Doug Ollivant (R)",
+   "result": {
+    "winner_pct": 60.0,
+    "runner_up_pct": 37.39,
+    "winner_votes": 196075,
+    "runner_up_votes": 122195,
+    "status": "certified",
+    "as_of": "2026-12-07",
+    "source": "https://www.thegreenpapers.com/G26/VA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/VA",
+    "https://virginiamercury.com/2026/11/03/warner-wins-fourth-term-luria-ousts-kiggans-in-va-02-taylor-triumphs-in-va-01/",
+    "https://www.wdbj7.com/2026/12/07/virginia-board-elections-certifies-2026-midterm-election-results/",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia"
+   ],
+   "notes": "Certified totals as listed by The Green Papers, citing the Virginia Department of Elections, certified 7 December 2026 (the State Board of Elections certification meeting is also reported by WDBJ). The state's results site could not be read (it is a script-rendered page and direct access was refused), so verification is 'reported'."
+  },
+  {
+   "id": "house-va-08",
+   "office": "house",
+   "state": "VA",
+   "district": "8",
+   "winner": "Don Beyer",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Don Beyer (D)",
+   "runner_up": "Tony Sabio (R)",
+   "result": {
+    "winner_pct": 79.49,
+    "runner_up_pct": 17.78,
+    "winner_votes": 259261,
+    "runner_up_votes": 57992,
+    "status": "certified",
+    "as_of": "2026-12-07",
+    "source": "https://www.thegreenpapers.com/G26/VA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/VA",
+    "https://virginiamercury.com/2026/11/03/warner-wins-fourth-term-luria-ousts-kiggans-in-va-02-taylor-triumphs-in-va-01/",
+    "https://www.wdbj7.com/2026/12/07/virginia-board-elections-certifies-2026-midterm-election-results/",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia"
+   ],
+   "notes": "Certified totals as listed by The Green Papers, citing the Virginia Department of Elections, certified 7 December 2026 (the State Board of Elections certification meeting is also reported by WDBJ). The state's results site could not be read (it is a script-rendered page and direct access was refused), so verification is 'reported'."
+  },
+  {
+   "id": "house-va-09",
+   "office": "house",
+   "state": "VA",
+   "district": "9",
+   "winner": "Morgan Griffith",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Morgan Griffith (R)",
+   "runner_up": "Joy Powers (D)",
+   "result": {
+    "winner_pct": 65.33,
+    "runner_up_pct": 34.47,
+    "winner_votes": 195488,
+    "runner_up_votes": 103147,
+    "status": "certified",
+    "as_of": "2026-12-07",
+    "source": "https://www.thegreenpapers.com/G26/VA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/VA",
+    "https://virginiamercury.com/2026/11/03/warner-wins-fourth-term-luria-ousts-kiggans-in-va-02-taylor-triumphs-in-va-01/",
+    "https://www.wdbj7.com/2026/12/07/virginia-board-elections-certifies-2026-midterm-election-results/",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia"
+   ],
+   "notes": "Certified totals as listed by The Green Papers, citing the Virginia Department of Elections, certified 7 December 2026 (the State Board of Elections certification meeting is also reported by WDBJ). The state's results site could not be read (it is a script-rendered page and direct access was refused), so verification is 'reported'."
+  },
+  {
+   "id": "house-va-10",
+   "office": "house",
+   "state": "VA",
+   "district": "10",
+   "winner": "Suhas Subramanyam",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Suhas Subramanyam (D)",
+   "runner_up": "Dave Beckwith (R)",
+   "result": {
+    "winner_pct": 61.65,
+    "runner_up_pct": 36.32,
+    "winner_votes": 207223,
+    "runner_up_votes": 122089,
+    "status": "certified",
+    "as_of": "2026-12-07",
+    "source": "https://www.thegreenpapers.com/G26/VA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/VA",
+    "https://virginiamercury.com/2026/11/03/warner-wins-fourth-term-luria-ousts-kiggans-in-va-02-taylor-triumphs-in-va-01/",
+    "https://www.wdbj7.com/2026/12/07/virginia-board-elections-certifies-2026-midterm-election-results/",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia"
+   ],
+   "notes": "Certified totals as listed by The Green Papers, citing the Virginia Department of Elections, certified 7 December 2026 (the State Board of Elections certification meeting is also reported by WDBJ). The state's results site could not be read (it is a script-rendered page and direct access was refused), so verification is 'reported'."
+  },
+  {
+   "id": "house-va-11",
+   "office": "house",
+   "state": "VA",
+   "district": "11",
+   "winner": "James Walkinshaw",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "James Walkinshaw (D)",
+   "runner_up": "Arthur Purves (R)",
+   "result": {
+    "winner_pct": 74.34,
+    "runner_up_pct": 24.07,
+    "winner_votes": 256593,
+    "runner_up_votes": 83080,
+    "status": "certified",
+    "as_of": "2026-12-07",
+    "source": "https://www.thegreenpapers.com/G26/VA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/VA",
+    "https://virginiamercury.com/2026/11/03/warner-wins-fourth-term-luria-ousts-kiggans-in-va-02-taylor-triumphs-in-va-01/",
+    "https://www.wdbj7.com/2026/12/07/virginia-board-elections-certifies-2026-midterm-election-results/",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia"
+   ],
+   "notes": "Certified totals as listed by The Green Papers, citing the Virginia Department of Elections, certified 7 December 2026 (the State Board of Elections certification meeting is also reported by WDBJ). The state's results site could not be read (it is a script-rendered page and direct access was refused), so verification is 'reported'. Walkinshaw won a special election on 9 September 2025 to fill the seat of the late Gerald Connolly (Green Papers). Dianne Blais (Green) took 1.27%. Virginia Mercury's election-night figures were 72.78% to 25.43%."
+  },
+  {
+   "id": "senate-va",
+   "office": "senate",
+   "state": "VA",
+   "district": null,
+   "winner": "Mark Warner",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Mark Warner (D)",
+   "runner_up": "Bert Mizusawa (R)",
+   "result": {
+    "winner_pct": 61.6,
+    "runner_up_pct": 38.13,
+    "winner_votes": 2251718,
+    "runner_up_votes": 1393864,
+    "status": "certified",
+    "as_of": "2026-12-07",
+    "source": "https://www.thegreenpapers.com/G26/VA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://virginiamercury.com/2026/11/03/warner-wins-fourth-term-luria-ousts-kiggans-in-va-02-taylor-triumphs-in-va-01/",
+    "date": "2026-11-03",
+    "quote": "This is my last campaign, but this is not the end of the road.",
+    "quote_source": "https://virginiamercury.com/2026/11/03/warner-wins-fourth-term-luria-ousts-kiggans-in-va-02-taylor-triumphs-in-va-01/"
+   },
+   "proposals": [
+    {
+     "text": "Warner launched his re-election campaign on lowering costs and preparing Virginia for the economy of the future (campaign launch framing, not a detailed plan).",
+     "source": "https://wtop.com/virginia/2025/12/sen-mark-warner-announces-reelection-campaign-in-virginia/"
+    }
+   ],
+   "themes": [
+    "cost"
+   ],
+   "fit": "A Democratic hold by about 23 points; Wikipedia reports it as Warner's largest margin since 2008. Warner said this was his last campaign.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/VA",
+    "https://virginiamercury.com/2026/11/03/warner-wins-fourth-term-luria-ousts-kiggans-in-va-02-taylor-triumphs-in-va-01/",
+    "https://www.wdbj7.com/2026/12/07/virginia-board-elections-certifies-2026-midterm-election-results/",
+    "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Virginia"
+   ],
+   "notes": "Certified totals as listed by The Green Papers, citing the Virginia Department of Elections, certified 7 December 2026 (the State Board of Elections certification meeting is also reported by WDBJ). The state's results site could not be read (it is a script-rendered page and direct access was refused), so verification is 'reported'. The proposal entry is taken from the title of the WTOP launch article as reported by Wikipedia; the article itself was not fetched. No detailed issues page was fetched (budgets ran out)."
+  },
+  {
+   "id": "house-wv-01",
+   "office": "house",
+   "state": "WV",
+   "district": "1",
+   "winner": "Carol Miller",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Carol Miller (R)",
+   "runner_up": "Vince George (D)",
+   "result": {
+    "winner_pct": 57.06,
+    "runner_up_pct": 39.63,
+    "winner_votes": 119087,
+    "runner_up_votes": 82705,
+    "status": "certified",
+    "as_of": "2026-12-14",
+    "source": "https://www.thegreenpapers.com/G26/WV"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.newsfromthestates.com/article/carol-miller-will-continue-serve-us-house",
+    "date": "2026-11-03",
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Miller said she will keep working to improve access to rural health care and make life more affordable for West Virginians.",
+     "source": "https://www.newsfromthestates.com/article/carol-miller-will-continue-serve-us-house"
+    }
+   ],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/WV",
+    "https://www.newsfromthestates.com/article/carol-miller-will-continue-serve-us-house",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_West_Virginia"
+   ],
+   "notes": "Certified totals as listed by The Green Papers, citing West Virginia Secretary of State returns certified 14 December 2026. The state's own results page was not read. Belinda Fox-Spencer (Constitution) took 3.32%. Miller won 66.4% in 2024 (Wikipedia). The quoted statement in the source runs over 15 words, so no quote is recorded."
+  },
+  {
+   "id": "house-wv-02",
+   "office": "house",
+   "state": "WV",
+   "district": "2",
+   "winner": "Riley Moore",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Riley Moore (R)",
+   "runner_up": "Ace Parsi (D)",
+   "result": {
+    "winner_pct": 59.37,
+    "runner_up_pct": 40.63,
+    "winner_votes": 144109,
+    "runner_up_votes": 98615,
+    "status": "certified",
+    "as_of": "2026-12-14",
+    "source": "https://www.thegreenpapers.com/G26/WV"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/WV",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_West_Virginia"
+   ],
+   "notes": "Certified totals as listed by The Green Papers, citing West Virginia Secretary of State returns certified 14 December 2026. The state's own results page was not read. Moore won 70.8% in 2024 (Wikipedia). No victory statement or priorities fetched (budgets ran out)."
+  },
+  {
+   "id": "senate-wv",
+   "office": "senate",
+   "state": "WV",
+   "district": null,
+   "winner": "Shelley Moore Capito",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Shelley Moore Capito (R)",
+   "runner_up": "Rachel Fetty Anderson (D)",
+   "result": {
+    "winner_pct": 58.3,
+    "runner_up_pct": 37.95,
+    "winner_votes": 266772,
+    "runner_up_votes": 173656,
+    "status": "certified",
+    "as_of": "2026-12-14",
+    "source": "https://www.thegreenpapers.com/G26/WV"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.newsfromthestates.com/node/436335",
+    "date": "2026-11-03",
+    "quote": "We are mighty in spirit and always have been",
+    "quote_source": "https://www.newsfromthestates.com/node/436335"
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A Republican hold for a third term; S. Marshall Wilson (Constitution) took 3.75%.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/WV",
+    "https://www.newsfromthestates.com/node/436335",
+    "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_West_Virginia"
+   ],
+   "notes": "Certified totals as listed by The Green Papers, citing West Virginia Secretary of State returns certified 14 December 2026. The state's own results page was not read. Remarks at her Charleston watch party (West Virginia Watch via News From The States). That article lists no specific policy plans; it notes she chairs the Senate Environment and Public Works Committee and is fourth in Senate Republican leadership. Proposals: none found in sources fetched."
+  },
+  {
+   "id": "house-ar-01",
+   "office": "house",
+   "state": "AR",
+   "district": "1",
+   "winner": "Rick Crawford",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Rick Crawford (R)",
+   "runner_up": "Terri Yarbrough Green (D)",
+   "result": {
+    "winner_pct": 65.41,
+    "runner_up_pct": 31.01,
+    "winner_votes": 127253,
+    "runner_up_votes": 60338,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.thegreenpapers.com/G26/AR"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/AR",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Arkansas"
+   ],
+   "notes": "Totals from The Green Papers, citing Arkansas Secretary of State general election returns; the page does not say whether they are certified. Wikipedia (stored copy) gives the same House totals. The state's own results page was not read. Steve Parsons (Libertarian) took 3.57%."
+  },
+  {
+   "id": "house-ar-02",
+   "office": "house",
+   "state": "AR",
+   "district": "2",
+   "winner": "French Hill",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "French Hill (R)",
+   "runner_up": "Chris Jones (D)",
+   "result": {
+    "winner_pct": 50.81,
+    "runner_up_pct": 49.19,
+    "winner_votes": 127649,
+    "runner_up_votes": 123567,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.thegreenpapers.com/G26/AR"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/AR",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Arkansas"
+   ],
+   "notes": "Totals from The Green Papers, citing Arkansas Secretary of State general election returns; the page does not say whether they are certified. Wikipedia (stored copy) gives the same House totals. The state's own results page was not read. Closest Arkansas House race: about 4,100 votes, 1.6 points."
+  },
+  {
+   "id": "house-ar-03",
+   "office": "house",
+   "state": "AR",
+   "district": "3",
+   "winner": "Steve Womack",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Steve Womack (R)",
+   "runner_up": "Robb Ryerse (D)",
+   "result": {
+    "winner_pct": 54.83,
+    "runner_up_pct": 41.54,
+    "winner_votes": 127497,
+    "runner_up_votes": 96591,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.thegreenpapers.com/G26/AR"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/AR",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Arkansas"
+   ],
+   "notes": "Totals from The Green Papers, citing Arkansas Secretary of State general election returns; the page does not say whether they are certified. Wikipedia (stored copy) gives the same House totals. The state's own results page was not read. Bobby Wilson (Libertarian) took 3.62%."
+  },
+  {
+   "id": "house-ar-04",
+   "office": "house",
+   "state": "AR",
+   "district": "4",
+   "winner": "Bruce Westerman",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Bruce Westerman (R)",
+   "runner_up": "James Russell (D)",
+   "result": {
+    "winner_pct": 65.47,
+    "runner_up_pct": 34.53,
+    "winner_votes": 131513,
+    "runner_up_votes": 69376,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.thegreenpapers.com/G26/AR"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/AR",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Arkansas"
+   ],
+   "notes": "Totals from The Green Papers, citing Arkansas Secretary of State general election returns; the page does not say whether they are certified. Wikipedia (stored copy) gives the same House totals. The state's own results page was not read."
+  },
+  {
+   "id": "senate-ar",
+   "office": "senate",
+   "state": "AR",
+   "district": null,
+   "winner": "Tom Cotton",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Tom Cotton (R)",
+   "runner_up": "Hallie Shoffner (D)",
+   "result": {
+    "winner_pct": 54.21,
+    "runner_up_pct": 42.46,
+    "winner_votes": 481495,
+    "runner_up_votes": 377108,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.thegreenpapers.com/G26/AR"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.ky3.com/2026/11/04/cotton-sanders-rutledge-win-reelection-arkansas/",
+    "date": "2026-11-03",
+    "quote": "I'm honored and humbled by your confidence.",
+    "quote_source": "https://www.ky3.com/2026/11/04/cotton-sanders-rutledge-win-reelection-arkansas/"
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A Republican hold for a third term by about 12 points.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/AR",
+    "https://www.ky3.com/2026/11/04/cotton-sanders-rutledge-win-reelection-arkansas/",
+    "https://www.ky3.com/2026/11/04/ap-call-republican-tom-cotton-wins-reelection-us-senate-arkansas-defeating-democrat-hallie-shoffner/"
+   ],
+   "notes": "Totals from The Green Papers, citing Arkansas Secretary of State general election returns; the page does not say whether they are certified. Wikipedia (stored copy) gives the same House totals. The state's own results page was not read. Libertarian Jeff Wadlin took 3.33% (Wikipedia spells it 'Waldin'). KY3 reports only general goals, no specific proposals; none found in sources fetched."
+  },
+  {
+   "id": "governor-ar",
+   "office": "governor",
+   "state": "AR",
+   "district": null,
+   "winner": "Sarah Huckabee Sanders",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Sarah Huckabee Sanders (R)",
+   "runner_up": "Fred Love (D)",
+   "result": {
+    "winner_pct": 53.82,
+    "runner_up_pct": 38.63,
+    "winner_votes": 477996,
+    "runner_up_votes": 343057,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.thegreenpapers.com/G26/AR"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.ky3.com/2026/11/04/cotton-sanders-rutledge-win-reelection-arkansas/",
+    "date": "2026-11-03",
+    "quote": "I will never back down from that fight",
+    "quote_source": "https://www.ky3.com/2026/11/04/cotton-sanders-rutledge-win-reelection-arkansas/"
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A Republican hold for a second term; Libertarian Colt Shelby took 7.55%.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/AR",
+    "https://www.ky3.com/2026/11/04/cotton-sanders-rutledge-win-reelection-arkansas/",
+    "https://en.wikipedia.org/wiki/2026_Arkansas_gubernatorial_election"
+   ],
+   "notes": "Totals from The Green Papers, citing Arkansas Secretary of State general election returns; the page does not say whether they are certified. Wikipedia (stored copy) gives the same House totals. The state's own results page was not read. Quote is a contiguous excerpt of a longer sentence in KY3. KY3 names no specific proposals; none found in sources fetched."
+  }
+ ],
+ "gaps": [
+  "Shared WebSearch budget (200 per turn) ran out early and the shared WebFetch budget (400 per hour) was repeatedly exhausted; speech and proposal research for several Tier 1 records stopped short of the brief's two-search minimum.",
+  "No official state results page could be read with candidate totals for Tennessee, Virginia, West Virginia or Arkansas (pages are script-rendered; Virginia's results host was refused by the network). Certified totals were taken from The Green Papers, which cites each state's returns. Only Kentucky's official page was read.",
+  "Tennessee governor: certification by the General Assembly is due January 2027, so the totals are recorded as unofficial.",
+  "Arkansas: certification status of the totals was not established.",
+  "TN-8 and TN-9 totals come from Wikipedia because The Green Papers page was truncated before them.",
+  "Tier 1 records with no specific proposals found in the sources fetched: Cotton, Sanders, Capito, Gallrein, Broderick, Hatcher, Garrett, Brent Taylor (TN-9), Luria. Campaign issues pages could not be located because search ran out.",
+  "Tier 1 records with no victory speech or statement found: Hagerty (three news reports checked), Hatcher, Garrett, Brent Taylor, Luria.",
+  "Tier 2 incumbents: victory-statement and priorities searches were not done for most seats because the shared search budget was gone; only results were recorded (McGuire VA-5 and Miller WV-1 statements were found incidentally).",
+  "Blackburn's U.S. Senate seat (TN Class 1) will be filled by appointment after she takes office as governor; not a 2026 race and no record is included."
+ ]
+}

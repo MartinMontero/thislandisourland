@@ -1,0 +1,1973 @@
+{
+ "group": "g13-west-territories",
+ "retrieved": "2026-12-21",
+ "states": [
+  "UT",
+  "ID",
+  "MT",
+  "WY",
+  "WA",
+  "OR",
+  "AK",
+  "HI",
+  "GU",
+  "VI",
+  "AS",
+  "MP"
+ ],
+ "records": [
+  {
+   "id": "house-ut-01",
+   "office": "house",
+   "state": "UT",
+   "district": "1",
+   "winner": "Ben McAdams",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Blake Moore (R) held the old 1st under the previous map; the new 1st is a court-drawn Salt Lake County seat",
+   "runner_up": "Riley Owen (R)",
+   "result": {
+    "winner_pct": 70.45,
+    "runner_up_pct": 25.74,
+    "winner_votes": 181258,
+    "runner_up_votes": 66222,
+    "status": "certified",
+    "as_of": "2026-11-23",
+    "source": "https://www.thegreenpapers.com/G26/UT"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://axios.com/local/salt-lake-city/2026/11/04/ben-mcadams-wins-congressional-district-1-congress",
+    "date": "2026-11-03",
+    "quote": "the people of Salt Lake County picked their own representative",
+    "quote_source": "https://axios.com/local/salt-lake-city/2026/11/04/ben-mcadams-wins-congressional-district-1-congress"
+   },
+   "proposals": [
+    {
+     "text": "Push to end stock trading by members of Congress.",
+     "source": "https://www.sltrib.com/news/politics/2026/11/06/tribune-exclusive-an-interview/"
+    },
+    {
+     "text": "Bring housing approaches he worked on with states, cities and counties to federal policy.",
+     "source": "https://www.sltrib.com/news/politics/2026/11/06/tribune-exclusive-an-interview/"
+    },
+    {
+     "text": "Float legislation to protect the Great Salt Lake, with the state expected to act as well.",
+     "source": "https://www.sltrib.com/news/politics/2026/11/06/tribune-exclusive-an-interview/"
+    },
+    {
+     "text": "Pursue congressional oversight of corruption, including within his own party.",
+     "source": "https://www.sltrib.com/news/politics/2026/11/06/tribune-exclusive-an-interview/"
+    }
+   ],
+   "themes": [
+    "cost",
+    "corruption",
+    "process"
+   ],
+   "fit": "A Democratic gain created by Utah's court-ordered mid-decade map: the new Salt Lake County district gave Democrats their first Utah House seat since 2021, and McAdams won it with about 70%.",
+   "firsts": [
+    {
+     "text": "First Democrat to represent Utah in Congress since 2021 (as reported by Axios).",
+     "source": "https://axios.com/local/salt-lake-city/2026/11/04/ben-mcadams-wins-congressional-district-1-congress"
+    }
+   ],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/UT",
+    "https://www.kpcw.org/state-regional/2026-11-24/election-results-certified-for-utah-blue-wave",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Utah",
+    "https://axios.com/local/salt-lake-city/2026/11/04/ben-mcadams-wins-congressional-district-1-congress",
+    "https://kutv.com/news/politics/ben-mcadams-claims-victory-in-utah-congressional-race-prepares-for-return-to-washington",
+    "https://www.kuer.org/politics-government/2026-11-03/election-2026-utah-results-us-house-races-congress",
+    "https://www.sltrib.com/news/politics/2026/11/06/tribune-exclusive-an-interview/"
+   ],
+   "notes": "Utah's map was redrawn by court order before 2026 (Judge Dianna Gibson adopted a map drawn by civil groups on Nov 10, 2025, per Wikipedia). Incumbents were renumbered: Moore moved from the old 1st to the new 2nd, Maloy stayed in the 3rd (formerly 2nd per Wikipedia), Kennedy moved from the old 3rd to the new 4th; Burgess Owens (R) did not run. The Green Papers lists the state results as certified 7 December 2026; KPCW and Utah News Dispatch report the State Board of Canvassers certified on 23 November 2026. McAdams previously represented the old 4th district (2019-2021) and was Salt Lake County mayor. Other candidates: Jesse West (L) 2.33%, Elias Montgomery (U) 1.45%. Axios election-night figure was 71.9% (unofficial). Proposals come from his post-election Salt Lake Tribune interview (Nov 6); he also called for humanitarian aid to Gaza and pressure on Israel's government. KUTV reports affordability (housing, groceries, health care) was the focus of his campaign. Counted as new_member because he is not a sitting member, though he served one earlier term."
+  },
+  {
+   "id": "house-ut-02",
+   "office": "house",
+   "state": "UT",
+   "district": "2",
+   "winner": "Blake Moore",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Blake Moore (R) (represented the old 1st; renumbered)",
+   "runner_up": "Peter Crosby (D)",
+   "result": {
+    "winner_pct": 49.72,
+    "runner_up_pct": 42.6,
+    "winner_votes": 128179,
+    "runner_up_votes": 109840,
+    "status": "certified",
+    "as_of": "2026-11-23",
+    "source": "https://www.thegreenpapers.com/G26/UT"
+   },
+   "special_circumstances": "AP called the race Nov 5 at about 10 a.m., two days after Election Day.",
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.kuer.org/politics-government/2026-11-05/election-2026-utah-results-2nd-district-blake-moore-peter-crosby",
+    "date": "2026-11-05",
+    "quote": "really tough night for Republicans",
+    "quote_source": "https://www.kuer.org/politics-government/2026-11-05/election-2026-utah-results-2nd-district-blake-moore-peter-crosby"
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A Republican hold with a plurality under 50% in a redrawn district; Moore told KUER he underperformed because of national factors such as gas prices and the war with Iran.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/UT",
+    "https://www.kpcw.org/state-regional/2026-11-24/election-results-certified-for-utah-blue-wave",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Utah",
+    "https://kutv.com/news/politics/rep-blake-moore-wins-reelection-in-utahs-2nd-congressional-district-race",
+    "https://www.kuer.org/politics-government/2026-11-05/election-2026-utah-results-2nd-district-blake-moore-peter-crosby"
+   ],
+   "notes": "Utah's map was redrawn by court order before 2026 (Judge Dianna Gibson adopted a map drawn by civil groups on Nov 10, 2025, per Wikipedia). Incumbents were renumbered: Moore moved from the old 1st to the new 2nd, Maloy stayed in the 3rd (formerly 2nd per Wikipedia), Kennedy moved from the old 3rd to the new 4th; Burgess Owens (R) did not run. The Green Papers lists the state results as certified 7 December 2026; KPCW and Utah News Dispatch report the State Board of Canvassers certified on 23 November 2026. Moore won with a plurality (49.72%); minor candidates Bowen (IAP) 3.31%, Moesinger (U) 2.56%, Cottam (L) 1.80%. Moore is vice-chair of the House Republican Conference (KUER). Stated priorities not searched (Tier 2; search budget exhausted)."
+  },
+  {
+   "id": "house-ut-03",
+   "office": "house",
+   "state": "UT",
+   "district": "3",
+   "winner": "Celeste Maloy",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Celeste Maloy (R)",
+   "runner_up": "Kent Udell (D)",
+   "result": {
+    "winner_pct": 56.37,
+    "runner_up_pct": 35.9,
+    "winner_votes": 146856,
+    "runner_up_votes": 93534,
+    "status": "certified",
+    "as_of": "2026-11-23",
+    "source": "https://www.thegreenpapers.com/G26/UT"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A Republican hold in southern Utah after Maloy beat Phil Lyman in the June primary (65.8% to 34.2%, per Wikipedia).",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/UT",
+    "https://www.kpcw.org/state-regional/2026-11-24/election-results-certified-for-utah-blue-wave",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Utah"
+   ],
+   "notes": "Utah's map was redrawn by court order before 2026 (Judge Dianna Gibson adopted a map drawn by civil groups on Nov 10, 2025, per Wikipedia). Incumbents were renumbered: Moore moved from the old 1st to the new 2nd, Maloy stayed in the 3rd (formerly 2nd per Wikipedia), Kennedy moved from the old 3rd to the new 4th; Burgess Owens (R) did not run. The Green Papers lists the state results as certified 7 December 2026; KPCW and Utah News Dispatch report the State Board of Canvassers certified on 23 November 2026. Victory statement and priorities not found (Tier 2; search budget exhausted)."
+  },
+  {
+   "id": "house-ut-04",
+   "office": "house",
+   "state": "UT",
+   "district": "4",
+   "winner": "Mike Kennedy",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Burgess Owens (R) held the old 4th; Kennedy represented the old 3rd",
+   "runner_up": "Jonny Larsen (D)",
+   "result": {
+    "winner_pct": 53.12,
+    "runner_up_pct": 39.3,
+    "winner_votes": 144089,
+    "runner_up_votes": 106593,
+    "status": "certified",
+    "as_of": "2026-11-23",
+    "source": "https://www.thegreenpapers.com/G26/UT"
+   },
+   "special_circumstances": "AP called the race Nov 5 at 6:43 p.m. after a slowed count (KUER).",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A Republican hold after a slow count; AP called it Nov 5, two days after the election.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/UT",
+    "https://www.kpcw.org/state-regional/2026-11-24/election-results-certified-for-utah-blue-wave",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Utah",
+    "https://www.kuer.org/politics-government/2026-11-04/election-2026-utah-ballot-counting-blake-moore-mike-kennedy"
+   ],
+   "notes": "Utah's map was redrawn by court order before 2026 (Judge Dianna Gibson adopted a map drawn by civil groups on Nov 10, 2025, per Wikipedia). Incumbents were renumbered: Moore moved from the old 1st to the new 2nd, Maloy stayed in the 3rd (formerly 2nd per Wikipedia), Kennedy moved from the old 3rd to the new 4th; Burgess Owens (R) did not run. The Green Papers lists the state results as certified 7 December 2026; KPCW and Utah News Dispatch report the State Board of Canvassers certified on 23 November 2026. Green Papers lists CD4 as an open seat because Owens did not run; Kennedy is a sitting member moved by renumbering, so incumbent is set true. Victory statement and priorities not found (Tier 2)."
+  },
+  {
+   "id": "governor-id",
+   "office": "governor",
+   "state": "ID",
+   "district": null,
+   "winner": "Brad Little",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Brad Little (R)",
+   "runner_up": "Terri Pickens (D)",
+   "result": {
+    "winner_pct": 56.92,
+    "runner_up_pct": 32.25,
+    "winner_votes": 408547,
+    "runner_up_votes": 231485,
+    "status": "certified",
+    "as_of": "2026-11-24",
+    "source": "https://www.thegreenpapers.com/G26/ID"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://idahocapitalsun.com/2026/11/03/idaho-gov-brad-little-re-elected-state-gop-incumbents-lead-on-election-day/",
+    "date": "2026-11-03",
+    "quote": "They believe in Idaho values, and they rightfully expect us to keep delivering.",
+    "quote_source": "https://idahocapitalsun.com/2026/11/03/idaho-gov-brad-little-re-elected-state-gop-incumbents-lead-on-election-day/"
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A Republican hold; Little won re-election with about 57% while independent John Stegner took 7.6%.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/ID",
+    "https://idahocapitalsun.com/2026/11/24/two-thirds-of-idaho-voters-turned-out-for-2026-general-election-final-results-show/",
+    "https://idahocapitalsun.com/2026/11/03/idaho-gov-brad-little-re-elected-state-gop-incumbents-lead-on-election-day/",
+    "https://www.spokesman.com/elections/2026/idaho-general-election-nov-3/races/"
+   ],
+   "notes": "The Green Papers lists Idaho's returns as certified 3 December 2026; Idaho Capital Sun reports the State Board of Canvassers certified on 24 November 2026. The official page (results.voteidaho.gov) is a script-driven app that could not be read. Others: John Stegner (I) 7.64%, Paul Sand (L) 1.61%, Marvin 'Pro-Life' Richardson (Constitution) 1.32%. Proposals: Idaho Capital Sun reports he named no specific priorities in his remarks; no campaign issues page was fetched (fetch budget)."
+  },
+  {
+   "id": "senate-id",
+   "office": "senate",
+   "state": "ID",
+   "district": null,
+   "winner": "Jim Risch",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Jim Risch (R)",
+   "runner_up": "Todd Achilles (I)",
+   "result": {
+    "winner_pct": 56.5,
+    "runner_up_pct": 33.57,
+    "winner_votes": 402983,
+    "runner_up_votes": 239422,
+    "status": "certified",
+    "as_of": "2026-11-24",
+    "source": "https://www.thegreenpapers.com/G26/ID"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.eastidahonews.com/2026/11/republican-risch-reelected-to-4th-term-over-independent-achilles-in-tightest-race-of-incumbents-senate-career/",
+    "date": "2026-11-03",
+    "quote": "Idaho is still Idaho.",
+    "quote_source": "https://www.eastidahonews.com/2026/11/republican-risch-reelected-to-4th-term-over-independent-achilles-in-tightest-race-of-incumbents-senate-career/"
+   },
+   "proposals": [],
+   "themes": [
+    "process"
+   ],
+   "fit": "A Republican hold against an independent backed by Democrats; East Idaho News reports it was the closest race of Risch's Senate career, part of a pattern of independents running in place of Democrats in red states.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/ID",
+    "https://idahocapitalsun.com/2026/11/24/two-thirds-of-idaho-voters-turned-out-for-2026-general-election-final-results-show/",
+    "https://www.eastidahonews.com/2026/11/republican-risch-reelected-to-4th-term-over-independent-achilles-in-tightest-race-of-incumbents-senate-career/",
+    "https://idahocapitalsun.com/2026/11/03/idaho-republican-us-sen-jim-risch-retains-seat-against-independent-challenger-todd-achilles/"
+   ],
+   "notes": "The Green Papers lists Idaho's returns as certified 3 December 2026; Idaho Capital Sun reports the State Board of Canvassers certified on 24 November 2026. The official page (results.voteidaho.gov) is a script-driven app that could not be read. Green Papers labels Achilles 'Independent (Democratic)'. Others: Natalie Fleming (I) 7.03%, Matt Loesby (L) 2.91%. Fourth term. A written statement quoted by Idaho Capital Sun: 'Representing Idaho is the honor of my life' (from https://idahocapitalsun.com/2026/11/03/idaho-republican-us-sen-jim-risch-retains-seat-against-independent-challenger-todd-achilles/). Proposals: East Idaho News reports he named no specific policy priorities; no issues page fetched. The 'pattern of independents' clause in fit is an inference from Idaho, Montana and Alaska records in this file; drop it if the site wants only single-source statements."
+  },
+  {
+   "id": "house-id-01",
+   "office": "house",
+   "state": "ID",
+   "district": "1",
+   "winner": "Russ Fulcher",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Russ Fulcher (R)",
+   "runner_up": "Kaylee Peterson (D)",
+   "result": {
+    "winner_pct": 64.17,
+    "runner_up_pct": 28.87,
+    "winner_votes": 244717,
+    "runner_up_votes": 110112,
+    "status": "certified",
+    "as_of": "2026-11-24",
+    "source": "https://www.thegreenpapers.com/G26/ID"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A safe Republican hold.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/ID",
+    "https://www.spokesman.com/elections/2026/idaho-general-election-nov-3/races/",
+    "https://idahocapitalsun.com/2026/11/24/two-thirds-of-idaho-voters-turned-out-for-2026-general-election-final-results-show/"
+   ],
+   "notes": "The Green Papers lists Idaho's returns as certified 3 December 2026; Idaho Capital Sun reports the State Board of Canvassers certified on 24 November 2026. The official page (results.voteidaho.gov) is a script-driven app that could not be read. Totals match the Spokesman-Review results page. Victory statement and priorities not found (Tier 2)."
+  },
+  {
+   "id": "house-id-02",
+   "office": "house",
+   "state": "ID",
+   "district": "2",
+   "winner": "Mike Simpson",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Mike Simpson (R)",
+   "runner_up": "Ellie Gilbreath (D)",
+   "result": {
+    "winner_pct": 51.67,
+    "runner_up_pct": 40.27,
+    "winner_votes": 170868,
+    "runner_up_votes": 133156,
+    "status": "certified",
+    "as_of": "2026-11-24",
+    "source": "https://www.thegreenpapers.com/G26/ID"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A Republican hold with a narrower margin than 2024 (Simpson won 61.4% in 2024 per Wikipedia; 51.7% in 2026).",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/ID",
+    "https://idahocapitalsun.com/2026/11/03/idaho-republican-us-sen-jim-risch-retains-seat-against-independent-challenger-todd-achilles/",
+    "https://idahocapitalsun.com/2026/11/24/two-thirds-of-idaho-voters-turned-out-for-2026-general-election-final-results-show/"
+   ],
+   "notes": "The Green Papers lists Idaho's returns as certified 3 December 2026; Idaho Capital Sun reports the State Board of Canvassers certified on 24 November 2026. The official page (results.voteidaho.gov) is a script-driven app that could not be read. Others: Tripp Hutchinson (I) 3.52%, Emre Houser (I) 2.38%, Will Johanson (L) 2.16%. Victory statement and priorities not found (Tier 2)."
+  },
+  {
+   "id": "senate-mt",
+   "office": "senate",
+   "state": "MT",
+   "district": null,
+   "winner": "Kurt Alme",
+   "party": "R",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Steve Daines (R)",
+   "runner_up": "Seth Bodnar (I)",
+   "result": {
+    "winner_pct": 48.15,
+    "runner_up_pct": 37.7,
+    "winner_votes": 235693,
+    "runner_up_votes": 184574,
+    "status": "certified",
+    "as_of": null,
+    "source": "https://www.thegreenpapers.com/G26/MT"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://nbcmontana.com/news/local/montana-sending-mixed-bag-to-washington",
+    "date": "2026-11-03",
+    "quote": "I will fight to make life more affordable.",
+    "quote_source": "https://nbcmontana.com/news/local/montana-sending-mixed-bag-to-washington"
+   },
+   "proposals": [],
+   "themes": [
+    "cost",
+    "process"
+   ],
+   "fit": "A Republican hold after Sen. Steve Daines withdrew minutes before the March filing deadline and endorsed Alme, who filed three minutes earlier; Alme won with 48% while the anti-Republican vote split between independent Seth Bodnar (37.7%) and Democrat Alani Bankhead (12.3%).",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/MT",
+    "https://nbcmontana.com/news/local/montana-sending-mixed-bag-to-washington",
+    "https://news.ballotpedia.org/2026/11/05/kurt-alme-defeated-alani-bankhead-seth-bodnar-and-two-other-candidates-in-the-general-election-for-the-u-s-senate-in-montana/",
+    "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Montana"
+   ],
+   "notes": "Totals from The Green Papers, which labels them certified returns of the Montana Secretary of State but gives no date; the Secretary of State's results site (electionresults.mt.gov) showed 100% of precincts reported, last updated 10 Dec 2026, but its U.S. House page could not be read. Green Papers labels Bodnar 'Independent (Democratic affiliation)'. Kyle Austin (L) 1.84%. Per Wikipedia (citing NYT, Daily Montanan, CNN): Alme filed at 4:52 p.m. on the March 5, 2026 filing deadline, Daines withdrew three minutes later and endorsed him, and Trump then endorsed Alme; members of both parties criticised the switch. Daines's reason is not stated in the fetched page. Alme is a former U.S. Attorney for the District of Montana (2017-2020 and 2025-2026, per Wikipedia citing The Hill) and won the June 2 primary with about 76%. Proposals not found beyond the affordability line in his victory remarks."
+  },
+  {
+   "id": "house-mt-01",
+   "office": "house",
+   "state": "MT",
+   "district": "1",
+   "winner": "Sam Forstag",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Ryan Zinke (R) (retired)",
+   "runner_up": "Aaron Flint (R)",
+   "result": {
+    "winner_pct": 50.48,
+    "runner_up_pct": 46.64,
+    "winner_votes": 135132,
+    "runner_up_votes": 124854,
+    "status": "certified",
+    "as_of": null,
+    "source": "https://www.thegreenpapers.com/G26/MT"
+   },
+   "special_circumstances": "Forstag declared victory on election night before AP called it; Flint reportedly conceded that night (Daily Montanan).",
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://dailymontanan.com/2026/11/04/forstag-rides-a-blue-wave-to-victory-in-house-race/",
+    "date": "2026-11-03",
+    "quote": "sick of a politics that puts working people last",
+    "quote_source": "https://dailymontanan.com/2026/11/04/forstag-rides-a-blue-wave-to-victory-in-house-race/?channel=brytalocals"
+   },
+   "proposals": [
+    {
+     "text": "Oppose federal cuts that hurt U.S. Forest Service workers and wildland firefighters (reported as a campaign theme).",
+     "source": "https://dailymontanan.com/2026/11/04/forstag-rides-a-blue-wave-to-victory-in-house-race/?channel=brytalocals"
+    }
+   ],
+   "themes": [
+    "cost"
+   ],
+   "fit": "A Democratic gain of an open Republican seat in a district Trump won 54% to 43% in 2024 (Ballotpedia); it ends two years of an all-Republican Montana delegation (Daily Montanan).",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/MT",
+    "https://news.ballotpedia.org/2026/11/06/sam-forstag-defeated-aaron-flint-and-nick-sheedy-in-the-general-election-for-montanas-1st-congressional-district/",
+    "https://dailymontanan.com/2026/11/04/forstag-rides-a-blue-wave-to-victory-in-house-race/?channel=brytalocals",
+    "https://nbcmontana.com/news/local/forstag-declares-early-victory-in-montana-us-house-race"
+   ],
+   "notes": "Totals from The Green Papers, which labels them certified returns of the Montana Secretary of State but gives no date; the Secretary of State's results site (electionresults.mt.gov) showed 100% of precincts reported, last updated 10 Dec 2026, but its U.S. House page could not be read. Nick Sheedy (L) 2.88%. Pre-election ratings ranged from Lean R to Toss-up (Ballotpedia). Only one proposal found; the 'cost' theme rests on his 'working people' framing and should be checked. Daily Montanan's line about the first Democratic House member 'since Forstag was born' is garbled in the source, so no first is recorded."
+  },
+  {
+   "id": "house-mt-02",
+   "office": "house",
+   "state": "MT",
+   "district": "2",
+   "winner": "Troy Downing",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Troy Downing (R)",
+   "runner_up": "Brian Miller (D)",
+   "result": {
+    "winner_pct": 58.1,
+    "runner_up_pct": 32.27,
+    "winner_votes": 128172,
+    "runner_up_votes": 71179,
+    "status": "certified",
+    "as_of": null,
+    "source": "https://www.thegreenpapers.com/G26/MT"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A safe Republican hold in eastern Montana.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/MT",
+    "https://nbcmontana.com/news/local/montana-sending-mixed-bag-to-washington"
+   ],
+   "notes": "Totals from The Green Papers, which labels them certified returns of the Montana Secretary of State but gives no date; the Secretary of State's results site (electionresults.mt.gov) showed 100% of precincts reported, last updated 10 Dec 2026, but its U.S. House page could not be read. Michael Eisenhauer (I) 7.80%, Patrick McCracken (L) 1.83%. NBC Montana paraphrases Downing; no exact quote copied. Priorities not found (Tier 2)."
+  },
+  {
+   "id": "governor-wy",
+   "office": "governor",
+   "state": "WY",
+   "district": null,
+   "winner": "Eric Barlow",
+   "party": "R",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Mark Gordon (R) (did not seek a third term)",
+   "runner_up": "Rebecca Bextel (Constitution)",
+   "result": {
+    "winner_pct": 67.03,
+    "runner_up_pct": 16.4,
+    "winner_votes": 128496,
+    "runner_up_votes": 31444,
+    "status": "certified",
+    "as_of": "2026-11-10",
+    "source": "https://www.thegreenpapers.com/G26/WY"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "written statement",
+    "url": "https://governor-elect.wyo.gov/",
+    "date": null,
+    "quote": "my commitment is to serve you.",
+    "quote_source": "https://governor-elect.wyo.gov/"
+   },
+   "proposals": [
+    {
+     "text": "Keep the state budget within its means through cash-based budgeting.",
+     "source": "https://www.barlowforwyo.com/positions"
+    },
+    {
+     "text": "Expand telehealth and stabilize rural hospitals.",
+     "source": "https://www.barlowforwyo.com/positions"
+    },
+    {
+     "text": "Keep Wyoming's public lands in public hands rather than selling them.",
+     "source": "https://www.barlowforwyo.com/positions"
+    },
+    {
+     "text": "Protect and expand coal, oil, gas and uranium production and streamline permitting.",
+     "source": "https://www.barlowforwyo.com/positions"
+    }
+   ],
+   "themes": [
+    "cost",
+    "federalism",
+    "health"
+   ],
+   "fit": "An open-seat Republican hold; the Constitution Party nominee finished second, ahead of the Democrat (Ken Casner, 14.33%). Barlow won the August Republican primary, which Voz describes as a mixed result for Trump-backed candidates.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/WY",
+    "https://voz.us/en/politics/260819/38389/mixed-results-for-trump-in-wyoming-barlow-wins-the-gubernatorial-primary-as-hageman-prevails-in-the-senate-race.html",
+    "https://www.wyomingnews.com/news/local_news/sen-eric-barlow-announces-run-for-wyoming-governor/article_7eb68727-015f-4bdd-95f8-9a48c544a6e6.html",
+    "https://en.wikipedia.org/wiki/2026_Wyoming_gubernatorial_election",
+    "https://governor-elect.wyo.gov/",
+    "https://barlowforwyo.com/",
+    "https://www.barlowforwyo.com/positions"
+   ],
+   "notes": "Totals from The Green Papers, which lists the Wyoming Secretary of State's returns as certified 10 November 2026. Percentages there use all 191,713 ballots cast (undervotes and write-ins included) as the denominator, so they run slightly low. Barlow is a state senator from Gillette, a former Speaker of the Wyoming House (2021-2022), a veterinarian and rancher (Wyoming Tribune Eagle, Aug 2025). Proposals come from his August 2025 campaign announcement, not a post-election statement. Victory remarks NOT FOUND (search budget ran out). The Voz headline is the only source for the primary context (article body not read). Second pass (Dec 21): The statement is posted, undated, on his governor-elect transition site, which says he was elected Nov. 3, 2026; it thanks voters on behalf of him and running mate Kelly and pledges to serve everyone 'no matter where you live, your background, or who you voted for'. No election-night speech found. New proposals come from the Positions page of his campaign site; they replace the earlier list taken from his Aug. 2025 announcement, which also covered property rights, keeping federal government out of state business, gun rights and opposing abortion (the Positions page repeats those). The campaign site also lists housing partnerships and keeping military assets in Wyoming."
+  },
+  {
+   "id": "senate-wy",
+   "office": "senate",
+   "state": "WY",
+   "district": null,
+   "winner": "Harriet Hageman",
+   "party": "R",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Cynthia Lummis (R) (did not seek re-election)",
+   "runner_up": "Jim Byrd (D)",
+   "result": {
+    "winner_pct": 63.73,
+    "runner_up_pct": 33.96,
+    "winner_votes": 122174,
+    "runner_up_votes": 65105,
+    "status": "certified",
+    "as_of": "2026-11-10",
+    "source": "https://www.thegreenpapers.com/G26/WY"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "written statement",
+    "url": "https://cowboystatedaily.com/2026/11/03/harriet-hageman-wins-wyoming-u-s-senate-seat-over-james-byrd/",
+    "date": "2026-11-03",
+    "quote": "The people of Wyoming have hired me to do a new job.",
+    "quote_source": "https://cowboystatedaily.com/2026/11/03/harriet-hageman-wins-wyoming-u-s-senate-seat-over-james-byrd/"
+   },
+   "proposals": [
+    {
+     "text": "Defend domestic energy production, including coal, uranium, oil and natural gas.",
+     "source": "https://cowboystatedaily.com/2026/11/03/harriet-hageman-wins-wyoming-u-s-senate-seat-over-james-byrd/"
+    },
+    {
+     "text": "Block efforts she says would penalize lawful production of domestic energy.",
+     "source": "https://cowboystatedaily.com/2026/11/03/harriet-hageman-wins-wyoming-u-s-senate-seat-over-james-byrd/"
+    }
+   ],
+   "themes": [
+    "federalism"
+   ],
+   "fit": "An open-seat Republican hold: Hageman moved from Wyoming's House seat to the Senate after Lummis retired, which also opened the House seat.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/WY",
+    "https://cowboystatedaily.com/2026/11/03/harriet-hageman-wins-wyoming-u-s-senate-seat-over-james-byrd/"
+   ],
+   "notes": "Totals from The Green Papers, which lists the Wyoming Secretary of State's returns as certified 10 November 2026. Percentages there use all 191,713 ballots cast (undervotes and write-ins included) as the denominator, so they run slightly low. Speech kind: Cowboy State Daily reports these words from her Tuesday-evening victory statement; it does not say whether spoken or written. 'federalism' tag rests on her stated aim to stop opposition blocking access to natural resources (federal land); review before publishing."
+  },
+  {
+   "id": "house-wy-al",
+   "office": "house",
+   "state": "WY",
+   "district": "AL",
+   "winner": "Chuck Gray",
+   "party": "R",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Harriet Hageman (R) (ran for Senate)",
+   "runner_up": "Lisa Kinney (D)",
+   "result": {
+    "winner_pct": 52.11,
+    "runner_up_pct": 32.18,
+    "winner_votes": 99906,
+    "runner_up_votes": 61689,
+    "status": "certified",
+    "as_of": "2026-11-10",
+    "source": "https://www.thegreenpapers.com/G26/WY"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Stop data center projects, which Cowboy State Daily reports he campaigned on.",
+     "source": "https://cowboystatedaily.com/2026/11/03/republican-chuck-gray-wins-wyomings-u-s-house-seat/"
+    },
+    {
+     "text": "Defend coal, oil and gas production.",
+     "source": "https://cowboystatedaily.com/2026/11/03/republican-chuck-gray-wins-wyomings-u-s-house-seat/"
+    }
+   ],
+   "themes": [
+    "tech"
+   ],
+   "fit": "An open-seat Republican hold; Gray, the sitting Secretary of State and a Wyoming Freedom Caucus co-founder, ran on stopping data centers and drew the fewest votes of the contested statewide-ballot winners (Cowboy State Daily).",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/WY",
+    "https://cowboystatedaily.com/2026/11/03/republican-chuck-gray-wins-wyomings-u-s-house-seat/",
+    "https://cowboystatedaily.com/2026/11/04/harshman-gets-most-votes-in-contested-statewide-races-chuck-gray-least/",
+    "https://rollcall.com/2026/08/19/wyoming-republican-chuck-gray-poised-to-succeed-hageman-in-house/"
+   ],
+   "notes": "Totals from The Green Papers, which lists the Wyoming Secretary of State's returns as certified 10 November 2026. Percentages there use all 191,713 ballots cast (undervotes and write-ins included) as the denominator, so they run slightly low. Others: Shawn Johnson (L) 7.13%, Jeff Haggit (Constitution) 4.15%. No victory remarks found in Cowboy State Daily's results story; no second search possible (budget). The 'fewest votes' clause comes from a headline only (article body not read)."
+  },
+  {
+   "id": "governor-ak",
+   "office": "governor",
+   "state": "AK",
+   "district": null,
+   "winner": "Jonathan Kreiss-Tomkins",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Mike Dunleavy (R) (term-limited)",
+   "runner_up": "Bernadette Wilson (R)",
+   "result": {
+    "winner_pct": 51.09,
+    "runner_up_pct": 27.86,
+    "winner_votes": 145546,
+    "runner_up_votes": 79363,
+    "status": "certified",
+    "as_of": "2026-11-23",
+    "source": "https://www.thegreenpapers.com/G26/AK"
+   },
+   "special_circumstances": "Top-four primary and ranked-choice general; won with a first-round majority (51.09%).",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Give Democrats, Republicans and independents equal seats in his cabinet.",
+     "source": "https://www.adn.com/politics/2026/09/16/heeding-ranked-choice-voting-candidates-refine-their-strategies-in-alaska-governors-race/"
+    },
+    {
+     "text": "Pause data center construction until the state has a regulatory framework.",
+     "source": "https://alaskabeacon.com/2026/09/18/where-do-alaskas-four-governor-candidates-stand-on-data-centers/"
+    },
+    {
+     "text": "Regulate artificial intelligence more broadly.",
+     "source": "https://alaskabeacon.com/2026/09/18/where-do-alaskas-four-governor-candidates-stand-on-data-centers/"
+    },
+    {
+     "text": "Raise new state revenue through taxation, which his Republican opponents opposed.",
+     "source": "https://www.adn.com/politics/2026/09/18/wilson-again-calls-on-her-republican-opponents-to-drop-out-of-alaska-governors-race/"
+    }
+   ],
+   "themes": [
+    "tech",
+    "process"
+   ],
+   "fit": "A Democratic gain: Kreiss-Tomkins won an outright first-round majority under Alaska's top-four, ranked-choice system against three Republicans who split the vote, so no ranked tabulation was needed.",
+   "firsts": [
+    {
+     "text": "First Democrat elected governor of Alaska since Tony Knowles in 1998 (as reported).",
+     "source": "https://edition.cnn.com/2026/11/12/politics/video/democrats-pick-up-win-in-alaska-after-midterms-shellacking-for-gop-lcl"
+    },
+    {
+     "text": "First Alaska governor born in the state after statehood, and the third Alaska-born governor (as reported on Wikipedia, no separate citation).",
+     "source": "https://en.wikipedia.org/wiki/2026_Alaska_gubernatorial_election"
+    }
+   ],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/AK",
+    "https://en.wikipedia.org/wiki/2026_Alaska_gubernatorial_election",
+    "https://en.wikipedia.org/wiki/Jonathan_Kreiss-Tomkins",
+    "https://www.adn.com/politics/2026/08/28/tom-begich-says-he-will-withdraw-from-alaska-governors-race/"
+   ],
+   "notes": "Totals from The Green Papers, which lists the Alaska Division of Elections returns as certified 23 November 2026. Others: Dave Bronson (R) 13.61%, Treg Taylor (R) 7.15%. Running mate Zac Johnson. Per Wikipedia (citing ADN): he placed first in the August top-four primary with 22.5%, and fellow Democrat Tom Begich (20.8%) then withdrew and endorsed him; Wikipedia also reports most of his money came from out-of-state donors, including people tied to the AI industry. Proposals are as summarised by Wikipedia from ADN and Alaska Beacon (those articles were not fetched directly). Victory remarks not found (search budget ran out). The second 'first' has no independent citation; verify before publishing."
+  },
+  {
+   "id": "senate-ak",
+   "office": "senate",
+   "state": "AK",
+   "district": null,
+   "winner": "Mary Peltola",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Dan Sullivan (R)",
+   "runner_up": "Dan Sullivan (R)",
+   "result": {
+    "winner_pct": 50.14,
+    "runner_up_pct": 45.78,
+    "winner_votes": 144583,
+    "runner_up_votes": 132022,
+    "status": "certified",
+    "as_of": "2026-11-23",
+    "source": "https://www.thegreenpapers.com/G26/AK"
+   },
+   "special_circumstances": "Top-four primary and ranked-choice general; won with a first-round majority (50.14%).",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [
+    "process"
+   ],
+   "fit": "A Democratic gain: Peltola unseated Sen. Dan Sullivan with a first-round majority under ranked-choice voting.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": true,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/AK"
+   ],
+   "notes": "Totals from The Green Papers, which lists the Alaska Division of Elections returns as certified 23 November 2026. Already profiled on site; speech and proposals not re-researched. Others: Jer Heikes (R) 2.12%, Daniel J. 'Dan' Sullivan Jr. (R) 1.65%, placed on the ballot after court rulings and not related to the senator."
+  },
+  {
+   "id": "house-ak-al",
+   "office": "house",
+   "state": "AK",
+   "district": "AL",
+   "winner": "Nick Begich III",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Nick Begich III (R)",
+   "runner_up": "Bill Hill (nonpartisan)",
+   "result": {
+    "winner_pct": 51.35,
+    "runner_up_pct": 48.65,
+    "winner_votes": 140412,
+    "runner_up_votes": 133044,
+    "status": "certified",
+    "as_of": "2026-11-23",
+    "source": "https://www.thegreenpapers.com/G26/AK"
+   },
+   "special_circumstances": "Ranked choice: won in round 3 after Eric Hafner (D, 7.96% first count) and Jim McDermott (L, 2.66%) were eliminated.",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [
+    "process"
+   ],
+   "fit": "A narrow Republican hold decided by ranked-choice tabulation: Begich led the first count 47.56% to 41.82% and won the final round 51.35% to 48.65%.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/AK"
+   ],
+   "notes": "Totals from The Green Papers, which lists the Alaska Division of Elections returns as certified 23 November 2026. Final-round figures shown. Green Papers labels Bill Hill 'Nonpartisan (Democratic)'; he is a former Bristol Bay Borough school superintendent. Green Papers notes Begich's first-count vote figure is garbled in its source. Victory statement and priorities not found (Tier 2)."
+  },
+  {
+   "id": "house-wa-01",
+   "office": "house",
+   "state": "WA",
+   "district": "1",
+   "winner": "Suzan DelBene",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Suzan DelBene (D)",
+   "runner_up": "Mary Silva (R)",
+   "result": {
+    "winner_pct": 67.5,
+    "runner_up_pct": 32.17,
+    "winner_votes": 199779,
+    "runner_up_votes": 95216,
+    "status": "certified",
+    "as_of": "2026-12-02",
+    "source": "https://www.thegreenpapers.com/G26/WA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A safe Democratic hold.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/WA",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington"
+   ],
+   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. Victory statement and priorities not found (Tier 2; search budget exhausted)."
+  },
+  {
+   "id": "house-wa-02",
+   "office": "house",
+   "state": "WA",
+   "district": "2",
+   "winner": "Rick Larsen",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Rick Larsen (D)",
+   "runner_up": "Edwin Feller (R)",
+   "result": {
+    "winner_pct": 66.52,
+    "runner_up_pct": 33.08,
+    "winner_votes": 232344,
+    "runner_up_votes": 115537,
+    "status": "certified",
+    "as_of": "2026-12-02",
+    "source": "https://www.thegreenpapers.com/G26/WA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A safe Democratic hold.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/WA",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington"
+   ],
+   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. Victory statement and priorities not found (Tier 2; search budget exhausted)."
+  },
+  {
+   "id": "house-wa-03",
+   "office": "house",
+   "state": "WA",
+   "district": "3",
+   "winner": "Marie Gluesenkamp Perez",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Marie Gluesenkamp Perez (D)",
+   "runner_up": "John Braun (R)",
+   "result": {
+    "winner_pct": 53.68,
+    "runner_up_pct": 45.39,
+    "winner_votes": 190680,
+    "runner_up_votes": 161207,
+    "status": "certified",
+    "as_of": "2026-12-02",
+    "source": "https://www.thegreenpapers.com/G26/WA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A Democratic hold in what Wikipedia calls the state's most competitive district; Gluesenkamp Perez beat Republican state Sen. John Braun by about 8 points.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/WA",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington"
+   ],
+   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. Braun's description as a state senator is not in the fetched sources; the site should say only 'John Braun (R)' unless confirmed. Victory statement and priorities not found (Tier 2)."
+  },
+  {
+   "id": "house-wa-04",
+   "office": "house",
+   "state": "WA",
+   "district": "4",
+   "winner": "Amanda McKinney",
+   "party": "R",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Dan Newhouse (R) (did not seek re-election)",
+   "runner_up": "John Duresky (D)",
+   "result": {
+    "winner_pct": 53.51,
+    "runner_up_pct": 46.26,
+    "winner_votes": 131334,
+    "runner_up_votes": 113521,
+    "status": "certified",
+    "as_of": "2026-12-02",
+    "source": "https://www.thegreenpapers.com/G26/WA"
+   },
+   "special_circumstances": "AP called the race on Thursday, Nov 5 (Yakima Herald-Republic).",
+   "speech": {
+    "kind": "written statement",
+    "url": "https://www.yakimaherald.com/elections/amanda-mckinney-wins-central-wa-congressional-seat/article_154d95f4-3c4f-4411-bf85-cbe31d8969c1.html",
+    "date": "2026-11-05",
+    "quote": "This victory belongs to the hardworking families, farmers, small business owners, and patriots",
+    "quote_source": "https://www.yakimaherald.com/elections/amanda-mckinney-wins-central-wa-congressional-seat/article_154d95f4-3c4f-4411-bf85-cbe31d8969c1.html"
+   },
+   "proposals": [
+    {
+     "text": "Protect and manage the region's water resources.",
+     "source": "https://www.yakimaherald.com/elections/amanda-mckinney-wins-central-wa-congressional-seat/article_154d95f4-3c4f-4411-bf85-cbe31d8969c1.html"
+    },
+    {
+     "text": "Support agriculture and expand energy production.",
+     "source": "https://www.yakimaherald.com/elections/amanda-mckinney-wins-central-wa-congressional-seat/article_154d95f4-3c4f-4411-bf85-cbe31d8969c1.html"
+    },
+    {
+     "text": "Lower costs for residents.",
+     "source": "https://www.yakimaherald.com/elections/amanda-mckinney-wins-central-wa-congressional-seat/article_154d95f4-3c4f-4411-bf85-cbe31d8969c1.html"
+    }
+   ],
+   "themes": [
+    "cost",
+    "process"
+   ],
+   "fit": "An open-seat Republican hold after Rep. Dan Newhouse (R) did not seek re-election; McKinney won by about 7 points, the only open House seat in Washington.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/WA",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington",
+    "https://www.yakimaherald.com/elections/amanda-mckinney-wins-central-wa-congressional-seat/article_154d95f4-3c4f-4411-bf85-cbe31d8969c1.html",
+    "https://en.wikipedia.org/wiki/Amanda_McKinney"
+   ],
+   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. McKinney is a Yakima County commissioner (since 2020) endorsed by Trump and Speaker Mike Johnson; she placed first in the August top-two primary with 34.8% (Wikipedia). Victory statement was posted on social media, quoted by the Yakima Herald-Republic; the quote is 13 words. Proposals are priorities the paper says she stressed, not itemised bills. Date of statement inferred as Thursday Nov 5 (the article says only Thursday)."
+  },
+  {
+   "id": "house-wa-05",
+   "office": "house",
+   "state": "WA",
+   "district": "5",
+   "winner": "Michael Baumgartner",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Michael Baumgartner (R)",
+   "runner_up": "Carmela Conroy (D)",
+   "result": {
+    "winner_pct": 52.12,
+    "runner_up_pct": 47.51,
+    "winner_votes": 173037,
+    "runner_up_votes": 157742,
+    "status": "certified",
+    "as_of": "2026-12-02",
+    "source": "https://www.thegreenpapers.com/G26/WA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A Republican hold by about 4.6 points in eastern Washington, closer than the district's usual margin.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/WA",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington"
+   ],
+   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. The 'closer than usual' clause is a judgement; 2024 margin was not fetched. Victory statement and priorities not found (Tier 2)."
+  },
+  {
+   "id": "house-wa-06",
+   "office": "house",
+   "state": "WA",
+   "district": "6",
+   "winner": "Emily Randall",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Emily Randall (D)",
+   "runner_up": "Teresa Fox (R)",
+   "result": {
+    "winner_pct": 62.47,
+    "runner_up_pct": 37.33,
+    "winner_votes": 225213,
+    "runner_up_votes": 134575,
+    "status": "certified",
+    "as_of": "2026-12-02",
+    "source": "https://www.thegreenpapers.com/G26/WA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A safe Democratic hold.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/WA",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington"
+   ],
+   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. Victory statement and priorities not found (Tier 2; search budget exhausted)."
+  },
+  {
+   "id": "house-wa-07",
+   "office": "house",
+   "state": "WA",
+   "district": "7",
+   "winner": "Pramila Jayapal",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Pramila Jayapal (D)",
+   "runner_up": "Nirav Sheth (R)",
+   "result": {
+    "winner_pct": 87.63,
+    "runner_up_pct": 12.01,
+    "winner_votes": 328359,
+    "runner_up_votes": 45013,
+    "status": "certified",
+    "as_of": "2026-12-02",
+    "source": "https://www.thegreenpapers.com/G26/WA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A safe Democratic hold.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/WA",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington"
+   ],
+   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. Victory statement and priorities not found (Tier 2; search budget exhausted)."
+  },
+  {
+   "id": "house-wa-08",
+   "office": "house",
+   "state": "WA",
+   "district": "8",
+   "winner": "Kim Schrier",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Kim Schrier (D)",
+   "runner_up": "Spencer Meline (R)",
+   "result": {
+    "winner_pct": 57.16,
+    "runner_up_pct": 42.6,
+    "winner_votes": 195458,
+    "runner_up_votes": 145683,
+    "status": "certified",
+    "as_of": "2026-12-02",
+    "source": "https://www.thegreenpapers.com/G26/WA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A Democratic hold.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/WA",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington"
+   ],
+   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. Victory statement and priorities not found (Tier 2; search budget exhausted)."
+  },
+  {
+   "id": "house-wa-09",
+   "office": "house",
+   "state": "WA",
+   "district": "9",
+   "winner": "Adam Smith",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Adam Smith (D)",
+   "runner_up": "Doug Basler (R)",
+   "result": {
+    "winner_pct": 75.74,
+    "runner_up_pct": 23.54,
+    "winner_votes": 192103,
+    "runner_up_votes": 59705,
+    "status": "certified",
+    "as_of": "2026-12-02",
+    "source": "https://www.thegreenpapers.com/G26/WA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A safe Democratic hold.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/WA",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington"
+   ],
+   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. Victory statement and priorities not found (Tier 2; search budget exhausted)."
+  },
+  {
+   "id": "house-wa-10",
+   "office": "house",
+   "state": "WA",
+   "district": "10",
+   "winner": "Marilyn Strickland",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Marilyn Strickland (D)",
+   "runner_up": "Chris Chung (R)",
+   "result": {
+    "winner_pct": 64.02,
+    "runner_up_pct": 35.37,
+    "winner_votes": 178607,
+    "runner_up_votes": 98656,
+    "status": "certified",
+    "as_of": "2026-12-02",
+    "source": "https://www.thegreenpapers.com/G26/WA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A safe Democratic hold.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/WA",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington"
+   ],
+   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. Victory statement and priorities not found (Tier 2; search budget exhausted)."
+  },
+  {
+   "id": "senate-or",
+   "office": "senate",
+   "state": "OR",
+   "district": null,
+   "winner": "Jeff Merkley",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Jeff Merkley (D)",
+   "runner_up": "David Brock Smith (R)",
+   "result": {
+    "winner_pct": 58.14,
+    "runner_up_pct": 38.5,
+    "winner_votes": 1151954,
+    "runner_up_votes": 762718,
+    "status": "certified",
+    "as_of": "2026-12-12",
+    "source": "https://www.thegreenpapers.com/G26/OR"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A safe Democratic hold; Merkley, the incumbent, was cross-nominated by the Working Families Party (Green Papers).",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/OR"
+   ],
+   "notes": "Percentages from The Green Papers (Oregon Secretary of State returns); the page says 'certified circa 12 December 2026' and is not explicit that certification happened, so status is marked certified with that caveat. House vote counts were not captured (only percentages read before the fetch budget ran out). Others: Chris Henry (Pacific Green/Progressive) 2.27%, Gary Dye (L) 1.03%. Victory remarks and proposals NOT FOUND: the fetch and search budgets for this run ran out before a Merkley-specific page could be read."
+  },
+  {
+   "id": "governor-or",
+   "office": "governor",
+   "state": "OR",
+   "district": null,
+   "winner": "Tina Kotek",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Tina Kotek (D)",
+   "runner_up": "Christine Drazan (R)",
+   "result": {
+    "winner_pct": 53.32,
+    "runner_up_pct": 43.63,
+    "winner_votes": 1062797,
+    "runner_up_votes": 869594,
+    "status": "certified",
+    "as_of": "2026-12-12",
+    "source": "https://www.thegreenpapers.com/G26/OR"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A Democratic hold in a rematch of 2022: pre-election polls showed a near tie (Wikipedia cites a 2-point Kotek lead in the Silver Bulletin average), but Kotek won by about 9.7 points.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/OR",
+    "https://en.wikipedia.org/wiki/2026_Oregon_gubernatorial_election"
+   ],
+   "notes": "Percentages from The Green Papers (Oregon Secretary of State returns); the page says 'certified circa 12 December 2026' and is not explicit that certification happened, so status is marked certified with that caveat. House vote counts were not captured (only percentages read before the fetch budget ran out). Brett Smith (Pacific Green) 2.93%. Wikipedia calls it Oregon's first gubernatorial rematch since 1978. Victory remarks and second-term proposals NOT FOUND: the Wikipedia page fetched was a pre-election copy and the search budget ran out."
+  },
+  {
+   "id": "house-or-01",
+   "office": "house",
+   "state": "OR",
+   "district": "1",
+   "winner": "Suzanne Bonamici",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Suzanne Bonamici (D)",
+   "runner_up": "Barbara Kahl (R)",
+   "result": {
+    "winner_pct": 71.33,
+    "runner_up_pct": 28.5,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "certified",
+    "as_of": "2026-12-12",
+    "source": "https://www.thegreenpapers.com/G26/OR"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A safe Democratic hold.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/OR",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Oregon"
+   ],
+   "notes": "Percentages from The Green Papers (Oregon Secretary of State returns); the page says 'certified circa 12 December 2026' and is not explicit that certification happened, so status is marked certified with that caveat. House vote counts were not captured (only percentages read before the fetch budget ran out). Victory statement and priorities not found (Tier 2)."
+  },
+  {
+   "id": "house-or-02",
+   "office": "house",
+   "state": "OR",
+   "district": "2",
+   "winner": "Cliff Bentz",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Cliff Bentz (R)",
+   "runner_up": "Chris Beck (D)",
+   "result": {
+    "winner_pct": 61.38,
+    "runner_up_pct": 38.5,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "certified",
+    "as_of": "2026-12-12",
+    "source": "https://www.thegreenpapers.com/G26/OR"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A safe Republican hold; Oregon's only Republican-held House seat.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/OR",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Oregon"
+   ],
+   "notes": "Percentages from The Green Papers (Oregon Secretary of State returns); the page says 'certified circa 12 December 2026' and is not explicit that certification happened, so status is marked certified with that caveat. House vote counts were not captured (only percentages read before the fetch budget ran out). Victory statement and priorities not found (Tier 2)."
+  },
+  {
+   "id": "house-or-03",
+   "office": "house",
+   "state": "OR",
+   "district": "3",
+   "winner": "Maxine Dexter",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Maxine Dexter (D)",
+   "runner_up": "Loran Ayles (R)",
+   "result": {
+    "winner_pct": 77.46,
+    "runner_up_pct": 22.34,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "certified",
+    "as_of": "2026-12-12",
+    "source": "https://www.thegreenpapers.com/G26/OR"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A safe Democratic hold.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/OR",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Oregon"
+   ],
+   "notes": "Percentages from The Green Papers (Oregon Secretary of State returns); the page says 'certified circa 12 December 2026' and is not explicit that certification happened, so status is marked certified with that caveat. House vote counts were not captured (only percentages read before the fetch budget ran out). Victory statement and priorities not found (Tier 2)."
+  },
+  {
+   "id": "house-or-04",
+   "office": "house",
+   "state": "OR",
+   "district": "4",
+   "winner": "Val Hoyle",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Val Hoyle (D)",
+   "runner_up": "Monique DeSpain (R)",
+   "result": {
+    "winner_pct": 53.63,
+    "runner_up_pct": 42.75,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "certified",
+    "as_of": "2026-12-12",
+    "source": "https://www.thegreenpapers.com/G26/OR"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A Democratic hold by about 11 points.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/OR",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Oregon"
+   ],
+   "notes": "Percentages from The Green Papers (Oregon Secretary of State returns); the page says 'certified circa 12 December 2026' and is not explicit that certification happened, so status is marked certified with that caveat. House vote counts were not captured (only percentages read before the fetch budget ran out). Victory statement and priorities not found (Tier 2)."
+  },
+  {
+   "id": "house-or-05",
+   "office": "house",
+   "state": "OR",
+   "district": "5",
+   "winner": "Janelle Bynum",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Janelle Bynum (D)",
+   "runner_up": "Patti Adair (R)",
+   "result": {
+    "winner_pct": 53.92,
+    "runner_up_pct": 43.77,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "certified",
+    "as_of": "2026-12-12",
+    "source": "https://www.thegreenpapers.com/G26/OR"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A Democratic hold by about 10 points in a seat Bynum flipped in 2024 (Wikipedia).",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/OR",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Oregon"
+   ],
+   "notes": "Percentages from The Green Papers (Oregon Secretary of State returns); the page says 'certified circa 12 December 2026' and is not explicit that certification happened, so status is marked certified with that caveat. House vote counts were not captured (only percentages read before the fetch budget ran out). Victory statement and priorities not found (Tier 2)."
+  },
+  {
+   "id": "house-or-06",
+   "office": "house",
+   "state": "OR",
+   "district": "6",
+   "winner": "Andrea Salinas",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Andrea Salinas (D)",
+   "runner_up": "David Russ (R)",
+   "result": {
+    "winner_pct": 58.45,
+    "runner_up_pct": 41.44,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "certified",
+    "as_of": "2026-12-12",
+    "source": "https://www.thegreenpapers.com/G26/OR"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A Democratic hold.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/OR",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Oregon"
+   ],
+   "notes": "Percentages from The Green Papers (Oregon Secretary of State returns); the page says 'certified circa 12 December 2026' and is not explicit that certification happened, so status is marked certified with that caveat. House vote counts were not captured (only percentages read before the fetch budget ran out). Victory statement and priorities not found (Tier 2)."
+  },
+  {
+   "id": "governor-hi",
+   "office": "governor",
+   "state": "HI",
+   "district": null,
+   "winner": "Josh Green",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Josh Green (D)",
+   "runner_up": "Gary Cordery (R)",
+   "result": {
+    "winner_pct": 71.21,
+    "runner_up_pct": 26.82,
+    "winner_votes": 279445,
+    "runner_up_votes": 105258,
+    "status": "certified",
+    "as_of": "2026-11-24",
+    "source": "https://www.thegreenpapers.com/G26/HI"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.civilbeat.org/2026/11/green-and-kawakami-swamp-opponents-to-win-governor-lt-gov/",
+    "date": "2026-11-03",
+    "quote": "People are going through tough times",
+    "quote_source": "https://www.civilbeat.org/2026/11/green-and-kawakami-swamp-opponents-to-win-governor-lt-gov/"
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A safe Democratic hold; the incumbent won re-election with about 71%.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/HI",
+    "https://www.civilbeat.org/2026/11/green-and-kawakami-swamp-opponents-to-win-governor-lt-gov/"
+   ],
+   "notes": "Totals from The Green Papers (Hawaii Office of Elections returns, certified 24 November 2026). Percentages there include blank and over votes in the denominator. Hawaii had no U.S. Senate race in 2026. Running mate Derek Kawakami. Victory remarks and second-term proposals NOT FOUND: the fetch and search budgets for this run ran out before a Green-specific page could be read. Second pass (Dec 21): Civil Beat (Nov. 4): Green spoke to Hawaii News Now from the Democratic Party watch party at Aloha Tower, Honolulu, on Nov. 3; the quote is from that interview, not a formal speech. Civil Beat reports about 72% and a margin of nearly 46 points, the largest in a general-election governor's race since statehood (as reported); he declined to debate Cordery. No specific second-term proposals were reported; Civil Beat cites his 2024 income tax cut as a past accomplishment. Wikipedia's Josh Green article was read and has no speech or pledges."
+  },
+  {
+   "id": "house-hi-01",
+   "office": "house",
+   "state": "HI",
+   "district": "1",
+   "winner": "Ed Case",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Ed Case (D)",
+   "runner_up": "Adriel Lam (R)",
+   "result": {
+    "winner_pct": 67.95,
+    "runner_up_pct": 21.68,
+    "winner_votes": 126337,
+    "runner_up_votes": 40308,
+    "status": "certified",
+    "as_of": "2026-11-24",
+    "source": "https://www.thegreenpapers.com/G26/HI"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A safe Democratic hold after Case beat state Sen. Jarrett Keohokalole 58.5% to 37.4% in the August primary (Wikipedia).",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/HI",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Hawaii"
+   ],
+   "notes": "Totals from The Green Papers (Hawaii Office of Elections returns, certified 24 November 2026). Percentages there include blank and over votes in the denominator. Hawaii had no U.S. Senate race in 2026. Jordan Conley (Green) 3.77%, Nathan Berning (NP) 1.26%. Victory statement and priorities not found (Tier 2)."
+  },
+  {
+   "id": "house-hi-02",
+   "office": "house",
+   "state": "HI",
+   "district": "2",
+   "winner": "Jill Tokuda",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Jill Tokuda (D)",
+   "runner_up": "Brenton Awa (R)",
+   "result": {
+    "winner_pct": 62.92,
+    "runner_up_pct": 31.69,
+    "winner_votes": 129931,
+    "runner_up_votes": 65441,
+    "status": "certified",
+    "as_of": "2026-11-24",
+    "source": "https://www.thegreenpapers.com/G26/HI"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A safe Democratic hold.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/HI",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Hawaii"
+   ],
+   "notes": "Totals from The Green Papers (Hawaii Office of Elections returns, certified 24 November 2026). Percentages there include blank and over votes in the denominator. Hawaii had no U.S. Senate race in 2026. Victory statement and priorities not found (Tier 2)."
+  },
+  {
+   "id": "delegate-gu",
+   "office": "delegate",
+   "state": "GU",
+   "district": null,
+   "winner": "Alicia Limtiaco",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "James Moylan (R)",
+   "runner_up": "James Moylan (R)",
+   "result": {
+    "winner_pct": 49.82,
+    "runner_up_pct": 47.67,
+    "winner_votes": 15792,
+    "runner_up_votes": 15110,
+    "status": "certified",
+    "as_of": "2026-11-18",
+    "source": "https://www.thegreenpapers.com/G26/GU"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A Democratic gain: Limtiaco unseated two-term Republican Delegate James Moylan by 682 votes. Guam elected Republican Tony Ada governor on the same ballot (50.79% to 47.48%), per The Green Papers.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/GU",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_election_in_Guam"
+   ],
+   "notes": "Totals from The Green Papers (Guam Election Commission returns, certified 18 November 2026). Full name on returns: Alicia Anne Garrido Limtiaco. Background per Wikipedia (citing Guam PDN): former Attorney General of Guam (2007-2010) and U.S. Attorney for Guam and the Northern Mariana Islands (2010-2017); unopposed in the Democratic primary. Guam PDN was blocked to this browser. Victory remarks and proposals NOT FOUND: the fetch and search budgets for this run ran out. Margin under 2.2 points; no recount was found in the fetched page, but none was searched for."
+  },
+  {
+   "id": "delegate-vi",
+   "office": "delegate",
+   "state": "VI",
+   "district": null,
+   "winner": "Janelle Sarauw",
+   "party": "D",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Stacey Plaskett (D) (ran for governor)",
+   "runner_up": "Shelley Moorhead (I)",
+   "result": {
+    "winner_pct": 76.88,
+    "runner_up_pct": 21.11,
+    "winner_votes": 13613,
+    "runner_up_votes": 3738,
+    "status": "certified",
+    "as_of": "2026-11-13",
+    "source": "https://www.thegreenpapers.com/G26/VI"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Seek an end to the federal limits on Medicaid funding for the Virgin Islands.",
+     "source": "https://viconsortium.com/vi-election/virgin-islands-janelle-sarauw-elected-delegate-to-congress-in-landslide--succeeding-stacey-plaskett"
+    },
+    {
+     "text": "Seek changes to the federal rum cover-over formula, which she says could help fund the government retirement system.",
+     "source": "https://viconsortium.com/vi-election/virgin-islands-janelle-sarauw-elected-delegate-to-congress-in-landslide--succeeding-stacey-plaskett"
+    },
+    {
+     "text": "Push for disaster-equity legislation and ask the Government Accountability Office to review FEMA's approval processes.",
+     "source": "https://viconsortium.com/vi-election/virgin-islands-janelle-sarauw-elected-delegate-to-congress-in-landslide--succeeding-stacey-plaskett"
+    },
+    {
+     "text": "Organize Virgin Islanders living on the mainland to lobby the voting members of Congress from their states.",
+     "source": "https://viconsortium.com/vi-election/virgin-islands-janelle-sarauw-elected-delegate-to-congress-in-landslide--succeeding-stacey-plaskett"
+    }
+   ],
+   "themes": [
+    "federalism",
+    "health"
+   ],
+   "fit": "An open-seat Democratic hold; Plaskett left the seat to run for governor of the Virgin Islands, and Sarauw, a former territorial senator, won with about 77%.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/VI",
+    "https://en.wikipedia.org/wiki/Janelle_Sarauw",
+    "https://newsfeed.wtjx.org/2026-03-07/janelle-sarauw-critic-of-the-democratic-party-changes-registration-to-democrat-to-run-for-congress",
+    "https://viconsortium.com/vi-election/virgin-islands-janelle-sarauw-elected-delegate-to-congress-in-landslide--succeeding-stacey-plaskett"
+   ],
+   "notes": "Totals from The Green Papers (V.I. Election System returns, listed as certified 13 November 2026). Full name on returns: Janelle Karen Sarauw. Per Wikipedia: territorial senator for St. Thomas-St. John 2017-2023, 2022 running mate for lieutenant governor, registered independent 2012-2026 and re-registered as a Democrat in March 2026 to run (citing WTJX). Wikipedia also reports she was the first LGBTQ member and youngest woman to serve in the Virgin Islands legislature (citing Virgin Islands News Online); whether her election makes her the first openly LGBTQ delegate from a territory was NOT established in any fetched source and should be checked before the site says so. Victory remarks and proposals NOT FOUND: the fetch and search budgets for this run ran out. The result of Plaskett's governor race was not checked. Second pass (Dec 21): Proposals are from her campaign platform as summarized by The Virgin Islands Consortium (Nov. 3, 2026); that article has no quotes from her and no election-night remarks, so no speech was found. It reports Sarauw 13,029 (76.93%) to Shelley Moorhead 3,586 (21.17%), unofficial, and that Plaskett won the governorship with Milton Potter. The Consortium says she is the first new delegate since Plaskett took office in January 2015 (a first for the seat's tenure, not a historic first). It also notes a delegate can introduce bills but not cast a final floor vote. Whether she is the first openly LGBTQ territorial delegate was not answered by any page read; Wikipedia only says she was the first LGBTQ member of the territorial legislature. WTJX (Mar. 7) gives no specific pledges."
+  },
+  {
+   "id": "delegate-as",
+   "office": "delegate",
+   "state": "AS",
+   "district": null,
+   "winner": "Aumua Amata Coleman Radewagen",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Aumua Amata Coleman Radewagen (R)",
+   "runner_up": "Sandra King Young (D)",
+   "result": {
+    "winner_pct": 60.66,
+    "runner_up_pct": 31.22,
+    "winner_votes": 4215,
+    "runner_up_votes": 2169,
+    "status": "certified",
+    "as_of": null,
+    "source": "https://www.thegreenpapers.com/G26/AS"
+   },
+   "special_circumstances": "Candidate Samana Semo Veavea died on 19 October 2026 and remained listed with no votes (Green Papers).",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A Republican hold; Radewagen, first elected in 2014 (Green Papers), won another term.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/AS"
+   ],
+   "notes": "Totals from The Green Papers (American Samoa Election Office returns, marked certified with no date). Others: Tuifagaloa Afu Lefaoseu III (I) 4.55%, Fualaau Rosie Tago Lancaster (I) 2.01%, Meleagi Suitonu-Chapman (I) 1.55%. Victory statement and priorities not found (Tier 2)."
+  },
+  {
+   "id": "delegate-mp",
+   "office": "delegate",
+   "state": "MP",
+   "district": null,
+   "winner": "Kimberlyn King-Hinds",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Kimberlyn King-Hinds (R)",
+   "runner_up": "Galvin Deleon Guerrero (I)",
+   "result": {
+    "winner_pct": 63.67,
+    "runner_up_pct": 36.33,
+    "winner_votes": 8194,
+    "runner_up_votes": 4675,
+    "status": "certified",
+    "as_of": "2026-11-06",
+    "source": "https://www.thegreenpapers.com/G26/MP"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A Republican hold; King-Hinds, first elected in 2024, won a second term.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/MP"
+   ],
+   "notes": "Totals from The Green Papers (Commonwealth Election Commission returns, certified 6 November 2026). Victory statement and priorities not found (Tier 2)."
+  }
+ ],
+ "gaps": [
+  "Official state results pages could not be read: Utah (electionresults.utah.gov) and Idaho (results.voteidaho.gov) are script-driven apps, and direct download from them was blocked by this session's network policy. Every record is therefore verification 'reported'; results come mainly from The Green Papers, which compiles the states' certified returns, cross-checked against news reports where available.",
+  "The shared web-fetch budget (400 per hour across all agents) and the per-turn web-search budget (200, shared) both ran out mid-run. As a result, victory remarks and proposals are missing for these Tier 1 winners: Eric Barlow (WY gov, speech only; proposals from his 2025 announcement), Jeff Merkley (OR Sen), Tina Kotek (OR gov), Josh Green (HI gov), Alicia Limtiaco (Guam), Janelle Sarauw (USVI), Jonathan Kreiss-Tomkins (AK gov, speech only; proposals found via Wikipedia). Kurt Alme (MT Sen) and Brad Little / Jim Risch (ID) have remarks but no itemised proposals.",
+  "Tier 2 records got no dedicated search for victory statements or priorities after the search budget ran out; all are marked not found.",
+  "Oregon House records have percentages but no raw vote counts.",
+  "Montana's certification date was not established (Green Papers labels the returns certified without a date). Oregon's Green Papers entry says only 'certified circa 12 December 2026'.",
+  "Utah certification date conflict: KPCW and Utah News Dispatch report the State Board of Canvassers certified on 23 November 2026; Green Papers says 7 December 2026.",
+  "Puerto Rico's Resident Commissioner was not up in 2026 (4-year term, elected 2024, next election 7 November 2028, per The Green Papers); no record written.",
+  "Seat count check: UT 4/4, ID 2/2, MT 2/2, WY 1/1, WA 10/10, OR 6/6, AK 1/1, HI 2/2, delegates GU/VI/AS/MP 4/4. Senate: ID, MT, WY, OR, AK (5). Governor: ID, WY, OR, AK, HI (5). Hawaii had no Senate race."
+ ]
+}

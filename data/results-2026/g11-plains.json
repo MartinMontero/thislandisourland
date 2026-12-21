@@ -1,0 +1,1723 @@
+{
+ "group": "g11-plains",
+ "retrieved": "2026-12-21",
+ "states": [
+  "IA",
+  "MO",
+  "KS",
+  "NE",
+  "SD",
+  "ND",
+  "OK"
+ ],
+ "records": [
+  {
+   "id": "house-ia-01",
+   "office": "house",
+   "state": "IA",
+   "district": "1",
+   "winner": "Christina Bohannan",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Mariannette Miller-Meeks (R)",
+   "runner_up": "Mariannette Miller-Meeks (R)",
+   "result": {
+    "winner_pct": 52.97,
+    "runner_up_pct": 43.39,
+    "winner_votes": 184011,
+    "runner_up_votes": 150720,
+    "status": "certified",
+    "as_of": "2026-11-24",
+    "source": "https://www.thegreenpapers.com/G26/IA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Ban stock trading by members of Congress and bar members, their families and staff from becoming lobbyists.",
+     "source": "https://en.wikipedia.org/wiki/Christina_Bohannan"
+    },
+    {
+     "text": "Set term limits and age limits for members of Congress.",
+     "source": "https://en.wikipedia.org/wiki/Christina_Bohannan"
+    },
+    {
+     "text": "Create a Medicare buy-in open to people of any age and let Medicare negotiate lower drug prices.",
+     "source": "https://en.wikipedia.org/wiki/Christina_Bohannan"
+    },
+    {
+     "text": "Extend enhanced ACA subsidies, reverse federal Medicaid cuts, and extend the $35 monthly insulin cap to all Americans.",
+     "source": "https://en.wikipedia.org/wiki/Christina_Bohannan"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "health"
+   ],
+   "fit": "A Democratic flip that unseated an incumbent Republican in eastern Iowa; Bohannan was making her third run for the seat (Roll Call, cited on Wikipedia). It was one of three Iowa House seats Democrats flipped, leaving the delegation 3 Democrats to 1 Republican.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/IA",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Iowa",
+    "https://en.wikipedia.org/wiki/Christina_Bohannan"
+   ],
+   "notes": "Green Papers lists Iowa SOS certified returns dated Nov 24, 2026. Wikipedia (citing Des Moines Register, Nov 15) shows slightly different, earlier figures: 184,144 to 150,926. Michael Bridgford (no party) 12,376 (3.56%). Iowa SOS canvass page itself not read. Proposals read on Wikipedia, citing Des Moines Register Jan 27, 2026 (https://www.desmoinesregister.com/story/news/politics/2026/01/27/democrat-christina-bohannan-wants-medicare-expansion-iowa-first-district/88359872007/) and Radio Iowa Nov 20, 2025 (https://www.radioiowa.com/2025/11/20/first-district-candidate-bohannan-backs-age-limits-ethics-reforms-for-congress/); underlying articles not fetched. Victory speech not found within the fetch budget."
+  },
+  {
+   "id": "house-ia-02",
+   "office": "house",
+   "state": "IA",
+   "district": "2",
+   "winner": "Lindsay James",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Ashley Hinson (R)",
+   "runner_up": "Joe Mitchell (R)",
+   "result": {
+    "winner_pct": 49.51,
+    "runner_up_pct": 45.53,
+    "winner_votes": 171577,
+    "runner_up_votes": 157775,
+    "status": "certified",
+    "as_of": "2026-11-24",
+    "source": "https://www.thegreenpapers.com/G26/IA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [
+    "health",
+    "cost"
+   ],
+   "fit": "A Democratic flip of the open northeast Iowa seat Ashley Hinson left to run for Senate; James won with a plurality (49.5%) with a Libertarian and an independent on the ballot.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/IA",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Iowa",
+    "https://en.wikipedia.org/wiki/Lindsay_James_(politician)"
+   ],
+   "notes": "Open seat: Hinson ran for Senate. Won with a plurality; Rick Stewart (L) 9,505 and Dave Bushaw (no party) 7,477. Wikipedia shows earlier unofficial 171,604 to 157,773. James is a state representative from Dubuque. Wikipedia lists only focus areas from her Aug 2025 launch (health care costs, housing costs, Iowa's cancer rate), not specific proposals, so proposals are left empty. Victory speech not found within the fetch budget."
+  },
+  {
+   "id": "house-ia-03",
+   "office": "house",
+   "state": "IA",
+   "district": "3",
+   "winner": "Sarah Trone Garriott",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Zach Nunn (R)",
+   "runner_up": "Zach Nunn (R)",
+   "result": {
+    "winner_pct": 53.51,
+    "runner_up_pct": 46.24,
+    "winner_votes": 189435,
+    "runner_up_votes": 163687,
+    "status": "certified",
+    "as_of": "2026-11-24",
+    "source": "https://www.thegreenpapers.com/G26/IA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://iowacapitaldispatch.com/2026/11/03/democrat-sarah-trone-garriott-defeats-incumbent-zach-nunn-in-iowas-3rd-district/",
+    "date": "2026-11-03",
+    "quote": "To restore healthcare, to lower costs, to stop these tariffs, to end this war.",
+    "quote_source": "https://iowacapitaldispatch.com/2026/11/03/democrat-sarah-trone-garriott-defeats-incumbent-zach-nunn-in-iowas-3rd-district/"
+   },
+   "proposals": [
+    {
+     "text": "Reverse the Medicaid cuts in the 2025 Republican tax and spending law.",
+     "source": "https://iowacapitaldispatch.com/2026/07/07/trone-garriott-calls-for-public-option-restoring-medicaid-funding-at-cancer-event/"
+    },
+    {
+     "text": "Create a public health insurance option while letting people keep private coverage.",
+     "source": "https://iowacapitaldispatch.com/2026/07/07/trone-garriott-calls-for-public-option-restoring-medicaid-funding-at-cancer-event/"
+    },
+    {
+     "text": "Restore the expired Affordable Care Act premium tax subsidies.",
+     "source": "https://iowacapitaldispatch.com/2026/11/03/democrat-sarah-trone-garriott-defeats-incumbent-zach-nunn-in-iowas-3rd-district/"
+    },
+    {
+     "text": "Protect federal cancer research funding from cuts.",
+     "source": "https://iowacapitaldispatch.com/2026/07/07/trone-garriott-calls-for-public-option-restoring-medicaid-funding-at-cancer-event/"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "cost",
+    "health"
+   ],
+   "fit": "A Democratic flip that unseated Republican Zach Nunn in the Des Moines-area district, part of a Democratic sweep of three of Iowa's four House seats.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/IA",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Iowa",
+    "https://en.wikipedia.org/wiki/Sarah_Trone_Garriott",
+    "https://iowacapitaldispatch.com/2026/11/03/democrat-sarah-trone-garriott-defeats-incumbent-zach-nunn-in-iowas-3rd-district/",
+    "https://iowacapitaldispatch.com/2026/07/07/trone-garriott-calls-for-public-option-restoring-medicaid-funding-at-cancer-event/"
+   ],
+   "notes": "Proposals read on Wikipedia, which cites the Iowa Capital Dispatch and KCRG articles (both Jul 7, 2026) used as sources here; those articles were not fetched directly. Victory speech not found within the fetch budget. Second pass (Dec 21): Victory speech at the Iowa Democrats watch party in Des Moines on Nov. 3 (Iowa Capital Dispatch). In it she also said she would take on corruption and make Washington accountable. Dispatch reports 54% to 46% on unofficial results; she won Polk and Dallas counties while Nunn did better in rural counties; the seat returns to Democrats after Nunn beat Cindy Axne in 2022. The July 7 Dispatch article was now fetched directly and confirms the earlier proposals."
+  },
+  {
+   "id": "house-ia-04",
+   "office": "house",
+   "state": "IA",
+   "district": "4",
+   "winner": "Chris McGowan",
+   "party": "R",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Randy Feenstra (R)",
+   "runner_up": "Dave Dawson (D)",
+   "result": {
+    "winner_pct": 58.97,
+    "runner_up_pct": 40.9,
+    "winner_votes": 178960,
+    "runner_up_votes": 124128,
+    "status": "certified",
+    "as_of": "2026-11-24",
+    "source": "https://www.thegreenpapers.com/G26/IA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Republican hold of the open western Iowa seat, the only one of Iowa's four districts Democrats did not win; Lahn and Turek both lost statewide but Republicans carried this district.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/IA",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Iowa"
+   ],
+   "notes": "Open seat: Feenstra ran for governor and lost the GOP primary. Victory speech and proposals not found within the fetch budget."
+  },
+  {
+   "id": "senate-ia",
+   "office": "senate",
+   "state": "IA",
+   "district": null,
+   "winner": "Josh Turek",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Joni Ernst (R)",
+   "runner_up": "Ashley Hinson (R)",
+   "result": {
+    "winner_pct": 50.51,
+    "runner_up_pct": 46.3,
+    "winner_votes": 688613,
+    "runner_up_votes": 631276,
+    "status": "certified",
+    "as_of": "2026-11-24",
+    "source": "https://www.thegreenpapers.com/G26/IA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Reverse the Medicaid cuts in the One Big Beautiful Bill Act and restore Affordable Care Act subsidies.",
+     "source": "https://en.wikipedia.org/wiki/Josh_Turek"
+    },
+    {
+     "text": "Create a public health insurance option.",
+     "source": "https://en.wikipedia.org/wiki/Josh_Turek"
+    },
+    {
+     "text": "Pass right-to-repair for farm equipment and mandatory country-of-origin labeling for beef and pork.",
+     "source": "https://en.wikipedia.org/wiki/Josh_Turek"
+    },
+    {
+     "text": "Restrict vertical integration in meat processing and require fertilizer pricing transparency.",
+     "source": "https://en.wikipedia.org/wiki/Josh_Turek"
+    }
+   ],
+   "themes": [
+    "health",
+    "cost"
+   ],
+   "fit": "One of eight Senate seats Democrats flipped in states Trump carried in 2024 (Wikipedia); the first Democratic win for a U.S. Senate seat in Iowa since 2008. Turek carried three of four congressional districts, including Hinson's own 2nd.",
+   "firsts": [
+    {
+     "text": "First Democrat to win a U.S. Senate election in Iowa since 2008 (as reported).",
+     "source": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa"
+    }
+   ],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/IA",
+    "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa",
+    "https://en.wikipedia.org/wiki/Josh_Turek"
+   ],
+   "notes": "Open seat: Ernst did not seek a third term. Thomas Laehn (L) 41,829 (3.07%). Proposals read on Wikipedia, which cites Des Moines Register (Mar 10, 2026: https://www.desmoinesregister.com/story/news/politics/elections/2026/03/10/us-senate-candidate-josh-turek-des-moines/88946181007/) and Iowa Starting Line (May 4, 2026: https://iowastartingline.com/news/josh-turek-rebuild-rural-iowa/); those underlying articles were not fetched. Turek is a two-time Paralympic gold medalist in wheelchair basketball; no source read states he is the first Paralympian or wheelchair user elected to the Senate, so no such first is claimed. Victory speech not found within the fetch budget."
+  },
+  {
+   "id": "governor-ia",
+   "office": "governor",
+   "state": "IA",
+   "district": null,
+   "winner": "Rob Sand",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Kim Reynolds (R)",
+   "runner_up": "Zach Lahn (R)",
+   "result": {
+    "winner_pct": 55.47,
+    "runner_up_pct": 44.4,
+    "winner_votes": 759570,
+    "runner_up_votes": 608025,
+    "status": "certified",
+    "as_of": "2026-11-24",
+    "source": "https://www.thegreenpapers.com/G26/IA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "video",
+    "url": "https://robsand.com/news/rob-sand-full-election-night-remarks",
+    "date": "2026-11-03",
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Reverse Iowa's privatization of Medicaid by executive order.",
+     "source": "https://robsand.com/priorities"
+    },
+    {
+     "text": "Pay for universal all-day pre-K by ending state payments for private school tuition for wealthy families, and add oversight of the voucher program.",
+     "source": "https://robsand.com/priorities"
+    },
+    {
+     "text": "Restore the State Auditor's authority to find misspent tax dollars.",
+     "source": "https://robsand.com/priorities"
+    },
+    {
+     "text": "Create a statewide program letting state employees work from anywhere in Iowa.",
+     "source": "https://robsand.com/priorities"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "health",
+    "schools"
+   ],
+   "fit": "A Democratic flip of an open governorship in a Trump-won state. Wikipedia reports it was the first Democratic governor win in Iowa since 2006 and the largest Democratic margin for Iowa governor since 1964; Sand flipped 22 counties.",
+   "firsts": [
+    {
+     "text": "First Democratic gubernatorial win in Iowa since 2006 (as reported).",
+     "source": "https://en.wikipedia.org/wiki/2026_Iowa_gubernatorial_election"
+    }
+   ],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/IA",
+    "https://en.wikipedia.org/wiki/2026_Iowa_gubernatorial_election",
+    "https://en.wikipedia.org/wiki/Rob_Sand",
+    "https://robsand.com/news/rob-sand-full-election-night-remarks",
+    "https://robsand.com/priorities",
+    "https://www.c-span.org/program/campaign-2026/candidate-for-governor-rob-sand-delivers-victory-speech-on-election-night/687394"
+   ],
+   "notes": "Open seat: Reynolds did not run. Running mate Dave Muhlbauer. Wikipedia describes campaign themes (a 100-town-hall tour of all 99 counties, \"commonsense\" reform, concern about the economy and young graduates leaving) but no specific proposals; none recorded. Lahn beat Trump-endorsed Randy Feenstra in the GOP primary 37.7% to 36.9%. Victory speech not found within the fetch budget. Second pass (Dec 21): The campaign's press release 'Rob Sand Full Election Night Remarks' (Nov 3, 2026) links a C-SPAN video titled 'Candidate for Governor Rob Sand Delivers Victory Speech on Election Night'; the C-SPAN page could not be fetched and no transcript was found, so no quote. Proposals are from robsand.com/priorities (stored copy Dec 17, 2026). The same page backs a top-four open primary and approval voting as positions, not governor's actions; left out of proposals."
+  },
+  {
+   "id": "house-mo-01",
+   "office": "house",
+   "state": "MO",
+   "district": "1",
+   "winner": "Wesley Bell",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Wesley Bell (D)",
+   "runner_up": "Paul Berry III (R)",
+   "result": {
+    "winner_pct": 81.53,
+    "runner_up_pct": 13.9,
+    "winner_votes": 189957,
+    "runner_up_votes": 32386,
+    "status": "certified",
+    "as_of": "2026-12-04",
+    "source": "https://www.thegreenpapers.com/G26/MO"
+   },
+   "special_circumstances": "Held under the 2022 district lines after a Sept 25, 2026 U.S. Supreme Court ruling; primaries had used the 2025 map.",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent party held the seat.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/MO",
+    "https://www.newstribune.com/news/2026/nov/03/nov-3-election-results-missouri-state-federal-and-circuit-court-offices/",
+    "https://news.ballotpedia.org/2026/09/28/supreme-court-rules-missouri-must-use-old-maps-for-nov-3-elections-not-maps-used-in-congressional-primaries/"
+   ],
+   "notes": "Missouri SOS certified 4 Dec 2026 per Green Papers; News Tribune election-night/SOS feed shows slightly lower, earlier totals. Missouri SOS results page not read directly. Bell beat former Rep. Cori Bush in the Aug 4 primary. Map: the U.S. Supreme Court ruled Sept 25, 2026 that Missouri must use its 2022 districts for the Nov 3 general election, not the 2025 mid-decade map used in the Aug 4 primaries (Ballotpedia News). Missouri Independent reports the GOP effort to redraw the 5th District to flip it was defeated; referendum vote totals not read. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches."
+  },
+  {
+   "id": "house-mo-02",
+   "office": "house",
+   "state": "MO",
+   "district": "2",
+   "winner": "Fred Wellman",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Ann Wagner (R)",
+   "runner_up": "Ann Wagner (R)",
+   "result": {
+    "winner_pct": 51.16,
+    "runner_up_pct": 46.19,
+    "winner_votes": 169791,
+    "runner_up_votes": 153285,
+    "status": "certified",
+    "as_of": "2026-12-04",
+    "source": "https://www.thegreenpapers.com/G26/MO"
+   },
+   "special_circumstances": "Held under the 2022 district lines after a Sept 25, 2026 U.S. Supreme Court ruling; primaries had used the 2025 map.",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [
+    "process"
+   ],
+   "fit": "A Democratic flip of a seven-term Republican incumbent in suburban St. Louis; Missouri Independent called it part of a national Democratic wave. Wellman won St. Louis County by 14 points and cut Wagner's St. Charles County margin from about 16,000 votes in 2024 to about 4,000.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/MO",
+    "https://www.newstribune.com/news/2026/nov/03/nov-3-election-results-missouri-state-federal-and-circuit-court-offices/",
+    "https://news.ballotpedia.org/2026/09/28/supreme-court-rules-missouri-must-use-old-maps-for-nov-3-elections-not-maps-used-in-congressional-primaries/",
+    "https://missouriindependent.com/2026/11/03/democrat-fred-wellman-ousts-republican-ann-wagner-in-missouri-congressional-upset/"
+   ],
+   "notes": "Missouri SOS certified 4 Dec 2026 per Green Papers; News Tribune election-night/SOS feed shows slightly lower, earlier totals. Missouri SOS results page not read directly. Map: the U.S. Supreme Court ruled Sept 25, 2026 that Missouri must use its 2022 districts for the Nov 3 general election, not the 2025 mid-decade map used in the Aug 4 primaries (Ballotpedia News). Missouri Independent reports the GOP effort to redraw the 5th District to flip it was defeated; referendum vote totals not read. Wellman is a retired military officer; Wagner spent nearly $6 million to his $2.2 million (Missouri Independent). That article quotes no victory remarks and lists no proposals; none found within the fetch budget."
+  },
+  {
+   "id": "house-mo-03",
+   "office": "house",
+   "state": "MO",
+   "district": "3",
+   "winner": "Bob Onder",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Bob Onder (R)",
+   "runner_up": "Bethany Mann (D)",
+   "result": {
+    "winner_pct": 52.85,
+    "runner_up_pct": 44.41,
+    "winner_votes": 149464,
+    "runner_up_votes": 125597,
+    "status": "certified",
+    "as_of": "2026-12-04",
+    "source": "https://www.thegreenpapers.com/G26/MO"
+   },
+   "special_circumstances": "Held under the 2022 district lines after a Sept 25, 2026 U.S. Supreme Court ruling; primaries had used the 2025 map.",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent party held the seat.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/MO",
+    "https://www.newstribune.com/news/2026/nov/03/nov-3-election-results-missouri-state-federal-and-circuit-court-offices/",
+    "https://news.ballotpedia.org/2026/09/28/supreme-court-rules-missouri-must-use-old-maps-for-nov-3-elections-not-maps-used-in-congressional-primaries/"
+   ],
+   "notes": "Missouri SOS certified 4 Dec 2026 per Green Papers; News Tribune election-night/SOS feed shows slightly lower, earlier totals. Missouri SOS results page not read directly. Map: the U.S. Supreme Court ruled Sept 25, 2026 that Missouri must use its 2022 districts for the Nov 3 general election, not the 2025 mid-decade map used in the Aug 4 primaries (Ballotpedia News). Missouri Independent reports the GOP effort to redraw the 5th District to flip it was defeated; referendum vote totals not read. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches."
+  },
+  {
+   "id": "house-mo-04",
+   "office": "house",
+   "state": "MO",
+   "district": "4",
+   "winner": "Mark Alford",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Mark Alford (R)",
+   "runner_up": "Jordan Herrera (D)",
+   "result": {
+    "winner_pct": 61.47,
+    "runner_up_pct": 35.59,
+    "winner_votes": 154419,
+    "runner_up_votes": 89413,
+    "status": "certified",
+    "as_of": "2026-12-04",
+    "source": "https://www.thegreenpapers.com/G26/MO"
+   },
+   "special_circumstances": "Held under the 2022 district lines after a Sept 25, 2026 U.S. Supreme Court ruling; primaries had used the 2025 map.",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent party held the seat.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/MO",
+    "https://www.newstribune.com/news/2026/nov/03/nov-3-election-results-missouri-state-federal-and-circuit-court-offices/",
+    "https://news.ballotpedia.org/2026/09/28/supreme-court-rules-missouri-must-use-old-maps-for-nov-3-elections-not-maps-used-in-congressional-primaries/"
+   ],
+   "notes": "Missouri SOS certified 4 Dec 2026 per Green Papers; News Tribune election-night/SOS feed shows slightly lower, earlier totals. Missouri SOS results page not read directly. Map: the U.S. Supreme Court ruled Sept 25, 2026 that Missouri must use its 2022 districts for the Nov 3 general election, not the 2025 mid-decade map used in the Aug 4 primaries (Ballotpedia News). Missouri Independent reports the GOP effort to redraw the 5th District to flip it was defeated; referendum vote totals not read. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches."
+  },
+  {
+   "id": "house-mo-05",
+   "office": "house",
+   "state": "MO",
+   "district": "5",
+   "winner": "Emanuel Cleaver II",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Emanuel Cleaver II (D)",
+   "runner_up": "Rick Brattin (R)",
+   "result": {
+    "winner_pct": 69.57,
+    "runner_up_pct": 28.06,
+    "winner_votes": 180491,
+    "runner_up_votes": 72799,
+    "status": "certified",
+    "as_of": "2026-12-04",
+    "source": "https://www.thegreenpapers.com/G26/MO"
+   },
+   "special_circumstances": "Held under the 2022 district lines after a Sept 25, 2026 U.S. Supreme Court ruling; primaries had used the 2025 map.",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Democratic hold of the Kansas City seat that the blocked 2025 map had been drawn to flip; held under the 2022 lines.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/MO",
+    "https://www.newstribune.com/news/2026/nov/03/nov-3-election-results-missouri-state-federal-and-circuit-court-offices/",
+    "https://www.kshb.com/news/local-news/us-rep-emanuel-cleaver-defeats-rick-brattin-for-missouris-5th-district",
+    "https://news.ballotpedia.org/2026/09/28/supreme-court-rules-missouri-must-use-old-maps-for-nov-3-elections-not-maps-used-in-congressional-primaries/",
+    "https://missouriindependent.com/2026/11/03/democrat-fred-wellman-ousts-republican-ann-wagner-in-missouri-congressional-upset/"
+   ],
+   "notes": "Missouri SOS certified 4 Dec 2026 per Green Papers; News Tribune election-night/SOS feed shows slightly lower, earlier totals. Missouri SOS results page not read directly. Map: the U.S. Supreme Court ruled Sept 25, 2026 that Missouri must use its 2022 districts for the Nov 3 general election, not the 2025 mid-decade map used in the Aug 4 primaries (Ballotpedia News). Missouri Independent reports the GOP effort to redraw the 5th District to flip it was defeated; referendum vote totals not read. Missouri Independent: the 2025 map had been drawn to flip this seat; under the 2022 lines Cleaver won by more than in 2024, and Brattin made only a token effort. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches."
+  },
+  {
+   "id": "house-mo-06",
+   "office": "house",
+   "state": "MO",
+   "district": "6",
+   "winner": "Chris Stigall",
+   "party": "R",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Sam Graves (R)",
+   "runner_up": "Josh Smead (D)",
+   "result": {
+    "winner_pct": 58.65,
+    "runner_up_pct": 39.0,
+    "winner_votes": 151461,
+    "runner_up_votes": 100731,
+    "status": "certified",
+    "as_of": "2026-12-04",
+    "source": "https://www.thegreenpapers.com/G26/MO"
+   },
+   "special_circumstances": "Held under the 2022 district lines after a Sept 25, 2026 U.S. Supreme Court ruling; primaries had used the 2025 map.",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [
+    "process"
+   ],
+   "fit": "Republican hold of an open rural northwest Missouri seat after Sam Graves retired; run on the 2022 lines after the Supreme Court ruling.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/MO",
+    "https://www.newstribune.com/news/2026/nov/03/nov-3-election-results-missouri-state-federal-and-circuit-court-offices/",
+    "https://news.ballotpedia.org/2026/09/28/supreme-court-rules-missouri-must-use-old-maps-for-nov-3-elections-not-maps-used-in-congressional-primaries/",
+    "https://missouriindependent.com/2026/11/03/democrat-fred-wellman-ousts-republican-ann-wagner-in-missouri-congressional-upset/"
+   ],
+   "notes": "Missouri SOS certified 4 Dec 2026 per Green Papers; News Tribune election-night/SOS feed shows slightly lower, earlier totals. Missouri SOS results page not read directly. Open seat: Sam Graves retired. Map: the U.S. Supreme Court ruled Sept 25, 2026 that Missouri must use its 2022 districts for the Nov 3 general election, not the 2025 mid-decade map used in the Aug 4 primaries (Ballotpedia News). Missouri Independent reports the GOP effort to redraw the 5th District to flip it was defeated; referendum vote totals not read. Missouri Independent election-night figure was 66%; certified share is 58.65%. No victory speech or proposals found within the fetch budget."
+  },
+  {
+   "id": "house-mo-07",
+   "office": "house",
+   "state": "MO",
+   "district": "7",
+   "winner": "Eric Burlison",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Eric Burlison (R)",
+   "runner_up": "Missi Hesketh (D)",
+   "result": {
+    "winner_pct": 62.17,
+    "runner_up_pct": 35.41,
+    "winner_votes": 158539,
+    "runner_up_votes": 90307,
+    "status": "certified",
+    "as_of": "2026-12-04",
+    "source": "https://www.thegreenpapers.com/G26/MO"
+   },
+   "special_circumstances": "Held under the 2022 district lines after a Sept 25, 2026 U.S. Supreme Court ruling; primaries had used the 2025 map.",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent party held the seat.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/MO",
+    "https://www.newstribune.com/news/2026/nov/03/nov-3-election-results-missouri-state-federal-and-circuit-court-offices/",
+    "https://news.ballotpedia.org/2026/09/28/supreme-court-rules-missouri-must-use-old-maps-for-nov-3-elections-not-maps-used-in-congressional-primaries/"
+   ],
+   "notes": "Missouri SOS certified 4 Dec 2026 per Green Papers; News Tribune election-night/SOS feed shows slightly lower, earlier totals. Missouri SOS results page not read directly. Map: the U.S. Supreme Court ruled Sept 25, 2026 that Missouri must use its 2022 districts for the Nov 3 general election, not the 2025 mid-decade map used in the Aug 4 primaries (Ballotpedia News). Missouri Independent reports the GOP effort to redraw the 5th District to flip it was defeated; referendum vote totals not read. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches."
+  },
+  {
+   "id": "house-mo-08",
+   "office": "house",
+   "state": "MO",
+   "district": "8",
+   "winner": "Jason Smith",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Jason Smith (R)",
+   "runner_up": "Chris Reichard (D)",
+   "result": {
+    "winner_pct": 67.66,
+    "runner_up_pct": 29.24,
+    "winner_votes": 151798,
+    "runner_up_votes": 65599,
+    "status": "certified",
+    "as_of": "2026-12-04",
+    "source": "https://www.thegreenpapers.com/G26/MO"
+   },
+   "special_circumstances": "Held under the 2022 district lines after a Sept 25, 2026 U.S. Supreme Court ruling; primaries had used the 2025 map.",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent party held the seat.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/MO",
+    "https://www.newstribune.com/news/2026/nov/03/nov-3-election-results-missouri-state-federal-and-circuit-court-offices/",
+    "https://news.ballotpedia.org/2026/09/28/supreme-court-rules-missouri-must-use-old-maps-for-nov-3-elections-not-maps-used-in-congressional-primaries/"
+   ],
+   "notes": "Missouri SOS certified 4 Dec 2026 per Green Papers; News Tribune election-night/SOS feed shows slightly lower, earlier totals. Missouri SOS results page not read directly. Map: the U.S. Supreme Court ruled Sept 25, 2026 that Missouri must use its 2022 districts for the Nov 3 general election, not the 2025 mid-decade map used in the Aug 4 primaries (Ballotpedia News). Missouri Independent reports the GOP effort to redraw the 5th District to flip it was defeated; referendum vote totals not read. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches."
+  },
+  {
+   "id": "house-ks-01",
+   "office": "house",
+   "state": "KS",
+   "district": "1",
+   "winner": "Tracey Mann",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Tracey Mann (R)",
+   "runner_up": "Lauren Reinhold (D)",
+   "result": {
+    "winner_pct": 59.18,
+    "runner_up_pct": 38.09,
+    "winner_votes": 152521,
+    "runner_up_votes": 98159,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent party held the seat.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf",
+    "https://www.thegreenpapers.com/G26/KS"
+   ],
+   "notes": "Kansas SOS official vote totals PDF read; Green Papers gives certification as 1 Dec 2026. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches."
+  },
+  {
+   "id": "house-ks-02",
+   "office": "house",
+   "state": "KS",
+   "district": "2",
+   "winner": "Derek Schmidt",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Derek Schmidt (R)",
+   "runner_up": "Don Coover (D)",
+   "result": {
+    "winner_pct": 51.06,
+    "runner_up_pct": 45.15,
+    "winner_votes": 127189,
+    "runner_up_votes": 112472,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Republican hold; Schmidt won by about 6 points, closer than the other Kansas Republican seats.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf",
+    "https://www.thegreenpapers.com/G26/KS"
+   ],
+   "notes": "Kansas SOS official vote totals PDF read; Green Papers gives certification as 1 Dec 2026. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches."
+  },
+  {
+   "id": "house-ks-03",
+   "office": "house",
+   "state": "KS",
+   "district": "3",
+   "winner": "Sharice Davids",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Sharice Davids (D)",
+   "runner_up": "Eric Jenkins (R)",
+   "result": {
+    "winner_pct": 59.63,
+    "runner_up_pct": 38.3,
+    "winner_votes": 204691,
+    "runner_up_votes": 131489,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent party held the seat.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf",
+    "https://www.thegreenpapers.com/G26/KS"
+   ],
+   "notes": "Kansas SOS official vote totals PDF read; Green Papers gives certification as 1 Dec 2026. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches."
+  },
+  {
+   "id": "house-ks-04",
+   "office": "house",
+   "state": "KS",
+   "district": "4",
+   "winner": "Ron Estes",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Ron Estes (R)",
+   "runner_up": "Katy Tyndell (D)",
+   "result": {
+    "winner_pct": 53.34,
+    "runner_up_pct": 44.26,
+    "winner_votes": 141349,
+    "runner_up_votes": 117291,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent party held the seat.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf",
+    "https://www.thegreenpapers.com/G26/KS"
+   ],
+   "notes": "Kansas SOS official vote totals PDF read; Green Papers gives certification as 1 Dec 2026. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches."
+  },
+  {
+   "id": "senate-ks",
+   "office": "senate",
+   "state": "KS",
+   "district": null,
+   "winner": "Adam Hamilton",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Roger Marshall (R)",
+   "runner_up": "Roger Marshall (R)",
+   "result": {
+    "winner_pct": 51.17,
+    "runner_up_pct": 45.8,
+    "winner_votes": 572401,
+    "runner_up_votes": 512385,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Democratic flip that unseated an incumbent; Wikipedia reports Hamilton is the first Democrat to win a U.S. Senate race in Kansas since 1932 and Marshall the first sitting Kansas senator defeated since 1938.",
+   "firsts": [
+    {
+     "text": "First Democrat to win a U.S. Senate race in Kansas since 1932 (as reported).",
+     "source": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Kansas"
+    }
+   ],
+   "tier": 1,
+   "profiled_on_site": true,
+   "verification": "confirmed",
+   "sources": [
+    "https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf",
+    "https://www.thegreenpapers.com/G26/KS",
+    "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Kansas"
+   ],
+   "notes": "Kansas SOS official vote totals PDF read; Green Papers gives certification as 1 Dec 2026. David Graham (L) 33,947 (3.03%)."
+  },
+  {
+   "id": "governor-ks",
+   "office": "governor",
+   "state": "KS",
+   "district": null,
+   "winner": "Cindy Holscher",
+   "party": "D",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Laura Kelly (D)",
+   "runner_up": "Ty Masterson (R)",
+   "result": {
+    "winner_pct": 50.5,
+    "runner_up_pct": 49.5,
+    "winner_votes": 562367,
+    "runner_up_votes": 551225,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf"
+   },
+   "special_circumstances": "Late call: AP called the race at 4:43 p.m. on Nov 12, 2026, while several counties were still finishing required audits; Masterson conceded about 15 minutes later (Kansas Reflector via News From The States).",
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.newsfromthestates.com/node/438202",
+    "date": "2026-11-12",
+    "quote": "It's the honor of a lifetime to serve as your next governor.",
+    "quote_source": "https://www.newsfromthestates.com/node/438202"
+   },
+   "proposals": [
+    {
+     "text": "Opposes school vouchers and calls for more support for public schools.",
+     "source": "https://www.opb.org/article/2026/11/12/cindy-holscher-wins-in-kansas-holding-governors-office-for-democrats/"
+    },
+    {
+     "text": "Calls for a moratorium on new data centers in Kansas.",
+     "source": "https://www.opb.org/article/2026/11/12/cindy-holscher-wins-in-kansas-holding-governors-office-for-democrats/"
+    },
+    {
+     "text": "Proposes legalizing cannabis to raise state revenue.",
+     "source": "https://www.opb.org/article/2026/11/12/cindy-holscher-wins-in-kansas-holding-governors-office-for-democrats/"
+    },
+    {
+     "text": "Promises to fight special tax deals for billionaires.",
+     "source": "https://www.opb.org/article/2026/11/12/cindy-holscher-wins-in-kansas-holding-governors-office-for-democrats/"
+    }
+   ],
+   "themes": [
+    "schools",
+    "tech",
+    "oligarchy"
+   ],
+   "fit": "Democrats kept the governorship in a Trump-won state; OPB/NPR reported Kansas was seen as the governor's race most likely to flip from Democratic to Republican, and Trump had endorsed Masterson. The AP call came about Nov 12, nine days after the election, and the certified margin was 11,142 votes.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf",
+    "https://www.thegreenpapers.com/G26/KS",
+    "https://www.opb.org/article/2026/11/12/cindy-holscher-wins-in-kansas-holding-governors-office-for-democrats/",
+    "https://www.newsfromthestates.com/node/438202",
+    "https://kansasreflector.com/2026/11/12/democrat-cindy-holscher-wins-kansas-governors-race/"
+   ],
+   "notes": "Kansas SOS official vote totals PDF read; Green Papers gives certification as 1 Dec 2026. Margin 11,142 votes. Open seat: Kelly term-limited. Running mate KC Ohaebosim. OPB article quotes no victory speech; no concession from Masterson reported there. Kansas Reflector (Nov 12) quotes her statement after the call; it is unclear from the article whether it was spoken or written."
+  },
+  {
+   "id": "house-ne-01",
+   "office": "house",
+   "state": "NE",
+   "district": "1",
+   "winner": "Mike Flood",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Mike Flood (R)",
+   "runner_up": "Chris Backemeyer (D)",
+   "result": {
+    "winner_pct": 49.67,
+    "runner_up_pct": 46.76,
+    "winner_votes": 128955,
+    "runner_up_votes": 121416,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://www.thegreenpapers.com/G26/NE"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.newsfromthestates.com/node/436817",
+    "date": "2026-11-04",
+    "quote": "This seat belongs to the people that live here",
+    "quote_source": "https://www.newsfromthestates.com/node/436817"
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Republican hold with a plurality (49.7%) and a margin of about 3 points; the Nebraska Examiner called it a narrow win.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/NE",
+    "https://www.newsfromthestates.com/node/436817",
+    "https://nebraskaexaminer.com/2026/11/04/us-rep-mike-flood-narrowly-wins-reelection-in-1st-district-house-race/"
+   ],
+   "notes": "Green Papers lists Nebraska SOS returns certified 1 Dec 2026. Won with a plurality, under 50%. The Nebraska SOS district page did not load for this agent. Nebraska Examiner: Flood attributed the narrower margin to voter frustration over affordability. A Dec 1 WOWT piece asked whether the district is becoming a battleground."
+  },
+  {
+   "id": "house-ne-02",
+   "office": "house",
+   "state": "NE",
+   "district": "2",
+   "winner": "Denise Powell",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Don Bacon (R)",
+   "runner_up": "Brinker Harding (R)",
+   "result": {
+    "winner_pct": 56.82,
+    "runner_up_pct": 40.56,
+    "winner_votes": 147699,
+    "runner_up_votes": 105417,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://www.thegreenpapers.com/G26/NE"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Democratic flip of the open Omaha-area seat Don Bacon left; Harris won the district in 2024 (Ballotpedia News).",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": true,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/NE",
+    "https://news.ballotpedia.org/2026/11/06/denise-powell-d-defeated-brinker-harding-r-and-eric-michael-foreman-l-in-the-general-election-for-nebraskas-2nd-congressional-district/"
+   ],
+   "notes": "Green Papers lists Nebraska SOS returns certified 1 Dec 2026. Open seat: Bacon did not seek re-election."
+  },
+  {
+   "id": "house-ne-03",
+   "office": "house",
+   "state": "NE",
+   "district": "3",
+   "winner": "Adrian Smith",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Adrian Smith (R)",
+   "runner_up": "Becky Stille (D)",
+   "result": {
+    "winner_pct": 71.0,
+    "runner_up_pct": 19.98,
+    "winner_votes": 174552,
+    "runner_up_votes": 49109,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://www.thegreenpapers.com/G26/NE"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent party held the seat.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/NE"
+   ],
+   "notes": "Green Papers lists Nebraska SOS returns certified 1 Dec 2026. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches."
+  },
+  {
+   "id": "senate-ne",
+   "office": "senate",
+   "state": "NE",
+   "district": null,
+   "winner": "Pete Ricketts",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Pete Ricketts (R)",
+   "runner_up": "Dan Osborn (I)",
+   "result": {
+    "winner_pct": 49.84,
+    "runner_up_pct": 44.15,
+    "winner_votes": 382401,
+    "runner_up_votes": 338741,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://electionresults.nebraska.gov/resultsSW.aspx?type=SW&map=CTY"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Support building AI data centers, which he describes as a national security matter.",
+     "source": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Nebraska"
+    }
+   ],
+   "themes": [
+    "tech"
+   ],
+   "fit": "Republican hold against an independent backed by Nebraska Democrats; Ricketts won with a plurality, by about 5.7 points.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://electionresults.nebraska.gov/resultsSW.aspx?type=SW&map=CTY",
+    "https://www.thegreenpapers.com/G26/NE",
+    "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Nebraska"
+   ],
+   "notes": "Nebraska SOS page titled Official Results read. Osborn ran as an independent (By Petition); Democratic nominee withdrew and the state party endorsed Osborn. Ricketts won with a plurality under 50%. Victory speech and proposals not found within the fetch budget. Second pass (Dec 21): The Wikipedia race article (stored copy Dec 7, 2026) cites The American Prospect (Oct 15, 2026) and News Channel Nebraska for his support of AI data centers and of developing artificial general intelligence; those two source pages were not read (fetch budget). No victory remarks found in the article. Wikipedia also says Republicans have not lost a Nebraska Senate race since 2006 and that Ricketts' share fell 12.74 points from his previous result."
+  },
+  {
+   "id": "governor-ne",
+   "office": "governor",
+   "state": "NE",
+   "district": null,
+   "winner": "Jim Pillen",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Jim Pillen (R)",
+   "runner_up": "Lynne Walz (D)",
+   "result": {
+    "winner_pct": 50.18,
+    "runner_up_pct": 42.73,
+    "winner_votes": 385502,
+    "runner_up_votes": 328306,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://electionresults.nebraska.gov/resultsSW.aspx?type=SW&map=CTY"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Republican hold; Pillen won a second term with 50.2% against Democrat Lynne Walz, with an America First ticket taking 4.4%.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://electionresults.nebraska.gov/resultsSW.aspx?type=SW&map=CTY",
+    "https://www.thegreenpapers.com/G26/NE"
+   ],
+   "notes": "Nebraska SOS Official Results page read. America First ticket (Brett Lindstrom) 33,765 (4.39%). Running mate Joe Kelly. Victory speech and proposals not found within the fetch budget."
+  },
+  {
+   "id": "house-sd-al",
+   "office": "house",
+   "state": "SD",
+   "district": "AL",
+   "winner": "Marty Jackley",
+   "party": "R",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Dusty Johnson (R)",
+   "runner_up": "Nikki Gronli (D)",
+   "result": {
+    "winner_pct": 64.0,
+    "runner_up_pct": 36.0,
+    "winner_votes": 195589,
+    "runner_up_votes": 109997,
+    "status": "certified",
+    "as_of": "2026-11-10",
+    "source": "https://electionresults.sd.gov/resultsSW.aspx"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Republican hold of the open at-large seat; Jackley, the state attorney general, replaced Dusty Johnson, who lost the GOP primary for governor.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://electionresults.sd.gov/resultsSW.aspx",
+    "https://www.thegreenpapers.com/G26/SD",
+    "https://en.wikipedia.org/wiki/Marty_Jackley"
+   ],
+   "notes": "South Dakota SOS results page read (all 671 precincts; page still labels results unofficial). Green Papers says certified 10 Nov 2026. Open seat: Johnson ran for governor and lost the GOP primary. No victory remarks or proposals found within the fetch budget; Wikipedia lists none."
+  },
+  {
+   "id": "senate-sd",
+   "office": "senate",
+   "state": "SD",
+   "district": null,
+   "winner": "Mike Rounds",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Mike Rounds (R)",
+   "runner_up": "Brian Bengs (I)",
+   "result": {
+    "winner_pct": 60.5,
+    "runner_up_pct": 39.5,
+    "winner_votes": 184590,
+    "runner_up_votes": 120513,
+    "status": "certified",
+    "as_of": "2026-11-10",
+    "source": "https://electionresults.sd.gov/resultsSW.aspx"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Republican hold; Rounds won a third term by about 21 points over an independent, with no Democrat on the ballot.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://electionresults.sd.gov/resultsSW.aspx",
+    "https://www.thegreenpapers.com/G26/SD",
+    "https://www.dakotanewsnow.com/2026/11/04/mike-rounds-wins-re-election-us-senate/"
+   ],
+   "notes": "South Dakota SOS results page read (all 671 precincts; page still labels results unofficial). Green Papers says certified 10 Nov 2026. Dakota News Now report contains no quotes from Rounds. Bengs is listed by Green Papers as an independent who previously ran as a Democrat. Victory speech and proposals not found within the fetch budget."
+  },
+  {
+   "id": "governor-sd",
+   "office": "governor",
+   "state": "SD",
+   "district": null,
+   "winner": "Larry Rhoden",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Larry Rhoden (R)",
+   "runner_up": "Dan Ahlers (D)",
+   "result": {
+    "winner_pct": 63.49,
+    "runner_up_pct": 36.51,
+    "winner_votes": 193335,
+    "runner_up_votes": 111161,
+    "status": "certified",
+    "as_of": "2026-11-10",
+    "source": "https://electionresults.sd.gov/resultsSW.aspx"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [
+    "cost"
+   ],
+   "fit": "Republican hold in South Dakota; Rhoden, who succeeded Kristi Noem in January 2025, won his first election to the office by about 27 points. South Dakota Searchlight reports he ran on his record, including using sales tax money to cut homeowner property taxes and a ban on eminent domain for carbon capture pipelines.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://electionresults.sd.gov/resultsSW.aspx",
+    "https://www.thegreenpapers.com/G26/SD",
+    "https://www.newsfromthestates.com/node/436564",
+    "https://southdakotasearchlight.com/2026/11/03/republican-gov-larry-rhoden-wins-four-more-years-leading-south-dakota/"
+   ],
+   "notes": "South Dakota SOS results page read (all 671 precincts; page still labels results unofficial). Green Papers says certified 10 Nov 2026. Rhoden became governor in January 2025 when Kristi Noem left; this was his first election to the office. Won a July 28 GOP primary runoff. Running mate Tony Venhuizen. South Dakota Searchlight quotes no election-night remarks. Its record items are past actions, not new proposals, so proposals are left empty. Searchlight notes he may run again in 2030 because his first two years came by succession."
+  },
+  {
+   "id": "house-nd-al",
+   "office": "house",
+   "state": "ND",
+   "district": "AL",
+   "winner": "Julie Fedorchak",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Julie Fedorchak (R)",
+   "runner_up": "Trygve Hammer (D-NPL)",
+   "result": {
+    "winner_pct": 57.3,
+    "runner_up_pct": 36.64,
+    "winner_votes": 134636,
+    "runner_up_votes": 86088,
+    "status": "certified",
+    "as_of": "2026-11-18",
+    "source": "https://www.thegreenpapers.com/G26/ND"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent party held the seat.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/ND",
+    "https://www.valleynewslive.com/2026/11/18/north-dakota-canvassing-board-certifies-2026-election-results-one-house-race-qualifies-recount/",
+    "https://www.valleynewslive.com/2026/11/04/rep-julie-fedorchak-reelected-us-house/"
+   ],
+   "notes": "ND State Canvassing Board certified results Nov 18, 2026 (Valley News Live). North Dakota had no U.S. Senate or governor race in 2026 (Green Papers). The recount-eligible race was a state House seat (District 41), not this one. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches."
+  },
+  {
+   "id": "house-ok-01",
+   "office": "house",
+   "state": "OK",
+   "district": "1",
+   "winner": "Mark Tedford",
+   "party": "R",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Kevin Hern (R)",
+   "runner_up": "John Croisant (D)",
+   "result": {
+    "winner_pct": 52.3,
+    "runner_up_pct": 47.7,
+    "winner_votes": 121397,
+    "runner_up_votes": 110707,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://www.thegreenpapers.com/G26/OK"
+   },
+   "special_circumstances": "Green Papers says Tedford was sworn in Nov 30, 2026, the day Hern moved to the Senate; whether the Nov 3 vote also served as a special election for the rest of Hern's House term was not confirmed.",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Republican hold of the open Tulsa-area seat Hern left to run for Senate, by a closer margin (about 4.6 points) than the statewide races.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/OK",
+    "https://www.news9.com/oklahoma-politics/oklahoma-election-mazzei-narrow-victory-voter-turnout"
+   ],
+   "notes": "Green Papers cites State Election Board returns certified circa 1 Dec 2026. Oklahoma Election Board results page did not list figures in a readable form. Open seat: Hern ran for Senate. Green Papers says Tedford was sworn in 30 Nov 2026. News 9 (Nov 4, unofficial) had 121,260 to 110,521. No victory remarks or proposals found within the fetch budget."
+  },
+  {
+   "id": "house-ok-02",
+   "office": "house",
+   "state": "OK",
+   "district": "2",
+   "winner": "Josh Brecheen",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Josh Brecheen (R)",
+   "runner_up": "Brandon Wade (D)",
+   "result": {
+    "winner_pct": 67.96,
+    "runner_up_pct": 28.97,
+    "winner_votes": 144054,
+    "runner_up_votes": 61409,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://www.thegreenpapers.com/G26/OK"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent party held the seat.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/OK"
+   ],
+   "notes": "Green Papers cites State Election Board returns certified circa 1 Dec 2026. Oklahoma Election Board results page did not list figures in a readable form. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches."
+  },
+  {
+   "id": "house-ok-03",
+   "office": "house",
+   "state": "OK",
+   "district": "3",
+   "winner": "Frank Lucas",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Frank Lucas (R)",
+   "runner_up": "Suzie Byrd (D)",
+   "result": {
+    "winner_pct": 63.96,
+    "runner_up_pct": 36.04,
+    "winner_votes": 122181,
+    "runner_up_votes": 68832,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://www.thegreenpapers.com/G26/OK"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent party held the seat.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/OK"
+   ],
+   "notes": "Green Papers cites State Election Board returns certified circa 1 Dec 2026. Oklahoma Election Board results page did not list figures in a readable form. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches."
+  },
+  {
+   "id": "house-ok-04",
+   "office": "house",
+   "state": "OK",
+   "district": "4",
+   "winner": "Tom Cole",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Tom Cole (R)",
+   "runner_up": "Mitchell Jacob (D)",
+   "result": {
+    "winner_pct": 57.6,
+    "runner_up_pct": 39.48,
+    "winner_votes": 125631,
+    "runner_up_votes": 86108,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://www.thegreenpapers.com/G26/OK"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent party held the seat.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/OK"
+   ],
+   "notes": "Green Papers cites State Election Board returns certified circa 1 Dec 2026. Oklahoma Election Board results page did not list figures in a readable form. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches."
+  },
+  {
+   "id": "house-ok-05",
+   "office": "house",
+   "state": "OK",
+   "district": "5",
+   "winner": "Stephanie Bice",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Stephanie Bice (R)",
+   "runner_up": "Jena Nelson (D)",
+   "result": {
+    "winner_pct": 49.48,
+    "runner_up_pct": 48.22,
+    "winner_votes": 131023,
+    "runner_up_votes": 127687,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://www.thegreenpapers.com/G26/OK"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Republican hold by 1.3 points (3,336 votes), the closest House race in Oklahoma.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/OK"
+   ],
+   "notes": "Green Papers cites State Election Board returns certified circa 1 Dec 2026. Oklahoma Election Board results page did not list figures in a readable form. Margin 3,336 votes; won with a plurality under 50%. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches."
+  },
+  {
+   "id": "senate-ok",
+   "office": "senate",
+   "state": "OK",
+   "district": null,
+   "winner": "Kevin Hern",
+   "party": "R",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Alan Armstrong (R), appointed March 2026 after Markwayne Mullin became Secretary of Homeland Security",
+   "runner_up": "N'Kiyla Thomas (D)",
+   "result": {
+    "winner_pct": 57.2,
+    "runner_up_pct": 39.29,
+    "winner_votes": 639860,
+    "runner_up_votes": 439522,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://www.thegreenpapers.com/G26/OK"
+   },
+   "special_circumstances": "Wikipedia: under Oklahoma law this election also served as the special election for the rest of the term (Inhofe's former seat, held by appointee Alan Armstrong). Green Papers says Hern was sworn in Nov 30, 2026.",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Republican hold of an open seat after Mullin left for the Cabinet; Hern won by about 18 points, a wider margin than the governor's race on the same ballot.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/OK",
+    "https://www.270towin.com/2026-election-results-live/state/oklahoma/",
+    "https://www.news9.com/oklahoma-politics/oklahoma-election-mazzei-narrow-victory-voter-turnout",
+    "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Oklahoma",
+    "https://en.wikipedia.org/wiki/Kevin_Hern"
+   ],
+   "notes": "Green Papers cites State Election Board returns certified circa 1 Dec 2026. Oklahoma Election Board results page did not list figures in a readable form. Per Green Papers: Mullin confirmed as Homeland Security Secretary 23 Mar 2026; Gov. Stitt appointed Alan Armstrong 24 Mar; Armstrong did not run; Hern sworn into the Senate 30 Nov 2026. Trump endorsed Hern in March 2026. Wikipedia lists no specific proposals and no victory remarks; none found within the fetch budget. No separate senate-ok-special record is written because the regular and special terms were filled by the same election per Wikipedia; whether they were separate ballot lines is not stated."
+  },
+  {
+   "id": "governor-ok",
+   "office": "governor",
+   "state": "OK",
+   "district": null,
+   "winner": "Mike Mazzei",
+   "party": "R",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Kevin Stitt (R)",
+   "runner_up": "Cyndi Munson (D)",
+   "result": {
+    "winner_pct": 51.92,
+    "runner_up_pct": 45.92,
+    "winner_votes": 582039,
+    "runner_up_votes": 514776,
+    "status": "certified",
+    "as_of": "2026-12-01",
+    "source": "https://www.thegreenpapers.com/G26/OK"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.newsfromthestates.com/node/436567",
+    "date": "2026-11-03",
+    "quote": "It's a tough night for Republicans across the country",
+    "quote_source": "https://www.newsfromthestates.com/node/436567"
+   },
+   "proposals": [
+    {
+     "text": "Eliminate Oklahoma's state income tax.",
+     "source": "https://www.newsfromthestates.com/node/436567"
+    },
+    {
+     "text": "Lower property taxes for seniors and veterans.",
+     "source": "https://www.newsfromthestates.com/node/436567"
+    },
+    {
+     "text": "Improve student literacy.",
+     "source": "https://www.newsfromthestates.com/node/436567"
+    }
+   ],
+   "themes": [
+    "cost",
+    "schools"
+   ],
+   "fit": "Republican hold of an open seat, but News 9 reported it was the narrowest margin for a non-incumbent Oklahoma governor since 2002 (about 6 points). Turnout was an estimated 45.6% of registered voters.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/OK",
+    "https://www.multistate.us/elections/results/oklahoma-2026",
+    "https://www.news9.com/oklahoma-politics/oklahoma-election-mazzei-narrow-victory-voter-turnout",
+    "https://en.wikipedia.org/wiki/Mike_Mazzei",
+    "https://www.newsfromthestates.com/node/436567",
+    "https://oklahomavoice.com/2026/11/03/mike-mazzei-with-trumps-backing-continues-gop-dominance-in-oklahoma-governor-win/"
+   ],
+   "notes": "Green Papers cites State Election Board returns certified circa 1 Dec 2026. Oklahoma Election Board results page did not list figures in a readable form. Open seat: Stitt term-limited. News 9 reports Mazzei had Trump's endorsement from May and became a leading supporter of the Inola aluminum smelter project after earlier opposing it on financial grounds. Wikipedia: Mazzei beat Attorney General Gentner Drummond narrowly in the August 2026 GOP primary runoff. Proposals are Oklahoma Voice paraphrases of his campaign; his issues page was not read. Quote is the first part of a longer sentence ending \"but thank the Lord for Oklahoma.\""
+  }
+ ],
+ "gaps": [
+  "All 26 House seats have records (IA 4, MO 8, KS 4, NE 3, SD 1, ND 1, OK 5), plus 5 Senate and 5 governor records. Missouri and North Dakota had no Senate or governor race in 2026 (Green Papers).",
+  "The shared WebSearch budget (200 per turn) ran out early and the shared WebFetch budget (400 per hour) was repeatedly exhausted, so most Tier 1 victory-speech and proposal searches could not be run. Only Holscher (KS gov), Mazzei (OK gov) and Flood (NE-1) have quoted remarks; most speech fields are none found because of the budget, not because a search came up empty.",
+  "No campaign issues pages were read. Proposals for Turek, Bohannan and Trone Garriott come from Wikipedia biography sections and the news articles they cite (underlying articles not fetched); Holscher and Mazzei proposals are news paraphrases (OPB/NPR, Oklahoma Voice).",
+  "No Tier 2 victory-statement or priorities searches were possible after the search budget ran out.",
+  "Official state pages were read for Kansas (SOS official vote totals PDF), Nebraska statewide (SOS Official Results) and South Dakota (SOS results page, still labeled unofficial). Iowa, Missouri, North Dakota and Oklahoma official pages were not read; those results rely on The Green Papers transcription of certified state returns (with certification dates it gives) and are marked reported. Nebraska House district results also rely on The Green Papers; the SOS district page did not load.",
+  "Iowa certification date (Nov 24) and Missouri (Dec 4), Kansas (Dec 1), Nebraska (Dec 1), Oklahoma (circa Dec 1), South Dakota (Nov 10) come from The Green Papers, not the state pages. North Dakota certification date (Nov 18) comes from Valley News Live.",
+  "Outcome and vote totals of the Missouri veto referendum on the 2025 congressional map were not read; Missouri Independent says only that the GOP effort to flip the 5th District was defeated.",
+  "Whether the OK-1 general election also served as a special election for the rest of Hern's House term was not confirmed; Green Papers says Tedford was sworn in Nov 30, 2026.",
+  "Wikipedia candidate and race pages in the fetch cache were often pre-election copies; results were taken from The Green Papers and official pages instead."
+ ]
+}

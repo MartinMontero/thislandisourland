@@ -2,7 +2,7 @@
 
 A fact-checked civic-education site about how the November 3, 2026 U.S. midterms became a wave: who won, why, and how, framed as top versus bottom rather than left versus right. It profiles the historic firsts and the wave-makers, tests the explanation against its counter-evidence, and then turns to the local power structures beneath it. It is a static site with no server code, built to host on Cloudflare Pages.
 
-Facts were checked as of November 8, 2026, except the three items under “Since election night,” which were rechecked on November 12. Vote shares are unofficial counts unless stated otherwise.
+Facts were first checked as of November 8, 2026. On December 21, 2026, after every race was called, the House, Senate and governor counts, the “Since election night” items, the profiled winners’ vote shares and several claim checks were rechecked against final and certified counts, and the “Every winner” index was added. Each figure says whether it is certified.
 
 ## What's in this folder
 
@@ -10,7 +10,10 @@ Facts were checked as of November 8, 2026, except the three items under “Since
 |---|---|
 | `dist/` | The finished site. This folder is what gets deployed. |
 | `dist/js/data.js` | Themes, insights, lab prompts, municipal data, charts, and sources. |
-| `dist/js/data-officials.js` | The 28 profiles (historic firsts and wave-makers) and the 50 claim checks. |
+| `dist/js/data-officials.js` | The 29 profiles (historic firsts and wave-makers) and the 50 claim checks. |
+| `dist/js/data-results.js` | Generated: every 2026 winner (511 races). Built by `scripts/build-results.mjs` from `data/results-2026/*.json`; do not edit by hand. |
+| `dist/js/winners.js` | The “Every winner” section: loads `data-results.js` only when the section opens, then search and filters. |
+| `data/results-2026/` | One research file per group of states, written to `research/results-brief-2026-12-21.md`. `data/results-2026-patches/` holds the second-pass additions, already merged. |
 | `dist/js/data-provenance.js` | The sources and provenance guide: kinds of source, how to trace a claim, where claims go wrong, open items, and the domain-to-kind classification. |
 | `dist/js/data-wave.js` | The wave: scale, voter shifts, six forces, playbook, speech map, counter-evidence, Texas case study. |
 | `dist/js/data-buildpower.js` | The "Build power" section: 67 checked groups, trainings and tools (each with legal form, partisanship, tax-deductibility, cost, links, sources and a verification label), the start-here routine, the data-center power-bill guide, the Beautiful Trouble tables, the "start something" table, the routine for holding winners to their word, and the list of what could not be confirmed. It is loaded as a script, not fetched. |
@@ -35,6 +38,12 @@ Facts were checked as of November 8, 2026, except the three items under “Since
 ## The Build power section
 
 `#build` is a directory for readers who want to act on the results. Its 67 records can be searched and filtered by section, way to help, tax treatment and verification. Every card shows the group's legal form and where it sits politically. A record marked "Confirmed" was checked against an official page or IRS record on November 9, 2026; "Reported in 2026 sources" rests on dated search results or a secondary source; "Not confirmed" means current activity or a key fact could not be established. Records with a date-limited offer carry an `expires` date, and the card shows "Date has passed" afterwards without being hidden. The directory can be exported from the Export dialog ("Build power directory") or downloaded from `dist/downloads/`.
+
+## Every winner
+
+`#winners` lists all 511 races decided in 2026: 36 governors, 35 U.S. Senate seats (including the Florida and Ohio specials), all 435 U.S. House seats and five non-voting delegates. Each record gives the result with its source and whether it is certified, whether the seat changed party, the previous holder, any recount or runoff, and, where found, the winner's victory speech or statement (quotes copied word for word, under 15 words, with their page) and sourced proposals. Records say “Official count read” when the number was read on the state's own results page and “Reported count” otherwise.
+
+To correct a record, edit its file in `data/results-2026/` and run `node scripts/build-results.mjs` (or `npm run build`). The script fails if any House seat is missing, any id repeats, any result lacks a source, any quote runs over 15 words, or the site's banned name appears anywhere. `npm test` checks the published file matches the data.
 
 ## Design system
 

@@ -6,8 +6,8 @@ window.MOSAIC = {
   meta: {
     title: 'The Representation Mosaic',
     url: 'https://thislandisourland.us',
-    asOf: 'November 19, 2026',
-    exportNote: 'Vote shares are unofficial counts as of November 19, 2026 unless stated; some are earlier. Verify against certified results before citing.'
+    asOf: 'December 21, 2026',
+    exportNote: 'Vote shares were rechecked against final and certified counts on December 21, 2026 where we could read them; each figure says whether it is certified. Verify against the state’s certified results before citing.'
   },
 
   /* ---------- Policy fault lines (used by the grid chips and the crosscurrent matrix) ---------- */

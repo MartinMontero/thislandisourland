@@ -1,0 +1,1955 @@
+{
+ "group": "g05-pa-nj-de-md",
+ "retrieved": "2026-12-21",
+ "states": [
+  "PA",
+  "NJ",
+  "DE",
+  "MD"
+ ],
+ "records": [
+  {
+   "id": "house-pa-02",
+   "office": "house",
+   "state": "PA",
+   "district": "2",
+   "winner": "Brendan Boyle",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Brendan Boyle (D)",
+   "runner_up": "Jessica Arriaga (R)",
+   "result": {
+    "winner_pct": 80.87,
+    "runner_up_pct": 19.13,
+    "winner_votes": 150784,
+    "runner_up_votes": 35663,
+    "status": "certified",
+    "as_of": "2026-12-08",
+    "source": "https://www.thegreenpapers.com/G26/PA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent Democrat re-elected; seat did not change party.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/PA",
+    "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-"
+   ],
+   "notes": "Totals from The Green Papers, which lists them as Pennsylvania Department of State returns certified about Dec 8, 2026; the Department's certification release (Dec 8) was read but the official returns site (electionreturns.pa.gov) could not be fetched, so these totals were not read on a state page. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+  },
+  {
+   "id": "house-pa-04",
+   "office": "house",
+   "state": "PA",
+   "district": "4",
+   "winner": "Madeleine Dean",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Madeleine Dean (D)",
+   "runner_up": "Aurora Stuski (R)",
+   "result": {
+    "winner_pct": 67.26,
+    "runner_up_pct": 32.74,
+    "winner_votes": 234271,
+    "runner_up_votes": 114012,
+    "status": "certified",
+    "as_of": "2026-12-08",
+    "source": "https://www.thegreenpapers.com/G26/PA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent Democrat re-elected; seat did not change party.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/PA",
+    "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-"
+   ],
+   "notes": "Totals from The Green Papers, which lists them as Pennsylvania Department of State returns certified about Dec 8, 2026; the Department's certification release (Dec 8) was read but the official returns site (electionreturns.pa.gov) could not be fetched, so these totals were not read on a state page. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+  },
+  {
+   "id": "house-pa-05",
+   "office": "house",
+   "state": "PA",
+   "district": "5",
+   "winner": "Mary Gay Scanlon",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Mary Gay Scanlon (D)",
+   "runner_up": "Nick Manganaro (R)",
+   "result": {
+    "winner_pct": 72.22,
+    "runner_up_pct": 27.78,
+    "winner_votes": 215985,
+    "runner_up_votes": 83075,
+    "status": "certified",
+    "as_of": "2026-12-08",
+    "source": "https://www.thegreenpapers.com/G26/PA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent Democrat re-elected; seat did not change party.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/PA",
+    "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-"
+   ],
+   "notes": "Totals from The Green Papers, which lists them as Pennsylvania Department of State returns certified about Dec 8, 2026; the Department's certification release (Dec 8) was read but the official returns site (electionreturns.pa.gov) could not be fetched, so these totals were not read on a state page. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+  },
+  {
+   "id": "house-pa-06",
+   "office": "house",
+   "state": "PA",
+   "district": "6",
+   "winner": "Chrissy Houlahan",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Chrissy Houlahan (D)",
+   "runner_up": "Marty Young (R)",
+   "result": {
+    "winner_pct": 64.48,
+    "runner_up_pct": 35.52,
+    "winner_votes": 201244,
+    "runner_up_votes": 110843,
+    "status": "certified",
+    "as_of": "2026-12-08",
+    "source": "https://www.thegreenpapers.com/G26/PA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent Democrat re-elected; seat did not change party.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/PA",
+    "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-"
+   ],
+   "notes": "Totals from The Green Papers, which lists them as Pennsylvania Department of State returns certified about Dec 8, 2026; the Department's certification release (Dec 8) was read but the official returns site (electionreturns.pa.gov) could not be fetched, so these totals were not read on a state page. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+  },
+  {
+   "id": "house-pa-09",
+   "office": "house",
+   "state": "PA",
+   "district": "9",
+   "winner": "Dan Meuser",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Dan Meuser (R)",
+   "runner_up": "Rachel Wallace (D)",
+   "result": {
+    "winner_pct": 61.45,
+    "runner_up_pct": 38.55,
+    "winner_votes": 165916,
+    "runner_up_votes": 104078,
+    "status": "certified",
+    "as_of": "2026-12-08",
+    "source": "https://www.thegreenpapers.com/G26/PA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent Republican re-elected; seat did not change party.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/PA",
+    "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-"
+   ],
+   "notes": "Totals from The Green Papers, which lists them as Pennsylvania Department of State returns certified about Dec 8, 2026; the Department's certification release (Dec 8) was read but the official returns site (electionreturns.pa.gov) could not be fetched, so these totals were not read on a state page. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+  },
+  {
+   "id": "house-pa-11",
+   "office": "house",
+   "state": "PA",
+   "district": "11",
+   "winner": "Lloyd Smucker",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Lloyd Smucker (R)",
+   "runner_up": "Nancy Mannion (D)",
+   "result": {
+    "winner_pct": 55.39,
+    "runner_up_pct": 44.61,
+    "winner_votes": 167894,
+    "runner_up_votes": 135225,
+    "status": "certified",
+    "as_of": "2026-12-08",
+    "source": "https://www.thegreenpapers.com/G26/PA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent Republican re-elected; seat did not change party.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/PA",
+    "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-"
+   ],
+   "notes": "Totals from The Green Papers, which lists them as Pennsylvania Department of State returns certified about Dec 8, 2026; the Department's certification release (Dec 8) was read but the official returns site (electionreturns.pa.gov) could not be fetched, so these totals were not read on a state page. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+  },
+  {
+   "id": "house-pa-12",
+   "office": "house",
+   "state": "PA",
+   "district": "12",
+   "winner": "Summer Lee",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Summer Lee (D)",
+   "runner_up": "James Hayes (R)",
+   "result": {
+    "winner_pct": 65.68,
+    "runner_up_pct": 34.32,
+    "winner_votes": 197115,
+    "runner_up_votes": 102980,
+    "status": "certified",
+    "as_of": "2026-12-08",
+    "source": "https://www.thegreenpapers.com/G26/PA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent Democrat re-elected; seat did not change party.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/PA",
+    "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-"
+   ],
+   "notes": "Totals from The Green Papers, which lists them as Pennsylvania Department of State returns certified about Dec 8, 2026; the Department's certification release (Dec 8) was read but the official returns site (electionreturns.pa.gov) could not be fetched, so these totals were not read on a state page. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+  },
+  {
+   "id": "house-pa-13",
+   "office": "house",
+   "state": "PA",
+   "district": "13",
+   "winner": "John Joyce",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "John Joyce (R)",
+   "runner_up": "Beth Farnham (D)",
+   "result": {
+    "winner_pct": 67.43,
+    "runner_up_pct": 32.57,
+    "winner_votes": 189920,
+    "runner_up_votes": 91726,
+    "status": "certified",
+    "as_of": "2026-12-08",
+    "source": "https://www.thegreenpapers.com/G26/PA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent Republican re-elected; seat did not change party.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/PA",
+    "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-"
+   ],
+   "notes": "Totals from The Green Papers, which lists them as Pennsylvania Department of State returns certified about Dec 8, 2026; the Department's certification release (Dec 8) was read but the official returns site (electionreturns.pa.gov) could not be fetched, so these totals were not read on a state page. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+  },
+  {
+   "id": "house-pa-14",
+   "office": "house",
+   "state": "PA",
+   "district": "14",
+   "winner": "Guy Reschenthaler",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Guy Reschenthaler (R)",
+   "runner_up": "Ian Bradstock (D)",
+   "result": {
+    "winner_pct": 57.44,
+    "runner_up_pct": 42.56,
+    "winner_votes": 159503,
+    "runner_up_votes": 118167,
+    "status": "certified",
+    "as_of": "2026-12-08",
+    "source": "https://www.thegreenpapers.com/G26/PA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent Republican re-elected; seat did not change party.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/PA",
+    "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-"
+   ],
+   "notes": "Totals from The Green Papers, which lists them as Pennsylvania Department of State returns certified about Dec 8, 2026; the Department's certification release (Dec 8) was read but the official returns site (electionreturns.pa.gov) could not be fetched, so these totals were not read on a state page. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+  },
+  {
+   "id": "house-pa-15",
+   "office": "house",
+   "state": "PA",
+   "district": "15",
+   "winner": "Glenn \"G.T.\" Thompson",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Glenn \"G.T.\" Thompson (R)",
+   "runner_up": "Ray Bilger (D)",
+   "result": {
+    "winner_pct": 63.78,
+    "runner_up_pct": 36.22,
+    "winner_votes": 171287,
+    "runner_up_votes": 97263,
+    "status": "certified",
+    "as_of": "2026-12-08",
+    "source": "https://www.thegreenpapers.com/G26/PA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent Republican re-elected; seat did not change party.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/PA",
+    "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-"
+   ],
+   "notes": "Totals from The Green Papers, which lists them as Pennsylvania Department of State returns certified about Dec 8, 2026; the Department's certification release (Dec 8) was read but the official returns site (electionreturns.pa.gov) could not be fetched, so these totals were not read on a state page. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+  },
+  {
+   "id": "house-pa-16",
+   "office": "house",
+   "state": "PA",
+   "district": "16",
+   "winner": "Mike Kelly",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Mike Kelly (R)",
+   "runner_up": "Justin Reed Wagner (D)",
+   "result": {
+    "winner_pct": 53.83,
+    "runner_up_pct": 46.17,
+    "winner_votes": 154693,
+    "runner_up_votes": 132690,
+    "status": "certified",
+    "as_of": "2026-12-08",
+    "source": "https://www.thegreenpapers.com/G26/PA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent Republican re-elected; seat did not change party.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/PA",
+    "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-"
+   ],
+   "notes": "Totals from The Green Papers, which lists them as Pennsylvania Department of State returns certified about Dec 8, 2026; the Department's certification release (Dec 8) was read but the official returns site (electionreturns.pa.gov) could not be fetched, so these totals were not read on a state page. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+  },
+  {
+   "id": "house-pa-17",
+   "office": "house",
+   "state": "PA",
+   "district": "17",
+   "winner": "Chris Deluzio",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Chris Deluzio (D)",
+   "runner_up": "Anthony G. \"Tony\" Guy (R)",
+   "result": {
+    "winner_pct": 62.97,
+    "runner_up_pct": 37.03,
+    "winner_votes": 209838,
+    "runner_up_votes": 123420,
+    "status": "certified",
+    "as_of": "2026-12-08",
+    "source": "https://www.thegreenpapers.com/G26/PA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent Democrat re-elected; seat did not change party.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/PA",
+    "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-"
+   ],
+   "notes": "Totals from The Green Papers, which lists them as Pennsylvania Department of State returns certified about Dec 8, 2026; the Department's certification release (Dec 8) was read but the official returns site (electionreturns.pa.gov) could not be fetched, so these totals were not read on a state page. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+  },
+  {
+   "id": "governor-pa",
+   "office": "governor",
+   "state": "PA",
+   "district": null,
+   "winner": "Josh Shapiro",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Josh Shapiro (D)",
+   "runner_up": "Stacy Garrity (R)",
+   "result": {
+    "winner_pct": 60.56,
+    "runner_up_pct": 38.14,
+    "winner_votes": 3039839,
+    "runner_up_votes": 1914502,
+    "status": "certified",
+    "as_of": "2026-12-08",
+    "source": "https://www.thegreenpapers.com/G26/PA"
+   },
+   "special_circumstances": "Risk-limiting audit of the governor's race completed before the Dec 8 certification.",
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.spotlightpa.org/news/2026/11/election-results-pennsylvania-governor-josh-shapiro-stacy-garrity-elections/",
+    "date": "2026-11-03",
+    "quote": "This is a good night for our commonwealth,",
+    "quote_source": "https://www.spotlightpa.org/news/2026/11/election-results-pennsylvania-governor-josh-shapiro-stacy-garrity-elections/"
+   },
+   "proposals": [
+    {
+     "text": "Raise Pennsylvania's minimum wage to $15 an hour.",
+     "source": "https://www.spotlightpa.org/news/2026/11/election-results-pennsylvania-governor-josh-shapiro-stacy-garrity-elections/"
+    },
+    {
+     "text": "Build more housing and strengthen the state's infrastructure.",
+     "source": "https://www.spotlightpa.org/news/2026/11/election-results-pennsylvania-governor-josh-shapiro-stacy-garrity-elections/"
+    },
+    {
+     "text": "Enshrine abortion rights in the Pennsylvania constitution.",
+     "source": "https://www.spotlightpa.org/news/2026/11/election-results-pennsylvania-governor-josh-shapiro-stacy-garrity-elections/"
+    }
+   ],
+   "themes": [
+    "cost",
+    "health"
+   ],
+   "fit": "Shapiro won a second term over state Treasurer Stacy Garrity; the Inquirer's election-night analysis says his campaign and popularity helped Democrats down the ballot, where they flipped four Republican-held House seats.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/PA",
+    "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-",
+    "https://spotlightpa.org/news/2026/11/pennsylvania-election-results-2026-elections/",
+    "https://www.inquirer.com/politics/election/pennsylvania-midterms-2026-election-results-analysis-blue-wave-20261103.html",
+    "https://www.spotlightpa.org/news/2026/11/election-results-pennsylvania-governor-josh-shapiro-stacy-garrity-elections/"
+   ],
+   "notes": "Totals from The Green Papers, which lists them as Pennsylvania Department of State returns certified about Dec 8, 2026; the Department's certification release (Dec 8) was read but the official returns site (electionreturns.pa.gov) could not be fetched, so these totals were not read on a state page. Libertarian Ken Krawchuk received 64,994 votes (1.29%). The Department of State says a risk-limiting audit of this race in eight counties confirmed the reported outcome. Research stopped early: the shared web-fetch and web-search budgets for this session ran out, so pages listed as leads below were found by search but not read. No victory speech or proposals were read. Second pass (Dec 21): Spotlight PA (Nov 3, 2026) reports Shapiro spoke at his victory party at a hotel outside Harrisburg and quotes him listing what voters want: a $15 minimum wage, more housing, infrastructure, investment in 'our kids, our cops, and our communities', and abortion rights in the state constitution. Spotlight PA also reports that Democrats now control both legislative chambers (reporters' analysis). Gun laws, transit funding and marijuana legalization are described there as past priorities blocked by Republicans, not second-term pledges, so they are left out."
+  },
+  {
+   "id": "house-pa-01",
+   "office": "house",
+   "state": "PA",
+   "district": "1",
+   "winner": "Bob Harvie",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Brian Fitzpatrick (R)",
+   "runner_up": "Brian Fitzpatrick (R)",
+   "result": {
+    "winner_pct": 52.88,
+    "runner_up_pct": 47.12,
+    "winner_votes": 189926,
+    "runner_up_votes": 169255,
+    "status": "certified",
+    "as_of": "2026-12-08",
+    "source": "https://www.thegreenpapers.com/G26/PA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://penncapital-star.com/campaigns-elections/democratic-county-commissioner-defeats-five-term-congressman-brian-fitzpatrick-in-philly-suburbs/",
+    "date": "2026-11-04",
+    "quote": "if you want to change Washington, we've got to change who we send there.",
+    "quote_source": "https://penncapital-star.com/campaigns-elections/democratic-county-commissioner-defeats-five-term-congressman-brian-fitzpatrick-in-philly-suburbs/"
+   },
+   "proposals": [
+    {
+     "text": "Will not accept contributions from corporate political action committees.",
+     "source": "https://penncapital-star.com/campaigns-elections/democratic-county-commissioner-defeats-five-term-congressman-brian-fitzpatrick-in-philly-suburbs/"
+    }
+   ],
+   "themes": [
+    "corruption"
+   ],
+   "fit": "Harvie, a Bucks County commissioner, ousted five-term Rep. Brian Fitzpatrick, who the Inquirer calls the last House Republican in the Philadelphia suburbs; WHYY notes Fitzpatrick had won in 2024 by nearly 13 points.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/PA",
+    "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-",
+    "https://whyy.org/articles/election-2026-pennsylvania-congress-winners/",
+    "https://www.inquirer.com/politics/election/pennsylvania-midterms-2026-election-results-analysis-blue-wave-20261103.html",
+    "https://penncapital-star.com/campaigns-elections/democratic-county-commissioner-defeats-five-term-congressman-brian-fitzpatrick-in-philly-suburbs/"
+   ],
+   "notes": "Totals from The Green Papers, which lists them as Pennsylvania Department of State returns certified about Dec 8, 2026; the Department's certification release (Dec 8) was read but the official returns site (electionreturns.pa.gov) could not be fetched, so these totals were not read on a state page. The Penn Capital-Star report quoting Harvie does not say where or exactly when he spoke; it was published at 12:43 a.m. Nov 4, after the AP call at 12:37 a.m. The Inquirer quotes him: \"we are turning toward the America that we have always wanted to be\". Research stopped early: the shared web-fetch and web-search budgets for this session ran out, so pages listed as leads below were found by search but not read. Lead not read: City & State PA Q&A with Harvie, https://www.cityandstatepa.com/politics/2026/10/q-bob-harvie/416842/ ."
+  },
+  {
+   "id": "house-pa-03",
+   "office": "house",
+   "state": "PA",
+   "district": "3",
+   "winner": "Chris Rabb",
+   "party": "D",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Dwight Evans (D), retiring",
+   "runner_up": "Dennis Mahoney (The Independent Party)",
+   "result": {
+    "winner_pct": 93.61,
+    "runner_up_pct": 6.39,
+    "winner_votes": 258437,
+    "runner_up_votes": 17628,
+    "status": "certified",
+    "as_of": "2026-12-08",
+    "source": "https://www.thegreenpapers.com/G26/PA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://whyy.org/articles/chris-rabb-elections-to-us-house-of-representatives/",
+    "date": "2026-11-03",
+    "quote": "People were not talking about socialism, they were looking for change,",
+    "quote_source": "https://whyy.org/articles/chris-rabb-elections-to-us-house-of-representatives/"
+   },
+   "proposals": [
+    {
+     "text": "Campaigned for Medicare for All.",
+     "source": "https://whyy.org/articles/chris-rabb-elections-to-us-house-of-representatives/"
+    },
+    {
+     "text": "Campaigned for a universal basic income and a living wage.",
+     "source": "https://whyy.org/articles/chris-rabb-elections-to-us-house-of-representatives/"
+    },
+    {
+     "text": "Campaigned for more affordable housing.",
+     "source": "https://whyy.org/articles/chris-rabb-elections-to-us-house-of-representatives/"
+    }
+   ],
+   "themes": [
+    "cost",
+    "health",
+    "left"
+   ],
+   "fit": "Rabb, a state representative described as a democratic socialist, took an open safe Democratic Philadelphia seat after winning a three-way primary against the retiring incumbent's endorsed candidate.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/PA",
+    "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Pennsylvania",
+    "https://whyy.org/articles/chris-rabb-elections-to-us-house-of-representatives/"
+   ],
+   "notes": "Totals from The Green Papers, which lists them as Pennsylvania Department of State returns certified about Dec 8, 2026; the Department's certification release (Dec 8) was read but the official returns site (electionreturns.pa.gov) could not be fetched, so these totals were not read on a state page. Open seat: Rep. Dwight Evans retired. Rabb won the May 19 Democratic primary with 44.6% over Sharif Street (29.3%) and Ala Stanford (24.0%) (Wikipedia, primary totals). Wikipedia describes Rabb as a democratic socialist and reports a dispute over outside spending in the primary: Evans endorsed Stanford, 314 Action spent about $2.5 million for her, and Rabb accused AIPAC of indirect support, which Stanford, 314 Action and AIPAC denied. Research stopped early: the shared web-fetch and web-search budgets for this session ran out, so pages listed as leads below were found by search but not read. Leads not read: WHYY, https://whyy.org/articles/chris-rabb-elections-to-us-house-of-representatives/ ; PhillyVoice, https://www.phillyvoice.com/chris-rabb-election-win-dsa-philly/ . Second pass (Dec 21): WHYY (Nov. 3) quotes Rabb on election day; the quote used was said Tuesday afternoon, before the AP call at 8:28 p.m., so it is election-day remarks, not a victory speech. A photo caption places him outside South Jazz Kitchen in Philadelphia that night. WHYY lists his platform (affordable housing, Medicare for All, universal basic income, living wage) but says he has not committed to specific bills; he said his first priority is building relationships with Democratic caucus leaders. PhillyVoice (Oct. 28) was read and had no quotes or pledges from Rabb."
+  },
+  {
+   "id": "house-pa-07",
+   "office": "house",
+   "state": "PA",
+   "district": "7",
+   "winner": "Bob Brooks",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Ryan Mackenzie (R)",
+   "runner_up": "Ryan Mackenzie (R)",
+   "result": {
+    "winner_pct": 56.29,
+    "runner_up_pct": 43.71,
+    "winner_votes": 166667,
+    "runner_up_votes": 129432,
+    "status": "certified",
+    "as_of": "2026-12-08",
+    "source": "https://www.thegreenpapers.com/G26/PA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.inquirer.com/politics/election/pennsylvania-midterms-2026-election-results-analysis-blue-wave-20261103.html",
+    "date": "2026-11-03",
+    "quote": "We aren't going down there to try and piece things back together",
+    "quote_source": "https://www.inquirer.com/politics/election/pennsylvania-midterms-2026-election-results-analysis-blue-wave-20261103.html"
+   },
+   "proposals": [
+    {
+     "text": "Ban stock trading by members of Congress; his campaign says neither he nor his wife will own individual stocks once he is in office.",
+     "source": "https://www.spotlightpa.org/news/2026/02/bob-brooks-stock-trading-pennsylvania-congress-democrat-federal-government/"
+    },
+    {
+     "text": "Work to end the war in Iran.",
+     "source": "https://penncapital-star.com/campaigns-elections/democrat-brooks-ousts-incumbent-mackenzie-in-lehigh-valleys-7th-congressional-district/"
+    },
+    {
+     "text": "Raise the minimum wage and strengthen unions (as summarized by Spotlight PA).",
+     "source": "https://www.spotlightpa.org/news/2026/02/bob-brooks-stock-trading-pennsylvania-congress-democrat-federal-government/"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "cost"
+   ],
+   "fit": "Brooks, a Bethlehem firefighter and union leader, beat first-term Rep. Ryan Mackenzie in the Lehigh Valley, retaking a seat Republicans had flipped in 2024; it was one of four Pennsylvania flips to Democrats.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/PA",
+    "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-",
+    "https://whyy.org/articles/election-2026-pennsylvania-congress-winners/",
+    "https://www.inquirer.com/politics/election/pennsylvania-midterms-2026-election-results-analysis-blue-wave-20261103.html",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Pennsylvania",
+    "https://penncapital-star.com/campaigns-elections/democrat-brooks-ousts-incumbent-mackenzie-in-lehigh-valleys-7th-congressional-district/",
+    "https://www.spotlightpa.org/news/2026/02/bob-brooks-stock-trading-pennsylvania-congress-democrat-federal-government/"
+   ],
+   "notes": "Totals from The Green Papers, which lists them as Pennsylvania Department of State returns certified about Dec 8, 2026; the Department's certification release (Dec 8) was read but the official returns site (electionreturns.pa.gov) could not be fetched, so these totals were not read on a state page. Quote is from the Inquirer's election-night analysis; that article does not say where Brooks spoke. Wikipedia reports a Green Party ballot dispute: a court ruled Andrew Tupone ineligible to run under the Green label. Research stopped early: the shared web-fetch and web-search budgets for this session ran out, so pages listed as leads below were found by search but not read. Leads not read: Penn Capital-Star, https://penncapital-star.com/campaigns-elections/democrat-brooks-ousts-incumbent-mackenzie-in-lehigh-valleys-7th-congressional-district/ ; Spotlight PA on Brooks and congressional stock trading, https://www.spotlightpa.org/news/2026/02/bob-brooks-stock-trading-pennsylvania-congress-democrat-federal-government/ . Second pass (Dec 21): Penn Capital-Star (election night) quotes a statement from Brooks: 'Only in the Lehigh Valley and the Poconos, and only in America'; it gives no location. It says he will work to end the Iran war, hold corporations accountable for high prices and fight corruption. Stock-trading pledge is from Spotlight PA (Feb. 9, 2026), quoting his campaign website and campaign manager; Spotlight PA notes the campaign did not say whether the couple would sell current holdings first. Existing Inquirer quote kept."
+  },
+  {
+   "id": "house-pa-08",
+   "office": "house",
+   "state": "PA",
+   "district": "8",
+   "winner": "Paige Cognetti",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Rob Bresnahan Jr. (R)",
+   "runner_up": "Rob Bresnahan Jr. (R)",
+   "result": {
+    "winner_pct": 54.48,
+    "runner_up_pct": 45.52,
+    "winner_votes": 154060,
+    "runner_up_votes": 128739,
+    "status": "certified",
+    "as_of": "2026-12-08",
+    "source": "https://www.thegreenpapers.com/G26/PA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://penncapital-star.com/election-2026/democrat-flips-nepa-congressional-seat-a-key-pick-up-in-battle-for-control-of-us-house/",
+    "date": "2026-11-03",
+    "quote": "Tonight, Northeastern Pennsylvania sent an unmistakable message.",
+    "quote_source": "https://penncapital-star.com/election-2026/democrat-flips-nepa-congressional-seat-a-key-pick-up-in-battle-for-control-of-us-house/"
+   },
+   "proposals": [
+    {
+     "text": "Ban members of Congress from trading individual stocks while in office.",
+     "source": "https://www.wvia.org/news/local/2026-07-09/cognetti-proposes-stock-trade-ban-term-limits-and-other-reforms-to-fuel-campaign-for-congress"
+    },
+    {
+     "text": "Limit members of Congress and Supreme Court justices to 18 years in office.",
+     "source": "https://www.wvia.org/news/local/2026-07-09/cognetti-proposes-stock-trade-ban-term-limits-and-other-reforms-to-fuel-campaign-for-congress"
+    },
+    {
+     "text": "Bar corporate PACs from giving to congressional candidates and bar former members from lobbying their old colleagues.",
+     "source": "https://www.wvia.org/news/local/2026-07-09/cognetti-proposes-stock-trade-ban-term-limits-and-other-reforms-to-fuel-campaign-for-congress"
+    },
+    {
+     "text": "Withhold pay from members of Congress until they adopt a budget, and ban members and staff from betting on prediction markets about war, elections and government action.",
+     "source": "https://www.wvia.org/news/local/2026-07-09/cognetti-proposes-stock-trade-ban-term-limits-and-other-reforms-to-fuel-campaign-for-congress"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "oligarchy"
+   ],
+   "fit": "Scranton Mayor Paige Cognetti beat first-term Rep. Rob Bresnahan Jr. in northeastern Pennsylvania; the Inquirer says this district voted more for Trump than the other competitive Pennsylvania districts.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/PA",
+    "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-",
+    "https://whyy.org/articles/election-2026-pennsylvania-congress-winners/",
+    "https://www.inquirer.com/politics/election/pennsylvania-midterms-2026-election-results-analysis-blue-wave-20261103.html",
+    "https://penncapital-star.com/election-2026/democrat-flips-nepa-congressional-seat-a-key-pick-up-in-battle-for-control-of-us-house/",
+    "https://www.wvia.org/news/local/2026-07-09/cognetti-proposes-stock-trade-ban-term-limits-and-other-reforms-to-fuel-campaign-for-congress"
+   ],
+   "notes": "Totals from The Green Papers, which lists them as Pennsylvania Department of State returns certified about Dec 8, 2026; the Department's certification release (Dec 8) was read but the official returns site (electionreturns.pa.gov) could not be fetched, so these totals were not read on a state page. Research stopped early: the shared web-fetch and web-search budgets for this session ran out, so pages listed as leads below were found by search but not read. No victory speech or proposals read. Leads not read: Penn Capital-Star, https://penncapital-star.com/election-2026/democrat-flips-nepa-congressional-seat-a-key-pick-up-in-battle-for-control-of-us-house/ ; WVIA, July 9 2026, headline says Cognetti proposed a congressional stock-trading ban and term limits, https://www.wvia.org/news/local/2026-07-09/cognetti-proposes-stock-trade-ban-term-limits-and-other-reforms-to-fuel-campaign-for-congress (headline only, article not read). Spotlight PA's results page uses a URL slug saying 'tenth' for this 8th District race. Second pass (Dec 21): Election-night remarks after the AP call at 10:41 p.m. Nov. 3 (Penn Capital-Star; venue not named). She also said 'We are ready to take on Washington corruption' and told non-supporters 'I'm going to work just as hard for you.' Penn Capital-Star reports she vowed to tackle high health-care costs, halt Trump tariffs and end the war in Iran (citing her X post). Proposals are from her eight-point anti-corruption plan (WVIA, July 9, 2026), which also included a ban on members sitting on corporate boards and mandatory agency audits with penalties."
+  },
+  {
+   "id": "house-pa-10",
+   "office": "house",
+   "state": "PA",
+   "district": "10",
+   "winner": "Janelle Stelson",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Scott Perry (R)",
+   "runner_up": "Scott Perry (R)",
+   "result": {
+    "winner_pct": 55.19,
+    "runner_up_pct": 44.81,
+    "winner_votes": 175175,
+    "runner_up_votes": 142253,
+    "status": "certified",
+    "as_of": "2026-12-08",
+    "source": "https://www.thegreenpapers.com/G26/PA"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://penncapital-star.com/election-2026/democrat-janelle-stelson-topples-gop-rep-scott-perry-in-pennsylvanias-10th-district/",
+    "date": "2026-11-03",
+    "quote": "Our campaign has never been about a single party,",
+    "quote_source": "https://penncapital-star.com/election-2026/democrat-janelle-stelson-topples-gop-rep-scott-perry-in-pennsylvanias-10th-district/"
+   },
+   "proposals": [
+    {
+     "text": "Push first for ending the war in Iran, saying the troops should come home.",
+     "source": "https://penncapital-star.com/election-2026/democrat-janelle-stelson-topples-gop-rep-scott-perry-in-pennsylvanias-10th-district/"
+    },
+    {
+     "text": "Repeal the Trump administration's tariffs.",
+     "source": "https://penncapital-star.com/election-2026/democrat-janelle-stelson-topples-gop-rep-scott-perry-in-pennsylvanias-10th-district/"
+    },
+    {
+     "text": "Set term limits for members of Congress and Supreme Court justices.",
+     "source": "https://penncapital-star.com/election-2026/democrat-janelle-stelson-topples-gop-rep-scott-perry-in-pennsylvanias-10th-district/"
+    },
+    {
+     "text": "Ban stock trading by members of Congress and close the revolving door to lobbying.",
+     "source": "https://penncapital-star.com/election-2026/democrat-janelle-stelson-topples-gop-rep-scott-perry-in-pennsylvanias-10th-district/"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "cost",
+    "health"
+   ],
+   "fit": "A rematch: former TV anchor Janelle Stelson, who lost to seven-term Rep. Scott Perry by about 1 point in 2024, beat him in 2026 by about 10 points.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/PA",
+    "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-",
+    "https://whyy.org/articles/election-2026-pennsylvania-congress-winners/",
+    "https://www.inquirer.com/politics/election/pennsylvania-midterms-2026-election-results-analysis-blue-wave-20261103.html",
+    "https://penncapital-star.com/election-2026/democrat-janelle-stelson-topples-gop-rep-scott-perry-in-pennsylvanias-10th-district/"
+   ],
+   "notes": "Totals from The Green Papers, which lists them as Pennsylvania Department of State returns certified about Dec 8, 2026; the Department's certification release (Dec 8) was read but the official returns site (electionreturns.pa.gov) could not be fetched, so these totals were not read on a state page. Research stopped early: the shared web-fetch and web-search budgets for this session ran out, so pages listed as leads below were found by search but not read. No victory speech or proposals read. Leads not read: Penn Capital-Star, https://penncapital-star.com/election-2026/democrat-janelle-stelson-topples-gop-rep-scott-perry-in-pennsylvanias-10th-district/ ; City & State PA, https://www.cityandstatepa.com/politics/2026/11/stelson-beats-perry-flipping-pa-10-seat-blue/417025/ . Second pass (Dec 21): Penn Capital-Star (Nov 3, 2026) quotes Stelson's election-night remarks in Hummelstown and Elizabethtown, including 'It's been about listening, it's been about decency, it's been about common sense.' and 'We need to bring our military women and men home,'. Proposals are the paper's paraphrase of what she said she would push for; it also lists lowering drug prices and making Medicaid more affordable. The article mentions a 12-year maximum in connection with term limits, but whether that is a pledge to limit her own service was not clear from the summary, so it is left out."
+  },
+  {
+   "id": "house-nj-01",
+   "office": "house",
+   "state": "NJ",
+   "district": "1",
+   "winner": "Donald Norcross",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Donald Norcross (D)",
+   "runner_up": "Damon Galdo (R)",
+   "result": {
+    "winner_pct": 70.61,
+    "runner_up_pct": 29.39,
+    "winner_votes": 185431,
+    "runner_up_votes": 77181,
+    "status": "certified",
+    "as_of": "2026-12-02",
+    "source": "https://nj.gov/state/elections/assets/pdf/election-results/2026/2026-official-general-results-us-house.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent Democrat re-elected; seat did not change party.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://nj.gov/state/elections/assets/pdf/election-results/2026/2026-official-general-results-us-house.pdf",
+    "https://www.thegreenpapers.com/G26/NJ"
+   ],
+   "notes": "Official totals from the New Jersey Division of Elections 'Official List' dated 12/02/2026; percentages computed from the district total on that list. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+  },
+  {
+   "id": "house-nj-03",
+   "office": "house",
+   "state": "NJ",
+   "district": "3",
+   "winner": "Herb Conaway",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Herb Conaway (D)",
+   "runner_up": "Michael P. McGuire (R)",
+   "result": {
+    "winner_pct": 62.89,
+    "runner_up_pct": 35.14,
+    "winner_votes": 176491,
+    "runner_up_votes": 98613,
+    "status": "certified",
+    "as_of": "2026-12-02",
+    "source": "https://nj.gov/state/elections/assets/pdf/election-results/2026/2026-official-general-results-us-house.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent Democrat re-elected; seat did not change party.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://nj.gov/state/elections/assets/pdf/election-results/2026/2026-official-general-results-us-house.pdf",
+    "https://www.thegreenpapers.com/G26/NJ"
+   ],
+   "notes": "Official totals from the New Jersey Division of Elections 'Official List' dated 12/02/2026; percentages computed from the district total on that list. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+  },
+  {
+   "id": "house-nj-04",
+   "office": "house",
+   "state": "NJ",
+   "district": "4",
+   "winner": "Christopher H. Smith",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Christopher H. Smith (R)",
+   "runner_up": "Rachel Peace (D)",
+   "result": {
+    "winner_pct": 58.89,
+    "runner_up_pct": 41.11,
+    "winner_votes": 158283,
+    "runner_up_votes": 110482,
+    "status": "certified",
+    "as_of": "2026-12-02",
+    "source": "https://nj.gov/state/elections/assets/pdf/election-results/2026/2026-official-general-results-us-house.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent Republican re-elected; seat did not change party.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://nj.gov/state/elections/assets/pdf/election-results/2026/2026-official-general-results-us-house.pdf",
+    "https://www.thegreenpapers.com/G26/NJ"
+   ],
+   "notes": "Official totals from the New Jersey Division of Elections 'Official List' dated 12/02/2026; percentages computed from the district total on that list. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+  },
+  {
+   "id": "house-nj-05",
+   "office": "house",
+   "state": "NJ",
+   "district": "5",
+   "winner": "Josh Gottheimer",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Josh Gottheimer (D)",
+   "runner_up": "Sean Kirrane (R)",
+   "result": {
+    "winner_pct": 62.58,
+    "runner_up_pct": 34.42,
+    "winner_votes": 172794,
+    "runner_up_votes": 95039,
+    "status": "certified",
+    "as_of": "2026-12-02",
+    "source": "https://nj.gov/state/elections/assets/pdf/election-results/2026/2026-official-general-results-us-house.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent Democrat re-elected; seat did not change party.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://nj.gov/state/elections/assets/pdf/election-results/2026/2026-official-general-results-us-house.pdf",
+    "https://www.thegreenpapers.com/G26/NJ"
+   ],
+   "notes": "Official totals from the New Jersey Division of Elections 'Official List' dated 12/02/2026; percentages computed from the district total on that list. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+  },
+  {
+   "id": "house-nj-06",
+   "office": "house",
+   "state": "NJ",
+   "district": "6",
+   "winner": "Frank Pallone Jr.",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Frank Pallone Jr. (D)",
+   "runner_up": "Hillary Herzig (R)",
+   "result": {
+    "winner_pct": 69.66,
+    "runner_up_pct": 30.34,
+    "winner_votes": 152137,
+    "runner_up_votes": 66278,
+    "status": "certified",
+    "as_of": "2026-12-02",
+    "source": "https://nj.gov/state/elections/assets/pdf/election-results/2026/2026-official-general-results-us-house.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent Democrat re-elected; seat did not change party.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://nj.gov/state/elections/assets/pdf/election-results/2026/2026-official-general-results-us-house.pdf",
+    "https://www.thegreenpapers.com/G26/NJ"
+   ],
+   "notes": "Official totals from the New Jersey Division of Elections 'Official List' dated 12/02/2026; percentages computed from the district total on that list. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+  },
+  {
+   "id": "house-nj-08",
+   "office": "house",
+   "state": "NJ",
+   "district": "8",
+   "winner": "Rob Menendez",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Rob Menendez (D)",
+   "runner_up": "Craig Honts (Socialist Workers Party)",
+   "result": {
+    "winner_pct": 88.58,
+    "runner_up_pct": 4.27,
+    "winner_votes": 112422,
+    "runner_up_votes": 5417,
+    "status": "certified",
+    "as_of": "2026-12-02",
+    "source": "https://nj.gov/state/elections/assets/pdf/election-results/2026/2026-official-general-results-us-house.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent Democrat re-elected; seat did not change party.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://nj.gov/state/elections/assets/pdf/election-results/2026/2026-official-general-results-us-house.pdf",
+    "https://www.thegreenpapers.com/G26/NJ"
+   ],
+   "notes": "Official totals from the New Jersey Division of Elections 'Official List' dated 12/02/2026; percentages computed from the district total on that list. No Republican nominee; Aristotle Eliopoulos (independent, described by The Green Papers as Republican-endorsed) received 5,359 votes, just behind Honts. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+  },
+  {
+   "id": "house-nj-09",
+   "office": "house",
+   "state": "NJ",
+   "district": "9",
+   "winner": "Nellie Pou",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Nellie Pou (D)",
+   "runner_up": "Rosie Pino (R)",
+   "result": {
+    "winner_pct": 67.05,
+    "runner_up_pct": 31.48,
+    "winner_votes": 127426,
+    "runner_up_votes": 59820,
+    "status": "certified",
+    "as_of": "2026-12-02",
+    "source": "https://nj.gov/state/elections/assets/pdf/election-results/2026/2026-official-general-results-us-house.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent Democrat re-elected; seat did not change party.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://nj.gov/state/elections/assets/pdf/election-results/2026/2026-official-general-results-us-house.pdf",
+    "https://www.thegreenpapers.com/G26/NJ"
+   ],
+   "notes": "Official totals from the New Jersey Division of Elections 'Official List' dated 12/02/2026; percentages computed from the district total on that list. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+  },
+  {
+   "id": "house-nj-10",
+   "office": "house",
+   "state": "NJ",
+   "district": "10",
+   "winner": "LaMonica McIver",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "LaMonica McIver (D)",
+   "runner_up": "Carmen Bucco (R)",
+   "result": {
+    "winner_pct": 84.76,
+    "runner_up_pct": 15.24,
+    "winner_votes": 156778,
+    "runner_up_votes": 28198,
+    "status": "certified",
+    "as_of": "2026-12-02",
+    "source": "https://nj.gov/state/elections/assets/pdf/election-results/2026/2026-official-general-results-us-house.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent Democrat re-elected; seat did not change party.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://nj.gov/state/elections/assets/pdf/election-results/2026/2026-official-general-results-us-house.pdf",
+    "https://www.thegreenpapers.com/G26/NJ"
+   ],
+   "notes": "Official totals from the New Jersey Division of Elections 'Official List' dated 12/02/2026; percentages computed from the district total on that list. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+  },
+  {
+   "id": "house-nj-11",
+   "office": "house",
+   "state": "NJ",
+   "district": "11",
+   "winner": "Analilia Mejia",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Analilia Mejia (D)",
+   "runner_up": "Joe Hathaway (R)",
+   "result": {
+    "winner_pct": 61.17,
+    "runner_up_pct": 37.93,
+    "winner_votes": 176545,
+    "runner_up_votes": 109459,
+    "status": "certified",
+    "as_of": "2026-12-02",
+    "source": "https://nj.gov/state/elections/assets/pdf/election-results/2026/2026-official-general-results-us-house.pdf"
+   },
+   "special_circumstances": "Won April 16, 2026 special election, then the full term in November.",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent Democrat re-elected; seat did not change party.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://nj.gov/state/elections/assets/pdf/election-results/2026/2026-official-general-results-us-house.pdf",
+    "https://www.thegreenpapers.com/G26/NJ"
+   ],
+   "notes": "Official totals from the New Jersey Division of Elections 'Official List' dated 12/02/2026; percentages computed from the district total on that list. Mejia first won this seat in a special election on April 16, 2026 (The Green Papers), so she ran as the incumbent but is in her first year in Congress. The site may want a fuller profile; not researched here. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+  },
+  {
+   "id": "senate-nj",
+   "office": "senate",
+   "state": "NJ",
+   "district": null,
+   "winner": "Cory Booker",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Cory Booker (D)",
+   "runner_up": "Justin Murphy (R)",
+   "result": {
+    "winner_pct": 62.64,
+    "runner_up_pct": 34.73,
+    "winner_votes": 1873538,
+    "runner_up_votes": 1038633,
+    "status": "certified",
+    "as_of": "2026-12-02",
+    "source": "https://nj.gov/state/elections/assets/pdf/election-results/2026/2026-official-general-results-us-senate.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://abc7ny.com/post/democrat-cory-booker-wins-reelection-us-senate-new-jersey/20014807/",
+    "date": "2026-11-03",
+    "quote": "I will do everything in office to fight him",
+    "quote_source": "https://abc7ny.com/post/democrat-cory-booker-wins-reelection-us-senate-new-jersey/20014807/"
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Booker won a third full term by about 28 points, on the same ballot on which New Jersey Democrats flipped two Republican-held House seats.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://nj.gov/state/elections/assets/pdf/election-results/2026/2026-official-general-results-us-senate.pdf",
+    "https://www.thegreenpapers.com/G26/NJ",
+    "https://abc7ny.com/post/democrat-cory-booker-wins-reelection-us-senate-new-jersey/20014807/"
+   ],
+   "notes": "Official totals from the New Jersey Division of Elections 'Official List' dated 12/02/2026; percentages computed from the four listed candidates (2,990,841 votes; write-ins not counted). Other candidates: Veronica Fernandez (END THE CORRUPTION!) 50,185; Joanne Kuniansky (Socialist Workers Party) 28,485. Research stopped early: the shared web-fetch and web-search budgets for this session ran out, so pages listed as leads below were found by search but not read. No victory speech or proposals read. Leads not read: ABC7, https://abc7ny.com/post/democrat-cory-booker-wins-reelection-us-senate-new-jersey/20014807/ ; NJ 101.5, https://nj1015.com/new-jersey-elections-2026/ . Second pass (Dec 21): ABC7 (published Nov 4, 2026) quotes his election-night remarks. The quote is the start of a sentence about President Trump that continues 'to check and balance him, to hold him accountable'. He also predicted the night would be 'one of the greatest rebukes of a sitting president' and called the distance between Americans and the American dream the country's biggest crisis. ABC7 names no specific proposals, only criticisms (immigration enforcement, costs, health care changes, tariffs, corruption), so proposals stay empty."
+  },
+  {
+   "id": "house-nj-02",
+   "office": "house",
+   "state": "NJ",
+   "district": "2",
+   "winner": "Zack Mullock",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Jeff Van Drew (R)",
+   "runner_up": "Jeff Van Drew (R)",
+   "result": {
+    "winner_pct": 51.12,
+    "runner_up_pct": 47.82,
+    "winner_votes": 141141,
+    "runner_up_votes": 132030,
+    "status": "certified",
+    "as_of": "2026-12-02",
+    "source": "https://nj.gov/state/elections/assets/pdf/election-results/2026/2026-official-general-results-us-house.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Cape May Mayor Zack Mullock ousted four-term Rep. Jeff Van Drew in South Jersey (Inquirer), one of two New Jersey House seats Democrats flipped.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://nj.gov/state/elections/assets/pdf/election-results/2026/2026-official-general-results-us-house.pdf",
+    "https://www.thegreenpapers.com/G26/NJ",
+    "https://www.inquirer.com/politics/election/pennsylvania-midterms-2026-election-results-analysis-blue-wave-20261103.html",
+    "https://newjerseymonitor.com/2026/11/03/democrat-zack-mullock-ousts-rep-jeff-van-drew-in-shocker/",
+    "https://whyy.org/articles/election-2026-new-jersey-2nd-district-van-drew-mullock/"
+   ],
+   "notes": "Official totals from the New Jersey Division of Elections 'Official List' dated 12/02/2026; percentages computed from the district total on that list. Independent Ramon Mora Jr. received 2,916 votes. Research stopped early: the shared web-fetch and web-search budgets for this session ran out, so pages listed as leads below were found by search but not read. No victory speech or proposals read. Leads not read: New Jersey Monitor, https://newjerseymonitor.com/2026/11/03/democrat-zack-mullock-ousts-rep-jeff-van-drew-in-shocker/ ; WHYY on Van Drew's concession, https://whyy.org/articles/election-2026-new-jersey-2nd-district-van-drew-mullock/ . Second pass (Dec 21): Both leads read. New Jersey Monitor (Nov 3, 2026) has no Mullock quote; it quotes Van Drew's concession ('He is and will be our new congressman for the next two years') and notes the seat returns to Democrats after Van Drew, elected as a Democrat in 2018, switched parties. WHYY (Nov 3, updated Nov 4) quotes Mullock from the campaign, not identified as victory remarks: 'I'm going to work with everybody, every Republican, independent or Democrat', and criticises Van Drew's votes on Medicaid, Medicare and SNAP. Neither page lists specific proposals, so speech and proposals stay empty."
+  },
+  {
+   "id": "house-nj-07",
+   "office": "house",
+   "state": "NJ",
+   "district": "7",
+   "winner": "Rebecca Bennett",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Thomas H. Kean Jr. (R)",
+   "runner_up": "Thomas H. Kean Jr. (R)",
+   "result": {
+    "winner_pct": 57.57,
+    "runner_up_pct": 40.86,
+    "winner_votes": 194292,
+    "runner_up_votes": 137903,
+    "status": "certified",
+    "as_of": "2026-12-02",
+    "source": "https://nj.gov/state/elections/assets/pdf/election-results/2026/2026-official-general-results-us-house.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://newjerseymonitor.com/2026/11/03/a-victorious-rebecca-bennett-says-voters-can-now-turn-the-page-on-the-trump-era/",
+    "date": "2026-11-03",
+    "quote": "This is the moment we begin to turn the page on the Trump era!",
+    "quote_source": "https://newjerseymonitor.com/2026/11/03/a-victorious-rebecca-bennett-says-voters-can-now-turn-the-page-on-the-trump-era/"
+   },
+   "proposals": [
+    {
+     "text": "Push for a ban on members of Congress trading stocks.",
+     "source": "https://whyy.org/articles/democrat-rebecca-bennett-7th-congressional-district/"
+    },
+    {
+     "text": "Work to get anonymous (dark) money out of politics.",
+     "source": "https://whyy.org/articles/democrat-rebecca-bennett-7th-congressional-district/"
+    },
+    {
+     "text": "Restore the full state and local tax (SALT) deduction for New Jersey taxpayers.",
+     "source": "https://whyy.org/articles/democrat-rebecca-bennett-7th-congressional-district/"
+    },
+    {
+     "text": "Cut bureaucracy to speed up construction of affordable housing.",
+     "source": "https://whyy.org/articles/democrat-rebecca-bennett-7th-congressional-district/"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "cost"
+   ],
+   "fit": "Bennett beat Rep. Tom Kean Jr. by about 17 points, one of two Republican-held New Jersey House seats Democrats flipped.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://nj.gov/state/elections/assets/pdf/election-results/2026/2026-official-general-results-us-house.pdf",
+    "https://www.thegreenpapers.com/G26/NJ",
+    "https://nj.gov/state/elections/election-information-2026.shtml",
+    "https://newjerseymonitor.com/2026/11/03/a-victorious-rebecca-bennett-says-voters-can-now-turn-the-page-on-the-trump-era/",
+    "https://whyy.org/articles/democrat-rebecca-bennett-7th-congressional-district/"
+   ],
+   "notes": "Official totals from the New Jersey Division of Elections 'Official List' dated 12/02/2026; percentages computed from the district total on that list. Seamus Patrick O'Toole (Stop Israel's Genocide) received 5,269 votes. The state filed an amended certification of general-election nominees for this district on Sept 4, 2026 (reason not read). Research stopped early: the shared web-fetch and web-search budgets for this session ran out, so pages listed as leads below were found by search but not read. No victory speech or proposals read. Leads not read: New Jersey Monitor, headline says Bennett told voters they can 'turn the page on the Trump era', https://newjerseymonitor.com/2026/11/03/a-victorious-rebecca-bennett-says-voters-can-now-turn-the-page-on-the-trump-era/ ; WHYY, https://whyy.org/articles/democrat-rebecca-bennett-7th-congressional-district/ . Second pass (Dec 21): Victory speech on election night, Nov. 3, at Bridgewater Manor in Bridgewater, N.J. (New Jersey Monitor). She said Kean called to congratulate her. The stock-trading ban and dark-money pledges were made in the speech itself (WHYY and New Jersey Monitor); SALT and housing were campaign pledges (WHYY). WHYY also reports she called in a September debate for Congress to rein in tariffs and for an end to the war in Iran. Neither outlet describes her as a first for the seat; both note it was her first run for office."
+  },
+  {
+   "id": "house-nj-12",
+   "office": "house",
+   "state": "NJ",
+   "district": "12",
+   "winner": "Adam Hamawy",
+   "party": "D",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Bonnie Watson Coleman (D), not seeking re-election",
+   "runner_up": "Gregg Mele (R)",
+   "result": {
+    "winner_pct": 70.65,
+    "runner_up_pct": 27.82,
+    "winner_votes": 171346,
+    "runner_up_votes": 67470,
+    "status": "certified",
+    "as_of": "2026-12-02",
+    "source": "https://nj.gov/state/elections/assets/pdf/election-results/2026/2026-official-general-results-us-house.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Open Democratic seat after Rep. Bonnie Watson Coleman did not seek re-election; already profiled on the site.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": true,
+   "verification": "confirmed",
+   "sources": [
+    "https://nj.gov/state/elections/assets/pdf/election-results/2026/2026-official-general-results-us-house.pdf",
+    "https://www.thegreenpapers.com/G26/NJ"
+   ],
+   "notes": "Official totals from the New Jersey Division of Elections 'Official List' dated 12/02/2026; percentages computed from the district total on that list. Other candidates: Winston Jordan (Get Money Out) 1,918; Andres Jinete (Green Party) 1,788. Already profiled on the site; speech and proposals not re-researched."
+  },
+  {
+   "id": "senate-de",
+   "office": "senate",
+   "state": "DE",
+   "district": null,
+   "winner": "Chris Coons",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Chris Coons (D)",
+   "runner_up": "Mike Katz (R)",
+   "result": {
+    "winner_pct": 63.38,
+    "runner_up_pct": 36.31,
+    "winner_votes": 240587,
+    "runner_up_votes": 137837,
+    "status": "certified",
+    "as_of": "2026-11-10",
+    "source": "https://www.thegreenpapers.com/G26/DE"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Create an oversight body to monitor abuses by Immigration and Customs Enforcement and keep agents out of schools and hospitals; his site says he has introduced this.",
+     "source": "https://chriscoons.com/priorities/"
+    },
+    {
+     "text": "Reform federal rental assistance, expand incentives for homeowners and simplify federal housing programs.",
+     "source": "https://chriscoons.com/priorities/"
+    },
+    {
+     "text": "Legislate ethics rules for federal judges.",
+     "source": "https://chriscoons.com/priorities/"
+    },
+    {
+     "text": "Oppose the Trump administration's tariffs that raise home-building costs.",
+     "source": "https://chriscoons.com/priorities/"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "cost",
+    "immigration"
+   ],
+   "fit": "Three-term incumbent Coons won re-election by about 27 points (WHYY: 'easily defeated' Republican Mike Katz).",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/DE",
+    "https://whyy.org/articles/election-2026-delaware-results-winners-losers/",
+    "https://fox29.com/news/chris-coons-wins-reelection-delaware-senate-race-ap-projects",
+    "https://chriscoons.com/",
+    "https://chriscoons.com/priorities/"
+   ],
+   "notes": "Totals from The Green Papers, which lists them as returns from Delaware's Commissioner of Elections, certified Nov 10, 2026. The state's own results page (elections.delaware.gov/results/enr/GE2026.html) was fetched but loads its numbers by script and showed none, so the totals were not read on a state page. Write-ins: John Shulli 798, Travis Jack Stevens 297, William McVay 55. Research stopped early: the shared web-fetch and web-search budgets for this session ran out, so pages listed as leads below were found by search but not read. No victory speech or proposals read. Lead not read: FOX 29, https://fox29.com/news/chris-coons-wins-reelection-delaware-senate-race-ap-projects . Second pass (Dec 21): Proposals are from the priorities page of his campaign site (stored copy Nov. 20, 2026; home page last modified Aug. 19, 2026); no bill numbers given. The site has no post-election statement. FOX 29 (Nov. 3) reports the AP call just after 8 p.m. and carries no remarks from Coons. Ballotpedia's Coons page (stored copy) has no 2026 campaign themes. Victory speech still not found."
+  },
+  {
+   "id": "house-de-al",
+   "office": "house",
+   "state": "DE",
+   "district": "AL",
+   "winner": "Sarah McBride",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Sarah McBride (D)",
+   "runner_up": "Joseph Arminio (R)",
+   "result": {
+    "winner_pct": 64.31,
+    "runner_up_pct": 35.63,
+    "winner_votes": 243687,
+    "runner_up_votes": 135016,
+    "status": "certified",
+    "as_of": "2026-11-10",
+    "source": "https://www.thegreenpapers.com/G26/DE"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent Democrat re-elected to a second term; seat did not change party.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.thegreenpapers.com/G26/DE",
+    "https://whyy.org/articles/election-2026-delaware-results-winners-losers/"
+   ],
+   "notes": "Totals from The Green Papers, which lists them as returns from Delaware's Commissioner of Elections, certified Nov 10, 2026. The state's own results page (elections.delaware.gov/results/enr/GE2026.html) was fetched but loads its numbers by script and showed none, so the totals were not read on a state page. Victory statement and stated priorities not searched: the shared web search budget ran out. McBride is widely reported as the first openly transgender member of Congress (from her 2024 election); that was not checked against a fetched source in this pass."
+  },
+  {
+   "id": "house-md-01",
+   "office": "house",
+   "state": "MD",
+   "district": "1",
+   "winner": "Andy Harris",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Andy Harris (R)",
+   "runner_up": "Dan Schwartz (D)",
+   "result": {
+    "winner_pct": 52.12,
+    "runner_up_pct": 47.71,
+    "winner_votes": 165256,
+    "runner_up_votes": 151285,
+    "status": "certified",
+    "as_of": "2026-12-09",
+    "source": "https://elections.maryland.gov/elections/2026/general_Results/gen_results_2026_4.html"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Republican incumbent held Maryland's only Republican-held House seat by about 4 points.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.maryland.gov/elections/2026/general_Results/gen_results_2026_4.html",
+    "https://www.thegreenpapers.com/G26/MD"
+   ],
+   "notes": "Official totals from the Maryland State Board of Elections page titled 'Official 2026 Gubernatorial General Election Results', last refreshed 12/09/2026. Closest Maryland House race: about a 4.4-point margin. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+  },
+  {
+   "id": "house-md-02",
+   "office": "house",
+   "state": "MD",
+   "district": "2",
+   "winner": "Johnny Olszewski Jr.",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Johnny Olszewski Jr. (D)",
+   "runner_up": "Dave Wallace (R)",
+   "result": {
+    "winner_pct": 65.04,
+    "runner_up_pct": 34.76,
+    "winner_votes": 189855,
+    "runner_up_votes": 101464,
+    "status": "certified",
+    "as_of": "2026-12-09",
+    "source": "https://elections.maryland.gov/elections/2026/general_Results/gen_results_2026_4.html"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent Democrat re-elected; seat did not change party.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.maryland.gov/elections/2026/general_Results/gen_results_2026_4.html",
+    "https://www.thegreenpapers.com/G26/MD"
+   ],
+   "notes": "Official totals from the Maryland State Board of Elections page titled 'Official 2026 Gubernatorial General Election Results', last refreshed 12/09/2026. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+  },
+  {
+   "id": "house-md-03",
+   "office": "house",
+   "state": "MD",
+   "district": "3",
+   "winner": "Sarah Elfreth",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Sarah Elfreth (D)",
+   "runner_up": "Berney Flowers (R)",
+   "result": {
+    "winner_pct": 67.74,
+    "runner_up_pct": 31.97,
+    "winner_votes": 212087,
+    "runner_up_votes": 100088,
+    "status": "certified",
+    "as_of": "2026-12-09",
+    "source": "https://elections.maryland.gov/elections/2026/general_Results/gen_results_2026_4.html"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent Democrat re-elected; seat did not change party.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.maryland.gov/elections/2026/general_Results/gen_results_2026_4.html",
+    "https://www.thegreenpapers.com/G26/MD"
+   ],
+   "notes": "Official totals from the Maryland State Board of Elections page titled 'Official 2026 Gubernatorial General Election Results', last refreshed 12/09/2026. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+  },
+  {
+   "id": "house-md-04",
+   "office": "house",
+   "state": "MD",
+   "district": "4",
+   "winner": "Glenn Ivey",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Glenn Ivey (D)",
+   "runner_up": "George McDermott (R)",
+   "result": {
+    "winner_pct": 89.25,
+    "runner_up_pct": 5.93,
+    "winner_votes": 186318,
+    "runner_up_votes": 12382,
+    "status": "certified",
+    "as_of": "2026-12-09",
+    "source": "https://elections.maryland.gov/elections/2026/general_Results/gen_results_2026_4.html"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent Democrat re-elected; seat did not change party.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.maryland.gov/elections/2026/general_Results/gen_results_2026_4.html",
+    "https://www.thegreenpapers.com/G26/MD"
+   ],
+   "notes": "Official totals from the Maryland State Board of Elections page titled 'Official 2026 Gubernatorial General Election Results', last refreshed 12/09/2026. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+  },
+  {
+   "id": "house-md-06",
+   "office": "house",
+   "state": "MD",
+   "district": "6",
+   "winner": "April McClain Delaney",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "April McClain Delaney (D)",
+   "runner_up": "Robin Ficker (R)",
+   "result": {
+    "winner_pct": 59.32,
+    "runner_up_pct": 37.63,
+    "winner_votes": 165031,
+    "runner_up_votes": 104682,
+    "status": "certified",
+    "as_of": "2026-12-09",
+    "source": "https://elections.maryland.gov/elections/2026/general_Results/gen_results_2026_4.html"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent Democrat re-elected; seat did not change party.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.maryland.gov/elections/2026/general_Results/gen_results_2026_4.html",
+    "https://www.thegreenpapers.com/G26/MD"
+   ],
+   "notes": "Official totals from the Maryland State Board of Elections page titled 'Official 2026 Gubernatorial General Election Results', last refreshed 12/09/2026. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+  },
+  {
+   "id": "house-md-07",
+   "office": "house",
+   "state": "MD",
+   "district": "7",
+   "winner": "Kweisi Mfume",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Kweisi Mfume (D)",
+   "runner_up": "Scott Collier (R)",
+   "result": {
+    "winner_pct": 85.12,
+    "runner_up_pct": 14.48,
+    "winner_votes": 186984,
+    "runner_up_votes": 31818,
+    "status": "certified",
+    "as_of": "2026-12-09",
+    "source": "https://elections.maryland.gov/elections/2026/general_Results/gen_results_2026_4.html"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent Democrat re-elected; seat did not change party.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.maryland.gov/elections/2026/general_Results/gen_results_2026_4.html",
+    "https://www.thegreenpapers.com/G26/MD"
+   ],
+   "notes": "Official totals from the Maryland State Board of Elections page titled 'Official 2026 Gubernatorial General Election Results', last refreshed 12/09/2026. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+  },
+  {
+   "id": "house-md-08",
+   "office": "house",
+   "state": "MD",
+   "district": "8",
+   "winner": "Jamie Raskin",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Jamie Raskin (D)",
+   "runner_up": "Cheryl Riley (R)",
+   "result": {
+    "winner_pct": 83.49,
+    "runner_up_pct": 14.58,
+    "winner_votes": 245950,
+    "runner_up_votes": 42947,
+    "status": "certified",
+    "as_of": "2026-12-09",
+    "source": "https://elections.maryland.gov/elections/2026/general_Results/gen_results_2026_4.html"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Incumbent Democrat re-elected; seat did not change party.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.maryland.gov/elections/2026/general_Results/gen_results_2026_4.html",
+    "https://www.thegreenpapers.com/G26/MD"
+   ],
+   "notes": "Official totals from the Maryland State Board of Elections page titled 'Official 2026 Gubernatorial General Election Results', last refreshed 12/09/2026. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+  },
+  {
+   "id": "governor-md",
+   "office": "governor",
+   "state": "MD",
+   "district": null,
+   "winner": "Wes Moore",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Wes Moore (D)",
+   "runner_up": "Dan Cox (R)",
+   "result": {
+    "winner_pct": 65.38,
+    "runner_up_pct": 30.26,
+    "winner_votes": 1477881,
+    "runner_up_votes": 684056,
+    "status": "certified",
+    "as_of": "2026-12-09",
+    "source": "https://elections.maryland.gov/elections/2026/general_Results/gen_results_2026_1.html"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Moore won a second term by about 35 points over Dan Cox, the Republican he also beat in 2022 (2022 matchup not checked against a fetched source).",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.maryland.gov/elections/2026/general_Results/gen_results_2026_1.html",
+    "https://www.thegreenpapers.com/G26/MD"
+   ],
+   "notes": "Official totals from the Maryland State Board of Elections page titled 'Official 2026 Gubernatorial General Election Results', last refreshed 12/09/2026. Running mate Aruna Miller (Lt. Governor). Other tickets: Andy Ellis (Green) 48,826 (2.16%); Cathy White (Working Class Party) 43,863 (1.94%). Research stopped early: the shared web-fetch and web-search budgets for this session ran out, so pages listed as leads below were found by search but not read. No victory speech or proposals read."
+  },
+  {
+   "id": "house-md-05",
+   "office": "house",
+   "state": "MD",
+   "district": "5",
+   "winner": "Adrian Boafo",
+   "party": "D",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Steny Hoyer (D), retiring",
+   "runner_up": "Chris Chaffee (R)",
+   "result": {
+    "winner_pct": 70.72,
+    "runner_up_pct": 28.56,
+    "winner_votes": 229408,
+    "runner_up_votes": 92643,
+    "status": "certified",
+    "as_of": "2026-12-09",
+    "source": "https://elections.maryland.gov/elections/2026/general_Results/gen_results_2026_4.html"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "State Delegate Adrian Boafo won the open seat left by retiring Rep. Steny Hoyer, after a crowded Democratic primary in June; search-result headlines describe heavy late outside spending in that primary (not read).",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://elections.maryland.gov/elections/2026/general_Results/gen_results_2026_4.html",
+    "https://www.thegreenpapers.com/G26/MD"
+   ],
+   "notes": "Official totals from the Maryland State Board of Elections page titled 'Official 2026 Gubernatorial General Election Results', last refreshed 12/09/2026. The Green Papers lists the seat as open. Hoyer's retirement and Boafo's past work for Hoyer come from search-result headlines (WJLA; WTOP: 'Maryland Democrats make Adrian Boafo their choice to replace his former boss, Rep. Steny Hoyer'), not from pages read. Research stopped early: the shared web-fetch and web-search budgets for this session ran out, so pages listed as leads below were found by search but not read. No victory speech or proposals read. Leads not read: WJLA, https://wjla.com/news/elections/dnp-xxxx-wins-marylands-5th-district-replacing-retiring-rep-steny-hoyer ; Maryland Matters on the primary, https://marylandmatters.org/2026/06/23/early-endorsement-late-funding-rush-boost-boafo-in-5th-district/ ; JTA, https://www.jta.org/2026/06/24/united-states/pro-israel-adrian-boafo-beats-crowded-field-to-replace-marylands-steny-hoyer ."
+  }
+ ],
+ "gaps": [
+  "The shared web-fetch budget (400 per hour across all agents) and web-search budget (200 per turn across all agents) both ran out partway through. Most Tier 1 records therefore have no victory speech and no proposals; each record's notes list the pages found by search but not read.",
+  "Tier 1 records with a speech quote: PA-1 Harvie, PA-7 Brooks (both reported remarks). Tier 1 records with at least one proposal: PA-1 Harvie only.",
+  "No victory speech, statement or proposals were read for: Josh Shapiro (PA gov), Wes Moore (MD gov), Cory Booker (NJ Sen), Chris Coons (DE Sen), Chris Rabb (PA-3), Paige Cognetti (PA-8), Janelle Stelson (PA-10), Zack Mullock (NJ-2), Rebecca Bennett (NJ-7), Adrian Boafo (MD-5).",
+  "No Tier 2 victory statement or priorities searches were done for any of the 29 Tier 2 seats.",
+  "Pennsylvania and Delaware totals were not read on a state page: electionreturns.pa.gov and elections.delaware.gov are not reachable from this session (PA failed to load; DE loads numbers by script). Both rely on The Green Papers, which cites the certified state returns, so they are marked 'reported'. Pennsylvania's certification date (Dec 8, 2026) was read on the Department of State's release.",
+  "Wikipedia's Pennsylvania House page (stored copy dated Dec 14) still showed no general-election results; it was used only for primary and background facts.",
+  "Theme tags were applied only where a fetched page supported them, so most Tier 1 records have none.",
+  "Historic firsts were not researched. Possible items for the site to check: Sarah McBride (DE-AL), reported in 2024 as the first openly transgender member of Congress, re-elected; Adrian Boafo (MD-5) background not checked.",
+  "Seat counts: PA 17 of 17, NJ 12 of 12, DE 1 of 1, MD 8 of 8 House records present."
+ ]
+}
