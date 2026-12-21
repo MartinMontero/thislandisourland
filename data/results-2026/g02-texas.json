@@ -120,7 +120,16 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "His Due Process Act, which strengthens taxpayers' rights in disputes with the IRS, passed Congress.",
+     "source": "https://moran.house.gov/news/documentsingle.aspx?DocumentID=3006"
+    },
+    {
+     "text": "His bipartisan Tax Court Improvement Act passed the House as part of a year-end tax package.",
+     "source": "https://moran.house.gov/news/documentsingle.aspx?DocumentID=3001"
+    }
+   ],
    "themes": [],
    "fit": "",
    "firsts": [],
@@ -129,9 +138,11 @@
    "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/TX",
-    "https://electionresults.sos.state.tx.us/results.html"
+    "https://electionresults.sos.state.tx.us/results.html",
+    "https://moran.house.gov/"
    ],
-   "notes": "Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out."
+   "notes": "Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Dec 21 pass: Official House site read; bill details from headlines only (dates shown without year, December). No victory statement found.",
+   "searched": true
   },
   {
    "id": "house-tx-02",
@@ -162,8 +173,15 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Signed the U.S. Term Limits pledge to support a constitutional amendment limiting congressional terms.",
+     "source": "https://ballotpedia.org/Steve_Toth"
+    }
+   ],
+   "themes": [
+    "process"
+   ],
    "fit": "Toth unseated incumbent Rep. Dan Crenshaw in the March Republican primary (55.8% to 40.7%), then held the seat for Republicans by about 2 points (50.95% to 49.05%).",
    "firsts": [],
    "tier": 1,
@@ -173,9 +191,12 @@
     "https://www.thegreenpapers.com/G26/TX",
     "https://electionresults.sos.state.tx.us/results.html",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Texas",
-    "https://www.click2houston.com/decision-2026/2026/10/30/us-representative-election-results-in-texas-for-nov-3-2026/"
+    "https://www.click2houston.com/decision-2026/2026/10/30/us-representative-election-results-in-texas-for-nov-3-2026/",
+    "https://political.org/2026/11/06/steve-toth-wins-open-texas-2nd-district-house-seat-vacated-by-dan-crenshaws-primary-loss/",
+    "https://ballotpedia.org/Steve_Toth"
    ],
-   "notes": "Beat an incumbent in the primary (Wikipedia primary table). Victory speech and proposals not found: the shared web-search budget (200 per turn) and web-fetch budget (400 per hour) ran out before this record could be researched; no searches for this winner's speech or platform were completed."
+   "notes": "Beat an incumbent in the primary (Wikipedia primary table). Victory speech and proposals not found: the shared web-search budget (200 per turn) and web-fetch budget (400 per hour) ran out before this record could be researched; no searches for this winner's speech or platform were completed. Dec 21 pass: No post-general-election statement found: Political.org (Nov 6) quotes only his March primary-night line. Ballotpedia (stored copy, pre-primary) lists no 2026 campaign themes or survey and no current campaign site; it says he signed the U.S. Term Limits pledge without describing its terms, so the proposal wording describes that organization's standard pledge and should be checked. His 2016 state-house positions were not used.",
+   "searched": true
   },
   {
    "id": "house-tx-03",
@@ -416,8 +437,24 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Finish the border wall and end catch-and-release.",
+     "source": "https://ballotpedia.org/Jessica_Steinmann"
+    },
+    {
+     "text": "Pass a balanced budget and strengthen oversight against fraud, waste and abuse.",
+     "source": "https://ivoterguide.com/candidate/89513/race/32290/election/1471"
+    },
+    {
+     "text": "Eliminate what she calls redundant programs, such as the Department of Education.",
+     "source": "https://ivoterguide.com/candidate/89513/race/32290/election/1471"
+    }
+   ],
+   "themes": [
+    "immigration",
+    "schools"
+   ],
    "fit": "Open seat after Rep. Morgan Luttrell did not seek re-election; Republican Jessica Steinmann held it with 53.2%.",
    "firsts": [],
    "tier": 1,
@@ -427,9 +464,13 @@
     "https://www.thegreenpapers.com/G26/TX",
     "https://electionresults.sos.state.tx.us/results.html",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Texas",
-    "https://www.click2houston.com/decision-2026/2026/10/30/us-representative-election-results-in-texas-for-nov-3-2026/"
+    "https://www.click2houston.com/decision-2026/2026/10/30/us-representative-election-results-in-texas-for-nov-3-2026/",
+    "https://ballotpedia.org/Jessica_Steinmann",
+    "https://ivoterguide.com/candidate/89513/race/32290/election/1471",
+    "https://www.jessicasteinmann.com/"
    ],
-   "notes": "Full ballot name Jessica Hart Steinmann (Secretary of State page). Victory speech and proposals not found: the shared web-search budget (200 per turn) and web-fetch budget (400 per hour) ran out before this record could be researched; no searches for this winner's speech or platform were completed."
+   "notes": "Full ballot name Jessica Hart Steinmann (Secretary of State page). Victory speech and proposals not found: the shared web-search budget (200 per turn) and web-fetch budget (400 per hour) ran out before this record could be researched; no searches for this winner's speech or platform were completed. Dec 21 pass: Pass 3: Ballotpedia (campaign-site text dated Nov 20, 2025; no survey) and her iVoterGuide questionnaire read for positions. Campaign site (jessicasteinmann.com, stored copy Dec 21) has no post-election message. One search found no election-night story quoting her. Victory statement: searched, none found.",
+   "searched": true
   },
   {
    "id": "house-tx-09",
@@ -471,9 +512,11 @@
     "https://www.thegreenpapers.com/G26/TX",
     "https://electionresults.sos.state.tx.us/results.html",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Texas",
-    "https://www.click2houston.com/decision-2026/2026/10/30/us-representative-election-results-in-texas-for-nov-3-2026/"
+    "https://www.click2houston.com/decision-2026/2026/10/30/us-representative-election-results-in-texas-for-nov-3-2026/",
+    "https://www.aljazeera.com/news/2026/11/6/why-one-republican-won-a-redrawn-texas-district-despite-blue-tsunami"
    ],
-   "notes": "change set to 'hold' because the previous holder of the District 9 number was a Democrat (Al Green); the district was redrawn in the 2025 mid-decade map, and whether reporting counts it as a Democratic gain against the new lines was not confirmed in sources read. Green Papers lists her as 'Letty Gutierrez'; Secretary of State ballot name Leticia Gutierrez. Victory speech and proposals not found: the shared web-search budget (200 per turn) and web-fetch budget (400 per hour) ran out before this record could be researched; no searches for this winner's speech or platform were completed."
+   "notes": "change set to 'hold' because the previous holder of the District 9 number was a Democrat (Al Green); the district was redrawn in the 2025 mid-decade map, and whether reporting counts it as a Democratic gain against the new lines was not confirmed in sources read. Green Papers lists her as 'Letty Gutierrez'; Secretary of State ballot name Leticia Gutierrez. Victory speech and proposals not found: the shared web-search budget (200 per turn) and web-fetch budget (400 per hour) ran out before this record could be researched; no searches for this winner's speech or platform were completed. Dec 21 pass: Pass 3: Al Jazeera (Nov. 6, 2026) reports her near-58% win over Alex Mealer and quotes her, but from an interview before the election about Spanish-language outreach, so it is not a victory statement. She named no specific proposals there. Her Ballotpedia page could not be fetched (client error). No victory statement or proposals found.",
+   "searched": true
   },
   {
    "id": "house-tx-10",
@@ -514,9 +557,11 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/TX",
     "https://electionresults.sos.state.tx.us/results.html",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Texas"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Texas",
+    "https://www.kbtx.com/2026/03/04/gober-looks-avoid-runoff-us-house-district-10-nomination/?outputType=amp"
    ],
-   "notes": "Victory speech and proposals not found: the shared web-search budget (200 per turn) and web-fetch budget (400 per hour) ran out before this record could be researched; no searches for this winner's speech or platform were completed."
+   "notes": "Victory speech and proposals not found: the shared web-search budget (200 per turn) and web-fetch budget (400 per hour) ran out before this record could be researched; no searches for this winner's speech or platform were completed. Dec 21 pass: Pass 3: one search for his general-election win returned only primary coverage; Ballotpedia refuses fetches. KBTX's primary-night story (4 Mar 2026) gives only broad aims (cut taxes, lower input costs for farmers and ranchers, keep beef prices down) and notes he was chief counsel for Elon Musk's America PAC. No victory statement or specific proposals found.",
+   "searched": true
   },
   {
    "id": "house-tx-11",
@@ -547,7 +592,12 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Introduced bipartisan legislation with Sen. Joni Ernst and Rep. Debbie Dingell to improve broadband deployment, transparency and access.",
+     "source": "https://pfluger.house.gov/news/documentsingle.aspx?DocumentID=3063"
+    }
+   ],
    "themes": [],
    "fit": "",
    "firsts": [],
@@ -556,9 +606,11 @@
    "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/TX",
-    "https://electionresults.sos.state.tx.us/results.html"
+    "https://electionresults.sos.state.tx.us/results.html",
+    "https://pfluger.house.gov/"
    ],
-   "notes": "Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out."
+   "notes": "Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Dec 21 pass: Official House site read (stored copy Dec. 2); detail from a headline only. No victory statement found.",
+   "searched": true
   },
   {
    "id": "house-tx-12",
@@ -709,14 +761,16 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://www.tpr.org/government-politics/2026-11-03/bobby-pulido-declares-victory-over-monica-de-la-cruz-in-south-texas-congressional-race",
+    "date": "2026-11-03",
+    "quote": "Tonight, one of those moments happened right here in Texas.",
+    "quote_source": "https://www.tpr.org/government-politics/2026-11-03/bobby-pulido-declares-victory-over-monica-de-la-cruz-in-south-texas-congressional-race"
    },
    "proposals": [],
    "themes": [
+    "cost",
+    "immigration",
     "process"
    ],
    "fit": "A Democratic flip: Bobby Pulido, a Grammy-winning Tejano singer, unseated Republican Rep. Monica De La Cruz in a district Republicans redrew in 2025; the San Antonio Current reported the gerrymander backfired.",
@@ -727,9 +781,12 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/TX",
     "https://electionresults.sos.state.tx.us/results.html",
-    "https://www.sacurrent.com/news/texas-gerrymander-blows-up-in-republicans-faces-as-dems-win-u-s-house-seats/"
+    "https://www.sacurrent.com/news/texas-gerrymander-blows-up-in-republicans-faces-as-dems-win-u-s-house-seats/",
+    "https://www.tpr.org/government-politics/2026-11-03/bobby-pulido-declares-victory-over-monica-de-la-cruz-in-south-texas-congressional-race",
+    "https://www.ksat.com/news/texas/2026/11/04/tejano-musician-bobby-pulido-unseats-gop-rep-monica-de-la-cruz-flipping-key-south-texas-district/"
    ],
-   "notes": "Green Papers lists the incumbent as Monica De La Cruz-Hernandez. No quote from Pulido in the San Antonio Current article read. Victory speech and proposals not found: the shared web-search budget (200 per turn) and web-fetch budget (400 per hour) ran out before this record could be researched; no searches for this winner's speech or platform were completed."
+   "notes": "Green Papers lists the incumbent as Monica De La Cruz-Hernandez. No quote from Pulido in the San Antonio Current article read. Victory speech and proposals not found: the shared web-search budget (200 per turn) and web-fetch budget (400 per hour) ran out before this record could be researched; no searches for this winner's speech or platform were completed. Dec 21 pass: Victory declaration quoted by Texas Public Radio (Nov 3) and KSAT (Nov 4, 'you trusted me with your future'). Neither names a specific policy; TPR says he campaigned as a conservative Democrat on immigration reform, border security, affordability and health care. Campaign site not found within budget, so proposals left empty.",
+   "searched": true
   },
   {
    "id": "house-tx-16",
@@ -844,7 +901,16 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Introduced the MEASURES Act (Dec. 16, 2026), aimed at safer roads, modern transportation infrastructure and better use of road funding.",
+     "source": "https://menefee.house.gov/media/press-releases/congressman-menefee-introduces-legislation-to-make-america-s-roads-safer"
+    },
+    {
+     "text": "Co-introduced a bill with Rep. Gabe Vasquez (Dec. 10, 2026) to let families use SNAP benefits to buy freshly made warm tortillas.",
+     "source": "https://menefee.house.gov/media/press-releases/congressmembers-menefee-and-vasquez-introduce-common-sense-legislation-to-expand-food-access-for-working-families"
+    }
+   ],
    "themes": [],
    "fit": "Menefee, first elected in a January 2026 special election, won a full term with 86%. Wikipedia reports Rep. Al Green moved to run in the redrawn 18th and Green Papers says Green lost his primary, which implies Menefee defeated a sitting member in the Democratic primary.",
    "firsts": [],
@@ -855,9 +921,11 @@
     "https://m.thegreenpapers.com/G26/TX",
     "https://electionresults.sos.state.tx.us/results.html",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Texas",
-    "https://www.click2houston.com/decision-2026/2026/10/30/us-representative-election-results-in-texas-for-nov-3-2026/"
+    "https://www.click2houston.com/decision-2026/2026/10/30/us-representative-election-results-in-texas-for-nov-3-2026/",
+    "https://menefee.house.gov/"
    ],
-   "notes": "Tier 1 because he appears to have beaten a sitting member (Al Green) in the primary; that inference is from Wikipedia plus Green Papers and the primary result itself was not read. Full name Christian Dashaun Menefee. Victory speech and proposals not found: the shared web-search budget (200 per turn) and web-fetch budget (400 per hour) ran out before this record could be researched; no searches for this winner's speech or platform were completed."
+   "notes": "Tier 1 because he appears to have beaten a sitting member (Al Green) in the primary; that inference is from Wikipedia plus Green Papers and the primary result itself was not read. Full name Christian Dashaun Menefee. Victory speech and proposals not found: the shared web-search budget (200 per turn) and web-fetch budget (400 per hour) ran out before this record could be researched; no searches for this winner's speech or platform were completed. Dec 21 pass: Official House site read (stored copy Dec. 18). No victory statement found on it.",
+   "searched": true
   },
   {
    "id": "house-tx-19",
@@ -899,7 +967,8 @@
     "https://m.thegreenpapers.com/G26/TX",
     "https://electionresults.sos.state.tx.us/results.html"
    ],
-   "notes": "Runoff fact from a search-result headline only ('Sell, Enriquez certified as Texas U.S. 19 GOP primary runoff candidates', aol.com), not a page read. Victory speech and proposals not found: the shared web-search budget (200 per turn) and web-fetch budget (400 per hour) ran out before this record could be researched; no searches for this winner's speech or platform were completed."
+   "notes": "Runoff fact from a search-result headline only ('Sell, Enriquez certified as Texas U.S. 19 GOP primary runoff candidates', aol.com), not a page read. Victory speech and proposals not found: the shared web-search budget (200 per turn) and web-fetch budget (400 per hour) ran out before this record could be researched; no searches for this winner's speech or platform were completed. Dec 21 pass: Searched for a general-election statement and platform; results were primary and runoff stories. Ballotpedia's Tom Sell page lists no campaign site and no campaign themes; the Texas Tribune runoff story (May 26) has no positions or quotes from him. No victory statement or proposals found.",
+   "searched": true
   },
   {
    "id": "house-tx-20",
@@ -966,11 +1035,11 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "written statement",
+    "url": "https://www.si.com/mlb/mark-teixeira-wins-texas-house-seat",
+    "date": "2026-11-03",
+    "quote": "Tonight's victory belongs to the people of Texas's 21st District",
+    "quote_source": "https://www.si.com/mlb/mark-teixeira-wins-texas-house-seat"
    },
    "proposals": [],
    "themes": [],
@@ -983,9 +1052,12 @@
     "https://m.thegreenpapers.com/G26/TX",
     "https://electionresults.sos.state.tx.us/results.html",
     "https://en.wikipedia.org/wiki/Mark_Teixeira",
-    "https://thehill.com/homenews/campaign/5766199-mark-teixeira-wins-texas-gop/amp/"
+    "https://thehill.com/homenews/campaign/5766199-mark-teixeira-wins-texas-gop/amp/",
+    "https://www.si.com/mlb/mark-teixeira-wins-texas-house-seat",
+    "https://www.kut.org/text/politics/2026-11-03/austin-texas-congressional-district-21-election-results-us-house-tx"
    ],
-   "notes": "Green Papers full name: Mark Charles 'Tex' Teixeira. Whether he is the former baseball player of that name was not confirmed in sources read. Victory speech and proposals not found: the shared web-search budget (200 per turn) and web-fetch budget (400 per hour) ran out before this record could be researched; no searches for this winner's speech or platform were completed. Second pass (Dec 21): Identity confirmed: Wikipedia's Mark Teixeira article (stored copy Dec. 14, 2026) says the former Major League Baseball player announced a run for TX-21 on Aug. 28, 2025, won the March 3 Republican primary against 11 others, and won the November election over Kristin Hook; Trump endorsed him in February 2026. No victory statement or proposals of his own found: The Hill (primary) quotes only Trump's endorsement list, the ESPN announcement page returned no text, and the Houston Chronicle blocks this browser."
+   "notes": "Green Papers full name: Mark Charles 'Tex' Teixeira. Whether he is the former baseball player of that name was not confirmed in sources read. Victory speech and proposals not found: the shared web-search budget (200 per turn) and web-fetch budget (400 per hour) ran out before this record could be researched; no searches for this winner's speech or platform were completed. Second pass (Dec 21): Identity confirmed: Wikipedia's Mark Teixeira article (stored copy Dec. 14, 2026) says the former Major League Baseball player announced a run for TX-21 on Aug. 28, 2025, won the March 3 Republican primary against 11 others, and won the November election over Kristin Hook; Trump endorsed him in February 2026. No victory statement or proposals of his own found: The Hill (primary) quotes only Trump's endorsement list, the ESPN announcement page returned no text, and the Houston Chronicle blocks this browser. Dec 21 pass: Statement posted on X on election night, quoted by Sports Illustrated (published Nov. 4, 2026); it names no policy plans. KUT (Nov. 3) says he campaigned as a 'conservative fighter', pledged to be tough on immigration and to follow Trump's 'America First' agenda (general, not specific). No proposals found.",
+   "searched": true
   },
   {
    "id": "house-tx-22",
@@ -1016,8 +1088,24 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Calls finishing and expanding State Highway 99 through Brazoria, Fort Bend and Harris counties a top priority, along with flood-control projects.",
+     "source": "https://ballotpedia.org/Trever_Nehls"
+    },
+    {
+     "text": "Wants to end catch-and-release at the border and keep drug cartels designated as foreign terrorist organizations.",
+     "source": "https://ballotpedia.org/Trever_Nehls"
+    },
+    {
+     "text": "Pledges to vote to eliminate diversity, equity and inclusion mandates in education.",
+     "source": "https://ballotpedia.org/Trever_Nehls"
+    }
+   ],
+   "themes": [
+    "immigration",
+    "schools"
+   ],
    "fit": "Open seat after Rep. Troy Nehls retired; his twin brother Trever Nehls held it for Republicans 51.8% to 48.2% (Green Papers).",
    "firsts": [],
    "tier": 1,
@@ -1026,9 +1114,12 @@
    "sources": [
     "https://m.thegreenpapers.com/G26/TX",
     "https://electionresults.sos.state.tx.us/results.html",
-    "https://www.click2houston.com/decision-2026/2026/10/30/us-representative-election-results-in-texas-for-nov-3-2026/"
+    "https://www.click2houston.com/decision-2026/2026/10/30/us-representative-election-results-in-texas-for-nov-3-2026/",
+    "https://ballotpedia.org/Trever_Nehls",
+    "https://political.org/2026/11/04/trever-nehls-projected-to-win-texas-22nd-district-succeeding-twin-brother-troy-nehls-in-the-u-s-house/"
    ],
-   "notes": "Victory speech and proposals not found: the shared web-search budget (200 per turn) and web-fetch budget (400 per hour) ran out before this record could be researched; no searches for this winner's speech or platform were completed."
+   "notes": "Victory speech and proposals not found: the shared web-search budget (200 per turn) and web-fetch budget (400 per hour) ran out before this record could be researched; no searches for this winner's speech or platform were completed. Dec 21 pass: No victory statement found: Political.org (Nov 4) quotes him nothing. Proposals are from campaign-website text that Ballotpedia reproduces, dated Jan 16, 2026. He succeeds his twin brother, Rep. Troy Nehls.",
+   "searched": true
   },
   {
    "id": "house-tx-23",
@@ -1053,24 +1144,21 @@
    },
    "special_circumstances": "Seat vacant since Rep. Tony Gonzales (R) resigned April 14, 2026 (Green Papers).",
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://www.tpr.org/government-politics/2026-11-04/democrat-katy-padilla-stout-claims-victory-over-brandon-herrera-in-texas-23rd-congressional-district",
+    "date": "2026-11-03",
+    "quote": "We did it and we did it together,",
+    "quote_source": "https://www.tpr.org/government-politics/2026-11-04/democrat-katy-padilla-stout-claims-victory-over-brandon-herrera-in-texas-23rd-congressional-district"
    },
    "proposals": [
     {
-     "text": "Push for major federal investment in universal pre-kindergarten.",
-     "source": "https://ballotpedia.org/Katy_Padilla_Stout"
-    },
-    {
-     "text": "Require paid parental leave, funded through existing unemployment insurance programs.",
-     "source": "https://ballotpedia.org/Katy_Padilla_Stout"
+     "text": "Seek seats on committees covering education, labor and family issues, including children's access to health care.",
+     "source": "https://www.tpr.org/government-politics/2026-11-04/democrat-katy-padilla-stout-claims-victory-over-brandon-herrera-in-texas-23rd-congressional-district"
     }
    ],
    "themes": [
     "cost",
+    "health",
     "process",
     "schools"
    ],
@@ -1084,9 +1172,12 @@
     "https://electionresults.sos.state.tx.us/results.html",
     "https://www.sacurrent.com/news/texas-gerrymander-blows-up-in-republicans-faces-as-dems-win-u-s-house-seats/",
     "https://ballotpedia.org/Katy_Padilla_Stout",
-    "https://katyforcongress.com"
+    "https://katyforcongress.com",
+    "https://www.tpr.org/government-politics/2026-11-04/democrat-katy-padilla-stout-claims-victory-over-brandon-herrera-in-texas-23rd-congressional-district",
+    "https://www.ksat.com/news/texas/2026/11/04/katy-padilla-stout-democratic-newcomer-flips-west-texas-congressional-seat/"
    ],
-   "notes": "Independent Ben Mendoza took 3.9%. No quote from Padilla Stout in the San Antonio Current article read. Victory speech and proposals not found: the shared web-search budget (200 per turn) and web-fetch budget (400 per hour) ran out before this record could be researched; no searches for this winner's speech or platform were completed. Second pass (Dec 21): Proposals are from Ballotpedia's summary of her Jan 8, 2026 San Antonio Report interview; she did not complete Ballotpedia's survey. No victory statement found: her campaign homepage (katyforcongress.com) still showed pre-election text. SURPRISE, NEEDS CHECKING: the homepage's December 2026 posts were described as calling TX-23 'without representation in Congress' and mentioning a 'Rep.-elect Johnny Garcia'; the site also links an Axios story (July 2026) about a special election for Tony Gonzales's old seat. This may refer to a special election for the rest of the current term, but it was not confirmed; the record's winner should be re-checked against the Texas SOS canvass. The issues page (katyforcongress.com/issues/) failed to load."
+   "notes": "Independent Ben Mendoza took 3.9%. No quote from Padilla Stout in the San Antonio Current article read. Victory speech and proposals not found: the shared web-search budget (200 per turn) and web-fetch budget (400 per hour) ran out before this record could be researched; no searches for this winner's speech or platform were completed. Second pass (Dec 21): Proposals are from Ballotpedia's summary of her Jan 8, 2026 San Antonio Report interview; she did not complete Ballotpedia's survey. No victory statement found: her campaign homepage (katyforcongress.com) still showed pre-election text. SURPRISE, NEEDS CHECKING: the homepage's December 2026 posts were described as calling TX-23 'without representation in Congress' and mentioning a 'Rep.-elect Johnny Garcia'; the site also links an Axios story (July 2026) about a special election for Tony Gonzales's old seat. This may refer to a special election for the rest of the current term, but it was not confirmed; the record's winner should be re-checked against the Texas SOS canvass. The issues page (katyforcongress.com/issues/) failed to load. Dec 21 pass: Pass 3: Texas Public Radio (Nov 4, 12:38 a.m. CST, 'Democrat Katy Padilla Stout claims victory over Brandon Herrera') quotes her election-night speech; she said 'We went from inadequate representation to zero representation' and named restoring trust and communication with constituents as an early priority. Texas Tribune via KSAT (Nov 4) quotes her written statement: 'I am honored to serve all the people of this district, regardless of party, regardless of how they voted.' Both confirm she won the Nov 3 general against Brandon Herrera. Neither mentions Johnny Garcia or a special election; both say Tony Gonzales resigned the seat (TPR says April, KSAT/Texas Tribune says March; conflict unresolved). The 'Rep.-elect Johnny Garcia' item flagged in pass 2 was not resolved; it may concern a special election for the remainder of the current term.",
+   "searched": true
   },
   {
    "id": "house-tx-24",
@@ -1297,7 +1388,8 @@
     "https://electionresults.sos.state.tx.us/results.html",
     "https://www.sacurrent.com/news/texas-gerrymander-blows-up-in-republicans-faces-as-dems-win-u-s-house-seats/"
    ],
-   "notes": "Re-elected incumbent; Green Party candidate Marlon Duran took 4.6%. Sacurrent reports Cuellar held his South Texas seat. Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out."
+   "notes": "Re-elected incumbent; Green Party candidate Marlon Duran took 4.6%. Sacurrent reports Cuellar held his South Texas seat. Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Dec 21 pass: Official House site read (stored copy Dec. 19): latest items are Oct. 21 water-infrastructure authorizations; no bills named and no victory statement.",
+   "searched": true
   },
   {
    "id": "house-tx-29",
@@ -1370,8 +1462,26 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Abolish U.S. Immigration and Customs Enforcement.",
+     "source": "https://www.texastribune.org/2026/01/15/frederick-haynes-congress-dallas-pastor-jasmine-crockett-2026/"
+    },
+    {
+     "text": "Use congressional oversight to investigate alleged ethics violations by the Trump administration, including ICE conduct and the president's family business dealings.",
+     "source": "https://www.texastribune.org/2026/01/15/frederick-haynes-congress-dallas-pastor-jasmine-crockett-2026/"
+    },
+    {
+     "text": "Push for quality, affordable health care for all.",
+     "source": "https://www.texastribune.org/2026/01/15/frederick-haynes-congress-dallas-pastor-jasmine-crockett-2026/"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "health",
+    "immigration",
+    "left"
+   ],
    "fit": "Open seat after Rep. Jasmine Crockett ran for the U.S. Senate; Democrat Frederick D. Haynes III held it with 82.6%.",
    "firsts": [],
    "tier": 1,
@@ -1379,9 +1489,13 @@
    "verification": "confirmed",
    "sources": [
     "https://m.thegreenpapers.com/G26/TX",
-    "https://electionresults.sos.state.tx.us/results.html"
+    "https://electionresults.sos.state.tx.us/results.html",
+    "https://www.texastribune.org/2026/01/15/frederick-haynes-congress-dallas-pastor-jasmine-crockett-2026/",
+    "https://en.wikipedia.org/wiki/Frederick_Haynes_III",
+    "https://www.keranews.org/elections-2026/2026-03-04/congress-frederick-haynes-jasmine-crockett-texas-dallas"
    ],
-   "notes": "Victory speech and proposals not found: the shared web-search budget (200 per turn) and web-fetch budget (400 per hour) ran out before this record could be researched; no searches for this winner's speech or platform were completed."
+   "notes": "Victory speech and proposals not found: the shared web-search budget (200 per turn) and web-fetch budget (400 per hour) ran out before this record could be researched; no searches for this winner's speech or platform were completed. Dec 21 pass: Pass 3: Positions from the Texas Tribune launch story (Jan 15, 2026); KERA (Mar 4) confirms his kickoff priorities of 'health care for all', 'economic equality' and 'abolishing ICE'. He is endorsed by Justice Democrats (Wikipedia). Victory statement: Wikipedia cites a Hill story on his general-election win (thehill.com/homenews/campaign/6134961-haynes-wins-texas-house-election/), but it failed to load; no post-election quote found.",
+   "searched": true
   },
   {
    "id": "house-tx-31",
@@ -1454,8 +1568,22 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Add a citizenship question to the 2030 census and support voter ID requirements (campaign website as summarized by Ballotpedia).",
+     "source": "https://ballotpedia.org/Jace_Yarbrough"
+    },
+    {
+     "text": "Push for national reciprocity for concealed-carry permits and repeal of the National Firearms Act.",
+     "source": "https://ballotpedia.org/Jace_Yarbrough"
+    },
+    {
+     "text": "Back the administration's mass deportation effort, finish the border wall and end 'catch-and-release'.",
+     "source": "https://ballotpedia.org/Jace_Yarbrough"
+    }
+   ],
    "themes": [
+    "immigration",
     "process"
    ],
    "fit": "A Republican gain of the District 32 seat number: Democratic Rep. Julie Johnson did not run here under the 2025 map, and Republican Jace Yarbrough beat Democrat Dan Barrios Jr. 51.5% to 48.5%.",
@@ -1465,9 +1593,13 @@
    "verification": "confirmed",
    "sources": [
     "https://m.thegreenpapers.com/G26/TX",
-    "https://electionresults.sos.state.tx.us/results.html"
+    "https://electionresults.sos.state.tx.us/results.html",
+    "https://www.aljazeera.com/news/2026/11/6/why-one-republican-won-a-redrawn-texas-district-despite-blue-tsunami",
+    "https://ballotpedia.org/Jace_Yarbrough",
+    "https://dallasexpress.com/state/colin-allred-dallas-pastor-frederick-haynes-win-house-races-cbs-projects/"
    ],
-   "notes": "Source conflict: the Green Papers District 32 entry says Julie Johnson was running in District 33, while its District 33 entry names Marc Veasey as the departing incumbent; Johnson's 2026 race was not established. Green Papers also gives two inconsistent accounts of Yarbrough's primary (49.0% plurality vs. winning after Ryan Binkley withdrew March 17, 2026). 'flip-to-R' is relative to the previous holder's party; the seat was redrawn in 2025. Victory speech and proposals not found: the shared web-search budget (200 per turn) and web-fetch budget (400 per hour) ran out before this record could be researched; no searches for this winner's speech or platform were completed."
+   "notes": "Source conflict: the Green Papers District 32 entry says Julie Johnson was running in District 33, while its District 33 entry names Marc Veasey as the departing incumbent; Johnson's 2026 race was not established. Green Papers also gives two inconsistent accounts of Yarbrough's primary (49.0% plurality vs. winning after Ryan Binkley withdrew March 17, 2026). 'flip-to-R' is relative to the previous holder's party; the seat was redrawn in 2025. Victory speech and proposals not found: the shared web-search budget (200 per turn) and web-fetch budget (400 per hour) ran out before this record could be researched; no searches for this winner's speech or platform were completed. Dec 21 pass: Pass 3: Al Jazeera (Nov. 6, 2026, 'Why one Republican won a redrawn Texas district despite blue tsunami') covers his win over Dan Barrios but quotes no words from him; it reports he shifted to lowering prices in the general election. Proposals from Ballotpedia's summary of his campaign website (Feb. 2026) and candidate survey; no bill names. Source conflict from earlier note resolved: PBS NewsHour (May 27, 2026) reports Julie Johnson lost the District 33 Democratic runoff to Colin Allred. No victory statement found.",
+   "searched": true
   },
   {
    "id": "house-tx-33",
@@ -1498,8 +1630,16 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Ban members of Congress from trading individual stocks (a post shown on his campaign site).",
+     "source": "https://colinallred.com/"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "cost"
+   ],
    "fit": "Open seat after Rep. Marc Veasey did not seek re-election (Green Papers); Democrat Colin Allred held it with 78.5%.",
    "firsts": [],
    "tier": 1,
@@ -1507,9 +1647,13 @@
    "verification": "confirmed",
    "sources": [
     "https://m.thegreenpapers.com/G26/TX",
-    "https://electionresults.sos.state.tx.us/results.html"
+    "https://electionresults.sos.state.tx.us/results.html",
+    "https://www.pbs.org/newshour/politics/colin-allred-wins-texas-primary-to-get-his-old-house-seat-back",
+    "https://dallasexpress.com/state/colin-allred-dallas-pastor-frederick-haynes-win-house-races-cbs-projects/",
+    "https://colinallred.com/"
    ],
-   "notes": "new_member set true because he did not hold this seat; whether he previously served in Congress was not confirmed from pages read this session. See source conflict noted in the District 32 record about Julie Johnson. Victory speech and proposals not found: the shared web-search budget (200 per turn) and web-fetch budget (400 per hour) ran out before this record could be researched; no searches for this winner's speech or platform were completed."
+   "notes": "new_member set true because he did not hold this seat; whether he previously served in Congress was not confirmed from pages read this session. See source conflict noted in the District 32 record about Julie Johnson. Victory speech and proposals not found: the shared web-search budget (200 per turn) and web-fetch budget (400 per hour) ran out before this record could be researched; no searches for this winner's speech or platform were completed. Dec 21 pass: Pass 3: Prior service confirmed: Dallas Express (Nov. 3, 2026) says he represented Texas' 32nd District from 2019 to 2025 and lost the 2024 Senate race to Ted Cruz; PBS NewsHour (May 27, 2026) reports he beat Rep. Julie Johnson in the May 26 District 33 Democratic runoff. So new_member is true only for this seat; he is a returning member of Congress. Dallas Express carries no quotes from him. His campaign home page (stored copy Dec. 21, 2026) still shows runoff material, no post-election message; its stated aims are lowering costs and stopping corruption. Ballotpedia's stored copy is out of date. No victory statement found.",
+   "searched": true
   },
   {
    "id": "house-tx-34",
@@ -1598,7 +1742,8 @@
     "https://electionresults.sos.state.tx.us/results.html",
     "https://www.sacurrent.com/news/texas-gerrymander-blows-up-in-republicans-faces-as-dems-win-u-s-house-seats/"
    ],
-   "notes": "change set to 'hold' because the previous holder of the District 35 number was a Democrat (Casar); the San Antonio Current did not say whether the redrawn district counts as a flip. No specific legislative proposals were reported; campaign issues page not searched because the search budget ran out."
+   "notes": "change set to 'hold' because the previous holder of the District 35 number was a Democrat (Casar); the San Antonio Current did not say whether the redrawn district counts as a flip. No specific legislative proposals were reported; campaign issues page not searched because the search budget ran out. Dec 21 pass: Pass 3: a Texas search aimed at the 10th district turned up nothing on him; no further search spent, as the record already holds a victory quote. No specific proposals found.",
+   "searched": true
   },
   {
    "id": "house-tx-36",
@@ -1713,8 +1858,23 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Cut the regulations he says delay home buying, drawing on his work as a mortgage banker.",
+     "source": "https://ballotpedia.org/Texas'_38th_Congressional_District_election,_2026"
+    },
+    {
+     "text": "Build a wall on the border with Mexico.",
+     "source": "https://ballotpedia.org/Texas'_38th_Congressional_District_election,_2026"
+    },
+    {
+     "text": "Prohibit abortion and oppose new restrictions on firearms.",
+     "source": "https://ballotpedia.org/Texas'_38th_Congressional_District_election,_2026"
+    }
+   ],
+   "themes": [
+    "immigration"
+   ],
    "fit": "Open seat after Rep. Wesley Hunt ran for the U.S. Senate; Republican Jon Bonck held it 51.5% to 47.3%.",
    "firsts": [],
    "tier": 1,
@@ -1723,9 +1883,12 @@
    "sources": [
     "https://m.thegreenpapers.com/G26/TX",
     "https://electionresults.sos.state.tx.us/results.html",
-    "https://www.click2houston.com/decision-2026/2026/10/30/us-representative-election-results-in-texas-for-nov-3-2026/"
+    "https://www.click2houston.com/decision-2026/2026/10/30/us-representative-election-results-in-texas-for-nov-3-2026/",
+    "https://ballotpedia.org/Texas'_38th_Congressional_District_election,_2026",
+    "https://www.texastribune.org/2026/05/26/texas-19th-38th-congressional-district-republican-primary-runoff/"
    ],
-   "notes": "Victory speech and proposals not found: the shared web-search budget (200 per turn) and web-fetch budget (400 per hour) ran out before this record could be researched; no searches for this winner's speech or platform were completed."
+   "notes": "Victory speech and proposals not found: the shared web-search budget (200 per turn) and web-fetch budget (400 per hour) ran out before this record could be researched; no searches for this winner's speech or platform were completed. Dec 21 pass: Searched for a general-election statement; results were May runoff stories only. Proposals are from his campaign messages as summarised on Ballotpedia's district page (stored copy from before the primary). Texas Tribune runoff story (May 26) has only a general campaign line. No victory statement found.",
+   "searched": true
   }
  ],
  "gaps": [

@@ -1,0 +1,428 @@
+[
+ {
+  "id": "senate-ar",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the Open Source AI Leadership Act on Dec. 10, 2026, which his office says would speed development and use of American open AI models as alternatives to Chinese ones.",
+    "source": "https://www.cotton.senate.gov/news/press-releases"
+   },
+   {
+    "text": "Sponsored the Chip Security Act, a bill to tighten export controls on advanced chips that passed the Senate on Dec. 20, 2026 as part of the Export Controls Modernization Act.",
+    "source": "https://www.cotton.senate.gov/news/press-releases"
+   },
+   {
+    "text": "Co-led the Farm and Food Cybersecurity Act with Sen. Elissa Slotkin, which would protect the food supply chain from cyberattacks; it passed the Senate in the Farm Bill on Dec. 18, 2026.",
+    "source": "https://www.cotton.senate.gov/news/press-releases"
+   }
+  ],
+  "themes": [
+   "tech"
+  ],
+  "add_sources": [
+   "https://www.cotton.senate.gov/news/press-releases",
+   "https://talkbusiness.net/2026/11/hill-holds-narrow-lead-over-jones-other-arkansas-congressional-incumbents-win-reelection/"
+  ],
+  "note": "Existing KY3 quote kept. Talk Business & Politics (Nov. 4) carries Cotton's written statement: 'Tonight, Arkansans voted to defend the conservative values of faith, family and freedom' and pledges on jobs, safe streets, secure borders and a strong military (general, not specific). KATV had no quotes. Proposals are from his Senate press-release list (stored copy Dec. 19-20); individual releases were not opened, so bill descriptions follow the list's headlines and summaries."
+ },
+ {
+  "id": "senate-ia",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://www.newsfromthestates.com/node/436551",
+   "date": "2026-11-03",
+   "quote": "I'll say it again, Iowa: You sure do love an underdog",
+   "quote_source": "https://www.newsfromthestates.com/node/436551"
+  },
+  "add_sources": [
+   "https://www.newsfromthestates.com/node/436551"
+  ],
+  "note": "Victory speech at his election-night party at the Iowa Historical Building, Des Moines, with former Sen. Tom Harkin on stage (Iowa Capital Dispatch via News From The States, Nov. 3, 2026, by Robin Opsahl). He credited Harkin with changing his life as a disabled boy; he named no specific policy plans in the speech. Existing proposals kept."
+ },
+ {
+  "id": "governor-md",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://marylandmatters.org/2026/11/03/moore-reelection/",
+   "date": "2026-11-03",
+   "quote": "Maryland voted to protect the great gift of democracy.",
+   "quote_source": "https://marylandmatters.org/2026/11/03/moore-reelection/"
+  },
+  "proposals": [
+   {
+    "text": "Close a projected $3 billion structural budget deficit in the 2027 legislative session while keeping affordability the priority; he would not rule out tax or fee increases.",
+    "source": "https://www.fox5dc.com/news/gov-wes-moore-reelection-victory-question-3-budget"
+   },
+   {
+    "text": "Work with General Assembly leaders on a new congressional map after voters passed Question 3, which he says must be fair and representative.",
+    "source": "https://www.fox5dc.com/news/gov-wes-moore-reelection-victory-question-3-budget"
+   },
+   {
+    "text": "Pursue an all-of-the-above energy strategy (wind, solar, nuclear and battery storage) aimed at making Maryland a net energy exporter.",
+    "source": "https://www.fox5dc.com/news/gov-wes-moore-reelection-victory-question-3-budget"
+   },
+   {
+    "text": "Called for national redistricting reform.",
+    "source": "https://www.fox5dc.com/news/gov-wes-moore-reelection-victory-question-3-budget"
+   }
+  ],
+  "themes": [
+   "cost",
+   "process"
+  ],
+  "add_sources": [
+   "https://marylandmatters.org/2026/11/03/moore-reelection/",
+   "https://www.fox5dc.com/news/gov-wes-moore-reelection-victory-question-3-budget"
+  ],
+  "note": "Victory speech on election night reported by Maryland Matters (Nov. 3, 2026, Christine Condon); he also said 'If anyone thinks I am slowing down... You have got another thing coming.' Proposals from his post-election remarks reported by FOX 5 DC (Nov. 4, 2026). Maryland Matters also notes a September executive order calling for more state oversight of data centers."
+ },
+ {
+  "id": "senate-or",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://www.opb.org/article/2026/11/03/oregon-state-senate-election-results-merkley-brock/",
+   "date": "2026-11-03",
+   "quote": "Tonight is the night that we toppled Trumpism",
+   "quote_source": "https://www.opb.org/article/2026/11/03/oregon-state-senate-election-results-merkley-brock/"
+  },
+  "proposals": [
+   {
+    "text": "Overhaul the Senate filibuster.",
+    "source": "https://www.opb.org/article/2026/11/03/oregon-state-senate-election-results-merkley-brock/"
+   },
+   {
+    "text": "Counter the influence of secret money in politics.",
+    "source": "https://www.opb.org/article/2026/11/03/oregon-state-senate-election-results-merkley-brock/"
+   },
+   {
+    "text": "If Democrats control the Senate, use the Budget Committee chair to cut the national debt by trimming wasteful defense spending and reversing tax breaks he says favor billionaires.",
+    "source": "https://www.opb.org/article/2026/11/03/oregon-state-senate-election-results-merkley-brock/"
+   }
+  ],
+  "themes": [
+   "process",
+   "corruption",
+   "oligarchy"
+  ],
+  "add_sources": [
+   "https://www.opb.org/article/2026/11/03/oregon-state-senate-election-results-merkley-brock/",
+   "https://katu.com/news/local/jeff-merkley-wins-fourth-term-in-us-senate-defeating-challenger-david-brock-smith-in-oregon"
+  ],
+  "note": "Remarks at the Democratic Party's election-night event in downtown Portland (OPB, Nov. 3-4, 2026). KATU (Nov. 4) carries a written statement from his office: 'Tonight, we stand together to stop Trump's authoritarian assault on our nation', plus a call to invest in health care, affordable housing, education and good-paying jobs. Fourth term. No specific bill numbers named."
+ },
+ {
+  "id": "senate-wv",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Authored the Bipartisan American Affordability and Jobs Act, a permitting-reform law written with Sens. Whitehouse, Lee and Heinrich and signed by the President on Dec. 3, 2026.",
+    "source": "https://www.capito.senate.gov/news/press-releases"
+   },
+   {
+    "text": "Introduced the Know Your Risk Act with Sen. Mark Kelly, which would make breast cancer risk-assessment tools a routine part of care so cancer is caught earlier.",
+    "source": "https://www.capito.senate.gov/news/press-releases"
+   },
+   {
+    "text": "Introduced the FOCUS Act (Families' Option to Choose Unplugged Schooling), which would give parents more say over how their children learn.",
+    "source": "https://www.capito.senate.gov/news/press-releases"
+   }
+  ],
+  "themes": [
+   "health",
+   "schools"
+  ],
+  "add_sources": [
+   "https://www.capito.senate.gov/news/press-releases"
+  ],
+  "note": "Existing West Virginia Watch quote kept. Proposals from her Senate press-release list (stored copy Dec. 19, 2026): BAAJA passed the Senate 62-33 (Nov. 20) and the House 249-176 (Dec. 1); Know Your Risk Act introduced Nov. 24; FOCUS Act introduced Nov. 23. Individual releases not opened."
+ },
+ {
+  "id": "house-ca-48",
+  "searched": true,
+  "speech": {
+   "kind": "written statement",
+   "url": "https://www.10news.com/news/local-news/san-diego-news/democrat-marni-von-wilpert-declares-victory-in-californias-48th-district-as-jim-desmond-holds-off-conceding",
+   "date": "2026-11-04",
+   "quote": "they're tired of a corrupt Congress and out of control costs",
+   "quote_source": "https://www.10news.com/news/local-news/san-diego-news/democrat-marni-von-wilpert-declares-victory-in-californias-48th-district-as-jim-desmond-holds-off-conceding"
+  },
+  "add_sources": [
+   "https://www.10news.com/news/local-news/san-diego-news/democrat-marni-von-wilpert-declares-victory-in-californias-48th-district-as-jim-desmond-holds-off-conceding"
+  ],
+  "note": "Declared victory on election night in a written statement while Desmond had not yet conceded (10News San Diego; article dates it Nov. 4, 2026). The statement names no specific plans. Existing campaign-site proposals kept."
+ },
+ {
+  "id": "house-mi-04",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Push for right-to-repair legislation so farmers can fix their own equipment, and pass the Farm Bill reauthorization.",
+    "source": "https://seanmccannforcongress.com/issues/"
+   },
+   {
+    "text": "Extend the Affordable Care Act tax credits and lower prescription drug costs.",
+    "source": "https://seanmccannforcongress.com/issues/"
+   },
+   {
+    "text": "Overhaul ICE and hold agents accountable for illegal actions.",
+    "source": "https://seanmccannforcongress.com/issues/"
+   },
+   {
+    "text": "Fight cuts at the VA made under DOGE.",
+    "source": "https://seanmccannforcongress.com/issues/"
+   }
+  ],
+  "themes": [
+   "health",
+   "cost",
+   "immigration"
+  ],
+  "add_sources": [
+   "https://seanmccannforcongress.com/",
+   "https://seanmccannforcongress.com/issues/"
+  ],
+  "note": "Campaign site found via the contact email on Ballotpedia. The home page lists a Nov. 4, 2026 press release headlined 'SEAN McCANN WINS MICHIGAN'S FOURTH CONGRESSIONAL DISTRICT RACE' (body not shown). Proposals from the campaign issues page; no bill numbers named. Existing Michigan Advance statement kept."
+ },
+ {
+  "id": "house-nc-13",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://www.axios.com/local/raleigh/2026/11/05/nc-congress-election-barringer-brad-knott",
+   "date": "2026-11-05",
+   "quote": "whoever listens to the people and delivers solutions that will respond to their needs",
+   "quote_source": "https://www.axios.com/local/raleigh/2026/11/05/nc-congress-election-barringer-brad-knott"
+  },
+  "proposals": [
+   {
+    "text": "Send the president a bill reversing the Medicaid cuts in the One Big Beautiful Bill Act and restoring Affordable Care Act subsidies.",
+    "source": "https://www.axios.com/local/raleigh/2026/11/05/nc-congress-election-barringer-brad-knott"
+   },
+   {
+    "text": "Have Congress reclaim its authority so the administration cannot wage war or impose tariffs without congressional consent.",
+    "source": "https://www.axios.com/local/raleigh/2026/11/05/nc-congress-election-barringer-brad-knott"
+   }
+  ],
+  "themes": [
+   "health",
+   "process"
+  ],
+  "add_sources": [
+   "https://www.axios.com/local/raleigh/2026/11/05/nc-congress-election-barringer-brad-knott",
+   "https://www.wbur.org/hereandnow/2026/12/01/paul-barringer-north-carolina"
+  ],
+  "note": "Post-result interview remarks in Axios Raleigh (Nov. 5, 2026), after AP called the race; the quote is his answer on what wins such districts. WBUR Here & Now (Dec. 1) aired an interview with him on moving from candidate to congressman; no transcript on the page. These two proposals add to the existing Ballotpedia ones."
+ },
+ {
+  "id": "house-tn-09",
+  "searched": true,
+  "speech": {
+   "kind": "written statement",
+   "url": "https://tennesseelookout.com/2026/11/04/tennessee-republican-brent-taylor-claims-victory-justin-pearson-does-not-concede-us-house-race/",
+   "date": "2026-11-03",
+   "quote": "Thank you Middle and West Tennessee! I won't let you down!",
+   "quote_source": "https://tennesseelookout.com/2026/11/04/tennessee-republican-brent-taylor-claims-victory-justin-pearson-does-not-concede-us-house-race/"
+  },
+  "add_sources": [
+   "https://tennesseelookout.com/2026/11/04/tennessee-republican-brent-taylor-claims-victory-justin-pearson-does-not-concede-us-house-race/",
+   "https://www.wsmv.com/2026/11/04/taylor-declares-victory-narrow-race-tennessees-redrawn-us-house-district-9/"
+  ],
+  "note": "Victory claimed in a social-media post just after 11 p.m. on Nov. 3, 2026 (Tennessee Lookout); Pearson did not concede that night. Neither Tennessee Lookout nor WSMV reports specific plans; no proposals found. Campaign site not located."
+ },
+ {
+  "id": "house-az-05",
+  "searched": true,
+  "add_sources": [
+   "https://www.kjzz.org/elections/2026-11-06/lamb-survives-the-blue-wave-with-a-victory-in-arizonas-cd5-elex"
+  ],
+  "note": "Searched, none found. KJZZ (Nov. 6, 2026; AP called the race shortly after 9 a.m. that Friday) has no post-victory statement and says his campaign centred on family values. Fox News (July primary story) quotes only an undated campaign video. No specific proposals found."
+ },
+ {
+  "id": "house-fl-02",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://flvoicenews.com/?p=147742",
+   "date": "2026-11-12",
+   "quote": "We are entering Congress at a critical moment in our nation's history",
+   "quote_source": "https://flvoicenews.com/?p=147742"
+  },
+  "add_sources": [
+   "https://flvoicenews.com/?p=147160",
+   "https://flvoicenews.com/?p=147742"
+  ],
+  "note": "No election-night statement found: Florida Voice's Nov. 3 win story has no quote from him and lists campaign issues only (border security, Trump's agenda, military and law enforcement, earlier work on commercial surrogacy involving Chinese nationals). On Nov. 12, 2026 he was unanimously elected president of the House Republican freshman class for the 120th Congress (Florida Voice); the quote is from his remarks on that, and he said the class must 'lower costs on the American people'. No specific bills or proposals named, so none recorded."
+ },
+ {
+  "id": "house-ga-01",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://www.wtoc.com/2026/11/05/jim-kingston-wins-georgias-1st-congressional-district-amanda-hollowell-plans-challenge/",
+   "date": "2026-11-05",
+   "quote": "you're still going to get a really good congressman",
+   "quote_source": "https://www.wtoc.com/2026/11/05/jim-kingston-wins-georgias-1st-congressional-district-amanda-hollowell-plans-challenge/"
+  },
+  "add_sources": [
+   "https://www.wtoc.com/2026/11/05/jim-kingston-wins-georgias-1st-congressional-district-amanda-hollowell-plans-challenge/",
+   "https://www.wabe.org/meet-georgias-4-new-members-of-congress/",
+   "https://jimkingston.org/"
+  ],
+  "note": "WTOC (Nov. 5, 2026) quotes him addressing people who did not vote for him; Hollowell had not conceded and planned a challenge. WABE (Nov. 4): son of former Rep. Jack Kingston, coastal Georgia native, insurance industry background. Campaign site (jimkingston.org) is pre-election, lists only general positions (help Trump 'finish what he started', lower costs, smaller government) and its issue sections hold placeholder text; no specific proposals found."
+ },
+ {
+  "id": "house-il-04",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://news.wttw.com/2026/11/04/us-house-winners-illinois-midterms-legacy-and-making-change-washington",
+   "date": "2026-11-04",
+   "quote": "hold agencies like ICE accountable to make sure that people feel reflected in Congress",
+   "quote_source": "https://news.wttw.com/2026/11/04/us-house-winners-illinois-midterms-legacy-and-making-change-washington"
+  },
+  "proposals": [
+   {
+    "text": "Hold agencies such as ICE accountable.",
+    "source": "https://news.wttw.com/2026/11/04/us-house-winners-illinois-midterms-legacy-and-making-change-washington"
+   },
+   {
+    "text": "Fight for a path to citizenship and keep immigrant families together.",
+    "source": "https://news.wttw.com/2026/11/04/us-house-winners-illinois-midterms-legacy-and-making-change-washington"
+   }
+  ],
+  "themes": [
+   "immigration"
+  ],
+  "add_sources": [
+   "https://news.wttw.com/2026/11/04/us-house-winners-illinois-midterms-legacy-and-making-change-washington",
+   "https://www.fox32chicago.com/news/election-2026-illinois-patty-garcia-wins"
+  ],
+  "note": "Post-election interview on WTTW's Chicago Tonight, reported Nov. 4, 2026, with fellow winners Donna Miller (IL-2) and La Shawn Ford (IL-7). She also said she would keep building a pipeline of progressive leaders, continuing Chuy Garcia's work. No bill names."
+ },
+ {
+  "id": "house-ma-06",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://www.wbur.org/news/2026/11/03/dan-koh-elected-congress-massachusetts",
+   "date": "2026-11-03",
+   "quote": "It's time to help people as much as Donald Trump has hurt people.",
+   "quote_source": "https://www.wbur.org/news/2026/11/03/dan-koh-elected-congress-massachusetts"
+  },
+  "proposals": [
+   {
+    "text": "Support a version of Medicare for All.",
+    "source": "https://www.bostonglobe.com/2026/11/03/metro/koh-wins-sixth-district-house-asian-american/"
+   },
+   {
+    "text": "Abolish U.S. Immigration and Customs Enforcement.",
+    "source": "https://www.bostonglobe.com/2026/11/03/metro/koh-wins-sixth-district-house-asian-american/"
+   },
+   {
+    "text": "Ban stock trading by members of Congress.",
+    "source": "https://www.bostonglobe.com/2026/11/03/metro/koh-wins-sixth-district-house-asian-american/"
+   }
+  ],
+  "themes": [
+   "health",
+   "immigration",
+   "corruption"
+  ],
+  "firsts": [
+   {
+    "text": "First Asian American elected to represent Massachusetts in Congress (as reported in the AP projection quoted by the Boston Globe)",
+    "source": "https://www.bostonglobe.com/2026/11/03/metro/koh-wins-sixth-district-house-asian-american/"
+   }
+  ],
+  "add_sources": [
+   "https://www.wbur.org/news/2026/11/03/dan-koh-elected-congress-massachusetts",
+   "https://www.bostonglobe.com/2026/11/03/metro/koh-wins-sixth-district-house-asian-american/",
+   "https://www.koreatimes.co.kr/world/20261104/koh-becomes-7th-korean-american-elected-to-us-congress-strickland-secures-4th-term"
+  ],
+  "note": "Election-night victory speech at Olio in Peabody (Boston Globe; WBUR, Nov. 3, 2026). He also said: 'It's time we rig the system for working people.' Proposals are campaign positions the Globe lists, not pledges made in the speech. The 'first' rests on the AP projection wording in the Globe; Korea Times headline (not opened) says he is the 7th Korean American elected to Congress."
+ },
+ {
+  "id": "house-ny-12",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Ban stock trading by members of Congress, codify the Emoluments Clauses and refuse corporate PAC money.",
+    "source": "https://ballotpedia.org/Micah_Lasher"
+   },
+   {
+    "text": "Push for Medicare for All or a similar universal plan, extend ACA subsidies and reverse Medicaid cuts.",
+    "source": "https://ballotpedia.org/Micah_Lasher"
+   },
+   {
+    "text": "Support a national moratorium on new data centers and an AI Civil Rights Act.",
+    "source": "https://ballotpedia.org/Micah_Lasher"
+   },
+   {
+    "text": "Repeal Trump's tax breaks for the wealthy and expand federal child care, housing tax credits and rental assistance.",
+    "source": "https://ballotpedia.org/Micah_Lasher"
+   }
+  ],
+  "themes": [
+   "corruption",
+   "health",
+   "tech",
+   "oligarchy",
+   "cost"
+  ],
+  "add_sources": [
+   "https://ballotpedia.org/Micah_Lasher",
+   "https://micahlasher.com/"
+  ],
+  "note": "No general-election victory remarks found: a search turned up only June primary coverage, and his campaign home page (micahlasher.com, last modified Oct. 8, 2026) has no post-election message. Proposals are from his campaign website's 'In Congress, Micah will' text as summarized on Ballotpedia (cited as dated April 2, 2026, before the primary); he also backs abolishing ICE and the PRO Act."
+ },
+ {
+  "id": "house-tn-06",
+  "searched": true,
+  "add_sources": [
+   "https://fox17.com/news/local/johnny-garrett-projected-to-win-tennessees-6th-congressional-district",
+   "https://tennesseelookout.com/voter-guides/contests/congressional-district-6-2/"
+  ],
+  "note": "Searched, none found. FOX 17 (AP call 11:18 p.m. CDT Nov. 3, 2026) has no statement from him and lists only general campaign priorities (Trump's agenda, border security, lower taxes, Second Amendment). Tennessee Lookout voter guide: 'No response' to issue questions; profile lists keeping men out of women's sports and supporting Trump's immigration agenda. No specific proposals."
+ },
+ {
+  "id": "house-tx-21",
+  "searched": true,
+  "speech": {
+   "kind": "written statement",
+   "url": "https://www.si.com/mlb/mark-teixeira-wins-texas-house-seat",
+   "date": "2026-11-03",
+   "quote": "Tonight's victory belongs to the people of Texas's 21st District",
+   "quote_source": "https://www.si.com/mlb/mark-teixeira-wins-texas-house-seat"
+  },
+  "add_sources": [
+   "https://www.si.com/mlb/mark-teixeira-wins-texas-house-seat",
+   "https://www.kut.org/text/politics/2026-11-03/austin-texas-congressional-district-21-election-results-us-house-tx"
+  ],
+  "note": "Statement posted on X on election night, quoted by Sports Illustrated (published Nov. 4, 2026); it names no policy plans. KUT (Nov. 3) says he campaigned as a 'conservative fighter', pledged to be tough on immigration and to follow Trump's 'America First' agenda (general, not specific). No proposals found."
+ },
+ {
+  "id": "delegate-vi",
+  "searched": true,
+  "speech": {
+   "kind": "written statement",
+   "url": "https://thegrio.com/2026/11/04/trying-to-process-the-magnitude-janelle-sarauw-becomes-first-openly-lgbtq-delegate-to-congress-representing-the-u-s-virgin-islands/",
+   "date": "2026-11-04",
+   "quote": "I woke up this morning with a heart overflowing with gratitude",
+   "quote_source": "https://thegrio.com/2026/11/04/trying-to-process-the-magnitude-janelle-sarauw-becomes-first-openly-lgbtq-delegate-to-congress-representing-the-u-s-virgin-islands/"
+  },
+  "firsts": [
+   {
+    "text": "First openly LGBTQ person to represent the Virgin Islands in Congress (as reported by TheGrio, which cites no source for it)",
+    "source": "https://thegrio.com/2026/11/04/trying-to-process-the-magnitude-janelle-sarauw-becomes-first-openly-lgbtq-delegate-to-congress-representing-the-u-s-virgin-islands/"
+   }
+  ],
+  "add_sources": [
+   "https://thegrio.com/2026/11/04/trying-to-process-the-magnitude-janelle-sarauw-becomes-first-openly-lgbtq-delegate-to-congress-representing-the-u-s-virgin-islands/",
+   "https://www.lgbtqnation.com/2026/11/us-virgin-islands-sends-out-lawmaker-janelle-sarauw-to-congress/"
+  ],
+  "note": "Post-election statement on Facebook, excerpted by TheGrio (Nov. 4, 2026, Kay Wicker); she pledged hard work, honesty and accessibility but named no new specific plans. The 'first openly LGBTQ' claim is TheGrio's own reporting with no source given; LGBTQ Nation also covered her win (not opened). This answers the earlier open question only at the 'as reported' level. Existing proposals kept."
+ }
+]

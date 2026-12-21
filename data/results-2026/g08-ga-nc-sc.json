@@ -30,11 +30,11 @@
    },
    "special_circumstances": "Opponent Amanda Hollowell won the June 16, 2026 Democratic primary runoff.",
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://www.wtoc.com/2026/11/05/jim-kingston-wins-georgias-1st-congressional-district-amanda-hollowell-plans-challenge/",
+    "date": "2026-11-05",
+    "quote": "you're still going to get a really good congressman",
+    "quote_source": "https://www.wtoc.com/2026/11/05/jim-kingston-wins-georgias-1st-congressional-district-amanda-hollowell-plans-challenge/"
    },
    "proposals": [],
    "themes": [],
@@ -46,9 +46,13 @@
    "sources": [
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia",
     "https://www.fox5atlanta.com/news/map-u-s-house-races-georgia-election-results-ap",
-    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/"
+    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/",
+    "https://www.wtoc.com/2026/11/05/jim-kingston-wins-georgias-1st-congressional-district-amanda-hollowell-plans-challenge/",
+    "https://www.wabe.org/meet-georgias-4-new-members-of-congress/",
+    "https://jimkingston.org/"
    ],
-   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. AP call recorded by FOX 5 Atlanta. Open seat. Victory speech and proposals not researched: this session's shared web-fetch and web-search budgets ran out (see gaps)."
+   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. AP call recorded by FOX 5 Atlanta. Open seat. Victory speech and proposals not researched: this session's shared web-fetch and web-search budgets ran out (see gaps). Dec 21 pass: WTOC (Nov. 5, 2026) quotes him addressing people who did not vote for him; Hollowell had not conceded and planned a challenge. WABE (Nov. 4): son of former Rep. Jack Kingston, coastal Georgia native, insurance industry background. Campaign site (jimkingston.org) is pre-election, lists only general positions (help Trump 'finish what he started', lower costs, smaller government) and its issue sections hold placeholder text; no specific proposals found.",
+   "searched": true
   },
   {
    "id": "house-ga-02",
@@ -208,8 +212,20 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Reintroduced the Sunlight in Workplace Harassment Act (Dec. 8, 2026), which would require large public companies to report each year their settlements and judgments for discrimination, harassment and sexual abuse.",
+     "source": "https://nikemawilliams.house.gov/"
+    },
+    {
+     "text": "Leads the Student Loan Credit Score Rehabilitation Act, which would remove negative credit reports tied to a defaulted student loan once the borrower completes loan rehabilitation.",
+     "source": "https://nikemawilliams.house.gov/"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "cost"
+   ],
    "fit": "Georgia's 14 seats kept the same 9 R, 5 D split in 2026 (FOX 5 Atlanta, citing AP), even as Democrats won the governor's and Senate races and gained House seats nationally.",
    "firsts": [],
    "tier": 2,
@@ -218,9 +234,11 @@
    "sources": [
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia",
     "https://www.fox5atlanta.com/news/map-u-s-house-races-georgia-election-results-ap",
-    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/"
+    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/",
+    "https://nikemawilliams.house.gov/"
    ],
-   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. AP call recorded by FOX 5 Atlanta."
+   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. AP call recorded by FOX 5 Atlanta. Dec 21 pass: Official House site read (stored copy Dec. 12). No victory statement found; no news search spent on this seat.",
+   "searched": true
   },
   {
    "id": "house-ga-06",
@@ -423,8 +441,24 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Pledges to end insider stock trading by members of Congress.",
+     "source": "https://houstongaines.com/issues/"
+    },
+    {
+     "text": "Says he will work in Congress to cut off federal funding for Planned Parenthood.",
+     "source": "https://houstongaines.com/issues/"
+    },
+    {
+     "text": "Wants clear federal rules for stablecoins, building on his co-sponsorship of Georgia's version of the GENIUS Act.",
+     "source": "https://houstongaines.com/issues/"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "immigration"
+   ],
    "fit": "Open seat left by Mike Collins (R), who ran for Senate and lost to Jon Ossoff; Republicans held it with about 53.6%.",
    "firsts": [],
    "tier": 1,
@@ -433,9 +467,13 @@
    "sources": [
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia",
     "https://www.fox5atlanta.com/news/map-u-s-house-races-georgia-election-results-ap",
-    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/"
+    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/",
+    "https://houstongaines.com/issues/",
+    "https://www.wabe.org/meet-georgias-4-new-members-of-congress/",
+    "https://www.atlantanewsfirst.com/2026/11/04/houston-gaines-jumps-state-house-congress-georgias-10th/"
    ],
-   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. AP call recorded by FOX 5 Atlanta. Open seat. Victory speech and proposals not researched: this session's shared web-fetch and web-search budgets ran out (see gaps)."
+   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. AP call recorded by FOX 5 Atlanta. Open seat. Victory speech and proposals not researched: this session's shared web-fetch and web-search budgets ran out (see gaps). Dec 21 pass: No victory statement or quote found: WABE (Nov 4) and Atlanta News First (Nov 4) quote him nothing, and his campaign home page (houstongaines.com) carries no post-election message. Proposals from his campaign issues page (stored copy Dec 16, 2026).",
+   "searched": true
   },
   {
    "id": "house-ga-11",
@@ -466,8 +504,24 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Require proof of citizenship to vote.",
+     "source": "https://cowanforcongress.com/issues.html"
+    },
+    {
+     "text": "Ban stock trading by members of Congress.",
+     "source": "https://cowanforcongress.com/issues.html"
+    },
+    {
+     "text": "Push for congressional term limits; the page names no specific amendment or bill.",
+     "source": "https://cowanforcongress.com/issues.html"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "process"
+   ],
    "fit": "Open seat; Republicans held it with about 55.4%. John Cowan won the June 16 Republican runoff with 65.0%.",
    "firsts": [],
    "tier": 1,
@@ -477,9 +531,13 @@
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia",
     "https://www.fox5atlanta.com/news/map-u-s-house-races-georgia-election-results-ap",
     "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/",
-    "https://cowanforcongress.com/"
+    "https://cowanforcongress.com/",
+    "https://cowanforcongress.com/issues.html",
+    "https://www.atlantanewsfirst.com/2026/11/04/cartersville-physician-john-cowan-defeats-chris-harden-succeed-us-rep-barry-loudermilk/",
+    "https://www.wabe.org/meet-georgias-4-new-members-of-congress/"
    ],
-   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. AP call recorded by FOX 5 Atlanta. Open seat. Victory speech and proposals not researched: this session's shared web-fetch and web-search budgets ran out (see gaps). Wikipedia does not say why Barry Loudermilk is not on the ballot; whether he retired or sought another office was not established. Second pass (Dec 21): Campaign site (cowanforcongress.com) read: slogans only, no specific pledges and no post-election statement on the home page; its Issues page was not opened. Ballotpedia stored copy: no Candidate Connection survey. Speech and proposals still not found."
+   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. AP call recorded by FOX 5 Atlanta. Open seat. Victory speech and proposals not researched: this session's shared web-fetch and web-search budgets ran out (see gaps). Wikipedia does not say why Barry Loudermilk is not on the ballot; whether he retired or sought another office was not established. Second pass (Dec 21): Campaign site (cowanforcongress.com) read: slogans only, no specific pledges and no post-election statement on the home page; its Issues page was not opened. Ballotpedia stored copy: no Candidate Connection survey. Speech and proposals still not found. Dec 21 pass: Pass 3: Campaign issues page (stored copy Dec 15) read for proposals; its health care, tax and ethics items are general and were left out. Atlanta News First (Nov 3, 10:54 p.m. EST) paraphrases Cowan but has no direct quote and says only that Barry Loudermilk 'chose not to run for reelection this year'; WABE's 'Meet Georgia's 4 new members of Congress' (Nov 4) also gives no reason and no post-election quotes. Campaign home page has no victory message. Victory statement: searched, none with his own words found.",
+   "searched": true
   },
   {
    "id": "house-ga-12",
@@ -563,9 +621,13 @@
    "sources": [
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia",
     "https://www.fox5atlanta.com/news/map-u-s-house-races-georgia-election-results-ap",
-    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/"
+    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/",
+    "https://www.wabe.org/meet-georgias-4-new-members-of-congress/",
+    "https://www.wabe.org/blair-wins-race-to-finish-late-georgia-congressmans-term/",
+    "https://www.foxnews.com/politics/microbiologist-one-step-closer-winning-late-democrats-seat-after-surviving-crowded-dem-primary"
    ],
-   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. SOURCE CONFLICT: Wikipedia's page names David Scott (died April 22, 2026) as previous holder and also says Everton Blair is the incumbent after winning a special election, yet lists Jasmine Clark as the regular-election winner. Rough Draft Atlanta calls Clark a newcomer. Whether a special election was held and who won it was not resolved. Victory speech and proposals not researched: budget ran out."
+   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. SOURCE CONFLICT: Wikipedia's page names David Scott (died April 22, 2026) as previous holder and also says Everton Blair is the incumbent after winning a special election, yet lists Jasmine Clark as the regular-election winner. Rough Draft Atlanta calls Clark a newcomer. Whether a special election was held and who won it was not resolved. Victory speech and proposals not researched: budget ran out. Dec 21 pass: Pass 3: Source conflict resolved: WABE (Aug. 26, 2026) reports Everton Blair won the Aug. 25 special election to finish the late Rep. David Scott's term (about 53% to 47% over Marcye Scott) and 'will not be on the November ballot'; Clark, who won the May 19 primary with nearly 60%, did not run in the special. WABE also reports Blair as the third Black openly gay man elected to Congress and the first from a Southern state. So the seat is held by Blair until Clark's full term starts. WABE's 'Meet Georgia's 4 new members of Congress' (Nov. 4, 2026) and Fox News (May 20, 2026) carry no quotes or proposals from Clark; she is a state representative and microbiologist. No victory statement or proposals found.",
+   "searched": true
   },
   {
    "id": "house-ga-14",
@@ -596,7 +658,12 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Introduced the Veterans Claims Timeliness, Accountability, and Care Act (Nov. 12, 2026); the page does not describe its terms.",
+     "source": "https://fuller.house.gov/media/press-releases/congressman-fuller-introduces-veterans-claims-timeliness-accountability-and-care-act"
+    }
+   ],
    "themes": [],
    "fit": "Georgia's 14 seats kept the same 9 R, 5 D split in 2026 (FOX 5 Atlanta, citing AP), even as Democrats won the governor's and Senate races and gained House seats nationally.",
    "firsts": [],
@@ -606,9 +673,11 @@
    "sources": [
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Georgia",
     "https://www.fox5atlanta.com/news/map-u-s-house-races-georgia-election-results-ap",
-    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/"
+    "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/",
+    "https://fuller.house.gov/"
    ],
-   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. Clay Fuller is new to Congress in 2026 but was the sitting member at the general election, so treated as an incumbent (Tier 2). Date of the special election not established."
+   "notes": "Georgia Secretary of State Brad Raffensperger certified the Nov. 3 results (Rough Draft Atlanta, published Nov. 21, 2026, says he certified on a Friday). Vote totals here come from Wikipedia, which cites no results source; the official results site (results.sos.ga.gov) could not be read from this environment. Clay Fuller is new to Congress in 2026 but was the sitting member at the general election, so treated as an incumbent (Tier 2). Date of the special election not established. Dec 21 pass: Official House site read (stored copy Nov. 30). No victory statement found; no news search spent on this seat.",
+   "searched": true
   },
   {
    "id": "senate-ga",
@@ -1004,8 +1073,25 @@
     "quote": "This Victory Was Never About One Person.",
     "quote_source": "https://www.cyrilforcongress.com/"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "His campaign issues page pledges to create debt-free career pathways through apprenticeships.",
+     "source": "https://www.cyrilforcongress.com/issues"
+    },
+    {
+     "text": "Pledges to bring federal money to the district to modernize roads, rail and broadband, without raising taxes.",
+     "source": "https://www.cyrilforcongress.com/issues"
+    },
+    {
+     "text": "Pledges to address hunger through SNAP and farm-to-school programs and to lower drug costs.",
+     "source": "https://www.cyrilforcongress.com/issues"
+    }
+   ],
+   "themes": [
+    "cost",
+    "health",
+    "schools"
+   ],
    "fit": "Beat a first-term Republican in a district drawn as a safe Republican seat, by 6,264 votes (NC Newsline). The Republican won this district by more than 38 points in 2024, the least competitive of the four seats NHPR covered (NHPR).",
    "firsts": [],
    "tier": 1,
@@ -1018,9 +1104,11 @@
     "https://www.wect.com/2026/11/24/north-carolina-state-board-certifies-midterm-results-with-2-races-still-under-recount/?outputType=amp",
     "https://www.wral.com/news/nccapitol/north-carolina-democrats-flip-republican-us-house-nc-midterm-november-2026/",
     "https://www.nhpr.org/2026-11-05/how-north-carolina-democrats-flipped-several-house-seats-in-historically-gop-districts",
-    "https://www.cyrilforcongress.com/"
+    "https://www.cyrilforcongress.com/",
+    "https://www.cyrilforcongress.com/issues"
    ],
-   "notes": "The NC State Board of Elections unanimously certified the 2026 results on Nov. 24, 2026 (ABC11, WECT). Vote figures are from Wikipedia and match the unofficial margins NC Newsline reported on Nov. 10; the official canvass detail (er.ncsbe.gov) could not be read from this environment, so final certified totals may differ slightly. Jefferson is mayor of High Point, the youngest in the city's history, and helped launch Thrive High Point (NC Newsline). Speech and specific proposals not found before budget ran out. Context (WRAL): seven of the eight seats Democrats flipped or might flip in NC went for Trump by double digits in 2024; state party chair Anderson Clayton cited gas prices and health-care cuts. Second pass (Dec 21): His campaign homepage carries a victory message headed 'A Historic Victory. A Brighter Future for NC-06.'; no date shown. The site lists six priority areas (affordability and cost of living; health care and hunger relief; education and workforce development; public safety; economic development and infrastructure; national security and immigration) but the homepage names no specific bills or pledges. The issues page (https://www.cyrilforcongress.com/issues) could not be read (fetch budget). Ballotpedia has no 2026 campaign themes for him."
+   "notes": "The NC State Board of Elections unanimously certified the 2026 results on Nov. 24, 2026 (ABC11, WECT). Vote figures are from Wikipedia and match the unofficial margins NC Newsline reported on Nov. 10; the official canvass detail (er.ncsbe.gov) could not be read from this environment, so final certified totals may differ slightly. Jefferson is mayor of High Point, the youngest in the city's history, and helped launch Thrive High Point (NC Newsline). Speech and specific proposals not found before budget ran out. Context (WRAL): seven of the eight seats Democrats flipped or might flip in NC went for Trump by double digits in 2024; state party chair Anderson Clayton cited gas prices and health-care cuts. Second pass (Dec 21): His campaign homepage carries a victory message headed 'A Historic Victory. A Brighter Future for NC-06.'; no date shown. The site lists six priority areas (affordability and cost of living; health care and hunger relief; education and workforce development; public safety; economic development and infrastructure; national security and immigration) but the homepage names no specific bills or pledges. The issues page (https://www.cyrilforcongress.com/issues) could not be read (fetch budget). Ballotpedia has no 2026 campaign themes for him. Dec 21 pass: Pass 3: read the campaign issues page (the lead in earlier notes). It lists broad pledges rather than named bills; the three most concrete are given. Victory statement already on record from the campaign home page.",
+   "searched": true
   },
   {
    "id": "house-nc-07",
@@ -1216,11 +1304,17 @@
    },
    "proposals": [
     {
-     "text": "NC Newsline lists his priorities as enforcing immigration laws, strengthening border security and combating human trafficking and drug smuggling.",
-     "source": "https://ncnewsline.com/2026/11/10/meet-north-carolinas-us-house-members-for-the-120th-congress/"
+     "text": "Co-led a bipartisan bill with Rep. Pat Ryan (Dec. 18, 2026) that would authorize $400 million a year for the federal center that tests advanced AI models for security risks (CAISSI).",
+     "source": "https://harrigan.house.gov/media/press-releases/congressman-pat-harrigan-co-leads-bipartisan-bill-bolster-american-ai-security"
+    },
+    {
+     "text": "Co-introduced a bipartisan bill with Rep. George Whitesides to assess defense acquisition reforms.",
+     "source": "https://whitesides.house.gov/"
     }
    ],
-   "themes": [],
+   "themes": [
+    "tech"
+   ],
    "fit": "Republican first-term incumbent held by 3,029 votes (1.03 points).",
    "firsts": [],
    "tier": 2,
@@ -1230,9 +1324,11 @@
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_North_Carolina",
     "https://ncnewsline.com/2026/11/10/meet-north-carolinas-us-house-members-for-the-120th-congress/",
     "https://abc11.com/post/vote-2026-nc-midterm-election-results-certified-unanimously-state-board-elections/20075312/",
-    "https://www.wect.com/2026/11/24/north-carolina-state-board-certifies-midterm-results-with-2-races-still-under-recount/?outputType=amp"
+    "https://www.wect.com/2026/11/24/north-carolina-state-board-certifies-midterm-results-with-2-races-still-under-recount/?outputType=amp",
+    "https://harrigan.house.gov/"
    ],
-   "notes": "The NC State Board of Elections unanimously certified the 2026 results on Nov. 24, 2026 (ABC11, WECT). Vote figures are from Wikipedia and match the unofficial margins NC Newsline reported on Nov. 10; the official canvass detail (er.ncsbe.gov) could not be read from this environment, so final certified totals may differ slightly. Libertarian Steve Feldman 4,673 (1.6%)."
+   "notes": "The NC State Board of Elections unanimously certified the 2026 results on Nov. 24, 2026 (ABC11, WECT). Vote figures are from Wikipedia and match the unofficial margins NC Newsline reported on Nov. 10; the official canvass detail (er.ncsbe.gov) could not be read from this environment, so final certified totals may differ slightly. Libertarian Steve Feldman 4,673 (1.6%). Dec 21 pass: Official House site read (stored copy Dec. 20). No victory statement found. These add to the NC Newsline priorities already on record.",
+   "searched": true
   },
   {
    "id": "house-nc-11",
@@ -1257,13 +1353,18 @@
    },
    "special_circumstances": "Republican incumbent Chuck Edwards withdrew Aug. 5, 2026 after an Ethics Committee censure recommendation (Wikipedia); state Rep. Jennifer Balkcom replaced him as the Republican nominee.",
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://wlos.com/news/local/jamie-ager-congress-nc-11-democrat-republican-election-2026-politics-priorities-helene-white-house-campaign-community-chuck-edwards",
+    "date": "2026-11-04",
+    "quote": "We're focused on, number one, the lead recovery funding for western North Carolina.",
+    "quote_source": "https://wlos.com/news/local/jamie-ager-congress-nc-11-democrat-republican-election-2026-politics-priorities-helene-white-house-campaign-community-chuck-edwards"
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Push legislation for more federal disaster recovery money for western North Carolina communities still rebuilding after Hurricane Helene.",
+     "source": "https://wlos.com/news/local/jamie-ager-congress-nc-11-democrat-republican-election-2026-politics-priorities-helene-white-house-campaign-community-chuck-edwards"
+    }
+   ],
    "themes": [
     "corruption"
    ],
@@ -1278,9 +1379,11 @@
     "https://abc11.com/post/vote-2026-nc-midterm-election-results-certified-unanimously-state-board-elections/20075312/",
     "https://www.wect.com/2026/11/24/north-carolina-state-board-certifies-midterm-results-with-2-races-still-under-recount/?outputType=amp",
     "https://www.wral.com/news/nccapitol/north-carolina-democrats-flip-republican-us-house-nc-midterm-november-2026/",
-    "https://www.nhpr.org/2026-11-05/how-north-carolina-democrats-flipped-several-house-seats-in-historically-gop-districts"
+    "https://www.nhpr.org/2026-11-05/how-north-carolina-democrats-flipped-several-house-seats-in-historically-gop-districts",
+    "https://wlos.com/news/local/jamie-ager-congress-nc-11-democrat-republican-election-2026-politics-priorities-helene-white-house-campaign-community-chuck-edwards"
    ],
-   "notes": "The NC State Board of Elections unanimously certified the 2026 results on Nov. 24, 2026 (ABC11, WECT). Vote figures are from Wikipedia and match the unofficial margins NC Newsline reported on Nov. 10; the official canvass detail (er.ncsbe.gov) could not be read from this environment, so final certified totals may differ slightly. Ager is a fourth-generation farmer (Hickory Nut Gap Farm); his grandfather Jamie Clarke held the seat in the 1980s and early 1990s (NC Newsline). Theme 'corruption' reflects the incumbent's ethics-driven withdrawal, not a stated Ager platform. Speech and specific proposals not found before budget ran out. Context (WRAL): seven of the eight seats Democrats flipped or might flip in NC went for Trump by double digits in 2024; state party chair Anderson Clayton cited gas prices and health-care cuts."
+   "notes": "The NC State Board of Elections unanimously certified the 2026 results on Nov. 24, 2026 (ABC11, WECT). Vote figures are from Wikipedia and match the unofficial margins NC Newsline reported on Nov. 10; the official canvass detail (er.ncsbe.gov) could not be read from this environment, so final certified totals may differ slightly. Ager is a fourth-generation farmer (Hickory Nut Gap Farm); his grandfather Jamie Clarke held the seat in the 1980s and early 1990s (NC Newsline). Theme 'corruption' reflects the incumbent's ethics-driven withdrawal, not a stated Ager platform. Speech and specific proposals not found before budget ran out. Context (WRAL): seven of the eight seats Democrats flipped or might flip in NC went for Trump by double digits in 2024; state party chair Anderson Clayton cited gas prices and health-care cuts. Dec 21 pass: WLOS (Nov. 4) interview after his win: top focus is Helene recovery funding and the region's high cost of living; he plans to work across party lines. Quote is as WLOS printed it (the word 'lead' may be a transcription of 'lean'; left as printed).",
+   "searched": true
   },
   {
    "id": "house-nc-12",
@@ -1349,28 +1452,25 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://www.axios.com/local/raleigh/2026/11/05/nc-congress-election-barringer-brad-knott",
+    "date": "2026-11-05",
+    "quote": "whoever listens to the people and delivers solutions that will respond to their needs",
+    "quote_source": "https://www.axios.com/local/raleigh/2026/11/05/nc-congress-election-barringer-brad-knott"
    },
    "proposals": [
     {
-     "text": "Fully fund the Land and Water Conservation Fund.",
-     "source": "https://ballotpedia.org/Paul_Barringer"
+     "text": "Send the president a bill reversing the Medicaid cuts in the One Big Beautiful Bill Act and restoring Affordable Care Act subsidies.",
+     "source": "https://www.axios.com/local/raleigh/2026/11/05/nc-congress-election-barringer-brad-knott"
     },
     {
-     "text": "Expand re-entry programs to reduce repeat offending.",
-     "source": "https://ballotpedia.org/Paul_Barringer"
-    },
-    {
-     "text": "Simplify Medicaid administration and strengthen its oversight to lower health-care costs.",
-     "source": "https://ballotpedia.org/Paul_Barringer"
+     "text": "Have Congress reclaim its authority so the administration cannot wage war or impose tariffs without congressional consent.",
+     "source": "https://www.axios.com/local/raleigh/2026/11/05/nc-congress-election-barringer-brad-knott"
     }
    ],
    "themes": [
-    "health"
+    "health",
+    "process"
    ],
    "fit": "Beat first-term Republican Brad Knott by 7,652 votes (2.41 points), reversing a seat Republicans had flipped in 2024 (NC Newsline; Wikipedia).",
    "firsts": [],
@@ -1384,9 +1484,12 @@
     "https://www.wect.com/2026/11/24/north-carolina-state-board-certifies-midterm-results-with-2-races-still-under-recount/?outputType=amp",
     "https://www.wral.com/news/nccapitol/north-carolina-democrats-flip-republican-us-house-nc-midterm-november-2026/",
     "https://www.nhpr.org/2026-11-05/how-north-carolina-democrats-flipped-several-house-seats-in-historically-gop-districts",
-    "https://ballotpedia.org/Paul_Barringer"
+    "https://ballotpedia.org/Paul_Barringer",
+    "https://www.axios.com/local/raleigh/2026/11/05/nc-congress-election-barringer-brad-knott",
+    "https://www.wbur.org/hereandnow/2026/12/01/paul-barringer-north-carolina"
    ],
-   "notes": "The NC State Board of Elections unanimously certified the 2026 results on Nov. 24, 2026 (ABC11, WECT). Vote figures are from Wikipedia and match the unofficial margins NC Newsline reported on Nov. 10; the official canvass detail (er.ncsbe.gov) could not be read from this environment, so final certified totals may differ slightly. Barringer is a health-care consultant and attorney described as a moderate (NC Newsline). Libertarian Steven Swinton 4,479 (1.4%). Speech and specific proposals not found before budget ran out. Context (WRAL): seven of the eight seats Democrats flipped or might flip in NC went for Trump by double digits in 2024; state party chair Anderson Clayton cited gas prices and health-care cuts. Second pass (Dec 21): Proposals are from Barringer's Ballotpedia Candidate Connection survey and campaign-website text quoted on Ballotpedia (page still shows the March 3 primary). He describes himself as independent of party leadership and donors and lists a balanced budget, opposition to broad tariffs and a modernized legal immigration system as positions. No victory statement found."
+   "notes": "The NC State Board of Elections unanimously certified the 2026 results on Nov. 24, 2026 (ABC11, WECT). Vote figures are from Wikipedia and match the unofficial margins NC Newsline reported on Nov. 10; the official canvass detail (er.ncsbe.gov) could not be read from this environment, so final certified totals may differ slightly. Barringer is a health-care consultant and attorney described as a moderate (NC Newsline). Libertarian Steven Swinton 4,479 (1.4%). Speech and specific proposals not found before budget ran out. Context (WRAL): seven of the eight seats Democrats flipped or might flip in NC went for Trump by double digits in 2024; state party chair Anderson Clayton cited gas prices and health-care cuts. Second pass (Dec 21): Proposals are from Barringer's Ballotpedia Candidate Connection survey and campaign-website text quoted on Ballotpedia (page still shows the March 3 primary). He describes himself as independent of party leadership and donors and lists a balanced budget, opposition to broad tariffs and a modernized legal immigration system as positions. No victory statement found. Dec 21 pass: Post-result interview remarks in Axios Raleigh (Nov. 5, 2026), after AP called the race; the quote is his answer on what wins such districts. WBUR Here & Now (Dec. 1) aired an interview with him on moving from candidate to congressman; no transcript on the page. These two proposals add to the existing Ballotpedia ones.",
+   "searched": true
   },
   {
    "id": "house-nc-14",
@@ -1411,16 +1514,29 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://www.wsoctv.com/news/local/didnt-expect-it-gaston-county-gets-its-first-black-congresswoman-after-surprising-nc-14-election/WM6EZTWA5VGYFOKULSKHIMHBTQ/?outputType=amp",
+    "date": "2026-11-05",
+    "quote": "A lot of people underestimated this race",
+    "quote_source": "https://www.wsoctv.com/news/local/didnt-expect-it-gaston-county-gets-its-first-black-congresswoman-after-surprising-nc-14-election/WM6EZTWA5VGYFOKULSKHIMHBTQ/?outputType=amp"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Supports statehood for Washington, D.C.",
+     "source": "https://www.wfae.org/politics/2026-12-08/lakesha-womack-from-housing-insecure-to-the-u-s-house"
+    }
+   ],
+   "themes": [
+    "health",
+    "process"
+   ],
    "fit": "Beat first-term Republican Tim Moore, a former NC House Speaker, by 6,415 votes (2.22 points), reversing a seat Republicans flipped in 2024; NC Newsline called it a 'massive upset'. NHPR says the Republican won here by about 16 points in 2024.",
-   "firsts": [],
+   "firsts": [
+    {
+     "text": "First Black congresswoman from Gaston County (as reported by WSOC-TV)",
+     "source": "https://www.wsoctv.com/news/local/didnt-expect-it-gaston-county-gets-its-first-black-congresswoman-after-surprising-nc-14-election/WM6EZTWA5VGYFOKULSKHIMHBTQ/?outputType=amp"
+    }
+   ],
    "tier": 1,
    "profiled_on_site": false,
    "verification": "reported",
@@ -1430,9 +1546,12 @@
     "https://abc11.com/post/vote-2026-nc-midterm-election-results-certified-unanimously-state-board-elections/20075312/",
     "https://www.wect.com/2026/11/24/north-carolina-state-board-certifies-midterm-results-with-2-races-still-under-recount/?outputType=amp",
     "https://www.wral.com/news/nccapitol/north-carolina-democrats-flip-republican-us-house-nc-midterm-november-2026/",
-    "https://www.nhpr.org/2026-11-05/how-north-carolina-democrats-flipped-several-house-seats-in-historically-gop-districts"
+    "https://www.nhpr.org/2026-11-05/how-north-carolina-democrats-flipped-several-house-seats-in-historically-gop-districts",
+    "https://www.wsoctv.com/news/local/didnt-expect-it-gaston-county-gets-its-first-black-congresswoman-after-surprising-nc-14-election/WM6EZTWA5VGYFOKULSKHIMHBTQ/?outputType=amp",
+    "https://www.wfae.org/politics/2026-12-08/lakesha-womack-from-housing-insecure-to-the-u-s-house"
    ],
-   "notes": "The NC State Board of Elections unanimously certified the 2026 results on Nov. 24, 2026 (ABC11, WECT). Vote figures are from Wikipedia and match the unofficial margins NC Newsline reported on Nov. 10; the official canvass detail (er.ncsbe.gov) could not be read from this environment, so final certified totals may differ slightly. NC Newsline reports Womack ended the campaign with $4,792.77 cash on hand, that she and her son were once unhoused, and an outstanding 2019 felony charge over a late rental-car return; the page's sidebar shows a later headline that the Mecklenburg DA dismissed the charge (not read). Speech and specific proposals not found before budget ran out. Context (WRAL): seven of the eight seats Democrats flipped or might flip in NC went for Trump by double digits in 2024; state party chair Anderson Clayton cited gas prices and health-care cuts."
+   "notes": "The NC State Board of Elections unanimously certified the 2026 results on Nov. 24, 2026 (ABC11, WECT). Vote figures are from Wikipedia and match the unofficial margins NC Newsline reported on Nov. 10; the official canvass detail (er.ncsbe.gov) could not be read from this environment, so final certified totals may differ slightly. NC Newsline reports Womack ended the campaign with $4,792.77 cash on hand, that she and her son were once unhoused, and an outstanding 2019 felony charge over a late rental-car return; the page's sidebar shows a later headline that the Mecklenburg DA dismissed the charge (not read). Speech and specific proposals not found before budget ran out. Context (WRAL): seven of the eight seats Democrats flipped or might flip in NC went for Trump by double digits in 2024; state party chair Anderson Clayton cited gas prices and health-care cuts. Dec 21 pass: WSOC-TV (Nov 5) quotes her post-result; she said her top priority is making health care affordable and that Moore outspent her 34 to 1. WFAE profile (Dec 8) names no bills; it reports she may join the New Democrat Coalition, supports D.C. statehood and is wary of expanding the Supreme Court. The 'first' comes from WSOC's headline and refers to Gaston County, not the whole district.",
+   "searched": true
   },
   {
    "id": "senate-nc",
@@ -1521,7 +1640,8 @@
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_South_Carolina",
     "https://www.live5news.com/2026/11/04/lacore-claims-sc-01-victory-says-costa-honeycutt-conceded-race/"
    ],
-   "notes": "SC State Election Commission certified statewide results (ABC News 4, Nov. 16, 2026; SC Daily Gazette says certification was Wednesday, Nov. 11). The official results site (enr-scvotes.org) could not be read; district vote totals not obtained. WTOC shows Lacore at 49.7% when AP called it; Libertarian Bill Reese 1.6% (SC Daily Gazette). Lacore, a retired vice admiral who led the Navy Reserve, was removed from that post by Defense Secretary Pete Hegseth with no reason given (SC Daily Gazette). Lacore said Honeycutt's campaign emailed a concession; Honeycutt's campaign did not confirm it at the time. SC Daily Gazette reports no specific policy proposals; none found. Second pass (Dec 21): Live 5 News (Nov. 4) carries her morning-after statement, including: 'I am grateful and humbled by the Lowcountry's trust in me,' and that she will work with anyone serious about 'cleaning up Congress'. It reports no specific bills or policies; proposals still not found. Existing SC Daily Gazette quote kept."
+   "notes": "SC State Election Commission certified statewide results (ABC News 4, Nov. 16, 2026; SC Daily Gazette says certification was Wednesday, Nov. 11). The official results site (enr-scvotes.org) could not be read; district vote totals not obtained. WTOC shows Lacore at 49.7% when AP called it; Libertarian Bill Reese 1.6% (SC Daily Gazette). Lacore, a retired vice admiral who led the Navy Reserve, was removed from that post by Defense Secretary Pete Hegseth with no reason given (SC Daily Gazette). Lacore said Honeycutt's campaign emailed a concession; Honeycutt's campaign did not confirm it at the time. SC Daily Gazette reports no specific policy proposals; none found. Second pass (Dec 21): Live 5 News (Nov. 4) carries her morning-after statement, including: 'I am grateful and humbled by the Lowcountry's trust in me,' and that she will work with anyone serious about 'cleaning up Congress'. It reports no specific bills or policies; proposals still not found. Existing SC Daily Gazette quote kept. Dec 21 pass: Pass 3: looked for her platform. Ballotpedia refused the fetch; her Wikipedia article (stored copy read 21 Dec 2026) names no positions or proposals and does not show the campaign site address. No specific proposals found; victory remarks already on record.",
+   "searched": true
   },
   {
    "id": "house-sc-02",
@@ -1779,7 +1899,8 @@
     "https://abcnews4.com/news/local/2026-11-16-south-carolina-certifies-2026-election-results-with-more-than-2-million-votes-cast-early-voting",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_South_Carolina"
    ],
-   "notes": "SC State Election Commission certified statewide results (ABC News 4, Nov. 16, 2026; SC Daily Gazette says certification was Wednesday, Nov. 11). The official results site (enr-scvotes.org) could not be read; district vote totals not obtained. Winner per AP as reported by ABC News 4; nominees per Wikipedia."
+   "notes": "SC State Election Commission certified statewide results (ABC News 4, Nov. 16, 2026; SC Daily Gazette says certification was Wednesday, Nov. 11). The official results site (enr-scvotes.org) could not be read; district vote totals not obtained. Winner per AP as reported by ABC News 4; nominees per Wikipedia. Dec 21 pass: Official House site read (stored copy Dec. 9): home page lists no bills (links to a sponsored-bills page not opened) and no victory statement.",
+   "searched": true
   },
   {
    "id": "governor-sc",

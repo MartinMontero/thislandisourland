@@ -262,7 +262,8 @@
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Massachusetts",
     "https://www.foxnews.com/elections/2026/midterm-results/state/massachusetts"
    ],
-   "notes": "Figures from the Wikipedia results table (stored copy retrieved 2026-12-14); the page does not say whether they are certified. The AP call for this seat is confirmed on the Fox News/AP results page. Official Massachusetts results (electionstats.state.ma.us) could not be read in this session. No opponent on the ballot; write-ins took 5,245 votes (2.74%). Pressley's own vote count was not given in what was read."
+   "notes": "Figures from the Wikipedia results table (stored copy retrieved 2026-12-14); the page does not say whether they are certified. The AP call for this seat is confirmed on the Fox News/AP results page. Official Massachusetts results (electionstats.state.ma.us) could not be read in this session. No opponent on the ballot; write-ins took 5,245 votes (2.74%). Pressley's own vote count was not given in what was read. Dec 21 pass: Official House site read (stored copy Dec. 18): no bills listed by name; a Dec. 17 post mentions 'our Epstein files bill' without a name or number, so no proposal recorded. No victory statement found.",
+   "searched": true
   },
   {
    "id": "house-ma-08",
@@ -371,19 +372,40 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://www.wbur.org/news/2026/11/03/dan-koh-elected-congress-massachusetts",
+    "date": "2026-11-03",
+    "quote": "It's time to help people as much as Donald Trump has hurt people.",
+    "quote_source": "https://www.wbur.org/news/2026/11/03/dan-koh-elected-congress-massachusetts"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Support a version of Medicare for All.",
+     "source": "https://www.bostonglobe.com/2026/11/03/metro/koh-wins-sixth-district-house-asian-american/"
+    },
+    {
+     "text": "Abolish U.S. Immigration and Customs Enforcement.",
+     "source": "https://www.bostonglobe.com/2026/11/03/metro/koh-wins-sixth-district-house-asian-american/"
+    },
+    {
+     "text": "Ban stock trading by members of Congress.",
+     "source": "https://www.bostonglobe.com/2026/11/03/metro/koh-wins-sixth-district-house-asian-american/"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "health",
+    "immigration"
+   ],
    "fit": "Open Democratic seat: Seth Moulton left it to challenge Sen. Ed Markey in the Democratic primary (Markey won). Koh won a multi-candidate primary with 40.9% over Tram Nguyen (29.4%).",
    "firsts": [
     {
      "text": "First Asian American elected to Congress from Massachusetts (as reported by Wikipedia, citing an MSN article that could not be opened)",
      "source": "https://en.wikipedia.org/wiki/Dan_Koh"
+    },
+    {
+     "text": "First Asian American elected to represent Massachusetts in Congress (as reported in the AP projection quoted by the Boston Globe)",
+     "source": "https://www.bostonglobe.com/2026/11/03/metro/koh-wins-sixth-district-house-asian-american/"
     }
    ],
    "tier": 1,
@@ -392,9 +414,13 @@
    "sources": [
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Massachusetts",
     "https://www.foxnews.com/elections/2026/midterm-results/state/massachusetts",
-    "https://en.wikipedia.org/wiki/Dan_Koh"
+    "https://en.wikipedia.org/wiki/Dan_Koh",
+    "https://www.wbur.org/news/2026/11/03/dan-koh-elected-congress-massachusetts",
+    "https://www.bostonglobe.com/2026/11/03/metro/koh-wins-sixth-district-house-asian-american/",
+    "https://www.koreatimes.co.kr/world/20261104/koh-becomes-7th-korean-american-elected-to-us-congress-strickland-secures-4th-term"
    ],
-   "notes": "Figures from the Wikipedia results table (stored copy retrieved 2026-12-14); the page does not say whether they are certified. The AP call for this seat is confirmed on the Fox News/AP results page. Official Massachusetts results (electionstats.state.ma.us) could not be read in this session. Koh is a former chief of staff to Boston Mayor and later Labor Secretary Marty Walsh and a former Biden White House official; he lost the 2018 MA-3 primary to Lori Trahan by 145 votes (Wikipedia). Victory statement and campaign proposals not found in what was read; the session's search budget ran out before his campaign site could be found. The 'first' claim rests on Wikipedia and should be checked against the original article before publishing."
+   "notes": "Figures from the Wikipedia results table (stored copy retrieved 2026-12-14); the page does not say whether they are certified. The AP call for this seat is confirmed on the Fox News/AP results page. Official Massachusetts results (electionstats.state.ma.us) could not be read in this session. Koh is a former chief of staff to Boston Mayor and later Labor Secretary Marty Walsh and a former Biden White House official; he lost the 2018 MA-3 primary to Lori Trahan by 145 votes (Wikipedia). Victory statement and campaign proposals not found in what was read; the session's search budget ran out before his campaign site could be found. The 'first' claim rests on Wikipedia and should be checked against the original article before publishing. Dec 21 pass: Election-night victory speech at Olio in Peabody (Boston Globe; WBUR, Nov. 3, 2026). He also said: 'It's time we rig the system for working people.' Proposals are campaign positions the Globe lists, not pledges made in the speech. The 'first' rests on the AP projection wording in the Globe; Korea Times headline (not opened) says he is the 7th Korean American elected to Congress.",
+   "searched": true
   },
   {
    "id": "senate-ma",
@@ -532,13 +558,33 @@
    "special_circumstances": null,
    "speech": {
     "kind": "reported remarks",
-    "url": "https://www.bostonglobe.com/2026/11/04/metro/jack-reed-sheldon-whitehouse-secure-power-congress-ri/",
-    "date": "2026-11-03",
-    "quote": null,
-    "quote_source": null
+    "url": "https://www.newsfromthestates.com/article/rhode-islands-congressional-delegation-prepares-more-influence-washington",
+    "date": "2026-11-04",
+    "quote": "Our health care system in Rhode Island is dysfunctional at the moment",
+    "quote_source": "https://www.newsfromthestates.com/article/rhode-islands-congressional-delegation-prepares-more-influence-washington"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "As expected Armed Services chair, lead a broad committee review of the administration's military operations in Iran and their wider consequences.",
+     "source": "https://www.newsfromthestates.com/article/rhode-islands-congressional-delegation-prepares-more-influence-washington"
+    },
+    {
+     "text": "Examine the administration's actions in the Caribbean, including attacks on civilian vessels.",
+     "source": "https://www.newsfromthestates.com/article/rhode-islands-congressional-delegation-prepares-more-influence-washington"
+    },
+    {
+     "text": "Scrutinize officials' financial ties to private industry, including their stock purchases.",
+     "source": "https://www.newsfromthestates.com/article/rhode-islands-congressional-delegation-prepares-more-influence-washington"
+    },
+    {
+     "text": "Move quickly to restore enhanced Affordable Care Act tax credits and replace federal Medicaid cuts.",
+     "source": "https://www.newsfromthestates.com/article/rhode-islands-congressional-delegation-prepares-more-influence-washington"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "health"
+   ],
    "fit": "Incumbent Democrat won a sixth term; with Democrats taking the Senate, the Boston Globe reports he is expected to chair the Senate Armed Services Committee again.",
    "firsts": [],
    "tier": 1,
@@ -547,9 +593,12 @@
    "sources": [
     "https://www.foxnews.com/elections/2026/midterm-results/state/rhode-island",
     "https://bostonglobe.com/2026/11/03/metro/ri-election-representatives-amo-magaziner-senator-reed-whitehouse",
-    "https://www.bostonglobe.com/2026/11/04/metro/jack-reed-sheldon-whitehouse-secure-power-congress-ri/"
+    "https://www.bostonglobe.com/2026/11/04/metro/jack-reed-sheldon-whitehouse-secure-power-congress-ri/",
+    "https://www.newsfromthestates.com/article/rhode-islands-congressional-delegation-prepares-more-influence-washington",
+    "https://www.newsfromthestates.com/node/436298"
    ],
-   "notes": "AP figures at 100% reporting on the Fox News results page; not certified. Independent Michael Bahry 13,563 (3.76%). Reed spoke at a post-election gathering in Providence on Nov. 3 (Globe photo caption), but neither Globe article quotes him. No specific next-term proposals found."
+   "notes": "AP figures at 100% reporting on the Fox News results page; not certified. Independent Michael Bahry 13,563 (3.76%). Reed spoke at a post-election gathering in Providence on Nov. 3 (Globe photo caption), but neither Globe article quotes him. No specific next-term proposals found. Dec 21 pass: Pass 3: Rhode Island Current (via News From The States, Nov 4) phone interview after the election: Reed expects to chair Armed Services again 'pending a formal vote' and listed oversight and health-care priorities. The Nov 3 win story (node/436298) has no direct quote. A reed.senate.gov 'Reed Statement on Election Results' appeared in search but was not read (may be an older year).",
+   "searched": true
   },
   {
    "id": "house-ri-01",
@@ -580,8 +629,16 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Co-sponsored the LIFT AI Act with Rep. Tom Kean Jr., which passed the House and would help teachers build lessons on the safe and responsible use of AI.",
+     "source": "https://amo.house.gov/press-release/amo-kean-secure-house-passage-of-bipartisan-bill-to-empower-teachers-and-students-to-safely-engage-with-ai-in-the-classroom"
+    }
+   ],
+   "themes": [
+    "schools",
+    "tech"
+   ],
    "fit": "Safe Democratic seat held by the incumbent.",
    "firsts": [],
    "tier": 2,
@@ -589,9 +646,11 @@
    "verification": "reported",
    "sources": [
     "https://www.foxnews.com/elections/2026/midterm-results/state/rhode-island",
-    "https://bostonglobe.com/2026/11/03/metro/ri-election-representatives-amo-magaziner-senator-reed-whitehouse"
+    "https://bostonglobe.com/2026/11/03/metro/ri-election-representatives-amo-magaziner-senator-reed-whitehouse",
+    "https://amo.house.gov/"
    ],
-   "notes": "AP figures at 100% reporting on the Fox News results page; not certified. Independent Pedro DeSouza 6,212 (3.80%). Victory statement and priorities not found in what was read."
+   "notes": "AP figures at 100% reporting on the Fox News results page; not certified. Independent Pedro DeSouza 6,212 (3.80%). Victory statement and priorities not found in what was read. Dec 21 pass: Boston Globe election-night story read: no Amo quotes or plans. Official House site also read (stored copy Dec. 15): the AI literacy bill; no victory statement.",
+   "searched": true
   },
   {
    "id": "house-ri-02",
@@ -863,10 +922,10 @@
    "special_circumstances": "Ranked choice: no candidate passed 50% of all ballots in round 1 (LePage 49.9%), so the state ran a ranked-choice count (summary report dated Nov. 12); LePage won the final round. Dunlap conceded Nov. 5.",
    "speech": {
     "kind": "reported remarks",
-    "url": "https://www.bangordailynews.com/2026/11/05/news/maine-election-2026-matt-dunlap-concedes-2nd-district-race/",
+    "url": "https://foxnews.com/politics/former-gop-governor-heads-capitol-hill-before-election-count-complete-already-work",
     "date": "2026-11-04",
-    "quote": null,
-    "quote_source": null
+    "quote": "People know me and people trust me and know what I'll say, I'll do",
+    "quote_source": "https://foxnews.com/politics/former-gop-governor-heads-capitol-hill-before-election-count-complete-already-work"
    },
    "proposals": [
     {
@@ -904,9 +963,11 @@
     "https://news.ballotpedia.org/2026/11/15/paul-lepage-r-defeats-matthew-dunlap-d-flipping-maines-2nd-congressional-district/",
     "https://www.nhpr.org/2026-11-12/paul-lepage-officially-secures-republicans-lone-congressional-seat-in-new-england",
     "https://www.bangordailynews.com/2026/11/05/news/maine-election-2026-matt-dunlap-concedes-2nd-district-race/",
-    "https://lepageforcongress.com/"
+    "https://lepageforcongress.com/",
+    "https://foxnews.com/politics/former-gop-governor-heads-capitol-hill-before-election-count-complete-already-work"
    ],
-   "notes": "Totals are the certified figures as reported by Maine Morning Star (republished by News From The States, Nov. 23, 2026). The Secretary of State's result files could not be opened in this session. Percentages computed here from the reported candidate totals. First-round (FairVote, from Secretary of State data Nov. 5): LePage 170,263 (49.9% of ballots, 50.8% of ballots with a first choice), Dunlap 164,845 (48.3%), 6,017 blank first choices. LePage is a former two-term governor (2011-2019). He declared victory on the afternoon of Nov. 4 at the Sea Dog in Bangor (Bangor Daily News; NHPR calls it a press conference), before the race was called; neither outlet quotes his remarks. His adviser Brent Littlefield said he 'looks forward to working for all of the people of Maine's 2nd District' (adviser's words, not LePage's). He secured the seat after the ranked-choice count in Augusta; no exact quote found. He will be the only Republican member of Congress from New England. Proposals not found in what was read. Second pass (Dec 21): Proposals from his campaign site's issues section (no bills named). The site carries no post-election statement. Bangor Daily News (Nov. 5) and Maine Morning Star via News From The States (Nov. 23) were read and quote no words of LePage's own; BDN confirms he declared victory at the Sea Dog in Bangor on Nov. 4. Ballotpedia's page (stored copy) has no 2026 campaign themes."
+   "notes": "Totals are the certified figures as reported by Maine Morning Star (republished by News From The States, Nov. 23, 2026). The Secretary of State's result files could not be opened in this session. Percentages computed here from the reported candidate totals. First-round (FairVote, from Secretary of State data Nov. 5): LePage 170,263 (49.9% of ballots, 50.8% of ballots with a first choice), Dunlap 164,845 (48.3%), 6,017 blank first choices. LePage is a former two-term governor (2011-2019). He declared victory on the afternoon of Nov. 4 at the Sea Dog in Bangor (Bangor Daily News; NHPR calls it a press conference), before the race was called; neither outlet quotes his remarks. His adviser Brent Littlefield said he 'looks forward to working for all of the people of Maine's 2nd District' (adviser's words, not LePage's). He secured the seat after the ranked-choice count in Augusta; no exact quote found. He will be the only Republican member of Congress from New England. Proposals not found in what was read. Second pass (Dec 21): Proposals from his campaign site's issues section (no bills named). The site carries no post-election statement. Bangor Daily News (Nov. 5) and Maine Morning Star via News From The States (Nov. 23) were read and quote no words of LePage's own; BDN confirms he declared victory at the Sea Dog in Bangor on Nov. 4. Ballotpedia's page (stored copy) has no 2026 campaign themes. Dec 21 pass: Fox News (published Nov. 9) quotes his Nov. 4 interview in Bangor after he declared victory: he hopes to work with Democrats who have 'commonsense' and said Republicans and non-DSA Democrats must work together. No new specific proposals.",
+   "searched": true
   },
   {
    "id": "senate-nh",
@@ -1036,26 +1097,31 @@
    "special_circumstances": null,
    "speech": {
     "kind": "reported remarks",
-    "url": "https://bostonglobe.com/2026/11/03/metro/nh-house-election-stefany-shaheen-anthony-dilorenzo-cd1/",
-    "date": "2026-11-03",
-    "quote": null,
-    "quote_source": null
+    "url": "https://www.nhpr.org/nh-news/2026-11-05/congresswoman-elect-stefany-shaheen-cd1-democrat-priorities-first-term-in-congress",
+    "date": "2026-11-05",
+    "quote": "bring down the price of gas and home heating oil",
+    "quote_source": "https://www.nhpr.org/nh-news/2026-11-05/congresswoman-elect-stefany-shaheen-cd1-democrat-priorities-first-term-in-congress"
    },
    "proposals": [
     {
-     "text": "Work in Congress to limit President Trump's tariffs.",
-     "source": "https://bostonglobe.com/2026/11/03/metro/nh-house-election-stefany-shaheen-anthony-dilorenzo-cd1/"
+     "text": "Set stiff criminal penalties for a president who personally profits from the office.",
+     "source": "https://www.nhpr.org/nh-news/2026-11-05/congresswoman-elect-stefany-shaheen-cd1-democrat-priorities-first-term-in-congress"
     },
     {
-     "text": "Protect women's reproductive health care.",
-     "source": "https://bostonglobe.com/2026/11/03/metro/nh-house-election-stefany-shaheen-anthony-dilorenzo-cd1/"
+     "text": "Ban stock trading by members of Congress as part of an ethics package.",
+     "source": "https://www.nhpr.org/nh-news/2026-11-05/congresswoman-elect-stefany-shaheen-cd1-democrat-priorities-first-term-in-congress"
     },
     {
-     "text": "Reverse congressional Republican cuts to Medicaid and health care for children, seniors and veterans, which she says pay for tax breaks for billionaires.",
-     "source": "https://news.ballotpedia.org/2026/11/05/stefany-shaheen-defeated-anthony-dilorenzo-in-the-general-election-for-new-hampshires-1st-congressional-district/"
+     "text": "Expand Affordable Care Act tax credits and roll back the Medicaid cuts.",
+     "source": "https://www.nhpr.org/nh-news/2026-11-05/congresswoman-elect-stefany-shaheen-cd1-democrat-priorities-first-term-in-congress"
+    },
+    {
+     "text": "Use Congress's power over war funding to cut off money for the Iran war from day one.",
+     "source": "https://www.nhpr.org/nh-news/2026-11-05/congresswoman-elect-stefany-shaheen-cd1-democrat-priorities-first-term-in-congress"
     }
    ],
    "themes": [
+    "corruption",
     "cost",
     "health",
     "oligarchy"
@@ -1069,9 +1135,11 @@
     "https://www.foxnews.com/elections/2026/midterm-results/state/new-hampshire",
     "https://bostonglobe.com/2026/11/03/metro/nh-house-election-stefany-shaheen-anthony-dilorenzo-cd1/",
     "https://news.ballotpedia.org/2026/11/05/stefany-shaheen-defeated-anthony-dilorenzo-in-the-general-election-for-new-hampshires-1st-congressional-district/",
-    "https://www.bostonglobe.com/2026/11/03/metro/new-hampshire-election-pappas-shaheen-goodlander-ayotte/"
+    "https://www.bostonglobe.com/2026/11/03/metro/new-hampshire-election-pappas-shaheen-goodlander-ayotte/",
+    "https://www.nhpr.org/nh-news/2026-11-05/congresswoman-elect-stefany-shaheen-cd1-democrat-priorities-first-term-in-congress"
    ],
-   "notes": "AP figures at 99% reporting on the Fox News results page; not certified. AP called the race 9:20 p.m. Nov. 3. Victory remarks at the Puritan Backroom, Manchester, are paraphrased in the Boston Globe (help end the Iran war, rein in tariffs, address costs, protect reproductive health care); no exact quote found. She is the daughter of retiring Sen. Jeanne Shaheen. Primary: Shaheen 36.9%, Maura Sullivan 34.7%, Carleigh Beriont 22.5% (Wikipedia)."
+   "notes": "AP figures at 99% reporting on the Fox News results page; not certified. AP called the race 9:20 p.m. Nov. 3. Victory remarks at the Puritan Backroom, Manchester, are paraphrased in the Boston Globe (help end the Iran war, rein in tariffs, address costs, protect reproductive health care); no exact quote found. She is the daughter of retiring Sen. Jeanne Shaheen. Primary: Shaheen 36.9%, Maura Sullivan 34.7%, Carleigh Beriont 22.5% (Wikipedia). Dec 21 pass: NHPR (Nov. 5) interview with the congresswoman-elect on first-term priorities; she also said she will push for Medicare for All and work to reverse tariffs. The quote is a fragment of her sentence on ending the Iran war. The Boston Globe election-night paraphrase is already on record; these proposals add to the three there.",
+   "searched": true
   },
   {
    "id": "house-nh-02",
@@ -1198,13 +1266,22 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://www.vermontpublic.org/local-news/2026-11-03/u-s-rep-becca-balint-wins-reelection",
+    "date": "2026-11-03",
+    "quote": "I'm going to continue to do what you have sent me there to do",
+    "quote_source": "https://www.vermontpublic.org/local-news/2026-11-03/u-s-rep-becca-balint-wins-reelection"
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Reintroduced the Stop Comstock Act, which would repeal an old federal law that she says could be used to impose a national abortion ban.",
+     "source": "https://balint.house.gov/news/documentsingle.aspx?DocumentID=471"
+    },
+    {
+     "text": "Introduced the Combating Loneliness Act with Rep. Paul Tonko to address social isolation.",
+     "source": "https://balint.house.gov/news/documentsingle.aspx?DocumentID=901"
+    }
+   ],
    "themes": [],
    "fit": "Safe Democratic at-large seat held by the incumbent; AP called it at 7:41 p.m.",
    "firsts": [],
@@ -1213,9 +1290,11 @@
    "verification": "reported",
    "sources": [
     "https://www.foxnews.com/elections/2026/midterm-results/state/vermont",
-    "https://www.vermontpublic.org/local-news/2026-11-03/u-s-rep-becca-balint-wins-reelection"
+    "https://www.vermontpublic.org/local-news/2026-11-03/u-s-rep-becca-balint-wins-reelection",
+    "https://balint.house.gov/"
    ],
-   "notes": "AP figures at 100% reporting on the Fox News results page; not certified. Four independents took 1.43% or less each. Victory statement and stated priorities: not searched (budget)."
+   "notes": "AP figures at 100% reporting on the Fox News results page; not certified. Four independents took 1.43% or less each. Victory statement and stated priorities: not searched (budget). Dec 21 pass: Vermont Public (Nov. 3) quotes her at the Vermont Democrats watch party in Burlington: she will keep holding powerful people accountable and work for economic equality. The article names no bills or pledges. Official House site also read (stored copy Dec. 18): bills from it.",
+   "searched": true
   },
   {
    "id": "house-la-01",
@@ -1372,8 +1451,15 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the Working Families Living Wage Act with Reps. Clyburn and Thompson (Dec. 9, 2026), which would raise the federal minimum wage to $25 an hour within two years and raise the tipped wage to $7.34.",
+     "source": "https://troycarter.house.gov/media/press-releases/congressmen-carter-clyburn-thompson-introduce-working-families-living-wage-act"
+    }
+   ],
+   "themes": [
+    "cost"
+   ],
    "fit": "Held by the Democratic incumbent; after the 2026 redraw it is Louisiana's lone Black-majority district (Louisiana Illuminator).",
    "firsts": [],
    "tier": 2,
@@ -1381,9 +1467,11 @@
    "verification": "reported",
    "sources": [
     "https://www.foxnews.com/elections/2026/midterm-results/state/louisiana",
-    "https://lailluminator.com/2026/12/12/firment-miguez/"
+    "https://lailluminator.com/2026/12/12/firment-miguez/",
+    "https://troycarter.house.gov/"
    ],
-   "notes": "Louisiana held open ('jungle') House primaries on Nov. 3 after Gov. Jeff Landry postponed the spring party primaries following Louisiana v. Callais; a majority wins outright. The Louisiana Illuminator reports the incumbent 'easily retained' the seat on Nov. 3; vote totals not obtained before the fetch budget ran out. AP called the seat for Carter (Fox News results page), but vote totals were not shown there."
+   "notes": "Louisiana held open ('jungle') House primaries on Nov. 3 after Gov. Jeff Landry postponed the spring party primaries following Louisiana v. Callais; a majority wins outright. The Louisiana Illuminator reports the incumbent 'easily retained' the seat on Nov. 3; vote totals not obtained before the fetch budget ran out. AP called the seat for Carter (Fox News results page), but vote totals were not shown there. Dec 21 pass: Official House site read (stored copy Dec. 11). No victory statement found; no news search spent on this seat.",
+   "searched": true
   },
   {
    "id": "house-la-05",
@@ -1444,7 +1532,8 @@
     "https://www.wbrz.com/news/firment-wins-congressional-seat-in-contest-against-fellow-state-representative/",
     "https://en.wikipedia.org/wiki/Gabe_Firment"
    ],
-   "notes": "Percentages are AP figures with more than 95% counted (Roll Call); certified totals not obtained. Nov. 3 open primary (nine candidates, per political.org): Moore 40,796 (17.9%), Firment 39,131 (17.2%); Republicans combined about 63%. Firment is a state representative from Pollock; Moore a state representative from Monroe. Moore outraised Firment from Oct. 15 to Nov. 22 (about $2.5M vs $455K). No victory quote or platform found in the articles read. Second pass (Dec 21): Proposals are general pledges from his campaign site (no bills named); the site has no post-runoff statement. WBRZ (Dec. 12, Monroe dateline) reports his runoff win over Democrat Pat Moore with no quotes from him; it says Trump endorsed both Republicans in that night's two Louisiana runoffs and that Moore raised $1 million after the primary. Wikipedia (citing AP) gives Firment 58% in the Dec. 12 runoff; he entered the race July 1, 2026 after Julia Letlow ran for Senate."
+   "notes": "Percentages are AP figures with more than 95% counted (Roll Call); certified totals not obtained. Nov. 3 open primary (nine candidates, per political.org): Moore 40,796 (17.9%), Firment 39,131 (17.2%); Republicans combined about 63%. Firment is a state representative from Pollock; Moore a state representative from Monroe. Moore outraised Firment from Oct. 15 to Nov. 22 (about $2.5M vs $455K). No victory quote or platform found in the articles read. Second pass (Dec 21): Proposals are general pledges from his campaign site (no bills named); the site has no post-runoff statement. WBRZ (Dec. 12, Monroe dateline) reports his runoff win over Democrat Pat Moore with no quotes from him; it says Trump endorsed both Republicans in that night's two Louisiana runoffs and that Moore raised $1 million after the primary. Wikipedia (citing AP) gives Firment 58% in the Dec. 12 runoff; he entered the race July 1, 2026 after Julia Letlow ran for Senate. Dec 21 pass: Searched again for a post-runoff statement. WWNO (Dec. 12) reports the result, his background and fundraising but no quotes or plans. Earlier passes read Roll Call, Louisiana Illuminator, political.org, WBRZ and his campaign site with the same result.",
+   "searched": true
   },
   {
    "id": "house-la-06",
@@ -1487,9 +1576,12 @@
    "sources": [
     "https://rollcall.com/2026/12/12/louisiana-republicans-runoff-elections-miguez-firment",
     "https://lailluminator.com/2026/12/12/firment-miguez/",
-    "https://political.org/2026/12/12/republican-blake-miguez-wins-louisianas-6th-district-runoff-over-democrat-chauna-banks-closing-out-the-2026-house-races/"
+    "https://political.org/2026/12/12/republican-blake-miguez-wins-louisianas-6th-district-runoff-over-democrat-chauna-banks-closing-out-the-2026-house-races/",
+    "https://www.wafb.com/2026/12/13/blake-miguez-wins-louisianas-6th-congressional-district-runoff/",
+    "https://www.wwno.org/2026-12-12/state-sen-blake-miguez-wins-6th-congressional-district-runoff"
    ],
-   "notes": "Percentages are AP figures with more than 95% counted (Roll Call); certified totals not obtained. Source conflict: political.org reports unofficial final counts of Miguez 63,660 (57.02%) to Banks 47,987 (42.98%). On Nov. 3 Banks led Miguez by 628 votes of more than 262,000; Republicans combined took 57%. Political.org says Trump carried the redrawn district by 32 points and that the new map eliminated one of Louisiana's two majority-Black districts. Miguez is a state senator and Louisiana Freedom Caucus member backed by the Club for Growth; the Club's president said he ran on affordability, ending corruption and banning insider trading, but no statement in Miguez's own words was found, so no proposals are listed."
+   "notes": "Percentages are AP figures with more than 95% counted (Roll Call); certified totals not obtained. Source conflict: political.org reports unofficial final counts of Miguez 63,660 (57.02%) to Banks 47,987 (42.98%). On Nov. 3 Banks led Miguez by 628 votes of more than 262,000; Republicans combined took 57%. Political.org says Trump carried the redrawn district by 32 points and that the new map eliminated one of Louisiana's two majority-Black districts. Miguez is a state senator and Louisiana Freedom Caucus member backed by the Club for Growth; the Club's president said he ran on affordability, ending corruption and banning insider trading, but no statement in Miguez's own words was found, so no proposals are listed. Dec 21 pass: Pass 3: read WAFB, WWNO and Fox News runoff-night stories (12 Dec 2026); none quotes Miguez or reports a statement or specific congressional proposals. Fox notes he filed 18 firearm-related bills in the state Legislature (past record, not a federal proposal). Searched, none found.",
+   "searched": true
   },
   {
    "id": "senate-la",
@@ -1818,7 +1910,8 @@
     "https://www.fox5dc.com/news/2026-midterm-elections-washington-dc-us-delegate-race-live-results",
     "https://wamu.org/story/26/06/18/dc-robert-white-delegate-to-congress/"
    ],
-   "notes": "Winner rests on Wikipedia only (stored copy 2026-11-30 lists White as 'Elected in 2026', taking office Jan. 3, 2027); no vote totals found. The D.C. Board of Elections results page needs JavaScript and could not be read, and the FOX 5 DC live-results page showed no figures. General-election opponents: Denise Rosado (R) and Kymone Freeman (D.C. Statehood Green); which one finished second is unknown, so runner_up is null. Victory statement and proposals not found; a WAMU interview (June 18, 2026) on his plans for the office could not be read in full. Norton's withdrawal followed an October 2025 fraud incident (Wikipedia)."
+   "notes": "Winner rests on Wikipedia only (stored copy 2026-11-30 lists White as 'Elected in 2026', taking office Jan. 3, 2027); no vote totals found. The D.C. Board of Elections results page needs JavaScript and could not be read, and the FOX 5 DC live-results page showed no figures. General-election opponents: Denise Rosado (R) and Kymone Freeman (D.C. Statehood Green); which one finished second is unknown, so runner_up is null. Victory statement and proposals not found; a WAMU interview (June 18, 2026) on his plans for the office could not be read in full. Norton's withdrawal followed an October 2025 fraud incident (Wikipedia). Dec 21 pass: Searched for his general-election statement. WJLA (Nov. 3) reports the AP call for White but carries no quotes, plans, runner-up or vote share. Other results were June primary stories. WAMU's June 18 interview page was read again; only its headline quote ('We have to build national momentum') was available, from before the general election, so not used.",
+   "searched": true
   }
  ],
  "gaps": [

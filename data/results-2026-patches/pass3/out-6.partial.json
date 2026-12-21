@@ -1,0 +1,464 @@
+[
+ {
+  "id": "senate-de",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://www.newsfromthestates.com/node/436737",
+   "date": "2026-11-03",
+   "quote": "I almost cannot believe how good the news is",
+   "quote_source": "https://www.newsfromthestates.com/node/436737"
+  },
+  "add_sources": [
+   "https://www.newsfromthestates.com/node/436737",
+   "https://whyy.org/articles/election-2026-delaware-us-senate-coons-katz/"
+  ],
+  "note": "Pass 3: News From The States (Nov. 4, 2026, 'Democrats sweep statewide elected seats; Republicans search for answers') quotes Coons at his election-night watch party. WHYY (Nov. 3, 2026) carries a longer excerpt of his speech about the president and reports his stated top priorities as raising wages, protecting residents from threats abroad and at home, and rooting out corruption in Washington; those are general and were not added as proposals. Existing proposals from his priorities page kept."
+ },
+ {
+  "id": "senate-id",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Sponsored aquifer recharge legislation to give Idaho's local water leaders more ability to carry out recharge projects; the Senate passed it on Dec. 17, 2026.",
+    "source": "https://www.risch.senate.gov/public/index.cfm/pressreleases"
+   },
+   {
+    "text": "Backed the Mining Regulatory Clarity Act to advance production of critical minerals; his office says it was signed into law in a Dec. 2026 package.",
+    "source": "https://www.risch.senate.gov/public/index.cfm/pressreleases"
+   },
+   {
+    "text": "Backed the CLEAN Act (Committing Leases for Energy Access Now) to advance geothermal energy production; his office says it was signed into law in the same package.",
+    "source": "https://www.risch.senate.gov/public/index.cfm/pressreleases"
+   },
+   {
+    "text": "Pushed the Major Richard Star Take Care of America's Veterans Act, which secures funding for the Pocatello State Veterans Home; it passed the Senate unanimously.",
+    "source": "https://www.risch.senate.gov/public/index.cfm/pressreleases"
+   }
+  ],
+  "add_sources": [
+   "https://www.risch.senate.gov/public/index.cfm/pressreleases"
+  ],
+  "note": "Pass 3: Idaho Capital Sun (Nov. 3, 2026) re-read; Risch's emailed statement names no plans. Proposals from his Senate press-release list (read Dec. 21, 2026), which carries no post-election statement. Existing East Idaho News quote kept."
+ },
+ {
+  "id": "governor-ne",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://www.newsfromthestates.com/node/436731",
+   "date": "2026-11-03",
+   "quote": "You chose a leader, not a politician, and I will never forget that trust",
+   "quote_source": "https://www.newsfromthestates.com/node/436731"
+  },
+  "proposals": [
+   {
+    "text": "Find a solution to Nebraska's property tax burden in his second term, which he named as a top priority on election night.",
+    "source": "https://www.newsfromthestates.com/node/436731"
+   },
+   {
+    "text": "Keep the state budget balanced.",
+    "source": "https://www.newsfromthestates.com/node/436731"
+   }
+  ],
+  "themes": [
+   "cost"
+  ],
+  "add_sources": [
+   "https://www.newsfromthestates.com/node/436731"
+  ],
+  "note": "Pass 3: Nebraska Examiner via News From The States ('Nebraska Gov. Jim Pillen wins reelection', Nov. 4, 2026) quotes his election-night speech in Lincoln; AP called the race just before 2 a.m. Nov. 4. He named his priorities as 'kids, taxes, agriculture and values' and gave no further policy detail, so the two proposals are general. MyNorthwest/AP story read; no quotes."
+ },
+ {
+  "id": "senate-sd",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://www.dakotanewsnow.com/2026/11/05/south-dakota-republicans-talk-working-with-democrats-after-midterm-blue-wave/",
+   "date": "2026-11-04",
+   "quote": "We will work together with our Democratic colleagues",
+   "quote_source": "https://www.dakotanewsnow.com/2026/11/05/south-dakota-republicans-talk-working-with-democrats-after-midterm-blue-wave/"
+  },
+  "proposals": [
+   {
+    "text": "Introduced the NIST Nest of AI Expertise Act with Sen. Mark Warner (D-Va.), which would expand public and private sector collaboration on artificial intelligence (Dec. 15, 2026).",
+    "source": "https://www.rounds.senate.gov/newsroom/press-releases"
+   },
+   {
+    "text": "Introduced the Artificial Intelligence Security and Threat Information Sharing Act with Sen. Tina Smith (D-Minn.) to strengthen the security of American AI technology (Dec. 11, 2026).",
+    "source": "https://www.rounds.senate.gov/newsroom/press-releases"
+   },
+   {
+    "text": "Sponsored the RANCH Act with Sen. Amy Klobuchar (D-Minn.), which aims to help rebuild the U.S. cattle herd.",
+    "source": "https://www.rounds.senate.gov/newsroom/press-releases"
+   },
+   {
+    "text": "Sponsored the Robotics Supply Chain Improvement Act with Sen. John Hickenlooper (D-Colo.) to boost U.S. robotics manufacturing.",
+    "source": "https://www.rounds.senate.gov/newsroom/press-releases"
+   }
+  ],
+  "themes": [
+   "tech"
+  ],
+  "add_sources": [
+   "https://www.dakotanewsnow.com/2026/11/05/south-dakota-republicans-talk-working-with-democrats-after-midterm-blue-wave/",
+   "https://www.rounds.senate.gov/newsroom/press-releases"
+  ],
+  "note": "Pass 3: Dakota News Now (Nov. 4, 2026, 6:45 p.m. CST) quotes Rounds the day after the election on working with Democrats under divided government; no formal victory speech text found. Proposals from his Senate press-release list (stored copy Dec. 16, 2026); several bill names are cut off on that page. Most of his recent bills are bipartisan and about AI and technology."
+ },
+ {
+  "id": "house-ca-01",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Raise the dam at Coyote Valley as part of the response to the Potter Valley water problem (said at an Oct. 6, 2026 Ukiah forum).",
+    "source": "https://mendovoice.com/2026/11/mcguire-wins-congress-seat-carrying-inland-mendocino-with-63/"
+   },
+   {
+    "text": "Seek a four-basin water agreement bringing Lake, Mendocino, Humboldt and Sonoma counties to the table.",
+    "source": "https://mendovoice.com/2026/11/mcguire-wins-congress-seat-carrying-inland-mendocino-with-63/"
+   },
+   {
+    "text": "Pursue health care coverage for all Americans (his general-election ballot statement).",
+    "source": "https://www.tehama.gov/wp-content/uploads/2026/08/McGuire-Tehama-SOQ-General-2026-Final.pdf"
+   },
+   {
+    "text": "Require wealthy individuals and corporations to pay more in taxes (his general-election ballot statement).",
+    "source": "https://www.tehama.gov/wp-content/uploads/2026/08/McGuire-Tehama-SOQ-General-2026-Final.pdf"
+   }
+  ],
+  "themes": [
+   "health",
+   "cost"
+  ],
+  "add_sources": [
+   "https://www.tehama.gov/wp-content/uploads/2026/08/McGuire-Tehama-SOQ-General-2026-Final.pdf"
+  ],
+  "note": "Pass 3: Mendocino Voice (Nov. 5, 2026) read; it carries no post-result words from McGuire, only pre-election forum remarks on water, used here as proposals. His general-election candidate statement (Tehama County, Aug. 2026) read for two further pledges; it also pledges to hold ICE accountable and protect voting rights. Existing KRCR quote kept."
+ },
+ {
+  "id": "house-ia-02",
+  "searched": true,
+  "speech": {
+   "kind": "written statement",
+   "url": "https://www.newsfromthestates.com/node/436597",
+   "date": "2026-11-03",
+   "quote": "I'm excited to get to work and fight for affordable healthcare, groceries, gas",
+   "quote_source": "https://www.newsfromthestates.com/node/436597"
+  },
+  "proposals": [
+   {
+    "text": "Push Congress to pass a new farm bill now; her issues page says farmers 'cannot wait another decade' but does not say what it should contain.",
+    "source": "https://www.lindsayforiowa.com/issues"
+   },
+   {
+    "text": "Back federal action to give parents, not technology companies, control over children's screens; no specific bill is named.",
+    "source": "https://www.lindsayforiowa.com/issues"
+   }
+  ],
+  "themes": [
+   "cost",
+   "health",
+   "tech"
+  ],
+  "add_sources": [
+   "https://www.newsfromthestates.com/node/436597",
+   "https://lindsayforiowa.com/",
+   "https://www.lindsayforiowa.com/issues",
+   "https://www.kttc.com/2026/11/04/lindsay-james-takes-iowas-2nd-congressional-district-race/"
+  ],
+  "note": "Pass 3: Iowa Capital Dispatch via News From The States ('Democrat Lindsay James wins Iowa's 2nd Congressional District seat', Nov. 4, 2026, 12:35 a.m. ET) quotes her statement; she closed with 'Let's go fix the road.' KTTC (Nov. 3) has no quotes. Ballotpedia lists no 2026 themes. Her campaign home page has no post-election message; her issues page names goals (cost of living, health care, ending D.C. corruption, getting money out of politics) but few concrete proposals, so the two listed are the most specific found."
+ },
+ {
+  "id": "house-mo-02",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://www.stlpr.org/government-politics-issues/2026-11-03/wellman-topples-wagner-represent-missouris-2nd-congressional-district",
+   "date": "2026-11-03",
+   "quote": "This is truly a revolt, a revolt against the status quo.",
+   "quote_source": "https://www.stlpr.org/government-politics-issues/2026-11-03/wellman-topples-wagner-represent-missouris-2nd-congressional-district"
+  },
+  "proposals": [
+   {
+    "text": "Raise the federal minimum wage and pass paid family leave and equal pay measures.",
+    "source": "https://www.stlpr.org/government-politics-issues/2026-11-03/wellman-topples-wagner-represent-missouris-2nd-congressional-district"
+   },
+   {
+    "text": "Restore the Affordable Care Act subsidies and address Medicaid cuts, with universal coverage as a longer-term goal.",
+    "source": "https://www.stlpr.org/government-politics-issues/2026-11-03/wellman-topples-wagner-represent-missouris-2nd-congressional-district"
+   },
+   {
+    "text": "Require congressional approval for military action, such as the war with Iran.",
+    "source": "https://www.stlpr.org/government-politics-issues/2026-11-03/wellman-topples-wagner-represent-missouris-2nd-congressional-district"
+   }
+  ],
+  "themes": [
+   "cost",
+   "health",
+   "process"
+  ],
+  "add_sources": [
+   "https://www.stlpr.org/government-politics-issues/2026-11-03/wellman-topples-wagner-represent-missouris-2nd-congressional-district"
+  ],
+  "note": "Pass 3: St. Louis Public Radio (Nov. 3, 2026, 10:16 p.m. CST) quotes Wellman's election-night speech and summarizes his platform; proposals are the article's summary of his positions, in my words."
+ },
+ {
+  "id": "house-oh-10",
+  "searched": true,
+  "add_sources": [
+   "https://ballotpedia.org/Kristina_Knickerbocker"
+  ],
+  "note": "Pass 3: Ballotpedia read; her candidate survey names issue areas (health care, veterans, criminal justice, AI and tech regulation, labor, anti-corruption) and calls for legislation to lower costs, but names no specific bill or policy, and the page lists no campaign website. Cleveland 19's Nov. 4 live page does not mention her. No specific proposals found; existing quote kept."
+ },
+ {
+  "id": "house-tx-32",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Add a citizenship question to the 2030 census and support voter ID requirements (campaign website as summarized by Ballotpedia).",
+    "source": "https://ballotpedia.org/Jace_Yarbrough"
+   },
+   {
+    "text": "Push for national reciprocity for concealed-carry permits and repeal of the National Firearms Act.",
+    "source": "https://ballotpedia.org/Jace_Yarbrough"
+   },
+   {
+    "text": "Back the administration's mass deportation effort, finish the border wall and end 'catch-and-release'.",
+    "source": "https://ballotpedia.org/Jace_Yarbrough"
+   }
+  ],
+  "themes": [
+   "immigration",
+   "process"
+  ],
+  "add_sources": [
+   "https://www.aljazeera.com/news/2026/11/6/why-one-republican-won-a-redrawn-texas-district-despite-blue-tsunami",
+   "https://ballotpedia.org/Jace_Yarbrough",
+   "https://dallasexpress.com/state/colin-allred-dallas-pastor-frederick-haynes-win-house-races-cbs-projects/"
+  ],
+  "note": "Pass 3: Al Jazeera (Nov. 6, 2026, 'Why one Republican won a redrawn Texas district despite blue tsunami') covers his win over Dan Barrios but quotes no words from him; it reports he shifted to lowering prices in the general election. Proposals from Ballotpedia's summary of his campaign website (Feb. 2026) and candidate survey; no bill names. Source conflict from earlier note resolved: PBS NewsHour (May 27, 2026) reports Julie Johnson lost the District 33 Democratic runoff to Colin Allred. No victory statement found."
+ },
+ {
+  "id": "house-ca-34",
+  "searched": true,
+  "speech": {
+   "kind": "written statement",
+   "url": "https://truthout.org/articles/aipac-funded-house-dem-loses-to-dsa-backed-challenger-in-california/",
+   "date": "2026-11-04",
+   "quote": "Los Angeles doesn't belong to AIPAC, Los Angeles doesn't belong to Crypto or Big AI",
+   "quote_source": "https://truthout.org/articles/aipac-funded-house-dem-loses-to-dsa-backed-challenger-in-california/"
+  },
+  "proposals": [
+   {
+    "text": "Pass Medicare for All.",
+    "source": "https://www.foxla.com/news/california-house-district-34-angela-gonzales-torres-projected-winner"
+   },
+   {
+    "text": "Raise taxes on billionaires to make Los Angeles more affordable.",
+    "source": "https://www.foxla.com/news/california-house-district-34-angela-gonzales-torres-projected-winner"
+   },
+   {
+    "text": "Abolish Immigration and Customs Enforcement (ICE).",
+    "source": "https://truthout.org/articles/aipac-funded-house-dem-loses-to-dsa-backed-challenger-in-california/"
+   },
+   {
+    "text": "Make a large public investment in climate response and resilience for affected communities.",
+    "source": "https://www.foxla.com/news/california-house-district-34-angela-gonzales-torres-projected-winner"
+   }
+  ],
+  "themes": [
+   "left",
+   "health",
+   "oligarchy",
+   "immigration",
+   "corruption"
+  ],
+  "add_sources": [
+   "https://truthout.org/articles/aipac-funded-house-dem-loses-to-dsa-backed-challenger-in-california/",
+   "https://www.foxla.com/news/california-house-district-34-angela-gonzales-torres-projected-winner",
+   "https://news.ballotpedia.org/2026/11/08/angela-gonzales-torres-d-defeated-incumbent-jimmy-gomez-d-in-the-general-election-to-represent-californias-34th-congressional-district/"
+  ],
+  "note": "Pass 3: Truthout (Nov. 5, 2026) quotes her post-victory statement on X; the date of the X post is not given, so 2026-11-04 is approximate (the race was called after election night). FOX 11 LA (Nov. 4, 2026) reports her platform; she is described as a democratic socialist endorsed by DSA, one of at least six DSA-endorsed winners (Truthout). She refused AIPAC money and ran against crypto and AI industry influence. No 'first' reported."
+ },
+ {
+  "id": "house-fl-16",
+  "searched": true,
+  "speech": {
+   "kind": "written statement",
+   "url": "https://www.mysuncoast.com/2026/11/04/gruters-declares-victory-floridas-16th-congressional-district-race/",
+   "date": "2026-11-04",
+   "quote": "Whether you voted for me or someone else, nobody will work harder to earn your trust",
+   "quote_source": "https://www.mysuncoast.com/2026/11/04/gruters-declares-victory-floridas-16th-congressional-district-race/"
+  },
+  "themes": [
+   "cost",
+   "immigration"
+  ],
+  "add_sources": [
+   "https://www.mysuncoast.com/2026/11/04/gruters-declares-victory-floridas-16th-congressional-district-race/",
+   "https://www.wusf.org/politics-issues/2026-11-03/2026-manatee-election-results-sydney-gruters-wins-congressional-district-16"
+  ],
+  "note": "Pass 3: WUSF (Nov. 3, 2026, 9:08 p.m.) covers her victory party in Sarasota, where she thanked President Trump and Gov. DeSantis, and gives the result as 51% to 47% for Kelly Kirschner (no raw counts). ABC7/mysuncoast (Nov. 4, 2026) quotes her written statement, which names general aims (infrastructure that keeps pace with growth, clean water, safe neighborhoods, help with rising costs). WUSF says her campaign site listed border security, lowering costs and veterans' benefits, and that she skipped debates and voter-guide questionnaires. No specific proposals found."
+ },
+ {
+  "id": "house-ga-13",
+  "searched": true,
+  "add_sources": [
+   "https://www.wabe.org/meet-georgias-4-new-members-of-congress/",
+   "https://www.wabe.org/blair-wins-race-to-finish-late-georgia-congressmans-term/",
+   "https://www.foxnews.com/politics/microbiologist-one-step-closer-winning-late-democrats-seat-after-surviving-crowded-dem-primary"
+  ],
+  "note": "Pass 3: Source conflict resolved: WABE (Aug. 26, 2026) reports Everton Blair won the Aug. 25 special election to finish the late Rep. David Scott's term (about 53% to 47% over Marcye Scott) and 'will not be on the November ballot'; Clark, who won the May 19 primary with nearly 60%, did not run in the special. WABE also reports Blair as the third Black openly gay man elected to Congress and the first from a Southern state. So the seat is held by Blair until Clark's full term starts. WABE's 'Meet Georgia's 4 new members of Congress' (Nov. 4, 2026) and Fox News (May 20, 2026) carry no quotes or proposals from Clark; she is a state representative and microbiologist. No victory statement or proposals found."
+ },
+ {
+  "id": "house-il-09",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Raise the federal minimum wage to $17 an hour and index it to inflation, and pass the PRO Act.",
+    "source": "https://ballotpedia.org/Daniel_Biss"
+   },
+   {
+    "text": "Put a wealth tax on billionaires and tax capital gains over $1 million at the same rates as wages.",
+    "source": "https://ballotpedia.org/Daniel_Biss"
+   },
+   {
+    "text": "Cap child care costs at 7% of family income and cap credit card interest rates.",
+    "source": "https://ballotpedia.org/Daniel_Biss"
+   },
+   {
+    "text": "Ban stock trading by members of Congress and take no corporate PAC money.",
+    "source": "https://ballotpedia.org/Daniel_Biss"
+   }
+  ],
+  "themes": [
+   "left",
+   "oligarchy",
+   "cost",
+   "corruption"
+  ],
+  "add_sources": [
+   "https://ballotpedia.org/Daniel_Biss",
+   "https://www.npr.org/2026/03/17/nx-s1-5751169/illinois-primary-ninth-district-daniel-biss-kat-abughazaleh"
+  ],
+  "note": "Pass 3: One search found only March 2026 primary coverage; no general-election victory remarks found. NPR (Mar. 17, 2026) gives no specific proposals. Proposals from Ballotpedia's summary of his 2026 House platform (stored copy, date unknown); it lists many more, including abolishing ICE, a Polluter Pays climate superfund, the No Kings Act and an 18-year term limit for Supreme Court justices. Ballotpedia's summary also lists repealing the Second Amendment; that item was not checked against his own campaign site (danielbiss.com, inferred from an email domain) and should be verified before use."
+ },
+ {
+  "id": "house-mn-02",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://www.mprnews.org/story/2026/11/04/minnesota-2nd-district-progressive-matt-little-washington",
+   "date": "2026-11-03",
+   "quote": "They said, 'You're a little too progressive. You can't win this.' But we won this thing!",
+   "quote_source": "https://www.mprnews.org/story/2026/11/04/minnesota-2nd-district-progressive-matt-little-washington"
+  },
+  "add_sources": [
+   "https://www.mprnews.org/story/2026/11/04/minnesota-2nd-district-progressive-matt-little-washington"
+  ],
+  "note": "Pass 3: MPR News ('Minnesota's 2nd District sends a progressive to Washington', Nov. 4, 2026) quotes him at his victory party. It also lists further positions: hold federal agents accountable for the January shootings of Alex Pretti and Renee Good, automatic budget cuts for Homeland Security agencies that defy federal court orders, end military aid to Israel, and bar data center companies from signing non-disclosure agreements with local governments. Existing proposals kept."
+ },
+ {
+  "id": "house-tx-09",
+  "searched": true,
+  "add_sources": [
+   "https://www.aljazeera.com/news/2026/11/6/why-one-republican-won-a-redrawn-texas-district-despite-blue-tsunami"
+  ],
+  "note": "Pass 3: Al Jazeera (Nov. 6, 2026) reports her near-58% win over Alex Mealer and quotes her, but from an interview before the election about Spanish-language outreach, so it is not a victory statement. She named no specific proposals there. Her Ballotpedia page could not be fetched (client error). No victory statement or proposals found."
+ },
+ {
+  "id": "house-tx-33",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Ban members of Congress from trading individual stocks (a post shown on his campaign site).",
+    "source": "https://colinallred.com/"
+   }
+  ],
+  "themes": [
+   "corruption",
+   "cost"
+  ],
+  "add_sources": [
+   "https://www.pbs.org/newshour/politics/colin-allred-wins-texas-primary-to-get-his-old-house-seat-back",
+   "https://dallasexpress.com/state/colin-allred-dallas-pastor-frederick-haynes-win-house-races-cbs-projects/",
+   "https://colinallred.com/"
+  ],
+  "note": "Pass 3: Prior service confirmed: Dallas Express (Nov. 3, 2026) says he represented Texas' 32nd District from 2019 to 2025 and lost the 2024 Senate race to Ted Cruz; PBS NewsHour (May 27, 2026) reports he beat Rep. Julie Johnson in the May 26 District 33 Democratic runoff. So new_member is true only for this seat; he is a returning member of Congress. Dallas Express carries no quotes from him. His campaign home page (stored copy Dec. 21, 2026) still shows runoff material, no post-election message; its stated aims are lowering costs and stopping corruption. Ballotpedia's stored copy is out of date. No victory statement found."
+ },
+ {
+  "id": "house-mn-06",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://www.fox9.com/news/rep-emmer-midterms-iran-war-republican-agenda-nov-24-2026",
+   "date": "2026-11-24",
+   "quote": "We did not listen to the American people",
+   "quote_source": "https://www.fox9.com/news/rep-emmer-midterms-iran-war-republican-agenda-nov-24-2026"
+  },
+  "proposals": [
+   {
+    "text": "Sponsored the Anti-CBDC Surveillance State Act and reintroduced legislation he describes as protecting Americans' financial privacy (March 2025 releases); his House page does not describe the bill further.",
+    "source": "https://emmer.house.gov/press-releases"
+   }
+  ],
+  "themes": [
+   "tech"
+  ],
+  "add_sources": [
+   "https://www.fox9.com/news/rep-emmer-midterms-iran-war-republican-agenda-nov-24-2026",
+   "https://www.mprnews.org/story/2026/11/04/republican-rep-tom-emmer-wins-reelection",
+   "https://emmer.house.gov/press-releases"
+  ],
+  "note": "Pass 3: The quote is from a FOX 9 interview aired Nov. 24, 2026, about why Republicans lost ground, not an election-night speech. A FOX 9 video titled 'Rep. Tom Emmer gives victory speech after winning the 6th Congressional District' (https://www.fox9.com/video/509263) was found by search but not opened. MPR News (Nov. 4, 2026) confirms the DFL opponent as Doug Chapin and quotes no words from Emmer; a CBS Minnesota search result headline names Jeanne Hendricks as his opponent, so check which is right (MPR read; CBS not opened). His House press page (stored copy) shows only early-2025 releases; in the interview he named no bills."
+ },
+ {
+  "id": "house-oh-03",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the bipartisan HOME for Foster Youth Act (Housing Opportunities for Moving to Empowerment) in June 2026 to help young people leaving foster care find stable housing.",
+    "source": "https://beatty.house.gov/media-center/press-releases"
+   },
+   {
+    "text": "Introduced a bipartisan bill in July 2026 so that students working toward aviation degrees can get financial aid that reflects the true cost of that training.",
+    "source": "https://beatty.house.gov/media-center/press-releases"
+   }
+  ],
+  "themes": [
+   "cost",
+   "schools"
+  ],
+  "add_sources": [
+   "https://beatty.house.gov/media-center/press-releases"
+  ],
+  "note": "Pass 3: Her House press-release list (stored copy Dec. 11, 2026) shows nothing after Aug. 25, 2026 and no election statement. The 'wins sixth term' item on her House site is a 2022 article, not 2026. Cleveland 19's Nov. 4 live page does not mention her. No 2026 victory statement found."
+ },
+ {
+  "id": "house-oh-11",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Joined more than 200 House Democrats in December 2026 urging immediate action to stop SNAP food-aid costs from being shifted onto states.",
+    "source": "https://shontelbrown.house.gov/media/press-releases"
+   },
+   {
+    "text": "Cosponsored the Major Richard Star Act (H.R. 2102), which would stop the clawback of retirement pay from combat-injured veterans, and signed the discharge petition that forced the House vote; it passed in November 2026.",
+    "source": "https://shontelbrown.house.gov/media/press-releases"
+   },
+   {
+    "text": "Says she will run the House Agriculture Committee, which she was elected to chair on Dec. 10, 2026, with a focus on affordability and accountability; she voted for the 2026 Farm Bill.",
+    "source": "https://shontelbrown.house.gov/media/press-releases"
+   }
+  ],
+  "themes": [
+   "cost"
+  ],
+  "add_sources": [
+   "https://shontelbrown.house.gov/media/press-releases",
+   "https://www.news5cleveland.com/news/local-news/shontel-brown-wins-continues-to-represent-ohios-11th-congressional-district-unofficial-results-show"
+  ],
+  "note": "Pass 3: News 5 Cleveland (Nov. 3, 2026) and Cleveland 19's live page carry no post-result words from Brown. Her House press-release list (stored copy Dec. 20, 2026) has no re-election statement; it shows her elected chair of the House Agriculture Committee on Dec. 10, 2026 (release title: 'Brown Elected House Ag Chair'), worth adding to fit. No victory quote found."
+ }
+]

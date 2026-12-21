@@ -64,7 +64,8 @@
     "https://www.multistate.us/elections/results/arizona-2026",
     "https://kjzz.org/elections/2026-11-23/arizonas-leaders-certify-midterm-results-counties-dont-claim-fraud"
    ],
-   "notes": "Percentages are KTAR's as of Wednesday morning Nov 4 (lead of nearly 278,000 votes). Source conflict: KJZZ had Hobbs at 'nearly 57%' and Biggs 41.6% at the AP call (1:25 a.m. MST Nov 4); MultiState reports a margin of about 13 points. Decision Desk HQ and CBS projected the win Tuesday night. No certified vote totals were retrieved; Arizona certified its canvass Nov 23. Other candidates: Risa Lombardo (Green), Teri Hourihan (No Labels) per Ballotpedia News. Running mate: former Mesa Mayor John Giles. KOLD reports she named the cost of groceries, housing, gas and prescriptions as voters' top priorities, but the articles retrieved give no specific second-term proposals, so proposals is empty. Her 60-year legislative-majority claim is her own statement in the speech (KOLD); not independently checked."
+   "notes": "Percentages are KTAR's as of Wednesday morning Nov 4 (lead of nearly 278,000 votes). Source conflict: KJZZ had Hobbs at 'nearly 57%' and Biggs 41.6% at the AP call (1:25 a.m. MST Nov 4); MultiState reports a margin of about 13 points. Decision Desk HQ and CBS projected the win Tuesday night. No certified vote totals were retrieved; Arizona certified its canvass Nov 23. Other candidates: Risa Lombardo (Green), Teri Hourihan (No Labels) per Ballotpedia News. Running mate: former Mesa Mayor John Giles. KOLD reports she named the cost of groceries, housing, gas and prescriptions as voters' top priorities, but the articles retrieved give no specific second-term proposals, so proposals is empty. Her 60-year legislative-majority claim is her own statement in the speech (KOLD); not independently checked. Dec 21 pass: Pass 3: azfamily (Nov 4) read: quotes her X post of Nov 4 morning ('Arizona, thank you for trusting me to serve you for four more years.') and says she would discuss what comes next at a celebration; no second-term plans or pledges named. Existing KOLD quote kept. Proposals: searched, none specific found.",
+   "searched": true
   },
   {
    "id": "house-az-01",
@@ -89,11 +90,11 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://www.kjzz.org/elections/2026-11-05/democrat-amish-shah-wins-arizona-congressional-district-1-seat-over-jay-feely-elex",
+    "date": "2026-11-03",
+    "quote": "I pledge to be a representative whether or not they voted for me.",
+    "quote_source": "https://www.kjzz.org/elections/2026-11-05/democrat-amish-shah-wins-arizona-congressional-district-1-seat-over-jay-feely-elex"
    },
    "proposals": [
     {
@@ -109,15 +110,16 @@
      "source": "https://www.amishforarizona.com/issues"
     },
     {
-     "text": "Codify Roe v. Wade, and act against dark money and partisan gerrymandering.",
-     "source": "https://www.amishforarizona.com/issues"
+     "text": "Press the Pentagon for a full plan and options to end the war in Iran, and limit the president's war-making authority.",
+     "source": "https://www.azfamily.com/2026/11/05/arizona-cd1-goes-blue-amish-shah-defeats-jay-feely/"
     }
    ],
    "themes": [
+    "corruption",
     "cost",
     "health",
-    "tech",
-    "corruption"
+    "process",
+    "tech"
    ],
    "fit": "An open Republican seat in metro Phoenix that flipped to Democrats; Arizona's delegation moved from 6-3 Republican to 5-4 Democratic.",
    "firsts": [],
@@ -129,9 +131,12 @@
     "https://ktar.com/arizona-politics-news/election/arizona-elections-2026-congressional-results",
     "https://kjzz.org/elections/2026-11-23/arizonas-leaders-certify-midterm-results-counties-dont-claim-fraud",
     "https://www.amishforarizona.com/issues",
-    "https://en.wikipedia.org/wiki/Amish_Shah"
+    "https://en.wikipedia.org/wiki/Amish_Shah",
+    "https://www.kjzz.org/elections/2026-11-05/democrat-amish-shah-wins-arizona-congressional-district-1-seat-over-jay-feely-elex",
+    "https://www.azfamily.com/2026/11/05/arizona-cd1-goes-blue-amish-shah-defeats-jay-feely/"
    ],
-   "notes": "Vote counts from the Wikipedia district page (stored copy retrieved 2026-12-14), which does not cite the official canvass for its tables. Arizona's state canvass was certified Nov 23, 2026 (KJZZ). Percentages match KTAR's AP-based final tally (as of Nov 9, 11:15 a.m. MST, page updated Nov 11) to within 0.1 point. The official Arizona canvass PDF could not be fetched, so these are marked unofficial. Open seat: Schweikert ran for governor and lost the GOP primary to Andy Biggs (Wikipedia governor page). Shah, an emergency physician and former state representative (2019-2024), won the July 21 Democratic primary with 39.4% over DCCC-backed Marlene Galán-Woods (34.4%) (Wikipedia). No victory speech or statement was found in the sources retrieved; his campaign issues page carried no post-election statement. Searches ran out before a dedicated search could be made."
+   "notes": "Vote counts from the Wikipedia district page (stored copy retrieved 2026-12-14), which does not cite the official canvass for its tables. Arizona's state canvass was certified Nov 23, 2026 (KJZZ). Percentages match KTAR's AP-based final tally (as of Nov 9, 11:15 a.m. MST, page updated Nov 11) to within 0.1 point. The official Arizona canvass PDF could not be fetched, so these are marked unofficial. Open seat: Schweikert ran for governor and lost the GOP primary to Andy Biggs (Wikipedia governor page). Shah, an emergency physician and former state representative (2019-2024), won the July 21 Democratic primary with 39.4% over DCCC-backed Marlene Galán-Woods (34.4%) (Wikipedia). No victory speech or statement was found in the sources retrieved; his campaign issues page carried no post-election statement. Searches ran out before a dedicated search could be made. Dec 21 pass: Quote from his election-night watch party remarks (Nov 3) as quoted by KJZZ; KJZZ also quotes a Nov 4 campaign statement ('Now it's time to get to work'). Iran-war proposal from a Nov 6 Good Morning Arizona interview reported by AZFamily. The fourth earlier proposal (codify Roe, dark money, gerrymandering) is still backed by amishforarizona.com/issues and can be kept; it was swapped out here only to stay within four. Campaign home page carried no post-election message.",
+   "searched": true
   },
   {
    "id": "house-az-02",
@@ -205,8 +210,24 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the bipartisan IRAN Act (Internet Reach and Access Now Act) with Rep. Claudia Tenney in October 2026, which would expand U.S. help for Iranians to reach the open internet and get around censorship and shutdowns.",
+     "source": "https://ansari.house.gov/media/press-releases"
+    },
+    {
+     "text": "Sponsored the bipartisan Billion Dollar Boondoggle Act, which requires reporting on taxpayer-funded federal projects that run far over budget or behind schedule; her office says it became law in October 2026.",
+     "source": "https://ansari.house.gov/media/press-releases"
+    },
+    {
+     "text": "With Rep. Ro Khanna, demanded that the government funding bill include a ban on offensive military operations in Iran (November 2026).",
+     "source": "https://ansari.house.gov/media/press-releases"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "tech"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -215,9 +236,11 @@
    "sources": [
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Arizona",
     "https://ktar.com/arizona-politics-news/election/arizona-elections-2026-congressional-results",
-    "https://kjzz.org/elections/2026-11-23/arizonas-leaders-certify-midterm-results-counties-dont-claim-fraud"
+    "https://kjzz.org/elections/2026-11-23/arizonas-leaders-certify-midterm-results-counties-dont-claim-fraud",
+    "https://ansari.house.gov/media/press-releases"
    ],
-   "notes": "Vote counts from the Wikipedia district page (stored copy retrieved 2026-12-14), which does not cite the official canvass for its tables. Arizona's state canvass was certified Nov 23, 2026 (KJZZ). Percentages match KTAR's AP-based final tally (as of Nov 9, 11:15 a.m. MST, page updated Nov 11) to within 0.1 point. The official Arizona canvass PDF could not be fetched, so these are marked unofficial. No Republican on the general-election ballot; KTAR lists David Redkey (Green) at 5.2%."
+   "notes": "Vote counts from the Wikipedia district page (stored copy retrieved 2026-12-14), which does not cite the official canvass for its tables. Arizona's state canvass was certified Nov 23, 2026 (KJZZ). Percentages match KTAR's AP-based final tally (as of Nov 9, 11:15 a.m. MST, page updated Nov 11) to within 0.1 point. The official Arizona canvass PDF could not be fetched, so these are marked unofficial. No Republican on the general-election ballot; KTAR lists David Redkey (Green) at 5.2%. Dec 21 pass: Pass 3: proposals from the first page of her House press releases (Oct-Dec 2026). No release about her re-election and no victory statement found; no search spent on this race, which had no Republican on the ballot.",
+   "searched": true
   },
   {
    "id": "house-az-04",
@@ -260,7 +283,8 @@
     "https://ktar.com/arizona-politics-news/election/arizona-elections-2026-congressional-results",
     "https://kjzz.org/elections/2026-11-23/arizonas-leaders-certify-midterm-results-counties-dont-claim-fraud"
    ],
-   "notes": "Vote counts from the Wikipedia district page (stored copy retrieved 2026-12-14), which does not cite the official canvass for its tables. Arizona's state canvass was certified Nov 23, 2026 (KJZZ). Percentages match KTAR's AP-based final tally (as of Nov 9, 11:15 a.m. MST, page updated Nov 11) to within 0.1 point. The official Arizona canvass PDF could not be fetched, so these are marked unofficial. Stanton beat Kai Newkirk 62.3% to 37.7% in the Democratic primary (Wikipedia). KTAR gives 62.2% / 35.2%."
+   "notes": "Vote counts from the Wikipedia district page (stored copy retrieved 2026-12-14), which does not cite the official canvass for its tables. Arizona's state canvass was certified Nov 23, 2026 (KJZZ). Percentages match KTAR's AP-based final tally (as of Nov 9, 11:15 a.m. MST, page updated Nov 11) to within 0.1 point. The official Arizona canvass PDF could not be fetched, so these are marked unofficial. Stanton beat Kai Newkirk 62.3% to 37.7% in the Democratic primary (Wikipedia). KTAR gives 62.2% / 35.2%. Dec 21 pass: Official House site read (stored copy Dec. 4): only a count of bills, a statement on the permitting bill BAAJA (not shown as sponsor) and Dec. 1 releases; no victory statement.",
+   "searched": true
   },
   {
    "id": "house-az-05",
@@ -302,9 +326,11 @@
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Arizona",
     "https://ktar.com/arizona-politics-news/election/arizona-elections-2026-congressional-results",
     "https://kjzz.org/elections/2026-11-23/arizonas-leaders-certify-midterm-results-counties-dont-claim-fraud",
-    "https://en.wikipedia.org/wiki/Mark_Lamb_(sheriff)"
+    "https://en.wikipedia.org/wiki/Mark_Lamb_(sheriff)",
+    "https://www.kjzz.org/elections/2026-11-06/lamb-survives-the-blue-wave-with-a-victory-in-arizonas-cd5-elex"
    ],
-   "notes": "Vote counts from the Wikipedia district page (stored copy retrieved 2026-12-14), which does not cite the official canvass for its tables. Arizona's state canvass was certified Nov 23, 2026 (KJZZ). Percentages match KTAR's AP-based final tally (as of Nov 9, 11:15 a.m. MST, page updated Nov 11) to within 0.1 point. The official Arizona canvass PDF could not be fetched, so these are marked unofficial. Open seat: Biggs ran for governor. Lamb won the GOP primary 58.7% to 41.3% over Daniel Keenan (Wikipedia). Lamb is a former Pinal County sheriff (2017-2024) who finished second to Kari Lake in the 2024 GOP Senate primary; endorsed by Donald Trump and Turning Point USA (Wikipedia, citing Politico). Wikipedia gives his primary share as 58.5% (Politico text) or 58.4% (table), versus 58.7% on the district page. It also reports June 2026 allegations of sexually explicit messages, which his campaign called baseless; the Pinal County Attorney's Office found no evidence of criminal conduct. Wikipedia summarises his platform as faith, family, freedom and gun rights; no specific proposals or victory remarks were found (the Arizona Republic article was blocked)."
+   "notes": "Vote counts from the Wikipedia district page (stored copy retrieved 2026-12-14), which does not cite the official canvass for its tables. Arizona's state canvass was certified Nov 23, 2026 (KJZZ). Percentages match KTAR's AP-based final tally (as of Nov 9, 11:15 a.m. MST, page updated Nov 11) to within 0.1 point. The official Arizona canvass PDF could not be fetched, so these are marked unofficial. Open seat: Biggs ran for governor. Lamb won the GOP primary 58.7% to 41.3% over Daniel Keenan (Wikipedia). Lamb is a former Pinal County sheriff (2017-2024) who finished second to Kari Lake in the 2024 GOP Senate primary; endorsed by Donald Trump and Turning Point USA (Wikipedia, citing Politico). Wikipedia gives his primary share as 58.5% (Politico text) or 58.4% (table), versus 58.7% on the district page. It also reports June 2026 allegations of sexually explicit messages, which his campaign called baseless; the Pinal County Attorney's Office found no evidence of criminal conduct. Wikipedia summarises his platform as faith, family, freedom and gun rights; no specific proposals or victory remarks were found (the Arizona Republic article was blocked). Dec 21 pass: Searched, none found. KJZZ (Nov. 6, 2026; AP called the race shortly after 9 a.m. that Friday) has no post-victory statement and says his campaign centred on family values. Fox News (July primary story) quotes only an undated campaign video. No specific proposals found.",
+   "searched": true
   },
   {
    "id": "house-az-06",
@@ -330,31 +356,20 @@
    "special_circumstances": null,
    "speech": {
     "kind": "reported remarks",
-    "url": "https://fox10phoenix.com/news/2026-election-early-results-show-blue-tsunami-arizona",
+    "url": "https://www.kjzz.org/elections/2026-11-05/mendoza-ousts-ciscomani-in-arizonas-cd6-expanding-the-democratic-majority-in-congress-elex",
     "date": "2026-11-03",
-    "quote": null,
-    "quote_source": null
+    "quote": "I don't take that responsibility lightly.",
+    "quote_source": "https://www.kjzz.org/elections/2026-11-05/mendoza-ousts-ciscomani-in-arizonas-cd6-expanding-the-democratic-majority-in-congress-elex"
    },
    "proposals": [
     {
-     "text": "Crack down on price gouging and stop unfair price gaps in rural communities.",
-     "source": "https://www.joannamendoza.com/issues/mendoza-lower-costs-and-protecting-seniors/"
-    },
-    {
-     "text": "Modernize the Child Tax Credit.",
-     "source": "https://www.joannamendoza.com/issues/mendoza-lower-costs-and-protecting-seniors/"
-    },
-    {
-     "text": "Oppose any cuts to Social Security benefits and look at ways to increase them.",
-     "source": "https://www.joannamendoza.com/issues/mendoza-lower-costs-and-protecting-seniors/"
-    },
-    {
-     "text": "Oppose tariffs she calls reckless.",
-     "source": "https://www.joannamendoza.com/issues/mendoza-lower-costs-and-protecting-seniors/"
+     "text": "Work to restore SNAP food assistance and Medicaid services that were cut, as reported by KJZZ after her win.",
+     "source": "https://www.kjzz.org/elections/2026-11-05/mendoza-ousts-ciscomani-in-arizonas-cd6-expanding-the-democratic-majority-in-congress-elex"
     }
    ],
    "themes": [
-    "cost"
+    "cost",
+    "health"
    ],
    "fit": "A Democratic challenger unseated a Republican incumbent in the Tucson-area swing district, one of two Arizona flips.",
    "firsts": [],
@@ -366,9 +381,11 @@
     "https://ktar.com/arizona-politics-news/election/arizona-elections-2026-congressional-results",
     "https://kjzz.org/elections/2026-11-23/arizonas-leaders-certify-midterm-results-counties-dont-claim-fraud",
     "https://www.joannamendoza.com/",
-    "https://www.joannamendoza.com/issues/mendoza-lower-costs-and-protecting-seniors/"
+    "https://www.joannamendoza.com/issues/mendoza-lower-costs-and-protecting-seniors/",
+    "https://www.kjzz.org/elections/2026-11-05/mendoza-ousts-ciscomani-in-arizonas-cd6-expanding-the-democratic-majority-in-congress-elex"
    ],
-   "notes": "Vote counts from the Wikipedia district page (stored copy retrieved 2026-12-14), which does not cite the official canvass for its tables. Arizona's state canvass was certified Nov 23, 2026 (KJZZ). Percentages match KTAR's AP-based final tally (as of Nov 9, 11:15 a.m. MST, page updated Nov 11) to within 0.1 point. The official Arizona canvass PDF could not be fetched, so these are marked unofficial. Defeated the Republican incumbent. KTAR gives 52.9% / 44.9%. Mendoza was unopposed in the Democratic primary and had raised $7.35 million by July 1 (Wikipedia district page); she is a former veterans services representative for Rep. Tom O'Halleran. She declared victory on election night before any projection (FOX 10, updated Nov 4, 8:40 a.m.), but no text or video of her remarks was found. No campaign-site proposals were found: no Wikipedia biography exists and the search budget ran out before her campaign site could be located. Second pass (Dec 21): Proposals from her campaign's cost-of-living issue page (stored copy Dec 19, 2026). The homepage pledges to work with anyone, Democrat, Republican or independent, and to tackle the cost of food, gas, housing and child care. Other issue pages (health care, jobs, border and immigration, water and energy, oversight and corruption, veterans, national security) were not read; the oversight page was refused by the fetch budget. Ballotpedia has no 2026 campaign themes for her. Victory remarks text still not found."
+   "notes": "Vote counts from the Wikipedia district page (stored copy retrieved 2026-12-14), which does not cite the official canvass for its tables. Arizona's state canvass was certified Nov 23, 2026 (KJZZ). Percentages match KTAR's AP-based final tally (as of Nov 9, 11:15 a.m. MST, page updated Nov 11) to within 0.1 point. The official Arizona canvass PDF could not be fetched, so these are marked unofficial. Defeated the Republican incumbent. KTAR gives 52.9% / 44.9%. Mendoza was unopposed in the Democratic primary and had raised $7.35 million by July 1 (Wikipedia district page); she is a former veterans services representative for Rep. Tom O'Halleran. She declared victory on election night before any projection (FOX 10, updated Nov 4, 8:40 a.m.), but no text or video of her remarks was found. No campaign-site proposals were found: no Wikipedia biography exists and the search budget ran out before her campaign site could be located. Second pass (Dec 21): Proposals from her campaign's cost-of-living issue page (stored copy Dec 19, 2026). The homepage pledges to work with anyone, Democrat, Republican or independent, and to tackle the cost of food, gas, housing and child care. Other issue pages (health care, jobs, border and immigration, water and energy, oversight and corruption, veterans, national security) were not read; the oversight page was refused by the fetch budget. Ballotpedia has no 2026 campaign themes for her. Victory remarks text still not found. Dec 21 pass: Pass 3: KJZZ (Nov 5, 'Mendoza ousts Ciscomani in Arizona's CD6') quotes her election-night thanks to voters for 'the opportunity to serve again. I don't take that responsibility lightly.' The SNAP and Medicaid pledge is KJZZ's paraphrase, not a direct quote; it is added to the four existing campaign-site proposals.",
+   "searched": true
   },
   {
    "id": "house-az-07",
@@ -485,8 +502,23 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Sponsored the VA Hiring Integrity Act (H.R. 10556), which would bar the VA from hiring or keeping people who knowingly committed fraud.",
+     "source": "https://gosar.house.gov/news/"
+    },
+    {
+     "text": "Sponsored the Yuma Defense Readiness Act (H.R. 8686), which would reserve about 22,000 acres of federal land for the Army's Yuma Proving Ground; it cleared the Natural Resources Committee in June 2026.",
+     "source": "https://gosar.house.gov/news/"
+    },
+    {
+     "text": "Reintroduced, with Rep. Eli Crane, H.R. 6374 to place a 10-year moratorium on all immigration into the United States.",
+     "source": "https://gosar.house.gov/news/"
+    }
+   ],
+   "themes": [
+    "immigration"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -495,9 +527,11 @@
    "sources": [
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Arizona",
     "https://ktar.com/arizona-politics-news/election/arizona-elections-2026-congressional-results",
-    "https://kjzz.org/elections/2026-11-23/arizonas-leaders-certify-midterm-results-counties-dont-claim-fraud"
+    "https://kjzz.org/elections/2026-11-23/arizonas-leaders-certify-midterm-results-counties-dont-claim-fraud",
+    "https://gosar.house.gov/news/"
    ],
-   "notes": "Vote counts from the Wikipedia district page (stored copy retrieved 2026-12-14), which does not cite the official canvass for its tables. Arizona's state canvass was certified Nov 23, 2026 (KJZZ). Percentages match KTAR's AP-based final tally (as of Nov 9, 11:15 a.m. MST, page updated Nov 11) to within 0.1 point. The official Arizona canvass PDF could not be fetched, so these are marked unofficial."
+   "notes": "Vote counts from the Wikipedia district page (stored copy retrieved 2026-12-14), which does not cite the official canvass for its tables. Arizona's state canvass was certified Nov 23, 2026 (KJZZ). Percentages match KTAR's AP-based final tally (as of Nov 9, 11:15 a.m. MST, page updated Nov 11) to within 0.1 point. The official Arizona canvass PDF could not be fetched, so these are marked unofficial. Dec 21 pass: Pass 3: Official news page read; newest item is Oct 29, 2026 and there is no re-election statement. Victory statement: searched, none found.",
+   "searched": true
   },
   {
    "id": "governor-co",
@@ -896,7 +930,12 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Led an amendment to the defense authorization bill to cut off funding for war with Iran.",
+     "source": "https://crow.house.gov/"
+    }
+   ],
    "themes": [],
    "fit": null,
    "firsts": [],
@@ -906,9 +945,11 @@
    "sources": [
     "https://www.bhfs.com/wp-content/uploads/2026/11/Updated-Colorado-2026-Election-Results-and-Analysis_FINAL.pdf",
     "https://www.kunc.org/news/2026-11-30/colorado-certifies-november-election-results-nearly-2-74-million-ballots-cast",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Colorado"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Colorado",
+    "https://crow.house.gov/"
    ],
-   "notes": "Colorado certified its Nov 3 results on Nov 27, 2026 (KUNC), but the official certified tables could not be fetched in this pass; figures are preliminary percentages from the Brownstein Hyatt Farber Schreck client alert dated Nov 4, 2026 (no vote counts given)."
+   "notes": "Colorado certified its Nov 3 results on Nov 27, 2026 (KUNC), but the official certified tables could not be fetched in this pass; figures are preliminary percentages from the Brownstein Hyatt Farber Schreck client alert dated Nov 4, 2026 (no vote counts given). Dec 21 pass: Official House site read (stored copy Dec. 10): no bills listed and no victory statement. No news search spent on this seat.",
+   "searched": true
   },
   {
    "id": "house-co-07",

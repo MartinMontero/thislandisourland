@@ -73,14 +73,14 @@
         (r.sp.q ? '<blockquote class="text-sm text-ink-700 mt-1"><span class="italic">“<span translate="no">' + esc(r.sp.q) + '</span>”</span>' +
           (r.sp.qs ? ' <span class="text-xs text-stone-700">(' + link(r.sp.qs, host(r.sp.qs)) + ')</span>' : '') + '</blockquote>' : '') + '</div>');
     } else if (!r.prof) {
-      out.push('<p class="text-xs text-stone-700">No victory speech or statement found yet.</p>');
+      out.push('<p class="text-xs text-stone-700">' + (r.sx ? 'We looked for a victory speech or statement and found none we could read.' : 'Not yet searched for a victory speech or statement.') + '</p>');
     }
     if (r.pr && r.pr.length) {
       out.push('<div><p class="eyebrow mb-1">What they propose</p><ul class="text-sm text-ink-700 space-y-1">' + r.pr.map(function (x) {
         return '<li class="flex gap-2"><span aria-hidden="true" class="text-verd">—</span><span>' + esc(x.t) + ' <span class="text-xs text-stone-700">(' + link(x.s, host(x.s)) + ')</span></span></li>';
       }).join('') + '</ul></div>');
-    } else if (!r.prof && r.t === 1) {
-      out.push('<p class="text-xs text-stone-700">No specific proposals found yet.</p>');
+    } else if (!r.prof) {
+      out.push('<p class="text-xs text-stone-700">' + (r.sx ? 'We looked for specific proposals and found none we could source.' : 'Not yet searched for specific proposals.') + '</p>');
     }
     if (r.fit) out.push('<div><p class="eyebrow mb-1">How it fits the 2026 picture</p><p class="text-sm text-ink-700 leading-relaxed">' + esc(r.fit) + '</p></div>');
     if (r.fi && r.fi.length) out.push('<div><p class="eyebrow mb-1">Firsts, as reported</p><ul class="text-sm text-ink-700 space-y-1">' + r.fi.map(function (x) {

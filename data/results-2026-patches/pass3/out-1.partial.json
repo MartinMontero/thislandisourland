@@ -1,0 +1,388 @@
+[
+ {
+  "id": "governor-ak",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://alaskabeacon.com/2026/11/13/jkt-tops-50-of-first-choice-votes-for-alaska-governor-republican-opponents-concede/",
+   "date": "2026-11-13",
+   "quote": "It was a team effort every step of the way",
+   "quote_source": "https://alaskabeacon.com/2026/11/13/jkt-tops-50-of-first-choice-votes-for-alaska-governor-republican-opponents-concede/"
+  },
+  "firsts": [
+   {
+    "text": "Youngest governor in Alaska history, at 37 (as reported by the Alaska Beacon)",
+    "source": "https://alaskabeacon.com/2026/11/13/jkt-tops-50-of-first-choice-votes-for-alaska-governor-republican-opponents-concede/"
+   }
+  ],
+  "add_sources": [
+   "https://alaskabeacon.com/2026/11/13/jkt-tops-50-of-first-choice-votes-for-alaska-governor-republican-opponents-concede/"
+  ],
+  "note": "Alaska Beacon (13 Nov 2026) reports remarks he made the day the race was called, after his Republican opponents conceded; no formal victory speech is described. He said he would announce a transition team and work on next year's budget, an administration and a governing agenda. The Beacon calls him the first Democrat elected governor since Tony Knowles but gives two conflicting years (1998 and 2002), so that claim is not added."
+ },
+ {
+  "id": "senate-fl-special",
+  "searched": true,
+  "note": "Pass 3: looked for proposals on her Senate site. The home page (moody.senate.gov) and its News page show no bill announcements in the text that could be read (the news list appears to load by script), and the press-releases address returned an error. No specific proposals found; victory statement already on record."
+ },
+ {
+  "id": "governor-il",
+  "searched": true,
+  "speech": {
+   "kind": "video",
+   "url": "https://www.nbcchicago.com/elections/full-speech-pritzker-says-us-election-results-are-resuscitating-a-feeling-of-hope/4011885/?amp=1",
+   "date": "2026-11-03",
+   "quote": "Hope and fear are from the same family.",
+   "quote_source": "https://www.nbcchicago.com/elections/full-speech-pritzker-says-us-election-results-are-resuscitating-a-feeling-of-hope/4011885/?amp=1"
+  },
+  "proposals": [
+   {
+    "text": "Said on Election Day he hoped to pass legislation in the fall veto session to regulate data centers in Illinois.",
+    "source": "https://capitolnewsillinois.com/news/pritzker-wins-3rd-term-as-presidential-speculation-builds/"
+   },
+   {
+    "text": "Said he wants universal preschool in Illinois fully implemented.",
+    "source": "https://capitolnewsillinois.com/news/pritzker-wins-3rd-term-as-presidential-speculation-builds/"
+   },
+   {
+    "text": "Said he would keep passing balanced budgets and seek further credit-rating upgrades.",
+    "source": "https://capitolnewsillinois.com/news/pritzker-wins-3rd-term-as-presidential-speculation-builds/"
+   }
+  ],
+  "themes": [
+   "tech",
+   "schools",
+   "cost"
+  ],
+  "firsts": [
+   {
+    "text": "First Illinois governor to win a third term since Jim Thompson in 1982 (as reported by Fox 32)",
+    "source": "https://www.fox32chicago.com/news/pritzker-outlines-third-term-priorities-following-historic-election-win"
+   }
+  ],
+  "add_sources": [
+   "https://www.nbcchicago.com/elections/full-speech-pritzker-says-us-election-results-are-resuscitating-a-feeling-of-hope/4011885/?amp=1",
+   "https://capitolnewsillinois.com/news/pritzker-wins-3rd-term-as-presidential-speculation-builds/",
+   "https://www.fox32chicago.com/news/pritzker-outlines-third-term-priorities-following-historic-election-win"
+  ],
+  "note": "NBC Chicago carries video of the full election-night speech at Navy Pier (3 Nov 2026); quote from that page's text. Capitol News Illinois says he said little about third-term plans in the speech; the proposals are from his Election Day comments to reporters and an October interview, as reported there. He also wants legislation to keep the Bears in Illinois (not listed as a proposal). Fox 32 mentions a package of 200 policy proposals for congressional Democrats but gives no details."
+ },
+ {
+  "id": "senate-nj",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Reintroduced the Prescription Drug Affordability and Access Act (Dec 2026), which would create an independent federal bureau to review drug prices and set limits on them.",
+    "source": "https://www.booker.senate.gov/news/press"
+   },
+   {
+    "text": "Reintroduced the Worker Dividend Act (Dec 2026), which would require large public companies that buy back their own stock to pay a comparable amount to their workers.",
+    "source": "https://www.booker.senate.gov/news/press"
+   },
+   {
+    "text": "Reintroduced the Vacant Property for the Unhoused Act (Dec 2026), which would fund community land trusts to turn vacant properties into homes for unhoused people.",
+    "source": "https://www.booker.senate.gov/news/press"
+   },
+   {
+    "text": "Introduced the GLOVES Off Act with Sen. Padilla (Dec 2026), which would bar federal law enforcement from using wearable electric-shock weapons.",
+    "source": "https://www.booker.senate.gov/news/press"
+   }
+  ],
+  "themes": [
+   "cost",
+   "health",
+   "oligarchy",
+   "immigration"
+  ],
+  "add_sources": [
+   "https://www.booker.senate.gov/news/press"
+  ],
+  "note": "Pass 3: proposals taken from the first page of his Senate press releases (items dated 9-18 Dec 2026). Other December bills listed there include the Fight Book Bans Act, the Tax Refund Protection Act and the Fair Future Act. Victory remarks already on record from ABC7."
+ },
+ {
+  "id": "governor-sd",
+  "searched": true,
+  "speech": {
+   "kind": "video",
+   "url": "https://www.dakotanewsnow.com/2026/11/04/larry-rhoden-elected-south-dakotas-governor/",
+   "date": "2026-11-03",
+   "quote": "I will leverage those relationships to continue to move South Dakota forward.",
+   "quote_source": "https://www.dakotanewsnow.com/2026/11/05/south-dakota-republicans-talk-working-with-democrats-after-midterm-blue-wave/"
+  },
+  "add_sources": [
+   "https://www.dakotanewsnow.com/2026/11/04/larry-rhoden-elected-south-dakotas-governor/",
+   "https://www.dakotanewsnow.com/2026/11/05/south-dakota-republicans-talk-working-with-democrats-after-midterm-blue-wave/"
+  ],
+  "note": "Dakota News Now carries video of his election-night remarks to supporters in Rapid City (3 Nov 2026) but no transcript. The quote is from a Dakota News Now story dated 4 Nov 2026, where he said he would use his ties to the Trump administration and Agriculture Secretary Brooke Rollins for the state and that the new Congress would not change how he governs. No specific proposals stated; he is sworn in 5 Jan 2027."
+ },
+ {
+  "id": "house-ca-06",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://www.thestandard.com.hk/world/article/347551/Democrat-Richard-Pan-becomes-first-Chinese-American-congressman-from-Northern-California",
+   "date": "2026-11-04",
+   "quote": null,
+   "quote_source": null
+  },
+  "themes": [
+   "health"
+  ],
+  "firsts": [
+   {
+    "text": "First Chinese-American congressman from Northern California (as reported by The Standard, Hong Kong)",
+    "source": "https://www.thestandard.com.hk/world/article/347551/Democrat-Richard-Pan-becomes-first-Chinese-American-congressman-from-Northern-California"
+   }
+  ],
+  "add_sources": [
+   "https://www.thestandard.com.hk/world/article/347551/Democrat-Richard-Pan-becomes-first-Chinese-American-congressman-from-Northern-California",
+   "https://dccc.org/dr-richard-pan-kicks-off-general-election-campaign-to-put-california-families-first/"
+  ],
+  "note": "The Standard (5 Nov 2026 HKT) paraphrases his watch-party remarks (thanked supporters; wants a fairer distribution of the country's wealth and growth) but quotes nothing word for word. It also reports Kiley left the Republican Party in March 2026 to run as an independent, which explains the No Party Preference label. A DCCC release (18 Jun 2026) gives only themes (health care costs, checks on the president), no specific proposals. Campaign site address not found."
+ },
+ {
+  "id": "house-la-06",
+  "searched": true,
+  "add_sources": [
+   "https://www.wafb.com/2026/12/13/blake-miguez-wins-louisianas-6th-congressional-district-runoff/",
+   "https://www.wwno.org/2026-12-12/state-sen-blake-miguez-wins-6th-congressional-district-runoff"
+  ],
+  "note": "Pass 3: read WAFB, WWNO and Fox News runoff-night stories (12 Dec 2026); none quotes Miguez or reports a statement or specific congressional proposals. Fox notes he filed 18 firearm-related bills in the state Legislature (past record, not a federal proposal). Searched, none found."
+ },
+ {
+  "id": "house-nc-06",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "His campaign issues page pledges to create debt-free career pathways through apprenticeships.",
+    "source": "https://www.cyrilforcongress.com/issues"
+   },
+   {
+    "text": "Pledges to bring federal money to the district to modernize roads, rail and broadband, without raising taxes.",
+    "source": "https://www.cyrilforcongress.com/issues"
+   },
+   {
+    "text": "Pledges to address hunger through SNAP and farm-to-school programs and to lower drug costs.",
+    "source": "https://www.cyrilforcongress.com/issues"
+   }
+  ],
+  "themes": [
+   "cost",
+   "health",
+   "schools"
+  ],
+  "add_sources": [
+   "https://www.cyrilforcongress.com/issues"
+  ],
+  "note": "Pass 3: read the campaign issues page (the lead in earlier notes). It lists broad pledges rather than named bills; the three most concrete are given. Victory statement already on record from the campaign home page."
+ },
+ {
+  "id": "house-sc-01",
+  "searched": true,
+  "note": "Pass 3: looked for her platform. Ballotpedia refused the fetch; her Wikipedia article (stored copy read 21 Dec 2026) names no positions or proposals and does not show the campaign site address. No specific proposals found; victory remarks already on record."
+ },
+ {
+  "id": "house-va-02",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://www.whro.org/elections/2026-11-03/luria-declares-victory-in-2nd-congressional-district-taking-back-seat-she-lost-in-2022",
+   "date": "2026-11-03",
+   "quote": "Not about petty grievances and personal attacks",
+   "quote_source": "https://www.whro.org/elections/2026-11-03/luria-declares-victory-in-2nd-congressional-district-taking-back-seat-she-lost-in-2022"
+  },
+  "proposals": [
+   {
+    "text": "Campaigned on restoring the expired Affordable Care Act premium subsidies and expanding prescription-drug savings.",
+    "source": "https://virginiamercury.com/2026/11/03/warner-wins-fourth-term-luria-ousts-kiggans-in-va-02-taylor-triumphs-in-va-01/"
+   }
+  ],
+  "themes": [
+   "health",
+   "cost"
+  ],
+  "add_sources": [
+   "https://www.whro.org/elections/2026-11-03/luria-declares-victory-in-2nd-congressional-district-taking-back-seat-she-lost-in-2022"
+  ],
+  "note": "WHRO (3 Nov 2026) reports her victory remarks to supporters in Virginia Beach; the quote is the opening of a longer sentence saying voters wanted a campaign about the issues that affect their lives. She named cost of living, affordable health care and ending the war in Iran, which she called illegal and reckless, but no concrete plans. The one proposal is the Virginia Mercury's description of her campaign."
+ },
+ {
+  "id": "house-ct-01",
+  "searched": true,
+  "add_sources": [
+   "https://ctmirror.org/2026/11/03/luke-bronin-declares-victory-as-ct-democrats-anticipate-sweep-in-u-s-house-races/"
+  ],
+  "note": "Pass 3: read CT Mirror's victory-night story (3 Nov 2026); it repeats the same quote already on record and names no specific bills or plans. No specific proposals found; campaign site address not found without spending a search."
+ },
+ {
+  "id": "house-fl-19",
+  "searched": true,
+  "note": "Pass 3: one Florida-wide search for winners' election-night statements found no story quoting him; the Wikipedia title for him redirects to a pre-election stored copy of the state's House elections page with no platform or campaign site. Searched, none found."
+ },
+ {
+  "id": "house-ia-04",
+  "searched": true,
+  "add_sources": [
+   "https://www.kttc.com/2026/11/04/chris-mcgowan-elected-us-house-iowas-4th-district/"
+  ],
+  "note": "Pass 3: one search; read KTTC's election-night story (3 Nov 2026, no quote from him; reports 155,478 to 113,508 for Dave Dawson at the call) and KJAN's June 2026 primary story (he said he would spend the months before November listening to voters; no specific pledges). Searched, no victory statement or proposals found."
+ },
+ {
+  "id": "house-ky-04",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Supports fully funding the U.S. Border Patrol and ICE and completing the wall on the U.S.-Mexico border (as summarised by Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Ed_Gallrein"
+   },
+   {
+    "text": "Calls for removing diversity, equity and inclusion programmes from schools, the military and government (as summarised by Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Ed_Gallrein"
+   }
+  ],
+  "themes": [
+   "immigration",
+   "schools"
+  ],
+  "add_sources": [
+   "https://en.wikipedia.org/wiki/Ed_Gallrein"
+  ],
+  "note": "Pass 3: positions taken from his Wikipedia article (stored copy retrieved 14 Dec 2026), which does not show the current campaign site address; a 2024 state Senate campaign site (votegallrein.com) is cited only via an archive. Wikipedia also lists tax and spending cuts and support for the February 2026 U.S. attack on Iran. Wikipedia's results table: Gallrein 54.2%, Melissa Strange 40.9%, Jeremy Todd (L) 4.9%. Victory remarks already on record from WCPO."
+ },
+ {
+  "id": "house-mo-06",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://www.kcur.org/politics-elections-and-government/2026-11-24/chris-stigall-is-missouris-new-6th-district-representative-this-is-what-he-wants-to-focus-on",
+   "date": "2026-11-24",
+   "quote": "If you're just telling everybody how rotten the other guy is",
+   "quote_source": "https://www.kcur.org/politics-elections-and-government/2026-11-24/chris-stigall-is-missouris-new-6th-district-representative-this-is-what-he-wants-to-focus-on"
+  },
+  "proposals": [
+   {
+    "text": "Said he will seek a seat on the House Agriculture Committee because the district depends on farming.",
+    "source": "https://www.kcur.org/politics-elections-and-government/2026-11-24/chris-stigall-is-missouris-new-6th-district-representative-this-is-what-he-wants-to-focus-on"
+   }
+  ],
+  "add_sources": [
+   "https://www.kcur.org/politics-elections-and-government/2026-11-24/chris-stigall-is-missouris-new-6th-district-representative-this-is-what-he-wants-to-focus-on",
+   "https://stlpr.org/government-politics-issues/2026-11-03/missouri-congressional-races"
+  ],
+  "note": "No election-night statement found (St. Louis Public Radio's 3 Nov roundup quotes nothing from him). The quote is from a KCUR post-election interview (24 Nov 2026); it continues '...I don't think that's ever been a winning message', on how Republicans should campaign. He also expects Congress to debate curbing Trump's tariffs but named no bill of his own."
+ },
+ {
+  "id": "house-sd-al",
+  "searched": true,
+  "speech": {
+   "kind": "video",
+   "url": "https://www.dakotanewsnow.com/2026/11/04/marty-jackley-wins-south-dakotas-us-house-race/",
+   "date": "2026-11-03",
+   "quote": "I plan to do that as our voice in Congress.",
+   "quote_source": "https://www.dakotanewsnow.com/2026/11/05/south-dakota-republicans-talk-working-with-democrats-after-midterm-blue-wave/"
+  },
+  "themes": [
+   "cost"
+  ],
+  "add_sources": [
+   "https://www.dakotanewsnow.com/2026/11/04/marty-jackley-wins-south-dakotas-us-house-race/",
+   "https://www.dakotanewsnow.com/2026/11/05/south-dakota-republicans-talk-working-with-democrats-after-midterm-blue-wave/",
+   "https://www.newsfromthestates.com/article/attorney-general-south-dakota-wins-election-us-house"
+  ],
+  "note": "Dakota News Now has video of his remarks after the race was called (3 Nov 2026), no transcript. The quote, from a 4 Nov story, refers to working across the aisle with Democrats, drawing on his time chairing bipartisan attorneys-general groups; he named affordability of groceries, gas and health care as key issues. No specific bills or pledges reported; South Dakota Searchlight's election story quotes nothing from him."
+ },
+ {
+  "id": "house-tx-10",
+  "searched": true,
+  "add_sources": [
+   "https://www.kbtx.com/2026/03/04/gober-looks-avoid-runoff-us-house-district-10-nomination/?outputType=amp"
+  ],
+  "note": "Pass 3: one search for his general-election win returned only primary coverage; Ballotpedia refuses fetches. KBTX's primary-night story (4 Mar 2026) gives only broad aims (cut taxes, lower input costs for farmers and ranchers, keep beef prices down) and notes he was chief counsel for Elon Musk's America PAC. No victory statement or specific proposals found."
+ },
+ {
+  "id": "house-tx-35",
+  "searched": true,
+  "note": "Pass 3: a Texas search aimed at the 10th district turned up nothing on him; no further search spent, as the record already holds a victory quote. No specific proposals found."
+ },
+ {
+  "id": "house-al-02",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Leads a bipartisan bill to cover college and trade-school costs for the families of first responders, teachers and social workers.",
+    "source": "https://figures.house.gov/"
+   },
+   {
+    "text": "Introduced a bill to reverse the Trump administration's decision to lower federal student-loan limits for graduate and professional study.",
+    "source": "https://figures.house.gov/"
+   },
+   {
+    "text": "Introduced a bill to reverse the President's order on beef and support American cattle producers.",
+    "source": "https://figures.house.gov/"
+   },
+   {
+    "text": "Sponsored the Tuskegee Airmen Memorial Act, which would allow a memorial to the Tuskegee Airmen on federal land in Washington, D.C.",
+    "source": "https://figures.house.gov/"
+   }
+  ],
+  "themes": [
+   "schools",
+   "cost"
+  ],
+  "add_sources": [
+   "https://figures.house.gov/"
+  ],
+  "note": "Pass 3: proposals from press releases on his House home page (stored copy 7 Dec 2026); most releases are undated and bill names are not always given. The page links an Alabama Daily News story dated 12 Nov 2026, 'After winning reelection, Shomari Figures prepares for life in the majority', which was not read. No victory statement with a quote found."
+ },
+ {
+  "id": "house-ar-01",
+  "searched": true,
+  "add_sources": [
+   "https://crawford.house.gov/"
+  ],
+  "note": "Pass 3: his House home page (stored copy 18 Dec 2026) shows three releases from May-July 2026, none announcing a bill he sponsored and none about re-election; the press-release list address returned an error. No victory statement or specific proposals found; no search spent on this safe-seat race."
+ },
+ {
+  "id": "house-az-03",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the bipartisan IRAN Act (Internet Reach and Access Now Act) with Rep. Claudia Tenney in October 2026, which would expand U.S. help for Iranians to reach the open internet and get around censorship and shutdowns.",
+    "source": "https://ansari.house.gov/media/press-releases"
+   },
+   {
+    "text": "Sponsored the bipartisan Billion Dollar Boondoggle Act, which requires reporting on taxpayer-funded federal projects that run far over budget or behind schedule; her office says it became law in October 2026.",
+    "source": "https://ansari.house.gov/media/press-releases"
+   },
+   {
+    "text": "With Rep. Ro Khanna, demanded that the government funding bill include a ban on offensive military operations in Iran (November 2026).",
+    "source": "https://ansari.house.gov/media/press-releases"
+   }
+  ],
+  "themes": [
+   "corruption",
+   "tech"
+  ],
+  "add_sources": [
+   "https://ansari.house.gov/media/press-releases"
+  ],
+  "note": "Pass 3: proposals from the first page of her House press releases (Oct-Dec 2026). No release about her re-election and no victory statement found; no search spent on this race, which had no Republican on the ballot."
+ },
+ {
+  "id": "house-ca-03",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Sponsored the bipartisan PORCUPINE Act, which would help Taiwan get the military equipment it needs to defend itself more quickly; it passed the House by voice vote on 16 Dec 2026 after earlier Senate passage.",
+    "source": "https://bera.house.gov/"
+   }
+  ],
+  "themes": [
+   "health"
+  ],
+  "add_sources": [
+   "https://bera.house.gov/"
+  ],
+  "note": "Pass 3: his House home page (read 20 Dec 2026) shows three December 2026 releases; besides the PORCUPINE Act, it says the House-passed Health Care Extenders and Improvement Act carries several of his priorities on seniors' access to care, health costs and the health workforce. The press-release list pages returned errors. No re-election statement found; no search spent."
+ }
+]

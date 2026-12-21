@@ -93,7 +93,8 @@
     "https://ashleymoody.com/",
     "https://en.wikipedia.org/wiki/Ashley_Moody"
    ],
-   "notes": "Totals from The Green Papers (labelled certified circa 1 Dec 2026); GT Law's unofficial figures are 50.87% to 47.99%. Third: Neil Gillespie (no party) 1.14%. The Green Papers says Moody was sworn in for the new term on November 30, 2026. The Florida Division of Elections general-election page for federal offices could not be read (fetch returned the primary results). Her campaign's victory release says she received more votes than anyone else on Florida's ballot for the third election in a row (consistent with the totals: 4,211,733 for her against 4,135,955 for the governor's race winner). No specific proposals found: her campaign site has no issues page and states only general aims, and the victory release lists general commitments (stand up for Florida families, demand accountability in Washington). Wikipedia notes her Senate votes against extending ACA premium subsidies (Dec 2025) and against an Iran war-powers resolution (March 2026)."
+   "notes": "Totals from The Green Papers (labelled certified circa 1 Dec 2026); GT Law's unofficial figures are 50.87% to 47.99%. Third: Neil Gillespie (no party) 1.14%. The Green Papers says Moody was sworn in for the new term on November 30, 2026. The Florida Division of Elections general-election page for federal offices could not be read (fetch returned the primary results). Her campaign's victory release says she received more votes than anyone else on Florida's ballot for the third election in a row (consistent with the totals: 4,211,733 for her against 4,135,955 for the governor's race winner). No specific proposals found: her campaign site has no issues page and states only general aims, and the victory release lists general commitments (stand up for Florida families, demand accountability in Washington). Wikipedia notes her Senate votes against extending ACA premium subsidies (Dec 2025) and against an Iran war-powers resolution (March 2026). Dec 21 pass: Pass 3: looked for proposals on her Senate site. The home page (moody.senate.gov) and its News page show no bill announcements in the text that could be read (the news list appears to load by script), and the press-releases address returned an error. No specific proposals found; victory statement already on record.",
+   "searched": true
   },
   {
    "id": "house-fl-01",
@@ -136,7 +137,8 @@
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida",
     "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf"
    ],
-   "notes": "The Green Papers spells the runner-up 'Jennifer Valimont'; Wikipedia and GT Law give 'Gay Valimont', the name she ran under in 2024 (Florida Division of Elections 2024 results). Third: Tyler Davis (no party) 1.83%."
+   "notes": "The Green Papers spells the runner-up 'Jennifer Valimont'; Wikipedia and GT Law give 'Gay Valimont', the name she ran under in 2024 (Florida Division of Elections 2024 results). Third: Tyler Davis (no party) 1.83%. Dec 21 pass: Official House site read (stored copy Dec. 7): releases say he 'advanced' the permitting bill BAAJA and a veterans package and cosponsors the Major Richard Star Act; none is a bill he sponsored, so no proposals are recorded. No victory statement found.",
+   "searched": true
   },
   {
    "id": "house-fl-02",
@@ -161,11 +163,11 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://flvoicenews.com/?p=147742",
+    "date": "2026-11-12",
+    "quote": "We are entering Congress at a critical moment in our nation's history",
+    "quote_source": "https://flvoicenews.com/?p=147742"
    },
    "proposals": [],
    "themes": [],
@@ -178,9 +180,12 @@
     "https://www.thegreenpapers.com/G26/FL",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida",
     "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
-    "https://rollcall.com/2026/08/18/florida-rep-cory-mills-loses-primary-as-wasserman-schultz-moskowitz-prevail/"
+    "https://rollcall.com/2026/08/18/florida-rep-cory-mills-loses-primary-as-wasserman-schultz-moskowitz-prevail/",
+    "https://flvoicenews.com/?p=147160",
+    "https://flvoicenews.com/?p=147742"
    ],
-   "notes": "Rogers won an eight-way Republican primary with 30.47% (Florida Division of Elections primary page). Roll Call: Rogers is an attorney and former general counsel to Sen. Rick Scott. No victory statement or platform found; search budget used up."
+   "notes": "Rogers won an eight-way Republican primary with 30.47% (Florida Division of Elections primary page). Roll Call: Rogers is an attorney and former general counsel to Sen. Rick Scott. No victory statement or platform found; search budget used up. Dec 21 pass: No election-night statement found: Florida Voice's Nov. 3 win story has no quote from him and lists campaign issues only (border security, Trump's agenda, military and law enforcement, earlier work on commercial surrogacy involving Chinese nationals). On Nov. 12, 2026 he was unanimously elected president of the House Republican freshman class for the 120th Congress (Florida Voice); the quote is from his remarks on that, and he said the class must 'lower costs on the American people'. No specific bills or proposals named, so none recorded.",
+   "searched": true
   },
   {
    "id": "house-fl-03",
@@ -298,7 +303,16 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Sponsored the Officer Leslie Coffelt U.S. Secret Service Police Act of 2026, renaming the Secret Service Uniformed Division the U.S. Secret Service Police; the House passed it by voice vote in December 2026.",
+     "source": "https://rutherford.house.gov/media/press-releases"
+    },
+    {
+     "text": "Introduced, with Rep. Henry Cuellar, the FAST Act, which would give federal law enforcement officers free TSA PreCheck (May 21, 2026).",
+     "source": "https://rutherford.house.gov/media/press-releases"
+    }
+   ],
    "themes": [],
    "fit": "Seat held by the incumbent party under Florida's 2026 mid-decade map.",
    "firsts": [],
@@ -308,9 +322,11 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/FL",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida",
-    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf"
+    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
+    "https://rutherford.house.gov/media/press-releases"
    ],
-   "notes": "Runner-up votes: Wikipedia 145,296; The Green Papers 145,345. Wikipedia figure used; conflict unresolved."
+   "notes": "Runner-up votes: Wikipedia 145,296; The Green Papers 145,345. Wikipedia figure used; conflict unresolved. Dec 21 pass: Pass 3: Official press-release list (stored copy Dec 19) read; no re-election statement. Cuellar's first name was not on the page. Victory statement: searched, none found.",
+   "searched": true
   },
   {
    "id": "house-fl-06",
@@ -378,14 +394,21 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "written statement",
+    "url": "https://flvoicenews.com/?p=147482",
+    "date": "2026-11-07",
+    "quote": "We have secured a winning margin of votes",
+    "quote_source": "https://flvoicenews.com/?p=147482"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Says he will push to restrict members of Congress from trading individual stocks and to crack down on fraud.",
+     "source": "https://political.org/2026/11/14/ryan-elijah-republican-who-ousted-rep-cory-mills-in-primary-vows-to-target-fraud-and-congressional-stock-trading-as-he-heads-to-congress/"
+    }
+   ],
+   "themes": [
+    "corruption"
+   ],
    "fit": "Republican hold by 1,614 votes (0.5 points) after the incumbent, Cory Mills, lost the August primary to Elijah, 47.3% to 34.1%.",
    "firsts": [],
    "tier": 1,
@@ -396,9 +419,12 @@
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida",
     "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
     "https://www.wgcu.org/elections/2026-11-04/democrats-hold-ground-in-redrawn-u-s-house-seats-but-gop-avoids-washout",
-    "https://rollcall.com/2026/08/18/florida-rep-cory-mills-loses-primary-as-wasserman-schultz-moskowitz-prevail/"
+    "https://rollcall.com/2026/08/18/florida-rep-cory-mills-loses-primary-as-wasserman-schultz-moskowitz-prevail/",
+    "https://flvoicenews.com/?p=147482",
+    "https://political.org/2026/11/14/ryan-elijah-republican-who-ousted-rep-cory-mills-in-primary-vows-to-target-fraud-and-congressional-stock-trading-as-he-heads-to-congress/"
    ],
-   "notes": "Margin is 0.497% of 324,478 votes cast, inside Florida's 0.5% automatic machine-recount threshold; no source read confirms whether a recount was held. GT Law listed the race as too close to call on election night. Third: Christopher Dennison (Libertarian) 1.07%. Roll Call: Elijah is a former TV news anchor, endorsed in the primary by Reps. Anna Paulina Luna and Mike Haridopolos; Mills faced a House Ethics Committee investigation and allegations of sexual misconduct and campaign finance violations, and Gov. DeSantis said he did not support Mills' re-election. No victory statement or platform found; search budget used up."
+   "notes": "Margin is 0.497% of 324,478 votes cast, inside Florida's 0.5% automatic machine-recount threshold; no source read confirms whether a recount was held. GT Law listed the race as too close to call on election night. Third: Christopher Dennison (Libertarian) 1.07%. Roll Call: Elijah is a former TV news anchor, endorsed in the primary by Reps. Anna Paulina Luna and Mike Haridopolos; Mills faced a House Ethics Committee investigation and allegations of sexual misconduct and campaign finance violations, and Gov. DeSantis said he did not support Mills' re-election. No victory statement or platform found; search budget used up. Dec 21 pass: Florida Voice (Nov 7, 2026): statement after the Florida Department of State told his campaign no recount was needed; his margin was outside the 0.5% threshold (recounts were held in CD-27 and HD-33, not here). This resolves the earlier recount question. The stock-trading proposal comes from Political.org (Nov 14), which paraphrases an interview published elsewhere; treat it as secondhand. Florida Voice says he campaigned on budget discipline, tax cuts, energy and school choice.",
+   "searched": true
   },
   {
    "id": "house-fl-08",
@@ -472,7 +498,20 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Co-introduced the Locality Pay Adjustment Act, which would set separate federal pay areas for the Orlando and Tampa metro areas.",
+     "source": "https://soto.house.gov/media/press-releases/soto-bilirakis-castor-introduce-locality-pay-adjustment-act-establish-pay"
+    },
+    {
+     "text": "Co-introduced the Firefighter PFAS Injury Compensation Act of 2026, which would compensate families of firefighters made ill by PFAS chemicals.",
+     "source": "https://soto.house.gov/media/press-releases/soto-boyle-larson-booker-introduce-firefighter-pfas-injury-compensation-act"
+    },
+    {
+     "text": "Introduced the Protect Our Homes Act, aimed at improving disaster relief and lowering housing costs.",
+     "source": "https://soto.house.gov/media/press-releases/soto-introduces-protect-our-homes-act-improve-disaster-relief-and-lower"
+    }
+   ],
    "themes": [],
    "fit": "Democratic hold by 1,540 votes (0.54 points) in a seat forecasters had marked as a possible Republican pickup under the new map.",
    "firsts": [],
@@ -483,9 +522,11 @@
     "https://www.thegreenpapers.com/G26/FL",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida",
     "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
-    "https://www.wgcu.org/elections/2026-11-04/democrats-hold-ground-in-redrawn-u-s-house-seats-but-gop-avoids-washout"
+    "https://www.wgcu.org/elections/2026-11-04/democrats-hold-ground-in-redrawn-u-s-house-seats-but-gop-avoids-washout",
+    "https://soto.house.gov/"
    ],
-   "notes": "GT Law listed the race as too close to call on election night. Margin is just above Florida's 0.5% automatic-recount threshold. WGCU: Democrats held all four Democratic-held seats (9, 14, 22, 25) the new map was expected to flip."
+   "notes": "GT Law listed the race as too close to call on election night. Margin is just above Florida's 0.5% automatic-recount threshold. WGCU: Democrats held all four Democratic-held seats (9, 14, 22, 25) the new map was expected to flip. Dec 21 pass: Official House site read (stored copy Dec. 21): bills from linked press releases (not opened). It reports he was elected chair of the Congressional Hispanic Caucus for the 120th Congress (Dec. 1). No victory statement found.",
+   "searched": true
   },
   {
    "id": "house-fl-10",
@@ -559,7 +600,16 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Back term limits for members of Congress, which Florida Voice reports he campaigned on.",
+     "source": "https://flvoicenews.com/?p=147163"
+    },
+    {
+     "text": "Expand support for trade schools and job training programs.",
+     "source": "https://flvoicenews.com/?p=147163"
+    }
+   ],
    "themes": [],
    "fit": "Open Republican seat held by about seven points after a primary decided by 393 votes and a machine recount.",
    "firsts": [],
@@ -569,9 +619,11 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/FL",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida",
-    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf"
+    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
+    "https://flvoicenews.com/?p=147163"
    ],
-   "notes": "Primary figures and 'Automatic Machine Recount Completed' from the Florida Division of Elections primary page. Third in general: Ralph Groves (Libertarian) 1.08%. No victory statement or platform found; search budget used up."
+   "notes": "Primary figures and 'Automatic Machine Recount Completed' from the Florida Division of Elections primary page. Third in general: Ralph Groves (Libertarian) 1.08%. No victory statement or platform found; search budget used up. Dec 21 pass: Pass 3: Florida Voice (Nov 3, 7:37 p.m. ET, 'Joe Strada wins open Central Florida congressional seat in Florida's 11th District') read: no post-result quote from Strada; it reports he campaigned on trade schools and job training, spending restraint, congressional term limits and alignment with the Trump administration's agenda. No victory statement found.",
+   "searched": true
   },
   {
    "id": "house-fl-12",
@@ -794,11 +846,11 @@
    },
    "special_circumstances": "Both nominees won June 16 runoffs: Moore over Jared Hudson 55.8% to 44.2%; Wess over Dakarai Larriett 54.6% to 45.4% (Wikipedia).",
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://www.alreporter.com/2026/11/04/barry-moore-wins-alabamas-us-senate-race",
+    "date": "2026-11-03",
+    "quote": "My number one job is to protect your liberty in this nation",
+    "quote_source": "https://www.alreporter.com/2026/11/04/barry-moore-wins-alabamas-us-senate-race"
    },
    "proposals": [
     {
@@ -829,9 +881,12 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/AL",
     "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Alabama",
-    "https://ballotpedia.org/Barry_Moore_(Alabama)"
+    "https://ballotpedia.org/Barry_Moore_(Alabama)",
+    "https://www.alreporter.com/2026/11/04/barry-moore-wins-alabamas-us-senate-race",
+    "https://www.newsfromthestates.com/article/incumbents-republicans-prevail-alabamas-congressional-elections"
    ],
-   "notes": "Certified totals from The Green Papers (canvass 23 Nov 2026). Wikipedia's stored copy gives 917,347 (54.71%) to 759,336 (45.29%); the certified canvass figures are used. Write-ins 0.12%. Proposals are from his campaign website text dated Feb 12, 2026, as quoted on Ballotpedia. No victory speech or statement was found; the search budget for this run ran out before a news search could be made."
+   "notes": "Certified totals from The Green Papers (canvass 23 Nov 2026). Wikipedia's stored copy gives 917,347 (54.71%) to 759,336 (45.29%); the certified canvass figures are used. Write-ins 0.12%. Proposals are from his campaign website text dated Feb 12, 2026, as quoted on Ballotpedia. No victory speech or statement was found; the search budget for this run ran out before a news search could be made. Dec 21 pass: Alabama Political Reporter (Nov. 4) quotes his election-night remarks at a watch party in Auburn; it says he pledged to keep pursuing pro-business policies in the Senate. News From The States (Alabama Reflector) quotes a Nov. 4 post thanking supporters. No new specific proposals beyond those already on record.",
+   "searched": true
   },
   {
    "id": "house-al-01",
@@ -856,11 +911,11 @@
    },
    "special_circumstances": "Nominated in a special primary held under the redrawn map (74.7%).",
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "written statement",
+    "url": "https://www.newsfromthestates.com/article/incumbents-republicans-prevail-alabamas-congressional-elections",
+    "date": "2026-11-03",
+    "quote": "doing great things for each one of you in Washington DC",
+    "quote_source": "https://www.newsfromthestates.com/article/incumbents-republicans-prevail-alabamas-congressional-elections"
    },
    "proposals": [
     {
@@ -887,9 +942,11 @@
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Alabama",
     "https://en.wikipedia.org/wiki/Jerry_Carl",
     "https://jerrycarlforcongress.com/",
-    "https://jerrycarlforcongress.com/issues/"
+    "https://jerrycarlforcongress.com/issues/",
+    "https://www.newsfromthestates.com/article/incumbents-republicans-prevail-alabamas-congressional-elections"
    ],
-   "notes": "Carl previously represented Alabama's 1st district from 2021 to 2025 (Wikipedia). After the Supreme Court's June 2, 2026 ruling, Alabama used its Legislature-approved congressional map in place of the court-ordered map; districts 1, 2, 6 and 7 changed and special primaries were held (Wikipedia). No victory speech or statement found; his campaign site shows none, and Wikipedia cites an Alabama Daily News article headlined \"'Feels like I never left,' Jerry Carl readies for return to Congress\" whose text was not read. Takes office January 3, 2027 (Wikipedia)."
+   "notes": "Carl previously represented Alabama's 1st district from 2021 to 2025 (Wikipedia). After the Supreme Court's June 2, 2026 ruling, Alabama used its Legislature-approved congressional map in place of the court-ordered map; districts 1, 2, 6 and 7 changed and special primaries were held (Wikipedia). No victory speech or statement found; his campaign site shows none, and Wikipedia cites an Alabama Daily News article headlined \"'Feels like I never left,' Jerry Carl readies for return to Congress\" whose text was not read. Takes office January 3, 2027 (Wikipedia). Dec 21 pass: Alabama Reflector via News From The States: a Nov. 3 social media post; the article says his campaign focused on the business climate in Mobile and Baldwin counties and cost of living. No new specific proposals.",
+   "searched": true
   },
   {
    "id": "house-al-02",
@@ -920,8 +977,28 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Leads a bipartisan bill to cover college and trade-school costs for the families of first responders, teachers and social workers.",
+     "source": "https://figures.house.gov/"
+    },
+    {
+     "text": "Introduced a bill to reverse the Trump administration's decision to lower federal student-loan limits for graduate and professional study.",
+     "source": "https://figures.house.gov/"
+    },
+    {
+     "text": "Introduced a bill to reverse the President's order on beef and support American cattle producers.",
+     "source": "https://figures.house.gov/"
+    },
+    {
+     "text": "Sponsored the Tuskegee Airmen Memorial Act, which would allow a memorial to the Tuskegee Airmen on federal land in Washington, D.C.",
+     "source": "https://figures.house.gov/"
+    }
+   ],
+   "themes": [
+    "cost",
+    "schools"
+   ],
    "fit": "Democratic hold by about 7.6 points in a district the Legislature redrew after the June 2 Supreme Court ruling; most forecasters had rated it a likely or lean Republican pickup (Wikipedia).",
    "firsts": [],
    "tier": 2,
@@ -929,9 +1006,11 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/AL",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Alabama"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Alabama",
+    "https://figures.house.gov/"
    ],
-   "notes": "After the Supreme Court's June 2, 2026 ruling, Alabama used its Legislature-approved congressional map in place of the court-ordered map; districts 1, 2, 6 and 7 changed and special primaries were held (Wikipedia). The redraw added Coffee County and Wiregrass areas and removed majority-Black parts of Mobile County. Marques won the Republican special primary with 50.0%."
+   "notes": "After the Supreme Court's June 2, 2026 ruling, Alabama used its Legislature-approved congressional map in place of the court-ordered map; districts 1, 2, 6 and 7 changed and special primaries were held (Wikipedia). The redraw added Coffee County and Wiregrass areas and removed majority-Black parts of Mobile County. Marques won the Republican special primary with 50.0%. Dec 21 pass: Pass 3: proposals from press releases on his House home page (stored copy 7 Dec 2026); most releases are undated and bill names are not always given. The page links an Alabama Daily News story dated 12 Nov 2026, 'After winning reelection, Shomari Figures prepares for life in the majority', which was not read. No victory statement with a quote found.",
+   "searched": true
   },
   {
    "id": "house-al-03",
@@ -956,11 +1035,11 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "written statement",
+    "url": "https://www.newsfromthestates.com/article/incumbents-republicans-prevail-alabamas-congressional-elections",
+    "date": "2026-11-03",
+    "quote": "Honored to be reelected as your representative in Congress",
+    "quote_source": "https://www.newsfromthestates.com/article/incumbents-republicans-prevail-alabamas-congressional-elections"
    },
    "proposals": [],
    "themes": [],
@@ -971,9 +1050,11 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/AL",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Alabama"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Alabama",
+    "https://www.newsfromthestates.com/article/incumbents-republicans-prevail-alabamas-congressional-elections"
    ],
-   "notes": ""
+   "notes": "Dec 21 pass: Alabama Reflector via News From The States: a Nov. 3 social media post. His stated October priorities were general (conservative policies), not specific proposals.",
+   "searched": true
   },
   {
    "id": "house-al-04",
@@ -1088,7 +1169,20 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Sponsored the ZOMBIE Act (H.R. 8467), which would limit improper payments by federal agencies; it passed the House on June 10, 2026.",
+     "source": "https://palmer.house.gov/media-center/press-releases"
+    },
+    {
+     "text": "Sponsored, with Rep. Terri Sewell, H.R. 1628 to award the 761st Tank Battalion a Congressional Gold Medal; it passed the House on December 2, 2026.",
+     "source": "https://palmer.house.gov/media-center/press-releases"
+    },
+    {
+     "text": "Sponsored, with Rep. Paul Tonko, the CHARM Act (H.R. 9617) on recovering critical minerals; it passed the House in September 2026.",
+     "source": "https://palmer.house.gov/media-center/press-releases"
+    }
+   ],
    "themes": [],
    "fit": null,
    "firsts": [],
@@ -1097,9 +1191,11 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/AL",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Alabama"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Alabama",
+    "https://palmer.house.gov/media-center/press-releases"
    ],
-   "notes": "District 6 ceded half of Elmore County to District 2 in the 2026 redraw."
+   "notes": "District 6 ceded half of Elmore County to District 2 in the 2026 redraw. Dec 21 pass: Pass 3: Official press-release list (stored copy Dec 16) read; it shows no re-election statement. His Wikipedia article lists no sponsored bills; congress.gov refused automated access. Victory statement: searched, none found.",
+   "searched": true
   },
   {
    "id": "house-al-07",
@@ -1207,14 +1303,17 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "written statement",
+    "url": "https://www.mysuncoast.com/2026/11/04/gruters-declares-victory-floridas-16th-congressional-district-race/",
+    "date": "2026-11-04",
+    "quote": "nobody will work harder to earn your trust",
+    "quote_source": "https://www.mysuncoast.com/2026/11/04/gruters-declares-victory-floridas-16th-congressional-district-race/"
    },
    "proposals": [],
-   "themes": [],
+   "themes": [
+    "cost",
+    "immigration"
+   ],
    "fit": "Open Republican seat (Vern Buchanan retired); Gruters, a former Agriculture Department official and wife of RNC Chair Joe Gruters, faced former Sarasota mayor Kelly Kirschner (Roll Call). She won the primary with 63.45%.",
    "firsts": [],
    "tier": 1,
@@ -1222,9 +1321,12 @@
    "verification": "reported",
    "sources": [
     "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
-    "https://rollcall.com/2026/08/18/florida-rep-cory-mills-loses-primary-as-wasserman-schultz-moskowitz-prevail/"
+    "https://rollcall.com/2026/08/18/florida-rep-cory-mills-loses-primary-as-wasserman-schultz-moskowitz-prevail/",
+    "https://www.mysuncoast.com/2026/11/04/gruters-declares-victory-floridas-16th-congressional-district-race/",
+    "https://www.wusf.org/politics-issues/2026-11-03/2026-manatee-election-results-sydney-gruters-wins-congressional-district-16"
    ],
-   "notes": "Vote totals not found in any source the fetch budget allowed; The Green Papers and Wikipedia pages were cut off before this district. Winner from GT Law's election overview. No victory statement or platform found; search budget used up."
+   "notes": "Vote totals not found in any source the fetch budget allowed; The Green Papers and Wikipedia pages were cut off before this district. Winner from GT Law's election overview. No victory statement or platform found; search budget used up. Dec 21 pass: Pass 3: WUSF (Nov. 3, 2026, 9:08 p.m.) covers her victory party in Sarasota, where she thanked President Trump and Gov. DeSantis, and gives the result as 51% to 47% for Kelly Kirschner (no raw counts). ABC7/mysuncoast (Nov. 4, 2026) quotes her written statement, which names general aims (infrastructure that keeps pace with growth, clean water, safe neighborhoods, help with rising costs). WUSF says her campaign site listed border security, lowering costs and veterans' benefits, and that she skipped debates and voter-guide questionnaires. No specific proposals found.",
+   "searched": true
   },
   {
    "id": "house-fl-17",
@@ -1255,7 +1357,16 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Led the GRACE for Military Survivors Act, which gives families of fallen service members more time to make financial decisions; the House passed it by voice vote.",
+     "source": "https://steube.house.gov/press-releases/icymi-house-passes-steubes-bipartisan-grace-for-military-survivors-act/"
+    },
+    {
+     "text": "Introduced the Homeownership Opportunity Act with Rep. Jimmy Panetta, which would allow penalty-free early withdrawals from workplace retirement savings for a first-home down payment or closing costs.",
+     "source": "https://steube.house.gov/press-releases/rep-steube-introduces-legislation-to-help-americans-achieve-homeownership/"
+    }
+   ],
    "themes": [],
    "fit": "Seat held by the incumbent party under Florida's 2026 mid-decade map.",
    "firsts": [],
@@ -1263,9 +1374,11 @@
    "profiled_on_site": false,
    "verification": "reported",
    "sources": [
-    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf"
+    "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
+    "https://steube.house.gov/"
    ],
-   "notes": "Vote totals not found in any source the fetch budget allowed; The Green Papers and Wikipedia pages were cut off before this district. Winner from GT Law's election overview."
+   "notes": "Vote totals not found in any source the fetch budget allowed; The Green Papers and Wikipedia pages were cut off before this district. Winner from GT Law's election overview. Dec 21 pass: Official House site read (stored copy Dec. 12). No victory statement found.",
+   "searched": true
   },
   {
    "id": "house-fl-18",
@@ -1348,7 +1461,8 @@
     "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf",
     "https://rollcall.com/2026/08/18/florida-rep-cory-mills-loses-primary-as-wasserman-schultz-moskowitz-prevail/"
    ],
-   "notes": "Vote totals not found in any source the fetch budget allowed; The Green Papers and Wikipedia pages were cut off before this district. Winner from GT Law's election overview. Previous holder's name withheld under site policy (he ran for governor). No victory statement or platform found; search budget used up."
+   "notes": "Vote totals not found in any source the fetch budget allowed; The Green Papers and Wikipedia pages were cut off before this district. Winner from GT Law's election overview. Previous holder's name withheld under site policy (he ran for governor). No victory statement or platform found; search budget used up. Dec 21 pass: Pass 3: one Florida-wide search for winners' election-night statements found no story quoting him; the Wikipedia title for him redirects to a pre-election stored copy of the state's House elections page with no platform or campaign site. Searched, none found.",
+   "searched": true
   },
   {
    "id": "house-fl-20",
@@ -1656,7 +1770,8 @@
     "https://www.wgcu.org/elections/2026-11-04/democrats-hold-ground-in-redrawn-u-s-house-seats-but-gop-avoids-washout",
     "https://www.gtlaw.com/-/media/files/insights/alerts/2026/11/gt-alert_sunshine-state-insider-2026-florida-general-election-overview.pdf"
    ],
-   "notes": "Figures are the Florida Division of Elections count as reported by WLRN on Nov 9, 2026, before certification; AP called the race Nov 9 at 4:32 p.m. Margin 1,704 votes (0.74%). Third: Deborah Ann Meidinger Hosey (no party) 1.02%. Speech: a post on X reported by WLRN."
+   "notes": "Figures are the Florida Division of Elections count as reported by WLRN on Nov 9, 2026, before certification; AP called the race Nov 9 at 4:32 p.m. Margin 1,704 votes (0.74%). Third: Deborah Ann Meidinger Hosey (no party) 1.02%. Speech: a post on X reported by WLRN. Dec 21 pass: Official House site read (stored copy Dec. 12): releases back the permitting law BAAJA and the Connected Vehicle Security Act but do not show him as sponsor, so no proposals are recorded. No victory statement beyond the X post already on record.",
+   "searched": true
   },
   {
    "id": "house-fl-27",

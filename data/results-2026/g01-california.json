@@ -77,8 +77,27 @@
     "quote": "tired of the constant chaos and an economy that works against them",
     "quote_source": "https://krcrtv.com/news/local/mike-mcguire-says-hes-ready-to-work-after-defeating-gallagher-in-1st-district-race"
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Raise the dam at Coyote Valley as part of the response to the Potter Valley water problem (said at an Oct. 6, 2026 Ukiah forum).",
+     "source": "https://mendovoice.com/2026/11/mcguire-wins-congress-seat-carrying-inland-mendocino-with-63/"
+    },
+    {
+     "text": "Seek a four-basin water agreement bringing Lake, Mendocino, Humboldt and Sonoma counties to the table.",
+     "source": "https://mendovoice.com/2026/11/mcguire-wins-congress-seat-carrying-inland-mendocino-with-63/"
+    },
+    {
+     "text": "Pursue health care coverage for all Americans (his general-election ballot statement).",
+     "source": "https://www.tehama.gov/wp-content/uploads/2026/08/McGuire-Tehama-SOQ-General-2026-Final.pdf"
+    },
+    {
+     "text": "Require wealthy individuals and corporations to pay more in taxes (his general-election ballot statement).",
+     "source": "https://www.tehama.gov/wp-content/uploads/2026/08/McGuire-Tehama-SOQ-General-2026-Final.pdf"
+    }
+   ],
    "themes": [
+    "cost",
+    "health",
     "process"
    ],
    "fit": "McGuire unseated Republican James Gallagher, who had held the seat only since a 2026 special election; it is one of five Democratic gains in California under the Proposition 50 map, which Wikipedia says was expected to add about five Democratic seats.",
@@ -94,9 +113,11 @@
     "https://krcrtv.com/news/local/mike-mcguire-says-hes-ready-to-work-after-defeating-gallagher-in-1st-district-race",
     "https://mendovoice.com/2026/11/mcguire-wins-congress-seat-carrying-inland-mendocino-with-63/",
     "https://rollcall.com/2026/06/10/james-gallagher-sworn-in-to-finish-lamalfas-term-in-the-house/",
-    "https://news.ballotpedia.org/2026/06/15/james-gallagher-takes-office-ending-the-vacancy-in-californias-1st-congressional-district/"
+    "https://news.ballotpedia.org/2026/06/15/james-gallagher-takes-office-ending-the-vacancy-in-californias-1st-congressional-district/",
+    "https://www.tehama.gov/wp-content/uploads/2026/08/McGuire-Tehama-SOQ-General-2026-Final.pdf"
    ],
-   "notes": "Previous holder James Gallagher (R) won a 2026 special election to finish the term of the late Rep. Doug LaMalfa and was sworn in June 2026 (per Roll Call and Ballotpedia headlines; articles not read). Speech URL is a news report headlined as McGuire celebrating his victory in Santa Rosa (Nov 4); the page could not be read (fetch budget exhausted), so no quote and no proposals. A KRCR report headlined 'Mike McGuire says he's ready to work after defeating Gallagher' also exists, unread. Second pass (Dec 21): KRCR (Nov 3, 2026, 11:08 p.m. Pacific) quotes McGuire's election-night statement; the quote describes voters; he also said he is 'ready to put in the work to deliver for every community in every corner of the Northstate.' KRCR names no specific proposals, only general pledges (help working families, protect health care for millions). The NorCal Public Media page returned a client error and could not be read."
+   "notes": "Previous holder James Gallagher (R) won a 2026 special election to finish the term of the late Rep. Doug LaMalfa and was sworn in June 2026 (per Roll Call and Ballotpedia headlines; articles not read). Speech URL is a news report headlined as McGuire celebrating his victory in Santa Rosa (Nov 4); the page could not be read (fetch budget exhausted), so no quote and no proposals. A KRCR report headlined 'Mike McGuire says he's ready to work after defeating Gallagher' also exists, unread. Second pass (Dec 21): KRCR (Nov 3, 2026, 11:08 p.m. Pacific) quotes McGuire's election-night statement; the quote describes voters; he also said he is 'ready to put in the work to deliver for every community in every corner of the Northstate.' KRCR names no specific proposals, only general pledges (help working families, protect health care for millions). The NorCal Public Media page returned a client error and could not be read. Dec 21 pass: Pass 3: Mendocino Voice (Nov. 5, 2026) read; it carries no post-result words from McGuire, only pre-election forum remarks on water, used here as proposals. His general-election candidate statement (Tehama County, Aug. 2026) read for two further pledges; it also pledges to hold ICE accountable and protect voting rights. Existing KRCR quote kept.",
+   "searched": true
   },
   {
    "id": "house-ca-02",
@@ -170,8 +191,15 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Sponsored the bipartisan PORCUPINE Act, which would help Taiwan get the military equipment it needs to defend itself more quickly; it passed the House by voice vote on 16 Dec 2026 after earlier Senate passage.",
+     "source": "https://bera.house.gov/"
+    }
+   ],
+   "themes": [
+    "health"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -180,9 +208,11 @@
    "sources": [
     "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
     "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California",
+    "https://bera.house.gov/"
    ],
-   "notes": "Re-elected incumbent, redistricted from the 6th district (Wikipedia). Under the old map the 3rd was Kevin Kiley's seat; Wikipedia treats this as a Bera hold, not a party change. Statement and priorities not searched (budget exhausted)."
+   "notes": "Re-elected incumbent, redistricted from the 6th district (Wikipedia). Under the old map the 3rd was Kevin Kiley's seat; Wikipedia treats this as a Bera hold, not a party change. Statement and priorities not searched (budget exhausted). Dec 21 pass: Pass 3: his House home page (read 20 Dec 2026) shows three December 2026 releases; besides the PORCUPINE Act, it says the House-passed Health Care Extenders and Improvement Act carries several of his priorities on seniors' access to care, health costs and the health workforce. The press-release list pages returned errors. No re-election statement found; no search spent.",
+   "searched": true
   },
   {
    "id": "house-ca-04",
@@ -284,7 +314,16 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Promotes the Proven Forest Management Act, which would extend to the whole National Forest System the fast-track environmental review used for forest thinning projects that helped protect South Lake Tahoe from the Caldor Fire.",
+     "source": "https://mcclintock.house.gov/"
+    },
+    {
+     "text": "Sponsored the Ackerson Meadow Land Interchange Act (H.R. 8454), a land exchange bill that the President signed in December 2026.",
+     "source": "https://mcclintock.house.gov/"
+    }
+   ],
    "themes": [],
    "fit": null,
    "firsts": [],
@@ -296,7 +335,8 @@
     "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
    ],
-   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026). Dec 21 pass: Official House site read (home page, stored copy Dec. 5): proposals from it. No victory statement on the official site; no news search spent on this seat.",
+   "searched": true
   },
   {
    "id": "house-ca-06",
@@ -321,18 +361,24 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
+    "kind": "reported remarks",
+    "url": "https://www.thestandard.com.hk/world/article/347551/Democrat-Richard-Pan-becomes-first-Chinese-American-congressman-from-Northern-California",
+    "date": "2026-11-04",
     "quote": null,
     "quote_source": null
    },
    "proposals": [],
    "themes": [
+    "health",
     "process"
    ],
    "fit": "Pan defeated Kevin Kiley, who ran without party preference after being redistricted from the 3rd district; Wikipedia records it as a Democratic gain under the Proposition 50 map.",
-   "firsts": [],
+   "firsts": [
+    {
+     "text": "First Chinese-American congressman from Northern California (as reported by The Standard, Hong Kong)",
+     "source": "https://www.thestandard.com.hk/world/article/347551/Democrat-Richard-Pan-becomes-first-Chinese-American-congressman-from-Northern-California"
+    }
+   ],
    "tier": 1,
    "profiled_on_site": false,
    "verification": "confirmed",
@@ -340,9 +386,12 @@
     "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
     "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California",
-    "https://api.sos.ca.gov/returns/us-rep/district/6"
+    "https://api.sos.ca.gov/returns/us-rep/district/6",
+    "https://www.thestandard.com.hk/world/article/347551/Democrat-Richard-Pan-becomes-first-Chinese-American-congressman-from-Northern-California",
+    "https://dccc.org/dr-richard-pan-kicks-off-general-election-campaign-to-put-california-families-first/"
    ],
-   "notes": "change set to 'other': Wikipedia calls it a 'Democratic gain', but the defeated incumbent was on the ballot as No Party Preference (SOS returns) and listed as Independent by Wikipedia. Why Kiley ran as NPP, and whether he left the Republican Party, could not be checked (search budget exhausted). Speech and proposals not researched: the shared web search budget (200 per turn) and web fetch budget (400 per hour) ran out across all agents before this seat was reached."
+   "notes": "change set to 'other': Wikipedia calls it a 'Democratic gain', but the defeated incumbent was on the ballot as No Party Preference (SOS returns) and listed as Independent by Wikipedia. Why Kiley ran as NPP, and whether he left the Republican Party, could not be checked (search budget exhausted). Speech and proposals not researched: the shared web search budget (200 per turn) and web fetch budget (400 per hour) ran out across all agents before this seat was reached. Dec 21 pass: The Standard (5 Nov 2026 HKT) paraphrases his watch-party remarks (thanked supporters; wants a fairer distribution of the country's wealth and growth) but quotes nothing word for word. It also reports Kiley left the Republican Party in March 2026 to run as an independent, which explains the No Party Preference label. A DCCC release (18 Jun 2026) gives only themes (health care costs, checks on the president), no specific proposals. Campaign site address not found.",
+   "searched": true
   },
   {
    "id": "house-ca-07",
@@ -460,8 +509,28 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced a bill to expand local food-is-medicine partnerships that tackle chronic disease through nutrition (Sept 3, 2026).",
+     "source": "https://harder.house.gov/media/press-releases"
+    },
+    {
+     "text": "Introduced a bill to expand local job training programs and build a national job training strategy modeled on Central Valley programs (Aug 26, 2026).",
+     "source": "https://harder.house.gov/media/press-releases"
+    },
+    {
+     "text": "Introduced a bill to raise penalties for mail theft and add investigators to judicial districts (Aug 21, 2026).",
+     "source": "https://harder.house.gov/media/press-releases"
+    },
+    {
+     "text": "Called for a ban on utilities such as PG&E using ratepayer money for political advocacy (Aug 19, 2026).",
+     "source": "https://harder.house.gov/media/press-releases"
+    }
+   ],
+   "themes": [
+    "cost",
+    "health"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -470,9 +539,11 @@
    "sources": [
     "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
     "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California",
+    "https://harder.house.gov/media/press-releases"
    ],
-   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026). Dec 21 pass: Pass 3: Official press-release list (stored copy Dec 3) read; bill names are not given in the list, only descriptions. Its newest item (Nov 10) is about an ICE detention, not the election; no re-election statement. Victory statement: searched, none found.",
+   "searched": true
   },
   {
    "id": "house-ca-10",
@@ -540,27 +611,40 @@
    },
    "special_circumstances": "Top-two general election between two Democrats",
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "written statement",
+    "url": "https://missionlocal.org/2026/11/scott-wiener-san-francisco-congress-race-connie-chan/",
+    "date": "2026-11-04",
+    "quote": "humbled to carry forward the powerful legacy of this seat",
+    "quote_source": "https://missionlocal.org/2026/11/scott-wiener-san-francisco-congress-race-connie-chan/"
    },
    "proposals": [],
    "themes": [
-    "process"
+    "cost",
+    "health",
+    "process",
+    "tech"
    ],
    "fit": "Open seat after Nancy Pelosi retired; decided in a Democrat-versus-Democrat top-two general election.",
-   "firsts": [],
+   "firsts": [
+    {
+     "text": "First openly gay person to represent San Francisco in Congress (as reported by the San Francisco Standard and The Advocate)",
+     "source": "https://sfstandard.com/2026/11/04/wiener-wins-connie-chan-concedes-congressional-race-succeed-pelosi/"
+    }
+   ],
    "tier": 1,
    "profiled_on_site": false,
    "verification": "confirmed",
    "sources": [
     "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
     "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California",
+    "https://missionlocal.org/2026/11/scott-wiener-san-francisco-congress-race-connie-chan/",
+    "https://sfstandard.com/2026/11/04/wiener-wins-connie-chan-concedes-congressional-race-succeed-pelosi/",
+    "https://www.lgbtqnation.com/2026/11/scott-wiener-declares-victory-in-race-to-succeed-nancy-pelosi-in-congress/",
+    "https://www.advocate.com/politics/election/scott-weiner-california-congress"
    ],
-   "notes": "Wikipedia lists Pelosi as retired. Speech and proposals not researched: the shared web search budget (200 per turn) and web fetch budget (400 per hour) ran out across all agents before this seat was reached."
+   "notes": "Wikipedia lists Pelosi as retired. Speech and proposals not researched: the shared web search budget (200 per turn) and web fetch budget (400 per hour) ran out across all agents before this seat was reached. Dec 21 pass: Quote from his X post (Nov 4) as quoted by Mission Local; LGBTQ Nation quotes a Nov 5 social-media statement calling the win historic. His post named housing, universal health care, the threat of AI and holding Trump accountable as topics, but no specific bills, so proposals left empty. Connie Chan conceded Nov 4.",
+   "searched": true
   },
   {
    "id": "house-ca-12",
@@ -644,9 +728,11 @@
    "sources": [
     "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
     "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California",
+    "https://gray.house.gov/"
    ],
-   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026). Dec 21 pass: The official site is gray.house.gov (adamgray.house.gov failed). Read (stored copy Dec. 15): he issued statements backing the House Farm Bill and the permitting bill BAAJA but is not shown as sponsor of any bill; no victory statement there. A search found only Ballotpedia's result notice and 2024 coverage.",
+   "searched": true
   },
   {
    "id": "house-ca-14",
@@ -765,8 +851,24 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Sponsored the Data Center Community Empowerment Act of 2026, aimed at giving communities a say over data center development; his office says it became law in December 2026 as part of the BAAJA permitting package.",
+     "source": "https://liccardo.house.gov/media/press-releases"
+    },
+    {
+     "text": "Introduced, with a bipartisan group, the International AI Safety Act, which would set up U.S.-China coordination on frontier AI safety (Dec 14, 2026).",
+     "source": "https://liccardo.house.gov/media/press-releases"
+    },
+    {
+     "text": "Filed, with Rep. Jason Crow, a discharge petition to force a House vote on the Afghanistan TPS Act of 2026, restoring protected status for more than 9,000 Afghans.",
+     "source": "https://liccardo.house.gov/media/press-releases"
+    }
+   ],
+   "themes": [
+    "immigration",
+    "tech"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -775,9 +877,11 @@
    "sources": [
     "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
     "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California",
+    "https://liccardo.house.gov/media/press-releases"
    ],
-   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026). Dec 21 pass: Pass 3: Official press-release list (stored copy Dec 14) read; no re-election statement. It also lists a Dec 4 call to investigate World Liberty Financial's token 'crash'. The list's first name for the Afghan-allies co-lead is 'Crow'; the first name Jason was not on the page and should be checked. Victory statement: searched, none found.",
+   "searched": true
   },
   {
    "id": "house-ca-17",
@@ -894,8 +998,23 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Co-introduced the Homeownership Opportunity Act with Rep. Greg Steube, which would allow penalty-free, tax-free early withdrawals from workplace retirement savings for a down payment on a first home.",
+     "source": "https://steube.house.gov/press-releases/rep-steube-introduces-legislation-to-help-americans-achieve-homeownership/"
+    },
+    {
+     "text": "Authored the More Homes on the Market Act, which would raise the tax exclusion on home-sale gains so owners can sell and downsize without a large tax bill.",
+     "source": "https://panetta.house.gov/about/legislation"
+    },
+    {
+     "text": "Authored the Workforce Housing Tax Credit Act, which would create a tax credit for building middle-income housing.",
+     "source": "https://panetta.house.gov/about/legislation"
+    }
+   ],
+   "themes": [
+    "cost"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -904,9 +1023,11 @@
    "sources": [
     "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
     "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California",
+    "https://panetta.house.gov/"
    ],
-   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026). Dec 21 pass: Official House site read: home page (stored copy Dec. 10) shows his reappointment as Chief Deputy Whip (Dec. 7) and no victory statement; the Legislation page reflects the 118th Congress, so the two bills from it are earlier work. Homeownership bill from Rep. Steube's site. No news search spent on this seat.",
+   "searched": true
   },
   {
    "id": "house-ca-20",
@@ -1089,8 +1210,24 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Sponsored the bipartisan CREATE AI Act (H.R. 2385), on giving researchers access to AI resources; it passed the House on December 15, 2026.",
+     "source": "https://obernolte.house.gov/media/press-releases"
+    },
+    {
+     "text": "Sponsored the bipartisan Chip EQUIP Act, which passed the House on December 15, 2026 (provisions not described in the list).",
+     "source": "https://obernolte.house.gov/media/press-releases"
+    },
+    {
+     "text": "Co-sponsored H.R. 1254, the House version of the Rural Obstetrics Readiness Act, to improve emergency maternal care in rural areas.",
+     "source": "https://obernolte.house.gov/media/press-releases"
+    }
+   ],
+   "themes": [
+    "health",
+    "tech"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -1100,9 +1237,11 @@
     "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
     "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California",
-    "https://api.sos.ca.gov/returns/us-rep/district/23"
+    "https://api.sos.ca.gov/returns/us-rep/district/23",
+    "https://obernolte.house.gov/media/press-releases"
    ],
-   "notes": "Republican hold by 50.7% to 49.3%; Wikipedia (Dec 14 copy) had no winner marked. Statement and priorities not searched (budget exhausted)."
+   "notes": "Republican hold by 50.7% to 49.3%; Wikipedia (Dec 14 copy) had no winner marked. Statement and priorities not searched (budget exhausted). Dec 21 pass: Pass 3: Official press-release list (stored copy Dec 21) read; no re-election statement. Search results also showed releases on a bill responding to a California loophole that paid millions to deceased people, the ReCement Act, and a bill with Rep. Sara Jacobs on preparing workers for AI; those were not all read. Victory statement: searched, none found in a race he won 50.7% to 49.3%.",
+   "searched": true
   },
   {
    "id": "house-ca-24",
@@ -1231,9 +1370,12 @@
     "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California",
     "https://en.wikipedia.org/wiki/Jacqui_Irwin",
-    "https://keyt.com/news/ventura-county/2026/01/08/assemblymember-jacqui-irwin-announces-congressional-campaign-thursday/"
+    "https://keyt.com/news/ventura-county/2026/01/08/assemblymember-jacqui-irwin-announces-congressional-campaign-thursday/",
+    "https://api.sos.ca.gov/returns/us-rep/district/26",
+    "https://jacquiirwin.com/"
    ],
-   "notes": "Wikipedia lists Brownley as retired. Speech and proposals not researched: the shared web search budget (200 per turn) and web fetch budget (400 per hour) ran out across all agents before this seat was reached. Second pass (Dec 21): No victory statement or specific proposals found. KEYT's launch story (Jan. 2026) gives only general aims: public safety, affordability, Ventura County needs, and opposing the Trump administration. CHECK THE RUNNER-UP: Wikipedia's Jacqui Irwin article says she faced Republican Sam Gallucci in November, but its general-election table lists Ted Nordblum (R) with 102,880 votes (36.51%) to Irwin's 178,908 (63.49%). Confirm against the Secretary of State's Statement of Vote before publishing."
+   "notes": "Wikipedia lists Brownley as retired. Speech and proposals not researched: the shared web search budget (200 per turn) and web fetch budget (400 per hour) ran out across all agents before this seat was reached. Second pass (Dec 21): No victory statement or specific proposals found. KEYT's launch story (Jan. 2026) gives only general aims: public safety, affordability, Ventura County needs, and opposing the Trump administration. CHECK THE RUNNER-UP: Wikipedia's Jacqui Irwin article says she faced Republican Sam Gallucci in November, but its general-election table lists Ted Nordblum (R) with 102,880 votes (36.51%) to Irwin's 178,908 (63.49%). Confirm against the Secretary of State's Statement of Vote before publishing. Dec 21 pass: Pass 3: Runner-up check resolved: the Secretary of State's district results page (as of Dec 3, 2026, 100% of precincts) lists Jacqui Irwin (D) 178,908 (63.5%) and Sam Gallucci (R) 102,880 (36.5%). So the record's runner-up, Sam Gallucci, is right, and the 'Ted Nordblum' name in Wikipedia's table is wrong (same vote count). Speech: one search for an election-night statement found none; her campaign site (jacquiirwin.com) is still the pre-election page with no victory message and no issues page, only general aims (public safety, affordability, opposing the Trump administration). Searched, no victory statement or specific proposals found.",
+   "searched": true
   },
   {
    "id": "house-ca-27",
@@ -1264,8 +1406,28 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the Everyday Electronics Affordability Act (Dec. 17, 2026), which would give rebates of up to $200 on everyday electronics.",
+     "source": "https://whitesides.house.gov/2026/12/17/rep-whitesides-introduces-bill-to-lower-costs-for-everyday-electronics-through-rebates-of-up-to-200/"
+    },
+    {
+     "text": "Introduced the Public Safety Power Shutoff Data Transparency Act, which would create a national reporting program for utility power shutoffs.",
+     "source": "https://whitesides.house.gov/2026/10/28/rep-whitesides-introduces-bill-to-bring-transparency-and-accountability-to-public-safety-power-shutoffs-after-county-wide-outage/"
+    },
+    {
+     "text": "Co-introduced the Cyber Resilience for Critical Infrastructure Act with Rep. Josh Gottheimer, which would help utilities, hospitals and water systems fix weaknesses against AI-driven cyberattacks.",
+     "source": "https://whitesides.house.gov/2026/11/23/reps-whitesides-gottheimer-introduce-legislation-to-defend-critical-infrastructure-against-ai-driven-cyberattacks/"
+    },
+    {
+     "text": "Co-introduced a bipartisan bill to ban betting on wildfires on prediction markets.",
+     "source": "https://whitesides.house.gov/2026/10/30/reps-whitesides-gallagher-salinas-fong-introduce-bipartisan-legislation-to-ban-betting-on-wildfires-on-prediction-markets/"
+    }
+   ],
+   "themes": [
+    "cost",
+    "tech"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -1274,9 +1436,11 @@
    "sources": [
     "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
     "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California",
+    "https://whitesides.house.gov/"
    ],
-   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026). Dec 21 pass: Official House site read (stored copy Dec. 17): bills listed there, each linked to its press release (press releases themselves not opened). No victory statement on the official site; no news search spent on this seat.",
+   "searched": true
   },
   {
    "id": "house-ca-28",
@@ -1393,7 +1557,16 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Pushes to enact a federal film tax incentive through the bipartisan Motion Picture, Television, and Entertainment Revitalization Act; her office's list does not say whether she is its lead sponsor.",
+     "source": "https://friedman.house.gov/media/press-releases"
+    },
+    {
+     "text": "Called with Rep. Don Beyer for congressional action on aviation safety, ahead of a House-Senate aviation safety deal announced in December 2026.",
+     "source": "https://friedman.house.gov/media/press-releases"
+    }
+   ],
    "themes": [],
    "fit": null,
    "firsts": [],
@@ -1403,9 +1576,11 @@
    "sources": [
     "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
     "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California",
+    "https://friedman.house.gov/media/press-releases"
    ],
-   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026). Dec 21 pass: Pass 3: Official press-release list (stored copy Dec 17) read: releases from Nov 14 to Dec 15, 2026, none a re-election statement. The co-signer's first name (Don Beyer) was not on the page and should be checked. Victory statement: searched, none found.",
+   "searched": true
   },
   {
    "id": "house-ca-31",
@@ -1534,7 +1709,8 @@
     "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
    ],
-   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026). Dec 21 pass: Official House site read (stored copy Dec. 7): it reports his election as House Majority Whip (Nov. 18, 2026) but lists no sponsored bills beyond a resolution naming GIS Day, which is not a policy proposal. No victory statement found; no news search spent on this seat.",
+   "searched": true
   },
   {
    "id": "house-ca-34",
@@ -1559,14 +1735,36 @@
    },
    "special_circumstances": "Top-two general election between two Democrats",
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "written statement",
+    "url": "https://truthout.org/articles/aipac-funded-house-dem-loses-to-dsa-backed-challenger-in-california/",
+    "date": "2026-11-04",
+    "quote": "Los Angeles doesn't belong to AIPAC, Los Angeles doesn't belong to Crypto or Big AI",
+    "quote_source": "https://truthout.org/articles/aipac-funded-house-dem-loses-to-dsa-backed-challenger-in-california/"
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Pass Medicare for All.",
+     "source": "https://www.foxla.com/news/california-house-district-34-angela-gonzales-torres-projected-winner"
+    },
+    {
+     "text": "Raise taxes on billionaires to make Los Angeles more affordable.",
+     "source": "https://www.foxla.com/news/california-house-district-34-angela-gonzales-torres-projected-winner"
+    },
+    {
+     "text": "Abolish Immigration and Customs Enforcement (ICE).",
+     "source": "https://truthout.org/articles/aipac-funded-house-dem-loses-to-dsa-backed-challenger-in-california/"
+    },
+    {
+     "text": "Make a large public investment in climate response and resilience for affected communities.",
+     "source": "https://www.foxla.com/news/california-house-district-34-angela-gonzales-torres-projected-winner"
+    }
+   ],
    "themes": [
+    "corruption",
+    "health",
+    "immigration",
+    "left",
+    "oligarchy",
     "process"
    ],
    "fit": "Angela Gonzales-Torres unseated Democratic incumbent Jimmy Gomez in a Democrat-versus-Democrat top-two general election, winning 62.2% to 37.8%.",
@@ -1577,9 +1775,13 @@
    "sources": [
     "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
     "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California",
+    "https://truthout.org/articles/aipac-funded-house-dem-loses-to-dsa-backed-challenger-in-california/",
+    "https://www.foxla.com/news/california-house-district-34-angela-gonzales-torres-projected-winner",
+    "https://news.ballotpedia.org/2026/11/08/angela-gonzales-torres-d-defeated-incumbent-jimmy-gomez-d-in-the-general-election-to-represent-californias-34th-congressional-district/"
    ],
-   "notes": "Speech and proposals not researched: the shared web search budget (200 per turn) and web fetch budget (400 per hour) ran out across all agents before this seat was reached."
+   "notes": "Speech and proposals not researched: the shared web search budget (200 per turn) and web fetch budget (400 per hour) ran out across all agents before this seat was reached. Dec 21 pass: Pass 3: Truthout (Nov. 5, 2026) quotes her post-victory statement on X; the date of the X post is not given, so 2026-11-04 is approximate (the race was called after election night). FOX 11 LA (Nov. 4, 2026) reports her platform; she is described as a democratic socialist endorsed by DSA, one of at least six DSA-endorsed winners (Truthout). She refused AIPAC money and ran against crypto and AI industry influence. No 'first' reported.",
+   "searched": true
   },
   {
    "id": "house-ca-35",
@@ -1696,7 +1898,20 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Reintroduced, with Rep. Maria Elvira Salazar, the Strengthening the Rule of Law in the Brazilian Amazon Act, aimed at organized crime, drug trafficking and deforestation in the Amazon (Dec 4, 2026).",
+     "source": "https://kamlager-dove.house.gov/media/press-releases"
+    },
+    {
+     "text": "Leads a bipartisan push for $1.5 billion in federal funding for the 2028 Los Angeles Olympics (Dec 4, 2026).",
+     "source": "https://kamlager-dove.house.gov/media/press-releases"
+    },
+    {
+     "text": "Led 82 Democrats in pressing for winter humanitarian aid for Gaza (Dec 17, 2026).",
+     "source": "https://kamlager-dove.house.gov/media/press-releases"
+    }
+   ],
    "themes": [],
    "fit": null,
    "firsts": [],
@@ -1706,9 +1921,11 @@
    "sources": [
     "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
     "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California",
+    "https://kamlager-dove.house.gov/media/press-releases"
    ],
-   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026). Dec 21 pass: Pass 3: Official press-release list (stored copy Dec 21) read; no re-election statement. After the election she was elected Congressional Black Caucus secretary (Dec 2) and co-chair of House Democrats' Policy and Communications Committee (Nov 19), per her office. Victory statement: searched, none found.",
+   "searched": true
   },
   {
    "id": "house-ca-38",
@@ -1753,7 +1970,8 @@
     "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
    ],
-   "notes": "change set to 'other': no incumbent ('None (new seat)' per Wikipedia); Wikipedia calls it a Democratic gain. Linda Sánchez, who held the old 38th, ran in the 41st. Speech and proposals not researched: the shared web search budget (200 per turn) and web fetch budget (400 per hour) ran out across all agents before this seat was reached."
+   "notes": "change set to 'other': no incumbent ('None (new seat)' per Wikipedia); Wikipedia calls it a Democratic gain. Linda Sánchez, who held the old 38th, ran in the 41st. Speech and proposals not researched: the shared web search budget (200 per turn) and web fetch budget (400 per hour) ran out across all agents before this seat was reached. Dec 21 pass: Searched for a victory statement; results were primary-night stories only. Ballotpedia's Hilda Solis page lists no campaign website or 2026 campaign themes.",
+   "searched": true
   },
   {
    "id": "house-ca-39",
@@ -1883,7 +2101,8 @@
     "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
    ],
-   "notes": "Re-elected incumbent, redistricted from the 38th district (Wikipedia). Under the old map the 41st was Ken Calvert's seat. Statement and priorities not searched (budget exhausted)."
+   "notes": "Re-elected incumbent, redistricted from the 38th district (Wikipedia). Under the old map the 41st was Ken Calvert's seat. Statement and priorities not searched (budget exhausted). Dec 21 pass: Official House site read (stored copy Nov. 23): no bills listed on the home page; latest release (Nov. 16) is about tariffs. No victory statement found; no news search spent on this seat.",
+   "searched": true
   },
   {
    "id": "house-ca-42",
@@ -2000,8 +2219,19 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the bipartisan CARE for Blood Cancer Act to improve awareness, research and access to treatment for blood cancers (Oct 23, 2026).",
+     "source": "https://barragan.house.gov/"
+    },
+    {
+     "text": "Reintroduced the National Patient Safety Board Act, aimed at preventing medical errors (Oct 20, 2026).",
+     "source": "https://barragan.house.gov/"
+    }
+   ],
+   "themes": [
+    "health"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -2010,9 +2240,11 @@
    "sources": [
     "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
     "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California",
+    "https://barragan.house.gov/"
    ],
-   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026). Dec 21 pass: Pass 3: Official home page (stored copy Dec 1) read; its press-release page refused the fetch. Bill details are from release titles only. No re-election statement shown. Victory statement: searched, none found.",
+   "searched": true
   },
   {
    "id": "house-ca-45",
@@ -2129,7 +2361,20 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Sponsored the Digital Coast Reauthorization Act, a coastal-communities bill that passed Congress and went to the President in December 2026.",
+     "source": "https://min.house.gov/"
+    },
+    {
+     "text": "Co-introduced a bill with Rep. George Whitesides to fight the gold-spotted oak borer, an invasive beetle that raises wildfire risk.",
+     "source": "https://whitesides.house.gov/"
+    },
+    {
+     "text": "Co-introduced a bill with Reps. Whitesides and Vince Fong to protect federal wildland firefighters from hazardous smoke.",
+     "source": "https://whitesides.house.gov/"
+    }
+   ],
    "themes": [],
    "fit": null,
    "firsts": [],
@@ -2139,9 +2384,11 @@
    "sources": [
     "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
     "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California",
+    "https://min.house.gov/"
    ],
-   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026). Dec 21 pass: Official House sites of Min and Whitesides read (stored copies Dec. 17-20). No victory statement on the official site; no news search spent on this seat.",
+   "searched": true
   },
   {
    "id": "house-ca-48",
@@ -2166,11 +2413,11 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "written statement",
+    "url": "https://www.10news.com/news/local-news/san-diego-news/democrat-marni-von-wilpert-declares-victory-in-californias-48th-district-as-jim-desmond-holds-off-conceding",
+    "date": "2026-11-04",
+    "quote": "they're tired of a corrupt Congress and out of control costs",
+    "quote_source": "https://www.10news.com/news/local-news/san-diego-news/democrat-marni-von-wilpert-declares-victory-in-californias-48th-district-as-jim-desmond-holds-off-conceding"
    },
    "proposals": [
     {
@@ -2202,9 +2449,11 @@
     "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California",
     "https://marnivonwilpert.com/",
-    "https://www.marnivonwilpert.com/issues"
+    "https://www.marnivonwilpert.com/issues",
+    "https://www.10news.com/news/local-news/san-diego-news/democrat-marni-von-wilpert-declares-victory-in-californias-48th-district-as-jim-desmond-holds-off-conceding"
    ],
-   "notes": "Wikipedia: 'Incumbent retired. Democratic gain.' Speech and proposals not researched: the shared web search budget (200 per turn) and web fetch budget (400 per hour) ran out across all agents before this seat was reached. Second pass (Dec 21): Proposals are the priority list on her campaign home page (latest dated items there are Sept-Oct 2026 press releases); the page names no bills and the issues page (www.marnivonwilpert.com/issues) was not opened. No victory statement on the campaign site. Wikipedia and Ballotpedia stored copies predate the election (Ballotpedia: no Candidate Connection survey). Wikipedia lists an LGBTQ+ Victory Fund endorsement in the primary; no 'first' was stated in any page read, so none is claimed."
+   "notes": "Wikipedia: 'Incumbent retired. Democratic gain.' Speech and proposals not researched: the shared web search budget (200 per turn) and web fetch budget (400 per hour) ran out across all agents before this seat was reached. Second pass (Dec 21): Proposals are the priority list on her campaign home page (latest dated items there are Sept-Oct 2026 press releases); the page names no bills and the issues page (www.marnivonwilpert.com/issues) was not opened. No victory statement on the campaign site. Wikipedia and Ballotpedia stored copies predate the election (Ballotpedia: no Candidate Connection survey). Wikipedia lists an LGBTQ+ Victory Fund endorsement in the primary; no 'first' was stated in any page read, so none is claimed. Dec 21 pass: Declared victory on election night in a written statement while Desmond had not yet conceded (10News San Diego; article dates it Nov. 4, 2026). The statement names no specific plans. Existing campaign-site proposals kept.",
+   "searched": true
   },
   {
    "id": "house-ca-49",
@@ -2321,8 +2570,27 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "With Reps. Celeste Maloy and Don Beyer, released discussion-draft text of the SAFE AI Act, which would set federal safety requirements for frontier AI, including safety frameworks, incident reporting and lab transparency (Dec 2, 2026).",
+     "source": "https://sarajacobs.house.gov/news/press-releases"
+    },
+    {
+     "text": "Introduced the AI Tax and Work Protection Act, which would tax large AI companies to fund a Work Protection Administration creating jobs to offset AI-driven layoffs (Aug 2026).",
+     "source": "https://sarajacobs.house.gov/news/press-releases"
+    },
+    {
+     "text": "Reintroduced with Sen. Chris Van Hollen the Upholding Human Rights Abroad Act, which would bar U.S. support for units or people who committed gross human rights violations and close Leahy Law loopholes (Dec 18, 2026).",
+     "source": "https://sarajacobs.house.gov/news/press-releases"
+    },
+    {
+     "text": "Introduced with Rep. Jay Obernolte the Economy of the Future Commission Act of 2026, creating a bipartisan commission to recommend policy on how AI is changing the economy.",
+     "source": "https://obernolte.house.gov/media/press-releases/rep-obernolte-rep-jacobs-introduce-bipartisan-bill-prepare-american-workers-ai"
+    }
+   ],
+   "themes": [
+    "tech"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -2331,9 +2599,12 @@
    "sources": [
     "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/43-us-rep.pdf",
     "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California",
+    "https://sarajacobs.house.gov/news/press-releases",
+    "https://obernolte.house.gov/media/press-releases/rep-obernolte-rep-jacobs-introduce-bipartisan-bill-prepare-american-workers-ai"
    ],
-   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026)."
+   "notes": "Re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Previous holder and incumbency taken from Wikipedia's district table; vote totals from the certified Statement of Vote (certified Dec 11, 2026). Dec 21 pass: Pass 3: Official press-release list (stored copy Dec 21, page 1 of 27) read; no re-election statement. Other items there: a bill to stop a data center at NAVWAR without local approval, the Stop the Settlements Act, Pentagon press-access and Pentagon AI-weakness bills, and the ATOMIC Act on AI nuclear risks. Victory statement: searched, none found.",
+   "searched": true
   },
   {
    "id": "house-ca-52",

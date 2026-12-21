@@ -73,6 +73,7 @@ export function compact(r) {
     th: (r.themes || []).filter(Boolean),
     fit: clean(r.fit),
     fi: (r.firsts || []).filter((x) => x && clean(x.text)).map((x) => ({ t: clean(x.text), s: httpsOnly(x.source) })),
+    sx: !!r.searched,
     t: r.tier === 1 ? 1 : 2,
     prof: !!r.profiled_on_site,
     v: ['confirmed', 'reported'].includes(r.verification) ? r.verification : 'not_confirmed',

@@ -186,7 +186,8 @@
     "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_York"
    ],
-   "notes": "Winner listed on NBC as Nicholas LaLota. Close margin on the AP figures shown by NBC; no recount reported in the sources I read. Gallant won the Democratic primary 62.9%-37.0% (Wikipedia). Victory statement and priorities not found: the search budget ran out before Tier 2 searches."
+   "notes": "Winner listed on NBC as Nicholas LaLota. Close margin on the AP figures shown by NBC; no recount reported in the sources I read. Gallant won the Democratic primary 62.9%-37.0% (Wikipedia). Victory statement and priorities not found: the search budget ran out before Tier 2 searches. Dec 21 pass: Official House site read (stored copy Dec. 10, latest item Aug. 25): lists bills he voted for, not ones he sponsored. No victory statement found.",
+   "searched": true
   },
   {
    "id": "house-ny-02",
@@ -467,14 +468,17 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://www.kuow.org/npr-news/2026-11-03/house-democratic-leader-hakeem-jeffries-declares-america-is-back",
+    "date": "2026-11-03",
+    "quote": "This is a change election.",
+    "quote_source": "https://www.kuow.org/npr-news/2026-11-03/house-democratic-leader-hakeem-jeffries-declares-america-is-back"
    },
    "proposals": [],
-   "themes": [],
+   "themes": [
+    "corruption",
+    "cost"
+   ],
    "fit": "A safe Democratic hold; with Democrats winning the House, Fox 5 NY and amNY report Jeffries is positioned to become Speaker.",
    "firsts": [],
    "tier": 2,
@@ -483,9 +487,11 @@
    "sources": [
     "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_York",
-    "https://www.fox5ny.com/news/nyc-election-results-2026-new-york-city"
+    "https://www.fox5ny.com/news/nyc-election-results-2026-new-york-city",
+    "https://www.kuow.org/npr-news/2026-11-03/house-democratic-leader-hakeem-jeffries-declares-america-is-back"
    ],
-   "notes": "Speaker election is a January 2027 event and was not checked. Victory statement and priorities not found: search budget ran out."
+   "notes": "Speaker election is a January 2027 event and was not checked. Victory statement and priorities not found: search budget ran out. Dec 21 pass: NPR (Nov. 3, carried by KUOW and other stations): election-night remarks to supporters in Washington, where he declared 'America is back', made affordability the main focus and pledged accountability for corruption. NPR lists housing, education, health care and retirement as aims but no named bills. Official House site read (stored copy Dec. 20): no sponsored bills named and no post-election statement.",
+   "searched": true
   },
   {
    "id": "house-ny-09",
@@ -666,9 +672,30 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Ban stock trading by members of Congress, codify the Emoluments Clauses and refuse corporate PAC money.",
+     "source": "https://ballotpedia.org/Micah_Lasher"
+    },
+    {
+     "text": "Push for Medicare for All or a similar universal plan, extend ACA subsidies and reverse Medicaid cuts.",
+     "source": "https://ballotpedia.org/Micah_Lasher"
+    },
+    {
+     "text": "Support a national moratorium on new data centers and an AI Civil Rights Act.",
+     "source": "https://ballotpedia.org/Micah_Lasher"
+    },
+    {
+     "text": "Repeal Trump's tax breaks for the wealthy and expand federal child care, housing tax credits and rental assistance.",
+     "source": "https://ballotpedia.org/Micah_Lasher"
+    }
+   ],
    "themes": [
-    "oligarchy"
+    "corruption",
+    "cost",
+    "health",
+    "oligarchy",
+    "tech"
    ],
    "fit": "An open Manhattan seat held by Democrats; ABC 7 reports Bloomberg spent millions backing the race, making the primary one of the most expensive congressional primaries in the country. Lasher, Hochul's former policy director, was endorsed by Nadler and Hochul; Mamdani did not endorse.",
    "firsts": [],
@@ -679,9 +706,12 @@
     "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
     "https://www.amny.com/news/manhattan-election-results-congress-state/",
     "https://abc7ny.com/amp/post/new-york-state-primary-day-2026-key-congressional-races-ballot-polls-open/19361090/",
-    "https://ny1.com/nyc/all-boroughs/politics/2026/06/24/5-takeaways-from-new-york-2026-primary-election-results"
+    "https://ny1.com/nyc/all-boroughs/politics/2026/06/24/5-takeaways-from-new-york-2026-primary-election-results",
+    "https://ballotpedia.org/Micah_Lasher",
+    "https://micahlasher.com/"
    ],
-   "notes": "No election-night remarks found in amNY, Fox 5 NY or NY1 coverage I read. Proposals not found: Ballotpedia's NY-12 page I could fetch was an out-of-date copy with no positions, and the shared search and fetch budgets ran out before I could reach his campaign site. The 'oligarchy' tag rests only on the reported Bloomberg spending in the primary. amNY's Nov 4 count was 193,614 (77.2%) to 50,212; NBC's figure is later. Ballotpedia listed three independent candidates (Robb Huhn, Wilneida Negron, Karen Ortiz)."
+   "notes": "No election-night remarks found in amNY, Fox 5 NY or NY1 coverage I read. Proposals not found: Ballotpedia's NY-12 page I could fetch was an out-of-date copy with no positions, and the shared search and fetch budgets ran out before I could reach his campaign site. The 'oligarchy' tag rests only on the reported Bloomberg spending in the primary. amNY's Nov 4 count was 193,614 (77.2%) to 50,212; NBC's figure is later. Ballotpedia listed three independent candidates (Robb Huhn, Wilneida Negron, Karen Ortiz). Dec 21 pass: No general-election victory remarks found: a search turned up only June primary coverage, and his campaign home page (micahlasher.com, last modified Oct. 8, 2026) has no post-election message. Proposals are from his campaign website's 'In Congress, Micah will' text as summarized on Ballotpedia (cited as dated April 2, 2026, before the primary); he also backs abolishing ICE and the PRO Act.",
+   "searched": true
   },
   {
    "id": "house-ny-13",
@@ -712,12 +742,32 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Campaigned to abolish Immigration and Customs Enforcement (ICE).",
+     "source": "https://latination.com/afro-latina-congresswoman-took-on-political-veteran/"
+    },
+    {
+     "text": "Supports Medicare for All.",
+     "source": "https://latination.com/afro-latina-congresswoman-took-on-political-veteran/"
+    },
+    {
+     "text": "Wants to shift military spending toward public education and health care.",
+     "source": "https://latination.com/afro-latina-congresswoman-took-on-political-veteran/"
+    }
+   ],
    "themes": [
+    "health",
+    "immigration",
     "left"
    ],
    "fit": "A DSA member backed by Mayor Mamdani who removed a 10-year Democratic incumbent in the primary; one of two New York City incumbents ousted by the left in June, along with NY-10.",
-   "firsts": [],
+   "firsts": [
+    {
+     "text": "First woman, and first Dominican woman, to represent the district (as reported by Latination)",
+     "source": "https://latination.com/afro-latina-congresswoman-took-on-political-veteran/"
+    }
+   ],
    "tier": 1,
    "profiled_on_site": false,
    "verification": "reported",
@@ -726,9 +776,12 @@
     "https://www.amny.com/news/manhattan-election-results-congress-state/",
     "https://www.amny.com/news/mamdani-democratic-sweep-hochul-2026-election/",
     "https://abc7ny.com/amp/post/new-york-state-primary-day-2026-key-congressional-races-ballot-polls-open/19361090/",
-    "https://ny1.com/nyc/all-boroughs/politics/2026/06/24/5-takeaways-from-new-york-2026-primary-election-results"
+    "https://ny1.com/nyc/all-boroughs/politics/2026/06/24/5-takeaways-from-new-york-2026-primary-election-results",
+    "https://latination.com/afro-latina-congresswoman-took-on-political-veteran/",
+    "https://ny1.com/nyc/all-boroughs/inside-city-hall/2026/06/25/darializa-avila-chevalier-shares-her-priorities-for-congress"
    ],
-   "notes": "No election-night remarks found in the coverage I read. amNY quotes a pre-election photo caption in which she called her campaign 'a movement' rather than 'a machine'. amNY reports Mamdani hopes to work with her on his affordability agenda but quotes no proposal from her. Proposals and any reported 'first' not found: shared search and fetch budgets ran out before a second search. The site may want to check whether outlets reported a first (none of amNY, NY1 or ABC 7 did). amNY's Nov 4 count was 141,014 (87.52%); NBC's figure is later."
+   "notes": "No election-night remarks found in the coverage I read. amNY quotes a pre-election photo caption in which she called her campaign 'a movement' rather than 'a machine'. amNY reports Mamdani hopes to work with her on his affordability agenda but quotes no proposal from her. Proposals and any reported 'first' not found: shared search and fetch budgets ran out before a second search. The site may want to check whether outlets reported a first (none of amNY, NY1 or ABC 7 did). amNY's Nov 4 count was 141,014 (87.52%); NBC's figure is later. Dec 21 pass: No post-election quote found: Latination (Nov 5, 2026) quotes only Mamdani and her opponent; NY1's June 25 interview names no specific proposals. Proposals are Latination's summary of her platform, not her own words; a small outlet, so worth confirming against her campaign site. The 'first' claim is Latination's and was not confirmed elsewhere. Semafor (Aug 2026) reported she plans to join the Congressional Black Caucus (headline only, not read).",
+   "searched": true
   },
   {
    "id": "house-ny-14",
@@ -952,17 +1005,27 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Co-led a bipartisan bill with Rep. Pat Harrigan (Dec. 18, 2026) that would authorize $400 million a year for the federal center that tests advanced AI models for security risks (CAISSI).",
+     "source": "https://harrigan.house.gov/media/press-releases/congressman-pat-harrigan-co-leads-bipartisan-bill-bolster-american-ai-security"
+    }
+   ],
+   "themes": [
+    "tech"
+   ],
    "fit": "A Democratic hold of a Hudson Valley seat by a wide margin.",
    "firsts": [],
    "tier": 2,
    "profiled_on_site": false,
    "verification": "reported",
    "sources": [
-    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
+    "https://patryan.house.gov/",
+    "https://harrigan.house.gov/media/press-releases/congressman-pat-harrigan-co-leads-bipartisan-bill-bolster-american-ai-security"
    ],
-   "notes": "Victory statement and priorities not found: search budget ran out."
+   "notes": "Victory statement and priorities not found: search budget ran out. Dec 21 pass: Proposal from Rep. Harrigan's official House site press release (Dec. 18). Ryan's own House site also read (stored copy Dec. 18): recent releases on World Cup paywall-free access, the Epstein Files Transparency Act veto override and his Farm Bill vote; no bills listed by name and no victory statement.",
+   "searched": true
   },
   {
    "id": "house-ny-19",
@@ -1260,7 +1323,16 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Introduced the No Guns for Abusers Act with Rep. Maxwell Frost (Dec. 8, 2026), which would tighten the rules for making domestic abusers give up their guns.",
+     "source": "https://morelle.house.gov/media/press-releases/congressman-morelle-and-congressman-frost-introduce-no-guns-abusers-act"
+    },
+    {
+     "text": "Introduced the Gun Theft Prevention Act with Sen. Lisa Blunt Rochester (Nov. 19, 2026), which would require steps to keep guns from being stolen from dealers.",
+     "source": "https://morelle.house.gov/media/press-releases/congressman-joe-morelle-senator-lisa-blunt-rochester-introduce-legislation"
+    }
+   ],
    "themes": [],
    "fit": "A safe Democratic hold in the Rochester area.",
    "firsts": [],
@@ -1268,9 +1340,11 @@
    "profiled_on_site": false,
    "verification": "reported",
    "sources": [
-    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
+    "https://morelle.house.gov/"
    ],
-   "notes": "Victory statement and priorities not found: search budget ran out."
+   "notes": "Victory statement and priorities not found: search budget ran out. Dec 21 pass: Official House site read (stored copy Dec. 12). No victory statement found.",
+   "searched": true
   },
   {
    "id": "house-ny-26",
@@ -1360,7 +1434,8 @@
     "https://ctmirror.org/2026/08/11/john-larson-luke-bronin-primary-election-results/",
     "https://news.ballotpedia.org/2026/08/13/luke-bronin-d-defeated-incumbent-john-larson-d-ruth-fortune-d-and-jillian-gilchrest-d-in-the-democratic-primary-for-connecticuts-1st-congressional-district-on-august-11-2026/"
    ],
-   "notes": "Full quote per CT Public: 'Donald Trump's entire presidency has been a con, and today, we can say the American people have stopped falling for it.' Green Party nominee Mary Sanders also ran. Specific proposals not found. CT Mirror's primary-night story (https://ctmirror.org/2026/08/11/john-larson-luke-bronin-primary-election-results/) lists his themes as sensible regulation of artificial intelligence, affordability, expanding renewable energy, and generational change in Democratic leadership, but names no concrete bill or action, so none are entered as proposals; theme tags rest on that story. Primary result per that story (AP, about 51% counted): Bronin 53.5%, Larson 34.7%, Gilchrest and Fortune about 11.8% combined. Primary opponents also included Ruth Fortune and Jillian Gilchrest (Ballotpedia headline)."
+   "notes": "Full quote per CT Public: 'Donald Trump's entire presidency has been a con, and today, we can say the American people have stopped falling for it.' Green Party nominee Mary Sanders also ran. Specific proposals not found. CT Mirror's primary-night story (https://ctmirror.org/2026/08/11/john-larson-luke-bronin-primary-election-results/) lists his themes as sensible regulation of artificial intelligence, affordability, expanding renewable energy, and generational change in Democratic leadership, but names no concrete bill or action, so none are entered as proposals; theme tags rest on that story. Primary result per that story (AP, about 51% counted): Bronin 53.5%, Larson 34.7%, Gilchrest and Fortune about 11.8% combined. Primary opponents also included Ruth Fortune and Jillian Gilchrest (Ballotpedia headline). Dec 21 pass: Pass 3: read CT Mirror's victory-night story (3 Nov 2026); it repeats the same quote already on record and names no specific bills or plans. No specific proposals found; campaign site address not found without spending a search.",
+   "searched": true
   },
   {
    "id": "house-ct-02",
@@ -1482,7 +1557,20 @@
     "quote": "for a really small delegation, we're going to punch well above our weight",
     "quote_source": "https://ctmirror.org/2026/11/03/luke-bronin-declares-victory-as-ct-democrats-anticipate-sweep-in-u-s-house-races/"
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Sponsored the TRAPS Act, which would set up a task force to recognize and stop payment scams; the Financial Services Committee advanced it 49-0 in September 2026.",
+     "source": "https://himes.house.gov/press-releases"
+    },
+    {
+     "text": "Introduced, with Reps. Josh Gottheimer and Chris Pappas, the Multi-State Worker Tax Fairness Act to prevent double taxation of remote workers (Aug 24, 2026).",
+     "source": "https://himes.house.gov/press-releases"
+    },
+    {
+     "text": "Led Financial Services Democrats in introducing a bill to bar social media companies from selling advance access to government information (Aug 20, 2026).",
+     "source": "https://himes.house.gov/press-releases"
+    }
+   ],
    "themes": [],
    "fit": "A Democratic hold in Fairfield County.",
    "firsts": [],
@@ -1492,9 +1580,11 @@
    "sources": [
     "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
     "https://ctmirror.org/2026/11/03/luke-bronin-declares-victory-as-ct-democrats-anticipate-sweep-in-u-s-house-races/",
-    "https://www.ctpublic.org/news/2026-11-03/luke-bronin-congress-ct-election-results"
+    "https://www.ctpublic.org/news/2026-11-03/luke-bronin-congress-ct-election-results",
+    "https://himes.house.gov/press-releases"
    ],
-   "notes": "Independent Benjamin Wesley also ran. Priorities not searched: budget ran out."
+   "notes": "Independent Benjamin Wesley also ran. Priorities not searched: budget ran out. Dec 21 pass: Pass 3: Official press-release list read; no re-election statement (releases include Nov 5 and Nov 18 statements on other subjects). Existing election-night quote kept. The first name of co-sponsor Pappas (Chris) was not on the page.",
+   "searched": true
   },
   {
    "id": "house-ct-05",

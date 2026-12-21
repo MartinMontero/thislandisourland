@@ -30,19 +30,40 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "video",
+    "url": "https://www.nbcchicago.com/elections/full-speech-pritzker-says-us-election-results-are-resuscitating-a-feeling-of-hope/4011885/?amp=1",
+    "date": "2026-11-03",
+    "quote": "Hope and fear are from the same family.",
+    "quote_source": "https://www.nbcchicago.com/elections/full-speech-pritzker-says-us-election-results-are-resuscitating-a-feeling-of-hope/4011885/?amp=1"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Said on Election Day he hoped to pass legislation in the fall veto session to regulate data centers in Illinois.",
+     "source": "https://capitolnewsillinois.com/news/pritzker-wins-3rd-term-as-presidential-speculation-builds/"
+    },
+    {
+     "text": "Said he wants universal preschool in Illinois fully implemented.",
+     "source": "https://capitolnewsillinois.com/news/pritzker-wins-3rd-term-as-presidential-speculation-builds/"
+    },
+    {
+     "text": "Said he would keep passing balanced budgets and seek further credit-rating upgrades.",
+     "source": "https://capitolnewsillinois.com/news/pritzker-wins-3rd-term-as-presidential-speculation-builds/"
+    }
+   ],
+   "themes": [
+    "cost",
+    "schools",
+    "tech"
+   ],
    "fit": "Pritzker won a third term with about 60.8 percent, five points above his 2022 share, in a rematch with Darren Bailey; NPR Illinois reports there were no competitive statewide races in Illinois.",
    "firsts": [
     {
      "text": "First Illinois governor elected to a third term in about 40 years (as reported).",
      "source": "https://www.fox32chicago.com/news/illinois-election-2026-top-takeaways"
+    },
+    {
+     "text": "First Illinois governor to win a third term since Jim Thompson in 1982 (as reported by Fox 32)",
+     "source": "https://www.fox32chicago.com/news/pritzker-outlines-third-term-priorities-following-historic-election-win"
     }
    ],
    "tier": 1,
@@ -52,9 +73,13 @@
     "https://www.thegreenpapers.com/G26/IL",
     "https://www.nprillinois.org/government-politics/2026-12-09/midterm-election-turnout-was-average-in-illinois",
     "https://www.fox32chicago.com/news/illinois-election-2026-top-takeaways",
-    "https://fox32chicago.com/news/illinois-election-results-pritzker-stratton-dems-among-big-winners"
+    "https://fox32chicago.com/news/illinois-election-results-pritzker-stratton-dems-among-big-winners",
+    "https://www.nbcchicago.com/elections/full-speech-pritzker-says-us-election-results-are-resuscitating-a-feeling-of-hope/4011885/?amp=1",
+    "https://capitolnewsillinois.com/news/pritzker-wins-3rd-term-as-presidential-speculation-builds/",
+    "https://www.fox32chicago.com/news/pritzker-outlines-third-term-priorities-following-historic-election-win"
    ],
-   "notes": "Numbers from The Green Papers, which lists them as certified by the Illinois State Board of Elections on 4 Dec 2026; NPR Illinois (9 Dec 2026) reports the board certified results 'on Friday' (4 Dec). The board's own results portal did not show 2026 general results when checked, so not confirmed against the official page. Independent Collin Corbett received 143,014 votes (3.37%). Fox 32 says Pritzker has dodged questions about seeking the 2028 Democratic presidential nomination. No victory speech text or video found in the pages read; further searches could not be run (shared search budget exhausted)."
+   "notes": "Numbers from The Green Papers, which lists them as certified by the Illinois State Board of Elections on 4 Dec 2026; NPR Illinois (9 Dec 2026) reports the board certified results 'on Friday' (4 Dec). The board's own results portal did not show 2026 general results when checked, so not confirmed against the official page. Independent Collin Corbett received 143,014 votes (3.37%). Fox 32 says Pritzker has dodged questions about seeking the 2028 Democratic presidential nomination. No victory speech text or video found in the pages read; further searches could not be run (shared search budget exhausted). Dec 21 pass: NBC Chicago carries video of the full election-night speech at Navy Pier (3 Nov 2026); quote from that page's text. Capitol News Illinois says he said little about third-term plans in the speech; the proposals are from his Election Day comments to reporters and an October interview, as reported there. He also wants legislation to keep the Bears in Illinois (not listed as a proposal). Fox 32 mentions a package of 200 policy proposals for congressional Democrats but gives no details.",
+   "searched": true
   },
   {
    "id": "senate-il",
@@ -79,28 +104,24 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://www.nprillinois.org/government-politics/2026-11-03/stratton-coasts-to-victory-to-become-illinois-newest-u-s-senator",
+    "date": "2026-11-03",
+    "quote": "Because now, we get to work.",
+    "quote_source": "https://www.nprillinois.org/government-politics/2026-11-03/stratton-coasts-to-victory-to-become-illinois-newest-u-s-senator"
    },
    "proposals": [
     {
-     "text": "Pass Medicare for All.",
-     "source": "https://news.wttw.com/2026/04/06/lt-gov-juliana-stratton-her-us-senate-campaign-health-care-funding-and-raising-minimum"
+     "text": "Vote against confirming any Trump nominee to the Cabinet or the Supreme Court.",
+     "source": "https://www.nprillinois.org/government-politics/2026-11-03/stratton-coasts-to-victory-to-become-illinois-newest-u-s-senator"
     },
     {
-     "text": "Raise the federal minimum wage from $7.25 to $25 an hour.",
-     "source": "https://news.wttw.com/2026/04/06/lt-gov-juliana-stratton-her-us-senate-campaign-health-care-funding-and-raising-minimum"
+     "text": "Cut taxes for middle-income earners, paid for by a tax increase on people earning at least $1 million a year.",
+     "source": "https://www.nprillinois.org/government-politics/2026-11-03/stratton-coasts-to-victory-to-become-illinois-newest-u-s-senator"
     },
     {
-     "text": "Back the Protecting Sensitive Locations Act, which would keep immigration agents out of schools, churches and hospitals and bar non-medical face coverings for agents.",
-     "source": "https://en.wikipedia.org/wiki/Juliana_Stratton"
-    },
-    {
-     "text": "End the Senate filibuster, or push for major changes to it if ending it is not possible.",
-     "source": "https://en.wikipedia.org/wiki/Juliana_Stratton"
+     "text": "Replace ICE with a new immigration agency outside the Department of Homeland Security.",
+     "source": "https://www.nprillinois.org/government-politics/2026-11-03/stratton-coasts-to-victory-to-become-illinois-newest-u-s-senator"
     }
    ],
    "themes": [
@@ -126,9 +147,11 @@
     "https://www.fox32chicago.com/news/illinois-election-2026-top-takeaways",
     "https://fox32chicago.com/news/illinois-election-results-pritzker-stratton-dems-among-big-winners",
     "https://news.wttw.com/2026/04/06/lt-gov-juliana-stratton-her-us-senate-campaign-health-care-funding-and-raising-minimum",
-    "https://en.wikipedia.org/wiki/Juliana_Stratton"
+    "https://en.wikipedia.org/wiki/Juliana_Stratton",
+    "https://www.nprillinois.org/government-politics/2026-11-03/stratton-coasts-to-victory-to-become-illinois-newest-u-s-senator"
    ],
-   "notes": "Numbers from The Green Papers, which lists them as certified by the Illinois State Board of Elections on 4 Dec 2026; NPR Illinois (9 Dec 2026) reports the board certified results 'on Friday' (4 Dec). The board's own results portal did not show 2026 general results when checked, so not confirmed against the official page. Whitfield Harrington Jr. (American Center) received 67,622 votes (1.60%). No victory speech text or video and no proposals found in the pages read; further searches could not be run (shared search budget exhausted). Second pass (Dec 21): Proposals from WTTW (April 6, 2026 interview) and her Wikipedia article (stored copy Dec 14, 2026), which cites WTTW and The Hill. Wikipedia also lists support for abolishing ICE, Supreme Court term limits or expansion, opposition to the Iran war, and a pledge not to back Chuck Schumer for another term as Democratic leader (citing The Hill). No victory speech found: the Wikipedia article records her win but no election-night remarks, and her Ballotpedia page has an empty 2026 campaign-themes section and no campaign website. Web search was unavailable this session."
+   "notes": "Numbers from The Green Papers, which lists them as certified by the Illinois State Board of Elections on 4 Dec 2026; NPR Illinois (9 Dec 2026) reports the board certified results 'on Friday' (4 Dec). The board's own results portal did not show 2026 general results when checked, so not confirmed against the official page. Whitfield Harrington Jr. (American Center) received 67,622 votes (1.60%). No victory speech text or video and no proposals found in the pages read; further searches could not be run (shared search budget exhausted). Second pass (Dec 21): Proposals from WTTW (April 6, 2026 interview) and her Wikipedia article (stored copy Dec 14, 2026), which cites WTTW and The Hill. Wikipedia also lists support for abolishing ICE, Supreme Court term limits or expansion, opposition to the Iran war, and a pledge not to back Chuck Schumer for another term as Democratic leader (citing The Hill). No victory speech found: the Wikipedia article records her win but no election-night remarks, and her Ballotpedia page has an empty 2026 campaign-themes section and no campaign website. Web search was unavailable this session. Dec 21 pass: NPR Illinois / Capitol News Illinois (Nov. 3) quotes her victory speech at a watch party on Chicago's South Side. The article also says she will not vote for supplemental war funding and will not back Chuck Schumer for another term as leader. These three proposals add to the four already on record.",
+   "searched": true
   },
   {
    "id": "house-il-01",
@@ -196,14 +219,30 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://news.wttw.com/node/55378",
+    "date": "2026-11-04",
+    "quote": "We feel affordability is at issue, we also feel that healthcare is at issue",
+    "quote_source": "https://news.wttw.com/node/55378"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Restore the $1 billion in Medicaid funding that was cut, and expand Medicaid.",
+     "source": "https://news.wttw.com/node/55378"
+    },
+    {
+     "text": "Add hearing, vision and dental care to health coverage.",
+     "source": "https://news.wttw.com/node/55378"
+    },
+    {
+     "text": "Back a new airport in Chicago's south suburbs, which she says unions and local officials support.",
+     "source": "https://news.wttw.com/node/55378"
+    }
+   ],
+   "themes": [
+    "cost",
+    "health"
+   ],
    "fit": "Open Democratic seat after Robin Kelly ran for Senate; Miller won a crowded primary that included former Rep. Jesse Jackson Jr., then held the seat easily.",
    "firsts": [],
    "tier": 1,
@@ -213,9 +252,11 @@
     "https://www.thegreenpapers.com/G26/IL",
     "https://www.axios.com/local/chicago/2026/11/04/election-2026-illinois-chicago-us-house-results",
     "https://www.nprillinois.org/government-politics/2026-12-09/midterm-election-turnout-was-average-in-illinois",
-    "https://www.nbcchicago.com/illinois-election-2026/illinois-election-results-2026-midterm-live/4009718/?noamp=mobile"
+    "https://www.nbcchicago.com/illinois-election-2026/illinois-election-results-2026-midterm-live/4009718/?noamp=mobile",
+    "https://news.wttw.com/node/55378"
    ],
-   "notes": "Numbers from The Green Papers, which lists them as certified by the Illinois State Board of Elections on 4 Dec 2026; NPR Illinois (9 Dec 2026) reports the board certified results 'on Friday' (4 Dec). The board's own results portal did not show 2026 general results when checked, so not confirmed against the official page. Speech and proposals not found: the pages read (Axios, Fox 32, NBC Chicago live results) carried no quotes or platform for this winner, and the shared search and fetch budgets ran out before campaign sites could be found."
+   "notes": "Numbers from The Green Papers, which lists them as certified by the Illinois State Board of Elections on 4 Dec 2026; NPR Illinois (9 Dec 2026) reports the board certified results 'on Friday' (4 Dec). The board's own results portal did not show 2026 general results when checked, so not confirmed against the official page. Speech and proposals not found: the pages read (Axios, Fox 32, NBC Chicago live results) carried no quotes or platform for this winner, and the shared search and fetch budgets ran out before campaign sites could be found. Dec 21 pass: WTTW (Nov. 4) feature on Illinois House winners quotes her on affordability, health care and the district's role as a logistics hub.",
+   "searched": true
   },
   {
    "id": "house-il-03",
@@ -258,7 +299,8 @@
     "https://www.axios.com/local/chicago/2026/11/04/election-2026-illinois-chicago-us-house-results",
     "https://www.nprillinois.org/government-politics/2026-12-09/midterm-election-turnout-was-average-in-illinois"
    ],
-   "notes": "Numbers from The Green Papers, which lists them as certified by the Illinois State Board of Elections on 4 Dec 2026; NPR Illinois (9 Dec 2026) reports the board certified results 'on Friday' (4 Dec). The board's own results portal did not show 2026 general results when checked, so not confirmed against the official page. Tier 2: victory statement and priorities not searched (shared search budget exhausted)."
+   "notes": "Numbers from The Green Papers, which lists them as certified by the Illinois State Board of Elections on 4 Dec 2026; NPR Illinois (9 Dec 2026) reports the board certified results 'on Friday' (4 Dec). The board's own results portal did not show 2026 general results when checked, so not confirmed against the official page. Tier 2: victory statement and priorities not searched (shared search budget exhausted). Dec 21 pass: Official House site read (stored copy Dec. 14): recent releases are on FEMA, defense technology, tech companies' DHS contracts and CBP body cameras; no bills listed on the home page and no victory statement.",
+   "searched": true
   },
   {
    "id": "house-il-04",
@@ -283,14 +325,25 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://news.wttw.com/2026/11/04/us-house-winners-illinois-midterms-legacy-and-making-change-washington",
+    "date": "2026-11-04",
+    "quote": "hold agencies like ICE accountable to make sure that people feel reflected in Congress",
+    "quote_source": "https://news.wttw.com/2026/11/04/us-house-winners-illinois-midterms-legacy-and-making-change-washington"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Hold agencies such as ICE accountable.",
+     "source": "https://news.wttw.com/2026/11/04/us-house-winners-illinois-midterms-legacy-and-making-change-washington"
+    },
+    {
+     "text": "Fight for a path to citizenship and keep immigrant families together.",
+     "source": "https://news.wttw.com/2026/11/04/us-house-winners-illinois-midterms-legacy-and-making-change-washington"
+    }
+   ],
+   "themes": [
+    "immigration"
+   ],
    "fit": "Open seat after Chuy Garcia withdrew his nomination after the filing deadline, leaving his former chief of staff as the unopposed Democratic nominee; the U.S. House passed a motion of disapproval against Chuy Garcia over it.",
    "firsts": [],
    "tier": 1,
@@ -301,9 +354,12 @@
     "https://www.axios.com/local/chicago/2026/11/04/election-2026-illinois-chicago-us-house-results",
     "https://www.nprillinois.org/government-politics/2026-12-09/midterm-election-turnout-was-average-in-illinois",
     "https://www.fox32chicago.com/news/illinois-election-2026-top-takeaways",
-    "https://www.nbcchicago.com/illinois-election-2026/illinois-election-results-2026-midterm-live/4009718/?noamp=mobile"
+    "https://www.nbcchicago.com/illinois-election-2026/illinois-election-results-2026-midterm-live/4009718/?noamp=mobile",
+    "https://news.wttw.com/2026/11/04/us-house-winners-illinois-midterms-legacy-and-making-change-washington",
+    "https://www.fox32chicago.com/news/election-2026-illinois-patty-garcia-wins"
    ],
-   "notes": "Numbers from The Green Papers, which lists them as certified by the Illinois State Board of Elections on 4 Dec 2026; NPR Illinois (9 Dec 2026) reports the board certified results 'on Friday' (4 Dec). The board's own results portal did not show 2026 general results when checked, so not confirmed against the official page. Fox 32 carries a video captioned as Garcia speaking to voters, but the fetched text gave no quote. Axios: she is Chuy Garcia's former chief of staff and no relation. Speech and proposals not found: the pages read (Axios, Fox 32, NBC Chicago live results) carried no quotes or platform for this winner, and the shared search and fetch budgets ran out before campaign sites could be found."
+   "notes": "Numbers from The Green Papers, which lists them as certified by the Illinois State Board of Elections on 4 Dec 2026; NPR Illinois (9 Dec 2026) reports the board certified results 'on Friday' (4 Dec). The board's own results portal did not show 2026 general results when checked, so not confirmed against the official page. Fox 32 carries a video captioned as Garcia speaking to voters, but the fetched text gave no quote. Axios: she is Chuy Garcia's former chief of staff and no relation. Speech and proposals not found: the pages read (Axios, Fox 32, NBC Chicago live results) carried no quotes or platform for this winner, and the shared search and fetch budgets ran out before campaign sites could be found. Dec 21 pass: Post-election interview on WTTW's Chicago Tonight, reported Nov. 4, 2026, with fellow winners Donna Miller (IL-2) and La Shawn Ford (IL-7). She also said she would keep building a pipeline of progressive leaders, continuing Chuy Garcia's work. No bill names.",
+   "searched": true
   },
   {
    "id": "house-il-05",
@@ -414,14 +470,23 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
+    "kind": "reported remarks",
+    "url": "https://news.wttw.com/node/55378",
     "date": null,
-    "quote": null,
-    "quote_source": null
+    "quote": "so that we can expand Social Security and protect SNAP benefits for states",
+    "quote_source": "https://news.wttw.com/node/55378"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Wants to end tax breaks for billionaires and use the money to expand Social Security, protect SNAP benefits and pay for health care.",
+     "source": "https://news.wttw.com/node/55378"
+    }
+   ],
+   "themes": [
+    "cost",
+    "health",
+    "oligarchy"
+   ],
    "fit": "Open Chicago seat after Danny Davis retired; state Rep. La Shawn Ford held it for Democrats.",
    "firsts": [],
    "tier": 1,
@@ -431,9 +496,11 @@
     "https://www.thegreenpapers.com/G26/IL",
     "https://www.axios.com/local/chicago/2026/11/04/election-2026-illinois-chicago-us-house-results",
     "https://www.nprillinois.org/government-politics/2026-12-09/midterm-election-turnout-was-average-in-illinois",
-    "https://www.nbcchicago.com/illinois-election-2026/illinois-election-results-2026-midterm-live/4009718/?noamp=mobile"
+    "https://www.nbcchicago.com/illinois-election-2026/illinois-election-results-2026-midterm-live/4009718/?noamp=mobile",
+    "https://news.wttw.com/node/55378"
    ],
-   "notes": "Numbers from The Green Papers, which lists them as certified by the Illinois State Board of Elections on 4 Dec 2026; NPR Illinois (9 Dec 2026) reports the board certified results 'on Friday' (4 Dec). The board's own results portal did not show 2026 general results when checked, so not confirmed against the official page. Speech and proposals not found: the pages read (Axios, Fox 32, NBC Chicago live results) carried no quotes or platform for this winner, and the shared search and fetch budgets ran out before campaign sites could be found."
+   "notes": "Numbers from The Green Papers, which lists them as certified by the Illinois State Board of Elections on 4 Dec 2026; NPR Illinois (9 Dec 2026) reports the board certified results 'on Friday' (4 Dec). The board's own results portal did not show 2026 general results when checked, so not confirmed against the official page. Speech and proposals not found: the pages read (Axios, Fox 32, NBC Chicago live results) carried no quotes or platform for this winner, and the shared search and fetch budgets ran out before campaign sites could be found. Dec 21 pass: WTTW's post-election story 'US House Winners From Illinois on Midterms, Legacy and Making Change in Washington' quotes him as a winner; the publication date was not captured, so date is null. The quote is the second half of his sentence ('We have to figure out how we're gonna take away the tax break to the billionaires...'). He also named helping end the war in Iran and continuing Danny Davis's legacy, which are not specific measures. Oak Park article read was pre-election.",
+   "searched": true
   },
   {
    "id": "house-il-08",
@@ -475,9 +542,12 @@
     "https://www.thegreenpapers.com/G26/IL",
     "https://www.axios.com/local/chicago/2026/11/04/election-2026-illinois-chicago-us-house-results",
     "https://www.nprillinois.org/government-politics/2026-12-09/midterm-election-turnout-was-average-in-illinois",
-    "https://www.nbcchicago.com/illinois-election-2026/illinois-election-results-2026-midterm-live/4009718/?noamp=mobile"
+    "https://www.nbcchicago.com/illinois-election-2026/illinois-election-results-2026-midterm-live/4009718/?noamp=mobile",
+    "https://www.dailyherald.com/?p=1345654",
+    "https://rollcall.com/2026/03/18/illinois-house-election-democrats-melissa-bean/"
    ],
-   "notes": "Numbers from The Green Papers, which lists them as certified by the Illinois State Board of Elections on 4 Dec 2026; NPR Illinois (9 Dec 2026) reports the board certified results 'on Friday' (4 Dec). The board's own results portal did not show 2026 general results when checked, so not confirmed against the official page. Speech and proposals not found: the pages read (Axios, Fox 32, NBC Chicago live results) carried no quotes or platform for this winner, and the shared search and fetch budgets ran out before campaign sites could be found. Ballotpedia's district page copy was stale (pre-primary) and gave no platform."
+   "notes": "Numbers from The Green Papers, which lists them as certified by the Illinois State Board of Elections on 4 Dec 2026; NPR Illinois (9 Dec 2026) reports the board certified results 'on Friday' (4 Dec). The board's own results portal did not show 2026 general results when checked, so not confirmed against the official page. Speech and proposals not found: the pages read (Axios, Fox 32, NBC Chicago live results) carried no quotes or platform for this winner, and the shared search and fetch budgets ran out before campaign sites could be found. Ballotpedia's district page copy was stale (pre-primary) and gave no platform. Dec 21 pass: Pass 3: One search for an election-night statement returned only March primary coverage. Daily Herald primary story quotes her primary-night statement (not a victory statement for Nov 3). Roll Call (Mar 18) notes only her past ACA vote and a campaign ad saying she wants to return as Republicans 'rip away health care'; no specific pledges. Campaign site not located within budget. Searched, no victory statement or specific proposals found.",
+   "searched": true
   },
   {
    "id": "house-il-09",
@@ -508,8 +578,30 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Raise the federal minimum wage to $17 an hour and index it to inflation, and pass the PRO Act.",
+     "source": "https://ballotpedia.org/Daniel_Biss"
+    },
+    {
+     "text": "Put a wealth tax on billionaires and tax capital gains over $1 million at the same rates as wages.",
+     "source": "https://ballotpedia.org/Daniel_Biss"
+    },
+    {
+     "text": "Cap child care costs at 7% of family income and cap credit card interest rates.",
+     "source": "https://ballotpedia.org/Daniel_Biss"
+    },
+    {
+     "text": "Ban stock trading by members of Congress and take no corporate PAC money.",
+     "source": "https://ballotpedia.org/Daniel_Biss"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "cost",
+    "left",
+    "oligarchy"
+   ],
    "fit": "Open seat after Jan Schakowsky retired; Evanston Mayor Daniel Biss held it for Democrats, and Evanston will hold a special election for mayor in April.",
    "firsts": [],
    "tier": 1,
@@ -519,9 +611,12 @@
     "https://www.thegreenpapers.com/G26/IL",
     "https://www.axios.com/local/chicago/2026/11/04/election-2026-illinois-chicago-us-house-results",
     "https://www.nprillinois.org/government-politics/2026-12-09/midterm-election-turnout-was-average-in-illinois",
-    "https://www.nbcchicago.com/illinois-election-2026/illinois-election-results-2026-midterm-live/4009718/?noamp=mobile"
+    "https://www.nbcchicago.com/illinois-election-2026/illinois-election-results-2026-midterm-live/4009718/?noamp=mobile",
+    "https://ballotpedia.org/Daniel_Biss",
+    "https://www.npr.org/2026/03/17/nx-s1-5751169/illinois-primary-ninth-district-daniel-biss-kat-abughazaleh"
    ],
-   "notes": "Numbers from The Green Papers, which lists them as certified by the Illinois State Board of Elections on 4 Dec 2026; NPR Illinois (9 Dec 2026) reports the board certified results 'on Friday' (4 Dec). The board's own results portal did not show 2026 general results when checked, so not confirmed against the official page. Speech and proposals not found: the pages read (Axios, Fox 32, NBC Chicago live results) carried no quotes or platform for this winner, and the shared search and fetch budgets ran out before campaign sites could be found."
+   "notes": "Numbers from The Green Papers, which lists them as certified by the Illinois State Board of Elections on 4 Dec 2026; NPR Illinois (9 Dec 2026) reports the board certified results 'on Friday' (4 Dec). The board's own results portal did not show 2026 general results when checked, so not confirmed against the official page. Speech and proposals not found: the pages read (Axios, Fox 32, NBC Chicago live results) carried no quotes or platform for this winner, and the shared search and fetch budgets ran out before campaign sites could be found. Dec 21 pass: Pass 3: One search found only March 2026 primary coverage; no general-election victory remarks found. NPR (Mar. 17, 2026) gives no specific proposals. Proposals from Ballotpedia's summary of his 2026 House platform (stored copy, date unknown); it lists many more, including abolishing ICE, a Polluter Pays climate superfund, the No Kings Act and an 18-year term limit for Supreme Court justices. Ballotpedia's summary also lists repealing the Second Amendment; that item was not checked against his own campaign site (danielbiss.com, inferred from an email domain) and should be verified before use.",
+   "searched": true
   },
   {
    "id": "house-il-10",
@@ -681,7 +776,12 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Introduced the America Grows Act (Dec. 15, 2026), which would increase funding for Agriculture Department research; Sens. Durbin and Moran lead the Senate version.",
+     "source": "https://budzinski.house.gov/"
+    }
+   ],
    "themes": [],
    "fit": null,
    "firsts": [],
@@ -691,9 +791,11 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/IL",
     "https://www.axios.com/local/chicago/2026/11/04/election-2026-illinois-chicago-us-house-results",
-    "https://www.nprillinois.org/government-politics/2026-12-09/midterm-election-turnout-was-average-in-illinois"
+    "https://www.nprillinois.org/government-politics/2026-12-09/midterm-election-turnout-was-average-in-illinois",
+    "https://budzinski.house.gov/"
    ],
-   "notes": "Numbers from The Green Papers, which lists them as certified by the Illinois State Board of Elections on 4 Dec 2026; NPR Illinois (9 Dec 2026) reports the board certified results 'on Friday' (4 Dec). The board's own results portal did not show 2026 general results when checked, so not confirmed against the official page. Winner vote count derived: Green Papers shows a 255,105 total and 94,515 for Wilson; Budzinski's own count was cut off in the fetched text. Tier 2: victory statement and priorities not searched (shared search budget exhausted)."
+   "notes": "Numbers from The Green Papers, which lists them as certified by the Illinois State Board of Elections on 4 Dec 2026; NPR Illinois (9 Dec 2026) reports the board certified results 'on Friday' (4 Dec). The board's own results portal did not show 2026 general results when checked, so not confirmed against the official page. Winner vote count derived: Green Papers shows a 255,105 total and 94,515 for Wilson; Budzinski's own count was cut off in the fetched text. Tier 2: victory statement and priorities not searched (shared search budget exhausted). Dec 21 pass: Official House site read (stored copy Dec. 18). It also notes her Dec. 11 vote for the bipartisan Farm Bill compromise. No victory statement found.",
+   "searched": true
   },
   {
    "id": "house-il-14",
@@ -1127,7 +1229,20 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Released a discussion draft that would give the FTC and Justice Department exclusive authority to review or challenge mergers that cross state or national lines.",
+     "source": "https://fitzgerald.house.gov/media/press-releases/rep-fitzgerald-introduces-merger-exclusivity-discussion-draft"
+    },
+    {
+     "text": "Sponsored the Keeping Violent Offenders Off Our Streets Act and the Law-Enforcement Innovate to De-Escalate Act, both of which passed the House.",
+     "source": "https://fitzgerald.house.gov/"
+    },
+    {
+     "text": "Sponsored the NDO Fairness Act, which passed the House; the page does not describe it.",
+     "source": "https://fitzgerald.house.gov/media/press-releases/rep-fitzgeralds-ndo-fairness-act-passes-house-representatives"
+    }
+   ],
    "themes": [],
    "fit": null,
    "firsts": [],
@@ -1135,9 +1250,11 @@
    "profiled_on_site": false,
    "verification": "reported",
    "sources": [
-    "https://www.thegreenpapers.com/G26/WI"
+    "https://www.thegreenpapers.com/G26/WI",
+    "https://fitzgerald.house.gov/"
    ],
-   "notes": "Numbers from The Green Papers, which lists the Wisconsin Elections Commission returns as certified on 30 Nov 2026. The Commission's own canvass page for 2026 could not be read in this pass, so not confirmed against the official page. Tier 2: victory statement and priorities not searched (shared search budget exhausted)."
+   "notes": "Numbers from The Green Papers, which lists the Wisconsin Elections Commission returns as certified on 30 Nov 2026. The Commission's own canvass page for 2026 could not be read in this pass, so not confirmed against the official page. Tier 2: victory statement and priorities not searched (shared search budget exhausted). Dec 21 pass: Official House site read (stored copy Dec. 2); bill details from headlines only. No victory statement found.",
+   "searched": true
   },
   {
    "id": "house-wi-06",
@@ -1203,19 +1320,43 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://www.wpr.org/news/republican-michael-alfonso-wins-northern-wisconsin-district",
+    "date": "2026-11-03",
+    "quote": "I will be the hardest working member of Congress",
+    "quote_source": "https://www.wpr.org/news/republican-michael-alfonso-wins-northern-wisconsin-district"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Backs President Trump's effort to eliminate the U.S. Department of Education.",
+     "source": "https://wisconsinexaminer.com/2026/11/03/republican-michael-alfonso-wins-wisconsins-7th-congressional-district"
+    },
+    {
+     "text": "Supports building the new segment of the Enbridge Line 5 oil pipeline, saying it would create jobs in the district.",
+     "source": "https://wisconsinexaminer.com/2026/11/03/republican-michael-alfonso-wins-wisconsins-7th-congressional-district"
+    },
+    {
+     "text": "Wants to move funding from public universities to trade schools.",
+     "source": "https://wisconsinexaminer.com/2026/11/03/republican-michael-alfonso-wins-wisconsins-7th-congressional-district"
+    },
+    {
+     "text": "Has proposed a 'Medicare voucher' program.",
+     "source": "https://www.wpr.org/news/republican-michael-alfonso-wins-northern-wisconsin-district"
+    }
+   ],
+   "themes": [
+    "health",
+    "schools"
+   ],
    "fit": "Republican hold of an open seat after Tom Tiffany ran for governor; WPR reports Alfonso is the son-in-law of Transportation Secretary Sean Duffy, who held the seat before Tiffany.",
    "firsts": [
     {
      "text": "Will be the youngest member of Congress (as reported by WPR).",
      "source": "https://www.wpr.org/news/wisconsin-congressional-election-results-november-2026"
+    },
+    {
+     "text": "Youngest member of Congress (as reported by WPR; WPR does not cite a source for this)",
+     "source": "https://www.wpr.org/news/republican-michael-alfonso-wins-northern-wisconsin-district"
     }
    ],
    "tier": 1,
@@ -1224,9 +1365,12 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/WI",
     "https://www.wpr.org/news/wisconsin-congressional-election-results-november-2026",
-    "https://www.wpr.org/news/two-new-wisconsin-democrats-house-rebecca-cooke-mitchell-berman"
+    "https://www.wpr.org/news/two-new-wisconsin-democrats-house-rebecca-cooke-mitchell-berman",
+    "https://www.wpr.org/news/republican-michael-alfonso-wins-northern-wisconsin-district",
+    "https://wisconsinexaminer.com/2026/11/03/republican-michael-alfonso-wins-wisconsins-7th-congressional-district"
    ],
-   "notes": "Numbers from The Green Papers, which lists the Wisconsin Elections Commission returns as certified on 30 Nov 2026. The Commission's own canvass page for 2026 could not be read in this pass, so not confirmed against the official page. WPR says his team declined an interview. No victory statement or stated proposals found in the pages read; further searches could not be run (shared search budget exhausted). His age was not stated in the source."
+   "notes": "Numbers from The Green Papers, which lists the Wisconsin Elections Commission returns as certified on 30 Nov 2026. The Commission's own canvass page for 2026 could not be read in this pass, so not confirmed against the official page. WPR says his team declined an interview. No victory statement or stated proposals found in the pages read; further searches could not be run (shared search budget exhausted). His age was not stated in the source. Dec 21 pass: Election-night remarks to reporters quoted by WPR (Nov 3, updated Nov 4). Proposals are campaign positions as described by Wisconsin Examiner and WPR, not his post-election words. Ballotpedia page has no themes or survey.",
+   "searched": true
   },
   {
    "id": "house-wi-08",
@@ -1435,11 +1579,11 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://www.mprnews.org/story/2026/11/04/minnesota-2nd-district-progressive-matt-little-washington",
+    "date": "2026-11-03",
+    "quote": "But we won this thing!",
+    "quote_source": "https://www.mprnews.org/story/2026/11/04/minnesota-2nd-district-progressive-matt-little-washington"
    },
    "proposals": [
     {
@@ -1474,9 +1618,11 @@
     "https://www.thegreenpapers.com/G26/MN",
     "https://www.sos.mn.gov/elections-voting/election-results/2026/2026-general-election-results/2026-state-canvassing-board-general/",
     "https://www.mprnews.org/story/2026/11/03/democrat-matt-little-wins-open-2nd-congressional-district-seat",
-    "https://minnesotareformer.com/2026/11/03/progressive-democrat-matt-little-wins-u-s-house-seat-in-south-suburban-district/"
+    "https://minnesotareformer.com/2026/11/03/progressive-democrat-matt-little-wins-u-s-house-seat-in-south-suburban-district/",
+    "https://www.mprnews.org/story/2026/11/04/minnesota-2nd-district-progressive-matt-little-washington"
    ],
-   "notes": "The cached copy of the Secretary of State's district page was from before the canvass, so totals are from The Green Papers, which lists Minnesota returns as certified by the State Canvassing Board on 19 Nov 2026. The official SOS page copy read was from Nov 4 (214,255 to 160,636, unofficial). No election-night quote found in MPR News or Minnesota Reformer; Reformer also reports he says he would vote to end the Iran war. Further searches could not be run (shared search budget exhausted)."
+   "notes": "The cached copy of the Secretary of State's district page was from before the canvass, so totals are from The Green Papers, which lists Minnesota returns as certified by the State Canvassing Board on 19 Nov 2026. The official SOS page copy read was from Nov 4 (214,255 to 160,636, unofficial). No election-night quote found in MPR News or Minnesota Reformer; Reformer also reports he says he would vote to end the Iran war. Further searches could not be run (shared search budget exhausted). Dec 21 pass: Pass 3: MPR News ('Minnesota's 2nd District sends a progressive to Washington', Nov. 4, 2026) quotes him at his victory party. It also lists further positions: hold federal agents accountable for the January shootings of Alex Pretti and Renee Good, automatic budget cuts for Homeland Security agencies that defy federal court orders, end military aid to Israel, and bar data center companies from signing non-disclosure agreements with local governments. Existing proposals kept.",
+   "searched": true
   },
   {
    "id": "house-mn-03",
@@ -1629,14 +1775,21 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://www.fox9.com/news/rep-emmer-midterms-iran-war-republican-agenda-nov-24-2026",
+    "date": "2026-11-24",
+    "quote": "We did not listen to the American people",
+    "quote_source": "https://www.fox9.com/news/rep-emmer-midterms-iran-war-republican-agenda-nov-24-2026"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Sponsored the Anti-CBDC Surveillance State Act and reintroduced legislation he describes as protecting Americans' financial privacy (March 2025 releases); his House page does not describe the bill further.",
+     "source": "https://emmer.house.gov/press-releases"
+    }
+   ],
+   "themes": [
+    "tech"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -1645,9 +1798,13 @@
    "sources": [
     "https://electionresults.sos.mn.gov/Results/Index?ersElectionId=201&scenario=USRepresentative&districtId=561",
     "https://www.sos.mn.gov/elections-voting/election-results/2026/2026-general-election-results/2026-state-canvassing-board-general/",
-    "https://www.thegreenpapers.com/G26/MN"
+    "https://www.thegreenpapers.com/G26/MN",
+    "https://www.fox9.com/news/rep-emmer-midterms-iran-war-republican-agenda-nov-24-2026",
+    "https://www.mprnews.org/story/2026/11/04/republican-rep-tom-emmer-wins-reelection",
+    "https://emmer.house.gov/press-releases"
    ],
-   "notes": "Official Minnesota Secretary of State results page read; the State Canvassing Board certified the general election on 19 Nov 2026. The results pages still carry an 'unofficial' banner, but the totals read match the certified figures carried by The Green Papers. Tier 2: victory statement and priorities not searched (shared search budget exhausted)."
+   "notes": "Official Minnesota Secretary of State results page read; the State Canvassing Board certified the general election on 19 Nov 2026. The results pages still carry an 'unofficial' banner, but the totals read match the certified figures carried by The Green Papers. Tier 2: victory statement and priorities not searched (shared search budget exhausted). Dec 21 pass: Pass 3: The quote is from a FOX 9 interview aired Nov. 24, 2026, about why Republicans lost ground, not an election-night speech. A FOX 9 video titled 'Rep. Tom Emmer gives victory speech after winning the 6th Congressional District' (https://www.fox9.com/video/509263) was found by search but not opened. MPR News (Nov. 4, 2026) confirms the DFL opponent as Doug Chapin and quotes no words from Emmer; a CBS Minnesota search result headline names Jeanne Hendricks as his opponent, so check which is right (MPR read; CBS not opened). His House press page (stored copy) shows only early-2025 releases; in the interview he named no bills.",
+   "searched": true
   },
   {
    "id": "house-mn-07",
@@ -1732,7 +1889,8 @@
     "https://www.thegreenpapers.com/G26/MN",
     "https://www.sos.mn.gov/elections-voting/election-results/2026/2026-general-election-results/2026-state-canvassing-board-general/"
    ],
-   "notes": "The cached copy of the Secretary of State's district page was from before the canvass, so totals are from The Green Papers, which lists Minnesota returns as certified by the State Canvassing Board on 19 Nov 2026. The SOS page copy dated 12 Nov showed 190,667 to 168,427; certified figures per Green Papers are 190,671 to 168,432. Tier 2: victory statement and priorities not searched (shared search budget exhausted)."
+   "notes": "The cached copy of the Secretary of State's district page was from before the canvass, so totals are from The Green Papers, which lists Minnesota returns as certified by the State Canvassing Board on 19 Nov 2026. The SOS page copy dated 12 Nov showed 190,667 to 168,427; certified figures per Green Papers are 190,671 to 168,432. Tier 2: victory statement and priorities not searched (shared search budget exhausted). Dec 21 pass: Official House site read (stored copy Dec. 15): he was chosen as the top Republican on the House Natural Resources Committee for the 120th Congress (Dec. 8); he applauded the permitting law BAAJA but is not shown as its sponsor. No sponsored bills listed and no victory statement.",
+   "searched": true
   }
  ],
  "gaps": [

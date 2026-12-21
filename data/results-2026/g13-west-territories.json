@@ -118,7 +118,20 @@
     "quote": "really tough night for Republicans",
     "quote_source": "https://www.kuer.org/politics-government/2026-11-05/election-2026-utah-results-2nd-district-blake-moore-peter-crosby"
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Introduced the Great Salt Lake Solutions Act of 2026, which would set up a Great Salt Lake program office in the EPA to help preserve the lake.",
+     "source": "https://blakemoore.house.gov/media/press-releases/congressman-blake-moore-introduces-bill-to-strengthen-federal-partnership-in-preserving-great-salt-lake"
+    },
+    {
+     "text": "Introduced the Dental Freedom and Tax Savings Act with Rep. Mike Thompson, which would let people use health savings accounts for dental service plans.",
+     "source": "https://blakemoore.house.gov/media/press-releases/congressman-blake-moore-introduces-legislation-to-expand-payment-options-for-dental-service-arrangements"
+    },
+    {
+     "text": "Co-led the Counterfeit Notification Act with Rep. Brad Schneider, aimed at stopping counterfeit imports; the President signed it into law.",
+     "source": "https://blakemoore.house.gov/media/press-releases/president-trump-signs-into-law-congressman-blake-moores-bill-to-halt-counterfeit-imports"
+    }
+   ],
    "themes": [],
    "fit": "A Republican hold with a plurality under 50% in a redrawn district; Moore told KUER he underperformed because of national factors such as gas prices and the war with Iran.",
    "firsts": [],
@@ -130,9 +143,11 @@
     "https://www.kpcw.org/state-regional/2026-11-24/election-results-certified-for-utah-blue-wave",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Utah",
     "https://kutv.com/news/politics/rep-blake-moore-wins-reelection-in-utahs-2nd-congressional-district-race",
-    "https://www.kuer.org/politics-government/2026-11-05/election-2026-utah-results-2nd-district-blake-moore-peter-crosby"
+    "https://www.kuer.org/politics-government/2026-11-05/election-2026-utah-results-2nd-district-blake-moore-peter-crosby",
+    "https://blakemoore.house.gov/"
    ],
-   "notes": "Utah's map was redrawn by court order before 2026 (Judge Dianna Gibson adopted a map drawn by civil groups on Nov 10, 2025, per Wikipedia). Incumbents were renumbered: Moore moved from the old 1st to the new 2nd, Maloy stayed in the 3rd (formerly 2nd per Wikipedia), Kennedy moved from the old 3rd to the new 4th; Burgess Owens (R) did not run. The Green Papers lists the state results as certified 7 December 2026; KPCW and Utah News Dispatch report the State Board of Canvassers certified on 23 November 2026. Moore won with a plurality (49.72%); minor candidates Bowen (IAP) 3.31%, Moesinger (U) 2.56%, Cottam (L) 1.80%. Moore is vice-chair of the House Republican Conference (KUER). Stated priorities not searched (Tier 2; search budget exhausted)."
+   "notes": "Utah's map was redrawn by court order before 2026 (Judge Dianna Gibson adopted a map drawn by civil groups on Nov 10, 2025, per Wikipedia). Incumbents were renumbered: Moore moved from the old 1st to the new 2nd, Maloy stayed in the 3rd (formerly 2nd per Wikipedia), Kennedy moved from the old 3rd to the new 4th; Burgess Owens (R) did not run. The Green Papers lists the state results as certified 7 December 2026; KPCW and Utah News Dispatch report the State Board of Canvassers certified on 23 November 2026. Moore won with a plurality (49.72%); minor candidates Bowen (IAP) 3.31%, Moesinger (U) 2.56%, Cottam (L) 1.80%. Moore is vice-chair of the House Republican Conference (KUER). Stated priorities not searched (Tier 2; search budget exhausted). Dec 21 pass: KUTV (Nov. 5) read: no Moore quotes or plans. Official House site also read (stored copy Dec. 10): bills from it; no victory statement there.",
+   "searched": true
   },
   {
    "id": "house-ut-03",
@@ -263,7 +278,8 @@
     "https://idahocapitalsun.com/2026/11/03/idaho-gov-brad-little-re-elected-state-gop-incumbents-lead-on-election-day/",
     "https://www.spokesman.com/elections/2026/idaho-general-election-nov-3/races/"
    ],
-   "notes": "The Green Papers lists Idaho's returns as certified 3 December 2026; Idaho Capital Sun reports the State Board of Canvassers certified on 24 November 2026. The official page (results.voteidaho.gov) is a script-driven app that could not be read. Others: John Stegner (I) 7.64%, Paul Sand (L) 1.61%, Marvin 'Pro-Life' Richardson (Constitution) 1.32%. Proposals: Idaho Capital Sun reports he named no specific priorities in his remarks; no campaign issues page was fetched (fetch budget)."
+   "notes": "The Green Papers lists Idaho's returns as certified 3 December 2026; Idaho Capital Sun reports the State Board of Canvassers certified on 24 November 2026. The official page (results.voteidaho.gov) is a script-driven app that could not be read. Others: John Stegner (I) 7.64%, Paul Sand (L) 1.61%, Marvin 'Pro-Life' Richardson (Constitution) 1.32%. Proposals: Idaho Capital Sun reports he named no specific priorities in his remarks; no campaign issues page was fetched (fetch budget). Dec 21 pass: Pass 3: Idaho Capital Sun election-night story re-read for proposals: only general remarks ('Idahoans want to keep moving forward'); no bills, policies or pledges named. Proposals: searched, none found.",
+   "searched": true
   },
   {
    "id": "senate-id",
@@ -294,7 +310,24 @@
     "quote": "Idaho is still Idaho.",
     "quote_source": "https://www.eastidahonews.com/2026/11/republican-risch-reelected-to-4th-term-over-independent-achilles-in-tightest-race-of-incumbents-senate-career/"
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Sponsored aquifer recharge legislation to give Idaho's local water leaders more ability to carry out recharge projects; the Senate passed it on Dec. 17, 2026.",
+     "source": "https://www.risch.senate.gov/public/index.cfm/pressreleases"
+    },
+    {
+     "text": "Backed the Mining Regulatory Clarity Act to advance production of critical minerals; his office says it was signed into law in a Dec. 2026 package.",
+     "source": "https://www.risch.senate.gov/public/index.cfm/pressreleases"
+    },
+    {
+     "text": "Backed the CLEAN Act (Committing Leases for Energy Access Now) to advance geothermal energy production; his office says it was signed into law in the same package.",
+     "source": "https://www.risch.senate.gov/public/index.cfm/pressreleases"
+    },
+    {
+     "text": "Pushed the Major Richard Star Take Care of America's Veterans Act, which secures funding for the Pocatello State Veterans Home; it passed the Senate unanimously.",
+     "source": "https://www.risch.senate.gov/public/index.cfm/pressreleases"
+    }
+   ],
    "themes": [
     "process"
    ],
@@ -307,9 +340,11 @@
     "https://www.thegreenpapers.com/G26/ID",
     "https://idahocapitalsun.com/2026/11/24/two-thirds-of-idaho-voters-turned-out-for-2026-general-election-final-results-show/",
     "https://www.eastidahonews.com/2026/11/republican-risch-reelected-to-4th-term-over-independent-achilles-in-tightest-race-of-incumbents-senate-career/",
-    "https://idahocapitalsun.com/2026/11/03/idaho-republican-us-sen-jim-risch-retains-seat-against-independent-challenger-todd-achilles/"
+    "https://idahocapitalsun.com/2026/11/03/idaho-republican-us-sen-jim-risch-retains-seat-against-independent-challenger-todd-achilles/",
+    "https://www.risch.senate.gov/public/index.cfm/pressreleases"
    ],
-   "notes": "The Green Papers lists Idaho's returns as certified 3 December 2026; Idaho Capital Sun reports the State Board of Canvassers certified on 24 November 2026. The official page (results.voteidaho.gov) is a script-driven app that could not be read. Green Papers labels Achilles 'Independent (Democratic)'. Others: Natalie Fleming (I) 7.03%, Matt Loesby (L) 2.91%. Fourth term. A written statement quoted by Idaho Capital Sun: 'Representing Idaho is the honor of my life' (from https://idahocapitalsun.com/2026/11/03/idaho-republican-us-sen-jim-risch-retains-seat-against-independent-challenger-todd-achilles/). Proposals: East Idaho News reports he named no specific policy priorities; no issues page fetched. The 'pattern of independents' clause in fit is an inference from Idaho, Montana and Alaska records in this file; drop it if the site wants only single-source statements."
+   "notes": "The Green Papers lists Idaho's returns as certified 3 December 2026; Idaho Capital Sun reports the State Board of Canvassers certified on 24 November 2026. The official page (results.voteidaho.gov) is a script-driven app that could not be read. Green Papers labels Achilles 'Independent (Democratic)'. Others: Natalie Fleming (I) 7.03%, Matt Loesby (L) 2.91%. Fourth term. A written statement quoted by Idaho Capital Sun: 'Representing Idaho is the honor of my life' (from https://idahocapitalsun.com/2026/11/03/idaho-republican-us-sen-jim-risch-retains-seat-against-independent-challenger-todd-achilles/). Proposals: East Idaho News reports he named no specific policy priorities; no issues page fetched. The 'pattern of independents' clause in fit is an inference from Idaho, Montana and Alaska records in this file; drop it if the site wants only single-source statements. Dec 21 pass: Pass 3: Idaho Capital Sun (Nov. 3, 2026) re-read; Risch's emailed statement names no plans. Proposals from his Senate press-release list (read Dec. 21, 2026), which carries no post-election statement. Existing East Idaho News quote kept.",
+   "searched": true
   },
   {
    "id": "house-id-01",
@@ -426,9 +461,28 @@
     "quote": "I will fight to make life more affordable.",
     "quote_source": "https://nbcmontana.com/news/local/montana-sending-mixed-bag-to-washington"
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Says his first bill would stop congressional pay whenever Congress fails to pass a balanced budget.",
+     "source": "https://nbcmontana.com/news/local/sen-elect-kurt-alme-outlines-priorities-for-montana"
+    },
+    {
+     "text": "Pledged never to agree to sell any federal public land, in response to an Interior Department plan to reduce federal land holdings.",
+     "source": "https://nbcmontana.com/news/local/sen-elect-kurt-alme-outlines-priorities-for-montana"
+    },
+    {
+     "text": "Wants a new farm bill and protection for Montana growers from unfair trade practices, and to keep expanding pulse-crop exports to India and other markets.",
+     "source": "https://nbcmontana.com/news/local/sen-elect-kurt-alme-outlines-priorities-for-montana"
+    },
+    {
+     "text": "Says he will work against any Democratic effort to loosen border enforcement and wants removals focused on violent and other criminal offenders.",
+     "source": "https://nbcmontana.com/news/local/sen-elect-kurt-alme-outlines-priorities-for-montana"
+    }
+   ],
    "themes": [
     "cost",
+    "federalism",
+    "immigration",
     "process"
    ],
    "fit": "A Republican hold after Sen. Steve Daines withdrew minutes before the March filing deadline and endorsed Alme, who filed three minutes earlier; Alme won with 48% while the anti-Republican vote split between independent Seth Bodnar (37.7%) and Democrat Alani Bankhead (12.3%).",
@@ -440,9 +494,11 @@
     "https://www.thegreenpapers.com/G26/MT",
     "https://nbcmontana.com/news/local/montana-sending-mixed-bag-to-washington",
     "https://news.ballotpedia.org/2026/11/05/kurt-alme-defeated-alani-bankhead-seth-bodnar-and-two-other-candidates-in-the-general-election-for-the-u-s-senate-in-montana/",
-    "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Montana"
+    "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Montana",
+    "https://nbcmontana.com/news/local/sen-elect-kurt-alme-outlines-priorities-for-montana"
    ],
-   "notes": "Totals from The Green Papers, which labels them certified returns of the Montana Secretary of State but gives no date; the Secretary of State's results site (electionresults.mt.gov) showed 100% of precincts reported, last updated 10 Dec 2026, but its U.S. House page could not be read. Green Papers labels Bodnar 'Independent (Democratic affiliation)'. Kyle Austin (L) 1.84%. Per Wikipedia (citing NYT, Daily Montanan, CNN): Alme filed at 4:52 p.m. on the March 5, 2026 filing deadline, Daines withdrew three minutes later and endorsed him, and Trump then endorsed Alme; members of both parties criticised the switch. Daines's reason is not stated in the fetched page. Alme is a former U.S. Attorney for the District of Montana (2017-2020 and 2025-2026, per Wikipedia citing The Hill) and won the June 2 primary with about 76%. Proposals not found beyond the affordability line in his victory remarks."
+   "notes": "Totals from The Green Papers, which labels them certified returns of the Montana Secretary of State but gives no date; the Secretary of State's results site (electionresults.mt.gov) showed 100% of precincts reported, last updated 10 Dec 2026, but its U.S. House page could not be read. Green Papers labels Bodnar 'Independent (Democratic affiliation)'. Kyle Austin (L) 1.84%. Per Wikipedia (citing NYT, Daily Montanan, CNN): Alme filed at 4:52 p.m. on the March 5, 2026 filing deadline, Daines withdrew three minutes later and endorsed him, and Trump then endorsed Alme; members of both parties criticised the switch. Daines's reason is not stated in the fetched page. Alme is a former U.S. Attorney for the District of Montana (2017-2020 and 2025-2026, per Wikipedia citing The Hill) and won the June 2 primary with about 76%. Proposals not found beyond the affordability line in his victory remarks. Dec 21 pass: Proposals from NBC Montana's post-election interview 'Sen.-elect Kurt Alme outlines priorities for Montana' (Nov 15, 2026). Ballotpedia's page has no campaign site or survey.",
+   "searched": true
   },
   {
    "id": "house-mt-01",
@@ -518,14 +574,21 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://nbcmontana.com/news/local/montana-sending-mixed-bag-to-washington",
+    "date": "2026-11-04",
+    "quote": "D.C. doesn't really understand a truly rural state",
+    "quote_source": "https://nbcmontana.com/news/local/montana-sending-mixed-bag-to-washington"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Make passing a farm bill his top priority in the new term.",
+     "source": "https://nbcmontana.com/news/local/montana-sending-mixed-bag-to-washington"
+    }
+   ],
+   "themes": [
+    "federalism"
+   ],
    "fit": "A safe Republican hold in eastern Montana.",
    "firsts": [],
    "tier": 2,
@@ -535,7 +598,8 @@
     "https://www.thegreenpapers.com/G26/MT",
     "https://nbcmontana.com/news/local/montana-sending-mixed-bag-to-washington"
    ],
-   "notes": "Totals from The Green Papers, which labels them certified returns of the Montana Secretary of State but gives no date; the Secretary of State's results site (electionresults.mt.gov) showed 100% of precincts reported, last updated 10 Dec 2026, but its U.S. House page could not be read. Michael Eisenhauer (I) 7.80%, Patrick McCracken (L) 1.83%. NBC Montana paraphrases Downing; no exact quote copied. Priorities not found (Tier 2)."
+   "notes": "Totals from The Green Papers, which labels them certified returns of the Montana Secretary of State but gives no date; the Secretary of State's results site (electionresults.mt.gov) showed 100% of precincts reported, last updated 10 Dec 2026, but its U.S. House page could not be read. Michael Eisenhauer (I) 7.80%, Patrick McCracken (L) 1.83%. NBC Montana paraphrases Downing; no exact quote copied. Priorities not found (Tier 2). Dec 21 pass: NBC Montana (Nov. 4): Downing told the station he is honored by the vote and that getting a farm bill passed is his top priority; he spoke of rural health care and agriculture and plans to meet Democrat Forstag (the western district winner) at orientation.",
+   "searched": true
   },
   {
    "id": "governor-wy",
@@ -709,9 +773,11 @@
     "https://www.thegreenpapers.com/G26/WY",
     "https://cowboystatedaily.com/2026/11/03/republican-chuck-gray-wins-wyomings-u-s-house-seat/",
     "https://cowboystatedaily.com/2026/11/04/harshman-gets-most-votes-in-contested-statewide-races-chuck-gray-least/",
-    "https://rollcall.com/2026/08/19/wyoming-republican-chuck-gray-poised-to-succeed-hageman-in-house/"
+    "https://rollcall.com/2026/08/19/wyoming-republican-chuck-gray-poised-to-succeed-hageman-in-house/",
+    "https://www.newsfromthestates.com/node/436556"
    ],
-   "notes": "Totals from The Green Papers, which lists the Wyoming Secretary of State's returns as certified 10 November 2026. Percentages there use all 191,713 ballots cast (undervotes and write-ins included) as the denominator, so they run slightly low. Others: Shawn Johnson (L) 7.13%, Jeff Haggit (Constitution) 4.15%. No victory remarks found in Cowboy State Daily's results story; no second search possible (budget). The 'fewest votes' clause comes from a headline only (article body not read)."
+   "notes": "Totals from The Green Papers, which lists the Wyoming Secretary of State's returns as certified 10 November 2026. Percentages there use all 191,713 ballots cast (undervotes and write-ins included) as the denominator, so they run slightly low. Others: Shawn Johnson (L) 7.13%, Jeff Haggit (Constitution) 4.15%. No victory remarks found in Cowboy State Daily's results story; no second search possible (budget). The 'fewest votes' clause comes from a headline only (article body not read). Dec 21 pass: Pass 3: WyoFile via News From The States (Nov 3, 11:48 p.m. ET, 'Voters send Chuck Gray to represent Wyoming in the US House') read: no direct quote from Gray and no plans for Congress. A second WyoFile story found was about the August primary (his primary-night statement only urged Republicans to 'come together' behind President Trump). One targeted search found no post-election statement. Searched, none found; existing proposals kept.",
+   "searched": true
   },
   {
    "id": "governor-ak",
@@ -736,11 +802,11 @@
    },
    "special_circumstances": "Top-four primary and ranked-choice general; won with a first-round majority (51.09%).",
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://alaskabeacon.com/2026/11/13/jkt-tops-50-of-first-choice-votes-for-alaska-governor-republican-opponents-concede/",
+    "date": "2026-11-13",
+    "quote": "It was a team effort every step of the way",
+    "quote_source": "https://alaskabeacon.com/2026/11/13/jkt-tops-50-of-first-choice-votes-for-alaska-governor-republican-opponents-concede/"
    },
    "proposals": [
     {
@@ -773,6 +839,10 @@
     {
      "text": "First Alaska governor born in the state after statehood, and the third Alaska-born governor (as reported on Wikipedia, no separate citation).",
      "source": "https://en.wikipedia.org/wiki/2026_Alaska_gubernatorial_election"
+    },
+    {
+     "text": "Youngest governor in Alaska history, at 37 (as reported by the Alaska Beacon)",
+     "source": "https://alaskabeacon.com/2026/11/13/jkt-tops-50-of-first-choice-votes-for-alaska-governor-republican-opponents-concede/"
     }
    ],
    "tier": 1,
@@ -782,9 +852,11 @@
     "https://www.thegreenpapers.com/G26/AK",
     "https://en.wikipedia.org/wiki/2026_Alaska_gubernatorial_election",
     "https://en.wikipedia.org/wiki/Jonathan_Kreiss-Tomkins",
-    "https://www.adn.com/politics/2026/08/28/tom-begich-says-he-will-withdraw-from-alaska-governors-race/"
+    "https://www.adn.com/politics/2026/08/28/tom-begich-says-he-will-withdraw-from-alaska-governors-race/",
+    "https://alaskabeacon.com/2026/11/13/jkt-tops-50-of-first-choice-votes-for-alaska-governor-republican-opponents-concede/"
    ],
-   "notes": "Totals from The Green Papers, which lists the Alaska Division of Elections returns as certified 23 November 2026. Others: Dave Bronson (R) 13.61%, Treg Taylor (R) 7.15%. Running mate Zac Johnson. Per Wikipedia (citing ADN): he placed first in the August top-four primary with 22.5%, and fellow Democrat Tom Begich (20.8%) then withdrew and endorsed him; Wikipedia also reports most of his money came from out-of-state donors, including people tied to the AI industry. Proposals are as summarised by Wikipedia from ADN and Alaska Beacon (those articles were not fetched directly). Victory remarks not found (search budget ran out). The second 'first' has no independent citation; verify before publishing."
+   "notes": "Totals from The Green Papers, which lists the Alaska Division of Elections returns as certified 23 November 2026. Others: Dave Bronson (R) 13.61%, Treg Taylor (R) 7.15%. Running mate Zac Johnson. Per Wikipedia (citing ADN): he placed first in the August top-four primary with 22.5%, and fellow Democrat Tom Begich (20.8%) then withdrew and endorsed him; Wikipedia also reports most of his money came from out-of-state donors, including people tied to the AI industry. Proposals are as summarised by Wikipedia from ADN and Alaska Beacon (those articles were not fetched directly). Victory remarks not found (search budget ran out). The second 'first' has no independent citation; verify before publishing. Dec 21 pass: Alaska Beacon (13 Nov 2026) reports remarks he made the day the race was called, after his Republican opponents conceded; no formal victory speech is described. He said he would announce a transition team and work on next year's budget, an administration and a governing agenda. The Beacon calls him the first Democrat elected governor since Tony Knowles but gives two conflicting years (1998 and 2002), so that claim is not added.",
+   "searched": true
   },
   {
    "id": "senate-ak",
@@ -1171,8 +1243,15 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the Travel Without Fear Act with Rep. Steven Horsford (Dec. 16, 2026), which would limit ICE's ability to operate at airports.",
+     "source": "https://jayapal.house.gov/2026/12/16/jayapal-horsford-introduce-bill-to-limit-ices-ability-to-operate-at-airports/"
+    }
+   ],
+   "themes": [
+    "immigration"
+   ],
    "fit": "A safe Democratic hold.",
    "firsts": [],
    "tier": 2,
@@ -1180,9 +1259,11 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/WA",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington",
+    "https://jayapal.house.gov/"
    ],
-   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. Victory statement and priorities not found (Tier 2; search budget exhausted)."
+   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. Victory statement and priorities not found (Tier 2; search budget exhausted). Dec 21 pass: Official House site read (stored copy Dec. 18). No victory statement found.",
+   "searched": true
   },
   {
    "id": "house-wa-08",
@@ -1333,23 +1414,43 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://www.opb.org/article/2026/11/03/oregon-state-senate-election-results-merkley-brock/",
+    "date": "2026-11-03",
+    "quote": "Tonight is the night that we toppled Trumpism",
+    "quote_source": "https://www.opb.org/article/2026/11/03/oregon-state-senate-election-results-merkley-brock/"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Overhaul the Senate filibuster.",
+     "source": "https://www.opb.org/article/2026/11/03/oregon-state-senate-election-results-merkley-brock/"
+    },
+    {
+     "text": "Counter the influence of secret money in politics.",
+     "source": "https://www.opb.org/article/2026/11/03/oregon-state-senate-election-results-merkley-brock/"
+    },
+    {
+     "text": "If Democrats control the Senate, use the Budget Committee chair to cut the national debt by trimming wasteful defense spending and reversing tax breaks he says favor billionaires.",
+     "source": "https://www.opb.org/article/2026/11/03/oregon-state-senate-election-results-merkley-brock/"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "oligarchy",
+    "process"
+   ],
    "fit": "A safe Democratic hold; Merkley, the incumbent, was cross-nominated by the Working Families Party (Green Papers).",
    "firsts": [],
    "tier": 1,
    "profiled_on_site": false,
    "verification": "reported",
    "sources": [
-    "https://www.thegreenpapers.com/G26/OR"
+    "https://www.thegreenpapers.com/G26/OR",
+    "https://www.opb.org/article/2026/11/03/oregon-state-senate-election-results-merkley-brock/",
+    "https://katu.com/news/local/jeff-merkley-wins-fourth-term-in-us-senate-defeating-challenger-david-brock-smith-in-oregon"
    ],
-   "notes": "Percentages from The Green Papers (Oregon Secretary of State returns); the page says 'certified circa 12 December 2026' and is not explicit that certification happened, so status is marked certified with that caveat. House vote counts were not captured (only percentages read before the fetch budget ran out). Others: Chris Henry (Pacific Green/Progressive) 2.27%, Gary Dye (L) 1.03%. Victory remarks and proposals NOT FOUND: the fetch and search budgets for this run ran out before a Merkley-specific page could be read."
+   "notes": "Percentages from The Green Papers (Oregon Secretary of State returns); the page says 'certified circa 12 December 2026' and is not explicit that certification happened, so status is marked certified with that caveat. House vote counts were not captured (only percentages read before the fetch budget ran out). Others: Chris Henry (Pacific Green/Progressive) 2.27%, Gary Dye (L) 1.03%. Victory remarks and proposals NOT FOUND: the fetch and search budgets for this run ran out before a Merkley-specific page could be read. Dec 21 pass: Remarks at the Democratic Party's election-night event in downtown Portland (OPB, Nov. 3-4, 2026). KATU (Nov. 4) carries a written statement from his office: 'Tonight, we stand together to stop Trump's authoritarian assault on our nation', plus a call to invest in health care, affordable housing, education and good-paying jobs. Fourth term. No specific bill numbers named.",
+   "searched": true
   },
   {
    "id": "governor-or",
@@ -1374,14 +1475,35 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://opb.org/article/2026/11/03/oregon-governors-race-election-results-kotek-drazan/",
+    "date": "2026-11-03",
+    "quote": "I am proud to stand here as your next governor",
+    "quote_source": "https://opb.org/article/2026/11/03/oregon-governors-race-election-results-kotek-drazan/"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Wants state rules on data centers' energy and water use, energy sources and host-community agreements passed within the first 60 days of the 2027 session.",
+     "source": "https://newsfromthestates.com/article/oregon-gov-kotek-says-data-center-rules-universal-preschool-among-priorities-next-4-years"
+    },
+    {
+     "text": "Pledged universal statewide child care by the end of her second term and free preschool access for all Oregonians.",
+     "source": "https://newsfromthestates.com/article/oregon-gov-kotek-says-data-center-rules-universal-preschool-among-priorities-next-4-years"
+    },
+    {
+     "text": "Plans a fast-track permitting program requiring state agencies to approve or deny applications within set deadlines.",
+     "source": "https://newsfromthestates.com/article/oregon-gov-kotek-says-data-center-rules-universal-preschool-among-priorities-next-4-years"
+    },
+    {
+     "text": "Wants to lengthen Oregon's school year and keep funding her early-literacy initiative.",
+     "source": "https://newsfromthestates.com/article/oregon-gov-kotek-says-data-center-rules-universal-preschool-among-priorities-next-4-years"
+    }
+   ],
+   "themes": [
+    "cost",
+    "schools",
+    "tech"
+   ],
    "fit": "A Democratic hold in a rematch of 2022: pre-election polls showed a near tie (Wikipedia cites a 2-point Kotek lead in the Silver Bulletin average), but Kotek won by about 9.7 points.",
    "firsts": [],
    "tier": 1,
@@ -1389,9 +1511,12 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/OR",
-    "https://en.wikipedia.org/wiki/2026_Oregon_gubernatorial_election"
+    "https://en.wikipedia.org/wiki/2026_Oregon_gubernatorial_election",
+    "https://opb.org/article/2026/11/03/oregon-governors-race-election-results-kotek-drazan/",
+    "https://newsfromthestates.com/article/oregon-gov-kotek-says-data-center-rules-universal-preschool-among-priorities-next-4-years"
    ],
-   "notes": "Percentages from The Green Papers (Oregon Secretary of State returns); the page says 'certified circa 12 December 2026' and is not explicit that certification happened, so status is marked certified with that caveat. House vote counts were not captured (only percentages read before the fetch budget ran out). Brett Smith (Pacific Green) 2.93%. Wikipedia calls it Oregon's first gubernatorial rematch since 1978. Victory remarks and second-term proposals NOT FOUND: the Wikipedia page fetched was a pre-election copy and the search budget ran out."
+   "notes": "Percentages from The Green Papers (Oregon Secretary of State returns); the page says 'certified circa 12 December 2026' and is not explicit that certification happened, so status is marked certified with that caveat. House vote counts were not captured (only percentages read before the fetch budget ran out). Brett Smith (Pacific Green) 2.93%. Wikipedia calls it Oregon's first gubernatorial rematch since 1978. Victory remarks and second-term proposals NOT FOUND: the Wikipedia page fetched was a pre-election copy and the search budget ran out. Dec 21 pass: Speech: remarks at the Democratic Party of Oregon election-night party in Portland, about 9:20 p.m. Nov 3, quoted by OPB (published Nov 4). Proposals from an Oregon Capital Chronicle story via News From The States (Nov 6, 2026). She said she has made no commitments on how to pay for her agenda.",
+   "searched": true
   },
   {
    "id": "house-or-01",
@@ -1422,7 +1547,16 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Introduced a bill (Nov. 19, 2026) to remove obstacles that keep people experiencing homelessness from getting SNAP food benefits.",
+     "source": "https://bonamici.house.gov/media/press-releases/bonamici-introduces-bill-help-snap-benefits-reach-people-experiencing"
+    },
+    {
+     "text": "Introduced a bill (Nov. 24, 2026) to support ocean research and coastal restoration.",
+     "source": "https://bonamici.house.gov/media/press-releases/bonamici-introduces-legislation-support-ocean-research-coastal-restoration"
+    }
+   ],
    "themes": [],
    "fit": "A safe Democratic hold.",
    "firsts": [],
@@ -1431,9 +1565,11 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/OR",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Oregon"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Oregon",
+    "https://bonamici.house.gov/"
    ],
-   "notes": "Percentages from The Green Papers (Oregon Secretary of State returns); the page says 'certified circa 12 December 2026' and is not explicit that certification happened, so status is marked certified with that caveat. House vote counts were not captured (only percentages read before the fetch budget ran out). Victory statement and priorities not found (Tier 2)."
+   "notes": "Percentages from The Green Papers (Oregon Secretary of State returns); the page says 'certified circa 12 December 2026' and is not explicit that certification happened, so status is marked certified with that caveat. House vote counts were not captured (only percentages read before the fetch budget ran out). Victory statement and priorities not found (Tier 2). Dec 21 pass: Official House site read (stored copy Nov. 26); bill details are from headlines and teasers only. No victory statement found.",
+   "searched": true
   },
   {
    "id": "house-or-02",
@@ -1674,8 +1810,23 @@
     "quote": "People are going through tough times",
     "quote_source": "https://www.civilbeat.org/2026/11/green-and-kawakami-swamp-opponents-to-win-governor-lt-gov/"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Award Department of Hawaiian Home Lands leases to everyone on the waiting list of nearly 30,000 names; the department expects to offer 4,900 leases next year.",
+     "source": "https://www.hawaiipublicradio.org/local-news/2026-12-08/inauguration-green-vows-to-boost-housing-and-lower-costs-of-healthcare-and-energy"
+    },
+    {
+     "text": "Pardon, before Christmas 2026, people convicted of drug possession tied to addiction and elders arrested for protesting the Thirty Meter Telescope on Maunakea.",
+     "source": "https://www.hawaiipublicradio.org/local-news/2026-12-08/inauguration-green-vows-to-boost-housing-and-lower-costs-of-healthcare-and-energy"
+    },
+    {
+     "text": "Expand housing, reduce homelessness and lower health care and energy costs in the second term.",
+     "source": "https://www.hawaiipublicradio.org/local-news/2026-12-08/inauguration-green-vows-to-boost-housing-and-lower-costs-of-healthcare-and-energy"
+    }
+   ],
+   "themes": [
+    "cost"
+   ],
    "fit": "A safe Democratic hold; the incumbent won re-election with about 71%.",
    "firsts": [],
    "tier": 1,
@@ -1683,9 +1834,11 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/HI",
-    "https://www.civilbeat.org/2026/11/green-and-kawakami-swamp-opponents-to-win-governor-lt-gov/"
+    "https://www.civilbeat.org/2026/11/green-and-kawakami-swamp-opponents-to-win-governor-lt-gov/",
+    "https://www.hawaiipublicradio.org/local-news/2026-12-08/inauguration-green-vows-to-boost-housing-and-lower-costs-of-healthcare-and-energy"
    ],
-   "notes": "Totals from The Green Papers (Hawaii Office of Elections returns, certified 24 November 2026). Percentages there include blank and over votes in the denominator. Hawaii had no U.S. Senate race in 2026. Running mate Derek Kawakami. Victory remarks and second-term proposals NOT FOUND: the fetch and search budgets for this run ran out before a Green-specific page could be read. Second pass (Dec 21): Civil Beat (Nov. 4): Green spoke to Hawaii News Now from the Democratic Party watch party at Aloha Tower, Honolulu, on Nov. 3; the quote is from that interview, not a formal speech. Civil Beat reports about 72% and a margin of nearly 46 points, the largest in a general-election governor's race since statehood (as reported); he declined to debate Cordery. No specific second-term proposals were reported; Civil Beat cites his 2024 income tax cut as a past accomplishment. Wikipedia's Josh Green article was read and has no speech or pledges."
+   "notes": "Totals from The Green Papers (Hawaii Office of Elections returns, certified 24 November 2026). Percentages there include blank and over votes in the denominator. Hawaii had no U.S. Senate race in 2026. Running mate Derek Kawakami. Victory remarks and second-term proposals NOT FOUND: the fetch and search budgets for this run ran out before a Green-specific page could be read. Second pass (Dec 21): Civil Beat (Nov. 4): Green spoke to Hawaii News Now from the Democratic Party watch party at Aloha Tower, Honolulu, on Nov. 3; the quote is from that interview, not a formal speech. Civil Beat reports about 72% and a margin of nearly 46 points, the largest in a general-election governor's race since statehood (as reported); he declined to debate Cordery. No specific second-term proposals were reported; Civil Beat cites his 2024 income tax cut as a past accomplishment. Wikipedia's Josh Green article was read and has no speech or pledges. Dec 21 pass: Hawaii Public Radio (Dec. 8) on his Dec. 7 inauguration speech, where he said success will be measured by whether a young family can afford to stay in Hawaii. No housing unit targets or named bills were reported. Existing election-night quote kept.",
+   "searched": true
   },
   {
    "id": "house-hi-01",
@@ -1794,14 +1947,35 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://newswav.com/article/guam-delegate-elect-praises-filipinos-A2611_cwhelI",
+    "date": "2026-11-07",
+    "quote": "The Filipino community is part of Guam's family",
+    "quote_source": "https://newswav.com/article/guam-delegate-elect-praises-filipinos-A2611_cwhelI"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Seek a federal review of whether eligible Philippine visitors can be added to the Guam-CNMI visa waiver program, with screening safeguards.",
+     "source": "https://newswav.com/article/guam-delegate-elect-praises-filipinos-A2611_cwhelI"
+    },
+    {
+     "text": "Seek compensation for Guam residents under the Radiation Exposure Compensation Act.",
+     "source": "https://newswav.com/article/guam-delegate-elect-praises-filipinos-A2611_cwhelI"
+    },
+    {
+     "text": "Seek extension of Supplemental Security Income benefits to Guam.",
+     "source": "https://newswav.com/article/guam-delegate-elect-praises-filipinos-A2611_cwhelI"
+    },
+    {
+     "text": "Seek fairer Medicaid funding and federal housing rules that account for Guam's construction costs.",
+     "source": "https://newswav.com/article/guam-delegate-elect-praises-filipinos-A2611_cwhelI"
+    }
+   ],
+   "themes": [
+    "cost",
+    "health",
+    "immigration"
+   ],
    "fit": "A Democratic gain: Limtiaco unseated two-term Republican Delegate James Moylan by 682 votes. Guam elected Republican Tony Ada governor on the same ballot (50.79% to 47.48%), per The Green Papers.",
    "firsts": [],
    "tier": 1,
@@ -1809,9 +1983,12 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/GU",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_election_in_Guam"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_election_in_Guam",
+    "https://newswav.com/article/guam-delegate-elect-praises-filipinos-A2611_cwhelI",
+    "https://pina.com.fj/?p=78582"
    ],
-   "notes": "Totals from The Green Papers (Guam Election Commission returns, certified 18 November 2026). Full name on returns: Alicia Anne Garrido Limtiaco. Background per Wikipedia (citing Guam PDN): former Attorney General of Guam (2007-2010) and U.S. Attorney for Guam and the Northern Mariana Islands (2010-2017); unopposed in the Democratic primary. Guam PDN was blocked to this browser. Victory remarks and proposals NOT FOUND: the fetch and search budgets for this run ran out. Margin under 2.2 points; no recount was found in the fetched page, but none was searched for."
+   "notes": "Totals from The Green Papers (Guam Election Commission returns, certified 18 November 2026). Full name on returns: Alicia Anne Garrido Limtiaco. Background per Wikipedia (citing Guam PDN): former Attorney General of Guam (2007-2010) and U.S. Attorney for Guam and the Northern Mariana Islands (2010-2017); unopposed in the Democratic primary. Guam PDN was blocked to this browser. Victory remarks and proposals NOT FOUND: the fetch and search budgets for this run ran out. Margin under 2.2 points; no recount was found in the fetched page, but none was searched for. Dec 21 pass: Not a victory speech: post-election remarks to The Manila Times (Nov 7, 2026), read on Newswav's republication, in which she also clarified that she is CHamoru, not Filipina. PINA (Nov 5) reports Moylan conceded and congratulated her but quotes her nothing. Guam PDN not tried (blocked in earlier pass).",
+   "searched": true
   },
   {
    "id": "delegate-vi",
@@ -1836,11 +2013,11 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "written statement",
+    "url": "https://thegrio.com/2026/11/04/trying-to-process-the-magnitude-janelle-sarauw-becomes-first-openly-lgbtq-delegate-to-congress-representing-the-u-s-virgin-islands/",
+    "date": "2026-11-04",
+    "quote": "I woke up this morning with a heart overflowing with gratitude",
+    "quote_source": "https://thegrio.com/2026/11/04/trying-to-process-the-magnitude-janelle-sarauw-becomes-first-openly-lgbtq-delegate-to-congress-representing-the-u-s-virgin-islands/"
    },
    "proposals": [
     {
@@ -1865,7 +2042,12 @@
     "health"
    ],
    "fit": "An open-seat Democratic hold; Plaskett left the seat to run for governor of the Virgin Islands, and Sarauw, a former territorial senator, won with about 77%.",
-   "firsts": [],
+   "firsts": [
+    {
+     "text": "First openly LGBTQ person to represent the Virgin Islands in Congress (as reported by TheGrio, which cites no source for it)",
+     "source": "https://thegrio.com/2026/11/04/trying-to-process-the-magnitude-janelle-sarauw-becomes-first-openly-lgbtq-delegate-to-congress-representing-the-u-s-virgin-islands/"
+    }
+   ],
    "tier": 1,
    "profiled_on_site": false,
    "verification": "reported",
@@ -1873,9 +2055,12 @@
     "https://www.thegreenpapers.com/G26/VI",
     "https://en.wikipedia.org/wiki/Janelle_Sarauw",
     "https://newsfeed.wtjx.org/2026-03-07/janelle-sarauw-critic-of-the-democratic-party-changes-registration-to-democrat-to-run-for-congress",
-    "https://viconsortium.com/vi-election/virgin-islands-janelle-sarauw-elected-delegate-to-congress-in-landslide--succeeding-stacey-plaskett"
+    "https://viconsortium.com/vi-election/virgin-islands-janelle-sarauw-elected-delegate-to-congress-in-landslide--succeeding-stacey-plaskett",
+    "https://thegrio.com/2026/11/04/trying-to-process-the-magnitude-janelle-sarauw-becomes-first-openly-lgbtq-delegate-to-congress-representing-the-u-s-virgin-islands/",
+    "https://www.lgbtqnation.com/2026/11/us-virgin-islands-sends-out-lawmaker-janelle-sarauw-to-congress/"
    ],
-   "notes": "Totals from The Green Papers (V.I. Election System returns, listed as certified 13 November 2026). Full name on returns: Janelle Karen Sarauw. Per Wikipedia: territorial senator for St. Thomas-St. John 2017-2023, 2022 running mate for lieutenant governor, registered independent 2012-2026 and re-registered as a Democrat in March 2026 to run (citing WTJX). Wikipedia also reports she was the first LGBTQ member and youngest woman to serve in the Virgin Islands legislature (citing Virgin Islands News Online); whether her election makes her the first openly LGBTQ delegate from a territory was NOT established in any fetched source and should be checked before the site says so. Victory remarks and proposals NOT FOUND: the fetch and search budgets for this run ran out. The result of Plaskett's governor race was not checked. Second pass (Dec 21): Proposals are from her campaign platform as summarized by The Virgin Islands Consortium (Nov. 3, 2026); that article has no quotes from her and no election-night remarks, so no speech was found. It reports Sarauw 13,029 (76.93%) to Shelley Moorhead 3,586 (21.17%), unofficial, and that Plaskett won the governorship with Milton Potter. The Consortium says she is the first new delegate since Plaskett took office in January 2015 (a first for the seat's tenure, not a historic first). It also notes a delegate can introduce bills but not cast a final floor vote. Whether she is the first openly LGBTQ territorial delegate was not answered by any page read; Wikipedia only says she was the first LGBTQ member of the territorial legislature. WTJX (Mar. 7) gives no specific pledges."
+   "notes": "Totals from The Green Papers (V.I. Election System returns, listed as certified 13 November 2026). Full name on returns: Janelle Karen Sarauw. Per Wikipedia: territorial senator for St. Thomas-St. John 2017-2023, 2022 running mate for lieutenant governor, registered independent 2012-2026 and re-registered as a Democrat in March 2026 to run (citing WTJX). Wikipedia also reports she was the first LGBTQ member and youngest woman to serve in the Virgin Islands legislature (citing Virgin Islands News Online); whether her election makes her the first openly LGBTQ delegate from a territory was NOT established in any fetched source and should be checked before the site says so. Victory remarks and proposals NOT FOUND: the fetch and search budgets for this run ran out. The result of Plaskett's governor race was not checked. Second pass (Dec 21): Proposals are from her campaign platform as summarized by The Virgin Islands Consortium (Nov. 3, 2026); that article has no quotes from her and no election-night remarks, so no speech was found. It reports Sarauw 13,029 (76.93%) to Shelley Moorhead 3,586 (21.17%), unofficial, and that Plaskett won the governorship with Milton Potter. The Consortium says she is the first new delegate since Plaskett took office in January 2015 (a first for the seat's tenure, not a historic first). It also notes a delegate can introduce bills but not cast a final floor vote. Whether she is the first openly LGBTQ territorial delegate was not answered by any page read; Wikipedia only says she was the first LGBTQ member of the territorial legislature. WTJX (Mar. 7) gives no specific pledges. Dec 21 pass: Post-election statement on Facebook, excerpted by TheGrio (Nov. 4, 2026, Kay Wicker); she pledged hard work, honesty and accessibility but named no new specific plans. The 'first openly LGBTQ' claim is TheGrio's own reporting with no source given; LGBTQ Nation also covered her win (not opened). This answers the earlier open question only at the 'as reported' level. Existing proposals kept.",
+   "searched": true
   },
   {
    "id": "delegate-as",
@@ -1906,7 +2091,12 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Pushed to keep American Samoa Government's expiring ARPA dollars available through the year-end funding bill (Nov 9, 2026).",
+     "source": "https://radewagen.house.gov/media/press-releases"
+    }
+   ],
    "themes": [],
    "fit": "A Republican hold; Radewagen, first elected in 2014 (Green Papers), won another term.",
    "firsts": [],
@@ -1914,9 +2104,11 @@
    "profiled_on_site": false,
    "verification": "reported",
    "sources": [
-    "https://www.thegreenpapers.com/G26/AS"
+    "https://www.thegreenpapers.com/G26/AS",
+    "https://radewagen.house.gov/media/press-releases"
    ],
-   "notes": "Totals from The Green Papers (American Samoa Election Office returns, marked certified with no date). Others: Tuifagaloa Afu Lefaoseu III (I) 4.55%, Fualaau Rosie Tago Lancaster (I) 2.01%, Meleagi Suitonu-Chapman (I) 1.55%. Victory statement and priorities not found (Tier 2)."
+   "notes": "Totals from The Green Papers (American Samoa Election Office returns, marked certified with no date). Others: Tuifagaloa Afu Lefaoseu III (I) 4.55%, Fualaau Rosie Tago Lancaster (I) 2.01%, Meleagi Suitonu-Chapman (I) 1.55%. Victory statement and priorities not found (Tier 2). Dec 21 pass: Pass 3: Official press-release list (stored copy Nov 26) read: releases from Nov 6 to Nov 24, 2026 include no re-election statement and name no bills she introduced; it also lists a Nov 24 statement on an urgent Medicare fix for territorial residents (details not read). Victory statement: searched, none found.",
+   "searched": true
   },
   {
    "id": "delegate-mp",

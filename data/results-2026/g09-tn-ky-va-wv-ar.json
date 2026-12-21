@@ -167,9 +167,28 @@
     "quote": "I want you to know that I will be your representative",
     "quote_source": "https://tennesseelookout.com/2026/11/16/desjarlais-concedes-tennessee-4th-congressional-district-to-democrat-victoria-broderick/"
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Make ending the Iran war and lowering living costs her first priorities in Congress.",
+     "source": "https://www.newschannel5.com/news/newschannel-5-investigates/it-felt-so-good-victoria-broderick-on-her-shocking-upset-of-16-year-gop-incumbent"
+    },
+    {
+     "text": "Close the health coverage gap and keep rural hospitals open.",
+     "source": "https://victoria4tennessee.org/more-about-my-platform"
+    },
+    {
+     "text": "Provide voluntary pre-K for every child.",
+     "source": "https://victoria4tennessee.org/more-about-my-platform"
+    },
+    {
+     "text": "End federal marijuana penalties.",
+     "source": "https://victoria4tennessee.org/more-about-my-platform"
+    }
+   ],
    "themes": [
-    "cost"
+    "cost",
+    "health",
+    "schools"
    ],
    "fit": "A Democratic flip of a seat DesJarlais won with 70% in 2024, in a district reshaped by Tennessee's May 2026 mid-decade redistricting. NBC (via WSMV) reported a 24.42-point shift toward Democrats from 2024, with all 11 counties moving left.",
    "firsts": [],
@@ -182,9 +201,12 @@
     "https://www.elections.tn.gov/district/congressional",
     "https://tennesseelookout.com/2026/11/16/desjarlais-concedes-tennessee-4th-congressional-district-to-democrat-victoria-broderick/",
     "https://www.wsmv.com/2026/11/04/how-democrat-victoria-broderick-overcame-redistricting-become-one-tennessees-new-us-representatives/",
-    "https://www.wsmv.com/2026/11/04/2026-midterms-were-first-election-under-new-congressional-map-tennessee-here-are-results-those-races/"
+    "https://www.wsmv.com/2026/11/04/2026-midterms-were-first-election-under-new-congressional-map-tennessee-here-are-results-those-races/",
+    "https://www.newschannel5.com/news/newschannel-5-investigates/it-felt-so-good-victoria-broderick-on-her-shocking-upset-of-16-year-gop-incumbent",
+    "https://victoria4tennessee.org/more-about-my-platform"
    ],
-   "notes": "Certified totals as listed by The Green Papers, which cites the Tennessee Division of Elections returns and says non-gubernatorial offices were certified 1 December 2026. The state's own results site (elections.tn.gov) still labels the races 'Final Unofficial Results' and its candidate tables did not render for this fetch, so the numbers were not read from the state page itself. Speech record is her statement after DesJarlais conceded on 16 November (Tennessee Lookout); on election night she claimed victory but no remarks were quoted. Per WSMV, the new map put her outside the district she had been campaigning in; Tennessee waived the residency requirement for congressional races this year, and she says she was outspent 12.5 to 1. Certified margin is 359 votes (95,722 to 95,363). Wikipedia text elsewhere says 280 votes, and Tennessee Lookout reported a 285-vote lead after Election Day with about 700 provisional ballots outstanding. The 280/285 figures predate the final count. Wikipedia text says Broderick is the only Democrat to win a district Trump carried by 20+ points in 2024; that claim was not checked against a second source. Broderick won only Davidson and Rutherford counties of the 11. Proposals: Tennessee Lookout and WSMV describe her campaign as about affordability but name no specific proposals."
+   "notes": "Certified totals as listed by The Green Papers, which cites the Tennessee Division of Elections returns and says non-gubernatorial offices were certified 1 December 2026. The state's own results site (elections.tn.gov) still labels the races 'Final Unofficial Results' and its candidate tables did not render for this fetch, so the numbers were not read from the state page itself. Speech record is her statement after DesJarlais conceded on 16 November (Tennessee Lookout); on election night she claimed victory but no remarks were quoted. Per WSMV, the new map put her outside the district she had been campaigning in; Tennessee waived the residency requirement for congressional races this year, and she says she was outspent 12.5 to 1. Certified margin is 359 votes (95,722 to 95,363). Wikipedia text elsewhere says 280 votes, and Tennessee Lookout reported a 285-vote lead after Election Day with about 700 provisional ballots outstanding. The 280/285 figures predate the final count. Wikipedia text says Broderick is the only Democrat to win a district Trump carried by 20+ points in 2024; that claim was not checked against a second source. Broderick won only Davidson and Rutherford counties of the 11. Proposals: Tennessee Lookout and WSMV describe her campaign as about affordability but name no specific proposals. Dec 21 pass: NewsChannel 5 (Nov. 9) interview after her win; it reports she will not rule out impeaching President Trump. Platform items are headings on her campaign issues page with no further detail. Existing Nov. 16 quote kept.",
+   "searched": true
   },
   {
    "id": "house-tn-05",
@@ -209,13 +231,22 @@
    },
    "special_circumstances": "Incumbent Andy Ogles lost the August 6, 2026 Republican primary to Hatcher, 53.24% to 46.76% (per Wikipedia).",
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://www.wsmv.com/2026/11/05/charlie-hatcher-says-minority-status-wont-change-how-he-does-his-job-congress/",
+    "date": "2026-11-05",
+    "quote": "Food security is national security.",
+    "quote_source": "https://www.wsmv.com/2026/11/05/charlie-hatcher-says-minority-status-wont-change-how-he-does-his-job-congress/"
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Work to protect farmland from loss to development, which he says is disappearing at about 10 acres an hour.",
+     "source": "https://www.wsmv.com/2026/11/05/charlie-hatcher-says-minority-status-wont-change-how-he-does-his-job-congress/"
+    },
+    {
+     "text": "Make bringing down the cost of living and fuel prices his first priority in office.",
+     "source": "https://www.wsmv.com/2026/11/05/charlie-hatcher-says-minority-status-wont-change-how-he-does-his-job-congress/"
+    }
+   ],
    "themes": [
     "process"
    ],
@@ -227,9 +258,12 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/TN",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee",
-    "https://www.elections.tn.gov/district/congressional"
+    "https://www.elections.tn.gov/district/congressional",
+    "https://www.wsmv.com/2026/11/05/charlie-hatcher-says-minority-status-wont-change-how-he-does-his-job-congress/",
+    "https://tennesseelookout.com/2026/11/03/republican-charlie-hatcher-defeats-molder-to-win-tennessees-5th-congressional-district/"
    ],
-   "notes": "Certified totals as listed by The Green Papers, which cites the Tennessee Division of Elections returns and says non-gubernatorial offices were certified 1 December 2026. The state's own results site (elections.tn.gov) still labels the races 'Final Unofficial Results' and its candidate tables did not render for this fetch, so the numbers were not read from the state page itself. Hatcher is a former state agriculture commissioner; Molder is mayor of Columbia (per Wikipedia). No victory statement or issues page was fetched for Hatcher (search and fetch budgets ran out)."
+   "notes": "Certified totals as listed by The Green Papers, which cites the Tennessee Division of Elections returns and says non-gubernatorial offices were certified 1 December 2026. The state's own results site (elections.tn.gov) still labels the races 'Final Unofficial Results' and its candidate tables did not render for this fetch, so the numbers were not read from the state page itself. Hatcher is a former state agriculture commissioner; Molder is mayor of Columbia (per Wikipedia). No victory statement or issues page was fetched for Hatcher (search and fetch budgets ran out). Dec 21 pass: WSMV (Nov. 5) interview after his win: he said losing both chambers was tough, named cost of living and fuel prices as his top issue, and said he would oppose President Trump where he disagrees, such as on beef imports. Tennessee Lookout (Nov. 3) reports his forum positions (backs Trump's tariffs; supports ICE while saying it went too far in some cases).",
+   "searched": true
   },
   {
    "id": "house-tn-06",
@@ -270,9 +304,12 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/TN",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee",
-    "https://www.elections.tn.gov/district/congressional"
+    "https://www.elections.tn.gov/district/congressional",
+    "https://fox17.com/news/local/johnny-garrett-projected-to-win-tennessees-6th-congressional-district",
+    "https://tennesseelookout.com/voter-guides/contests/congressional-district-6-2/"
    ],
-   "notes": "Certified totals as listed by The Green Papers, which cites the Tennessee Division of Elections returns and says non-gubernatorial offices were certified 1 December 2026. The state's own results site (elections.tn.gov) still labels the races 'Final Unofficial Results' and its candidate tables did not render for this fetch, so the numbers were not read from the state page itself. Some news copy spells the name 'Garret' (WSMV). No victory statement or issues page was fetched (search and fetch budgets ran out)."
+   "notes": "Certified totals as listed by The Green Papers, which cites the Tennessee Division of Elections returns and says non-gubernatorial offices were certified 1 December 2026. The state's own results site (elections.tn.gov) still labels the races 'Final Unofficial Results' and its candidate tables did not render for this fetch, so the numbers were not read from the state page itself. Some news copy spells the name 'Garret' (WSMV). No victory statement or issues page was fetched (search and fetch budgets ran out). Dec 21 pass: Searched, none found. FOX 17 (AP call 11:18 p.m. CDT Nov. 3, 2026) has no statement from him and lists only general campaign priorities (Trump's agenda, border security, lower taxes, Second Amendment). Tennessee Lookout voter guide: 'No response' to issue questions; profile lists keeping men out of women's sports and supporting Trump's immigration agenda. No specific proposals.",
+   "searched": true
   },
   {
    "id": "house-tn-07",
@@ -383,11 +420,11 @@
    },
    "special_circumstances": "Seat redrawn by Tennessee's May 2026 mid-decade redistricting, which dismantled the state's only majority-Black district and divided Memphis among three districts. Cohen withdrew after redistricting.",
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "written statement",
+    "url": "https://tennesseelookout.com/2026/11/04/tennessee-republican-brent-taylor-claims-victory-justin-pearson-does-not-concede-us-house-race/",
+    "date": "2026-11-03",
+    "quote": "Thank you Middle and West Tennessee! I won't let you down!",
+    "quote_source": "https://tennesseelookout.com/2026/11/04/tennessee-republican-brent-taylor-claims-victory-justin-pearson-does-not-concede-us-house-race/"
    },
    "proposals": [],
    "themes": [
@@ -400,10 +437,12 @@
    "verification": "reported",
    "sources": [
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee",
-    "https://www.elections.tn.gov/district/congressional"
+    "https://www.elections.tn.gov/district/congressional",
+    "https://tennesseelookout.com/2026/11/04/tennessee-republican-brent-taylor-claims-victory-justin-pearson-does-not-concede-us-house-race/",
+    "https://www.wsmv.com/2026/11/04/taylor-declares-victory-narrow-race-tennessees-redrawn-us-house-district-9/"
    ],
-   "notes": "The Green Papers page was cut off before TN-8 and TN-9; totals here are from Wikipedia (stored copy of 14 Dec 2026), which matches The Green Papers for TN-1 to TN-7. Certification status not confirmed from a page for this district. WSMV reported 49.63% to 48.50% on election night. A federal court denied a temporary injunction against the map (per WSMV). Wikipedia notes Taylor acknowledged sending unsolicited nude photographs to women in 2021, which drew criticism during the campaign. Taylor quote in WSMV: 'all we did was make it more competitive' (his description of the redrawn seat, not a victory speech). No victory statement or issues page fetched (budgets ran out)."
+   "notes": "The Green Papers page was cut off before TN-8 and TN-9; totals here are from Wikipedia (stored copy of 14 Dec 2026), which matches The Green Papers for TN-1 to TN-7. Certification status not confirmed from a page for this district. WSMV reported 49.63% to 48.50% on election night. A federal court denied a temporary injunction against the map (per WSMV). Wikipedia notes Taylor acknowledged sending unsolicited nude photographs to women in 2021, which drew criticism during the campaign. Taylor quote in WSMV: 'all we did was make it more competitive' (his description of the redrawn seat, not a victory speech). No victory statement or issues page fetched (budgets ran out). Dec 21 pass: Victory claimed in a social-media post just after 11 p.m. on Nov. 3, 2026 (Tennessee Lookout); Pearson did not concede that night. Neither Tennessee Lookout nor WSMV reports specific plans; no proposals found. Campaign site not located.",
+   "searched": true
   },
   {
    "id": "senate-tn",
@@ -458,9 +497,11 @@
     "https://www.wsmv.com/2026/11/04/hagerty-serve-second-us-senate-term-after-defeating-democrat-bradshaw/",
     "https://political.org/2026/11/03/hagerty-wins-second-senate-term-in-tennessee/",
     "https://fox17.com/news/beyond-the-podium/tennessee-us-senate-election-2026-bill-hagerty-projected-to-win-reelection-against-democrat-marquita-bradshaw-and-independent-candidates",
-    "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Tennessee"
+    "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Tennessee",
+    "https://www.hagerty.senate.gov/press-releases/2026/12/09/hagerty-introduces-the-protecting-private-job-creators-act/"
    ],
-   "notes": "Certified totals as listed by The Green Papers, which cites the Tennessee Division of Elections returns and says non-gubernatorial offices were certified 1 December 2026. The state's own results site (elections.tn.gov) still labels the races 'Final Unofficial Results' and its candidate tables did not render for this fetch, so the numbers were not read from the state page itself. WSMV, political.org and Fox 17 carried no victory remarks from Hagerty, so the speech is recorded as none found. Political.org notes his first-term stablecoin legislation. WSMV carried no victory statement, only a campaign line that he is 'committed to lowering the cost of living for Tennessee families'. The proposals listed are general campaign priorities as reported, not detailed plans. Separately: Blackburn's Class 1 Senate seat will be filled by her appointment after she becomes governor; NewsChannel 5 reports the appointee would serve until a special election in November 2028. That is not a 2026 race and has no record here."
+   "notes": "Certified totals as listed by The Green Papers, which cites the Tennessee Division of Elections returns and says non-gubernatorial offices were certified 1 December 2026. The state's own results site (elections.tn.gov) still labels the races 'Final Unofficial Results' and its candidate tables did not render for this fetch, so the numbers were not read from the state page itself. WSMV, political.org and Fox 17 carried no victory remarks from Hagerty, so the speech is recorded as none found. Political.org notes his first-term stablecoin legislation. WSMV carried no victory statement, only a campaign line that he is 'committed to lowering the cost of living for Tennessee families'. The proposals listed are general campaign priorities as reported, not detailed plans. Separately: Blackburn's Class 1 Senate seat will be filled by her appointment after she becomes governor; NewsChannel 5 reports the appointee would serve until a special election in November 2028. That is not a 2026 race and has no record here. Dec 21 pass: Searched again. NewsChannel 5's 'Hagerty wins' page turned out to be his 2020 victory story, so it was not used. WSMV, political.org and Fox 17 had already been read with no 2026 victory remarks. Official Senate site read (stored copy Dec. 20): he introduced the Protecting Private Job Creators Act on Dec. 9, 2026, but the page does not say what it would do, so it is not added as a proposal. No victory statement on the site.",
+   "searched": true
   },
   {
    "id": "governor-tn",
@@ -616,7 +657,8 @@
     "https://vrsws.sos.ky.gov/liveresults/Statewide",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Kentucky"
    ],
-   "notes": "Totals from The Green Papers, which labels them certified by the Kentucky State Board of Elections but gives no date. The Kentucky Secretary of State's live results page was also read; it labels all results unofficial and its totals match within one vote."
+   "notes": "Totals from The Green Papers, which labels them certified by the Kentucky State Board of Elections but gives no date. The Kentucky Secretary of State's live results page was also read; it labels all results unofficial and its totals match within one vote. Dec 21 pass: Official House site read (stored copy Dec. 2): one headline about a Mammoth Cave National Park bill advancing from committee, with no description, so no proposal recorded. No victory statement found.",
+   "searched": true
   },
   {
    "id": "house-ky-03",
@@ -690,9 +732,20 @@
     "quote": "I'm going to Washington, D.C. for good governance, not for politics",
     "quote_source": "https://www.wcpo.com/news/northern-kentucky/gallrein-and-barr-hold-the-line-for-republicans-currin-surprises-on-election-night-in-northern-kentucky"
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Supports fully funding the U.S. Border Patrol and ICE and completing the wall on the U.S.-Mexico border (as summarised by Wikipedia).",
+     "source": "https://en.wikipedia.org/wiki/Ed_Gallrein"
+    },
+    {
+     "text": "Calls for removing diversity, equity and inclusion programmes from schools, the military and government (as summarised by Wikipedia).",
+     "source": "https://en.wikipedia.org/wiki/Ed_Gallrein"
+    }
+   ],
    "themes": [
-    "process"
+    "immigration",
+    "process",
+    "schools"
    ],
    "fit": "A Republican hold decided in the primary, where a Trump-backed challenger removed the incumbent.",
    "firsts": [],
@@ -702,9 +755,11 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/KY",
     "https://vrsws.sos.ky.gov/liveresults/Statewide",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Kentucky"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Kentucky",
+    "https://en.wikipedia.org/wiki/Ed_Gallrein"
    ],
-   "notes": "Totals from The Green Papers, which labels them certified by the Kentucky State Board of Elections but gives no date. The Kentucky Secretary of State's live results page was also read; it labels all results unofficial and its totals match within one vote. WCPO dates the primary to March; Wikipedia gives May 19, 2026. Treat the date as unresolved. Gallrein also said 'The first thing I have to do is build relationships across the aisle' (WCPO). No specific proposals found in sources fetched; issues page not fetched (budgets ran out)."
+   "notes": "Totals from The Green Papers, which labels them certified by the Kentucky State Board of Elections but gives no date. The Kentucky Secretary of State's live results page was also read; it labels all results unofficial and its totals match within one vote. WCPO dates the primary to March; Wikipedia gives May 19, 2026. Treat the date as unresolved. Gallrein also said 'The first thing I have to do is build relationships across the aisle' (WCPO). No specific proposals found in sources fetched; issues page not fetched (budgets ran out). Dec 21 pass: Pass 3: positions taken from his Wikipedia article (stored copy retrieved 14 Dec 2026), which does not show the current campaign site address; a 2024 state Senate campaign site (votegallrein.com) is cited only via an archive. Wikipedia also lists tax and spending cuts and support for the February 2026 U.S. attack on Iran. Wikipedia's results table: Gallrein 54.2%, Melissa Strange 40.9%, Jeremy Todd (L) 4.9%. Victory remarks already on record from WCPO.",
+   "searched": true
   },
   {
    "id": "house-ky-05",
@@ -937,14 +992,22 @@
    },
    "special_circumstances": "Rematch: Luria held the seat 2019-2023 and lost it to Kiggans in 2022.",
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://www.whro.org/elections/2026-11-03/luria-declares-victory-in-2nd-congressional-district-taking-back-seat-she-lost-in-2022",
+    "date": "2026-11-03",
+    "quote": "Not about petty grievances and personal attacks",
+    "quote_source": "https://www.whro.org/elections/2026-11-03/luria-declares-victory-in-2nd-congressional-district-taking-back-seat-she-lost-in-2022"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Campaigned on restoring the expired Affordable Care Act premium subsidies and expanding prescription-drug savings.",
+     "source": "https://virginiamercury.com/2026/11/03/warner-wins-fourth-term-luria-ousts-kiggans-in-va-02-taylor-triumphs-in-va-01/"
+    }
+   ],
+   "themes": [
+    "cost",
+    "health"
+   ],
    "fit": "A Democratic flip that returns a former member to the seat; forecasters had rated it a lean Democratic pickup. Virginia's April 2026 redistricting amendment was voided by the Supreme Court of Virginia on May 8, 2026, so the 2021 map remained in use (per Wikipedia).",
    "firsts": [],
    "tier": 1,
@@ -955,9 +1018,11 @@
     "https://virginiamercury.com/2026/11/03/warner-wins-fourth-term-luria-ousts-kiggans-in-va-02-taylor-triumphs-in-va-01/",
     "https://www.wdbj7.com/2026/12/07/virginia-board-elections-certifies-2026-midterm-election-results/",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia",
-    "https://www.dailysignal.com/2026/11/04/democrats-gain-two-house-seats-in-virginia-easily-retain-senate-seat/"
+    "https://www.dailysignal.com/2026/11/04/democrats-gain-two-house-seats-in-virginia-easily-retain-senate-seat/",
+    "https://www.whro.org/elections/2026-11-03/luria-declares-victory-in-2nd-congressional-district-taking-back-seat-she-lost-in-2022"
    ],
-   "notes": "Certified totals as listed by The Green Papers, citing the Virginia Department of Elections, certified 7 December 2026 (the State Board of Elections certification meeting is also reported by WDBJ). The state's results site could not be read (it is a script-rendered page and direct access was refused), so verification is 'reported'. new_member is true because she did not hold the seat going into the election; she served in the House 2019-2023. No victory quote or issues page found in sources fetched (budgets ran out)."
+   "notes": "Certified totals as listed by The Green Papers, citing the Virginia Department of Elections, certified 7 December 2026 (the State Board of Elections certification meeting is also reported by WDBJ). The state's results site could not be read (it is a script-rendered page and direct access was refused), so verification is 'reported'. new_member is true because she did not hold the seat going into the election; she served in the House 2019-2023. No victory quote or issues page found in sources fetched (budgets ran out). Dec 21 pass: WHRO (3 Nov 2026) reports her victory remarks to supporters in Virginia Beach; the quote is the opening of a longer sentence saying voters wanted a campaign about the issues that affect their lives. She named cost of living, affordable health care and ending the war in Iran, which she called illegal and reckless, but no concrete plans. The one proposal is the Virginia Mercury's description of her campaign.",
+   "searched": true
   },
   {
    "id": "house-va-03",
@@ -1120,8 +1185,15 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced legislation (Oct. 29) to crack down on fraud and restore government accountability; the page does not name the bill.",
+     "source": "https://cline.house.gov/news/documentsingle.aspx?DocumentID=2708"
+    }
+   ],
+   "themes": [
+    "corruption"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -1131,9 +1203,11 @@
     "https://www.thegreenpapers.com/G26/VA",
     "https://virginiamercury.com/2026/11/03/warner-wins-fourth-term-luria-ousts-kiggans-in-va-02-taylor-triumphs-in-va-01/",
     "https://www.wdbj7.com/2026/12/07/virginia-board-elections-certifies-2026-midterm-election-results/",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia",
+    "https://cline.house.gov/"
    ],
-   "notes": "Certified totals as listed by The Green Papers, citing the Virginia Department of Elections, certified 7 December 2026 (the State Board of Elections certification meeting is also reported by WDBJ). The state's results site could not be read (it is a script-rendered page and direct access was refused), so verification is 'reported'. The DCCC added the seat to its target list on October 2 (Wikipedia)."
+   "notes": "Certified totals as listed by The Green Papers, citing the Virginia Department of Elections, certified 7 December 2026 (the State Board of Elections certification meeting is also reported by WDBJ). The state's results site could not be read (it is a script-rendered page and direct access was refused), so verification is 'reported'. The DCCC added the seat to its target list on October 2 (Wikipedia). Dec 21 pass: Virginia Mercury (Nov. 3) read: results only, no Cline quotes or plans. Official House site also read (stored copy Dec. 1): he was elected chairman of the Republican Study Committee (Nov. 18); a small-business bill of his was signed into law (Nov. 12, not named). No victory statement found.",
+   "searched": true
   },
   {
    "id": "house-va-07",
@@ -1525,8 +1599,24 @@
     "quote": "We are mighty in spirit and always have been",
     "quote_source": "https://www.newsfromthestates.com/node/436335"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Authored the Bipartisan American Affordability and Jobs Act, a permitting-reform law written with Sens. Whitehouse, Lee and Heinrich and signed by the President on Dec. 3, 2026.",
+     "source": "https://www.capito.senate.gov/news/press-releases"
+    },
+    {
+     "text": "Introduced the Know Your Risk Act with Sen. Mark Kelly, which would make breast cancer risk-assessment tools a routine part of care so cancer is caught earlier.",
+     "source": "https://www.capito.senate.gov/news/press-releases"
+    },
+    {
+     "text": "Introduced the FOCUS Act (Families' Option to Choose Unplugged Schooling), which would give parents more say over how their children learn.",
+     "source": "https://www.capito.senate.gov/news/press-releases"
+    }
+   ],
+   "themes": [
+    "health",
+    "schools"
+   ],
    "fit": "A Republican hold for a third term; S. Marshall Wilson (Constitution) took 3.75%.",
    "firsts": [],
    "tier": 1,
@@ -1535,9 +1625,11 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/WV",
     "https://www.newsfromthestates.com/node/436335",
-    "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_West_Virginia"
+    "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_West_Virginia",
+    "https://www.capito.senate.gov/news/press-releases"
    ],
-   "notes": "Certified totals as listed by The Green Papers, citing West Virginia Secretary of State returns certified 14 December 2026. The state's own results page was not read. Remarks at her Charleston watch party (West Virginia Watch via News From The States). That article lists no specific policy plans; it notes she chairs the Senate Environment and Public Works Committee and is fourth in Senate Republican leadership. Proposals: none found in sources fetched."
+   "notes": "Certified totals as listed by The Green Papers, citing West Virginia Secretary of State returns certified 14 December 2026. The state's own results page was not read. Remarks at her Charleston watch party (West Virginia Watch via News From The States). That article lists no specific policy plans; it notes she chairs the Senate Environment and Public Works Committee and is fourth in Senate Republican leadership. Proposals: none found in sources fetched. Dec 21 pass: Existing West Virginia Watch quote kept. Proposals from her Senate press-release list (stored copy Dec. 19, 2026): BAAJA passed the Senate 62-33 (Nov. 20) and the House 249-176 (Dec. 1); Know Your Risk Act introduced Nov. 24; FOCUS Act introduced Nov. 23. Individual releases not opened.",
+   "searched": true
   },
   {
    "id": "house-ar-01",
@@ -1577,9 +1669,11 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/AR",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Arkansas"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Arkansas",
+    "https://crawford.house.gov/"
    ],
-   "notes": "Totals from The Green Papers, citing Arkansas Secretary of State general election returns; the page does not say whether they are certified. Wikipedia (stored copy) gives the same House totals. The state's own results page was not read. Steve Parsons (Libertarian) took 3.57%."
+   "notes": "Totals from The Green Papers, citing Arkansas Secretary of State general election returns; the page does not say whether they are certified. Wikipedia (stored copy) gives the same House totals. The state's own results page was not read. Steve Parsons (Libertarian) took 3.57%. Dec 21 pass: Pass 3: his House home page (stored copy 18 Dec 2026) shows three releases from May-July 2026, none announcing a bill he sponsored and none about re-election; the press-release list address returned an error. No victory statement or specific proposals found; no search spent on this safe-seat race.",
+   "searched": true
   },
   {
    "id": "house-ar-02",
@@ -1610,7 +1704,12 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Sponsored H.R. 1612, the Flatside Wilderness Additions Act, which expands the Flatside Wilderness in the Ouachita National Forest; the Senate passed it and sent it to the President.",
+     "source": "https://hill.house.gov/news/documentsingle.aspx?DocumentID=10621"
+    }
+   ],
    "themes": [],
    "fit": null,
    "firsts": [],
@@ -1619,9 +1718,11 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/AR",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Arkansas"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Arkansas",
+    "https://hill.house.gov/"
    ],
-   "notes": "Totals from The Green Papers, citing Arkansas Secretary of State general election returns; the page does not say whether they are certified. Wikipedia (stored copy) gives the same House totals. The state's own results page was not read. Closest Arkansas House race: about 4,100 votes, 1.6 points."
+   "notes": "Totals from The Green Papers, citing Arkansas Secretary of State general election returns; the page does not say whether they are certified. Wikipedia (stored copy) gives the same House totals. The state's own results page was not read. Closest Arkansas House race: about 4,100 votes, 1.6 points. Dec 21 pass: Official House site read (stored copy Dec. 19): he was chosen as Ranking Member of the House Financial Services Committee for the next Congress. No victory statement found; no news search spent on this seat.",
+   "searched": true
   },
   {
    "id": "house-ar-03",
@@ -1736,8 +1837,23 @@
     "quote": "I'm honored and humbled by your confidence.",
     "quote_source": "https://www.ky3.com/2026/11/04/cotton-sanders-rutledge-win-reelection-arkansas/"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the Open Source AI Leadership Act on Dec. 10, 2026, which his office says would speed development and use of American open AI models as alternatives to Chinese ones.",
+     "source": "https://www.cotton.senate.gov/news/press-releases"
+    },
+    {
+     "text": "Sponsored the Chip Security Act, a bill to tighten export controls on advanced chips that passed the Senate on Dec. 20, 2026 as part of the Export Controls Modernization Act.",
+     "source": "https://www.cotton.senate.gov/news/press-releases"
+    },
+    {
+     "text": "Co-led the Farm and Food Cybersecurity Act with Sen. Elissa Slotkin, which would protect the food supply chain from cyberattacks; it passed the Senate in the Farm Bill on Dec. 18, 2026.",
+     "source": "https://www.cotton.senate.gov/news/press-releases"
+    }
+   ],
+   "themes": [
+    "tech"
+   ],
    "fit": "A Republican hold for a third term by about 12 points.",
    "firsts": [],
    "tier": 1,
@@ -1746,9 +1862,12 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/AR",
     "https://www.ky3.com/2026/11/04/cotton-sanders-rutledge-win-reelection-arkansas/",
-    "https://www.ky3.com/2026/11/04/ap-call-republican-tom-cotton-wins-reelection-us-senate-arkansas-defeating-democrat-hallie-shoffner/"
+    "https://www.ky3.com/2026/11/04/ap-call-republican-tom-cotton-wins-reelection-us-senate-arkansas-defeating-democrat-hallie-shoffner/",
+    "https://www.cotton.senate.gov/news/press-releases",
+    "https://talkbusiness.net/2026/11/hill-holds-narrow-lead-over-jones-other-arkansas-congressional-incumbents-win-reelection/"
    ],
-   "notes": "Totals from The Green Papers, citing Arkansas Secretary of State general election returns; the page does not say whether they are certified. Wikipedia (stored copy) gives the same House totals. The state's own results page was not read. Libertarian Jeff Wadlin took 3.33% (Wikipedia spells it 'Waldin'). KY3 reports only general goals, no specific proposals; none found in sources fetched."
+   "notes": "Totals from The Green Papers, citing Arkansas Secretary of State general election returns; the page does not say whether they are certified. Wikipedia (stored copy) gives the same House totals. The state's own results page was not read. Libertarian Jeff Wadlin took 3.33% (Wikipedia spells it 'Waldin'). KY3 reports only general goals, no specific proposals; none found in sources fetched. Dec 21 pass: Existing KY3 quote kept. Talk Business & Politics (Nov. 4) carries Cotton's written statement: 'Tonight, Arkansans voted to defend the conservative values of faith, family and freedom' and pledges on jobs, safe streets, secure borders and a strong military (general, not specific). KATV had no quotes. Proposals are from his Senate press-release list (stored copy Dec. 19-20); individual releases were not opened, so bill descriptions follow the list's headlines and summaries.",
+   "searched": true
   },
   {
    "id": "governor-ar",
@@ -1779,8 +1898,23 @@
     "quote": "I will never back down from that fight",
     "quote_source": "https://www.ky3.com/2026/11/04/cotton-sanders-rutledge-win-reelection-arkansas/"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Said she wants another state tax cut, possibly early in 2027, citing a strong economy.",
+     "source": "https://www.axios.com/local/nw-arkansas/2026/07/07/gov-sanders-leans-on-first-term-in-reelection-pitch"
+    },
+    {
+     "text": "Still backs building a new state prison in Franklin County despite local and legislative opposition, alongside a recidivism-reduction pilot.",
+     "source": "https://www.axios.com/local/nw-arkansas/2026/07/07/gov-sanders-leans-on-first-term-in-reelection-pitch"
+    },
+    {
+     "text": "Wants tougher state limits on China-linked ownership of farmland, critical infrastructure and land near military bases.",
+     "source": "https://www.axios.com/local/nw-arkansas/2026/07/07/gov-sanders-leans-on-first-term-in-reelection-pitch"
+    }
+   ],
+   "themes": [
+    "cost"
+   ],
    "fit": "A Republican hold for a second term; Libertarian Colt Shelby took 7.55%.",
    "firsts": [],
    "tier": 1,
@@ -1789,9 +1923,11 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/AR",
     "https://www.ky3.com/2026/11/04/cotton-sanders-rutledge-win-reelection-arkansas/",
-    "https://en.wikipedia.org/wiki/2026_Arkansas_gubernatorial_election"
+    "https://en.wikipedia.org/wiki/2026_Arkansas_gubernatorial_election",
+    "https://www.axios.com/local/nw-arkansas/2026/07/07/gov-sanders-leans-on-first-term-in-reelection-pitch"
    ],
-   "notes": "Totals from The Green Papers, citing Arkansas Secretary of State general election returns; the page does not say whether they are certified. Wikipedia (stored copy) gives the same House totals. The state's own results page was not read. Quote is a contiguous excerpt of a longer sentence in KY3. KY3 names no specific proposals; none found in sources fetched."
+   "notes": "Totals from The Green Papers, citing Arkansas Secretary of State general election returns; the page does not say whether they are certified. Wikipedia (stored copy) gives the same House totals. The state's own results page was not read. Quote is a contiguous excerpt of a longer sentence in KY3. KY3 names no specific proposals; none found in sources fetched. Dec 21 pass: Re-read KY3 (no specific second-term policies). Proposals are from an Axios Northwest Arkansas campaign interview (July 2026, page undated, stored copy), so they are campaign pledges made before the election, not post-election announcements.",
+   "searched": true
   }
  ],
  "gaps": [

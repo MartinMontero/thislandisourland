@@ -1,0 +1,1090 @@
+[
+ {
+  "id": "senate-al",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://www.alreporter.com/2026/11/04/barry-moore-wins-alabamas-us-senate-race",
+   "date": "2026-11-03",
+   "quote": "My number one job is to protect your liberty in this nation",
+   "quote_source": "https://www.alreporter.com/2026/11/04/barry-moore-wins-alabamas-us-senate-race"
+  },
+  "add_sources": [
+   "https://www.alreporter.com/2026/11/04/barry-moore-wins-alabamas-us-senate-race",
+   "https://www.newsfromthestates.com/article/incumbents-republicans-prevail-alabamas-congressional-elections"
+  ],
+  "note": "Alabama Political Reporter (Nov. 4) quotes his election-night remarks at a watch party in Auburn; it says he pledged to keep pursuing pro-business policies in the Senate. News From The States (Alabama Reflector) quotes a Nov. 4 post thanking supporters. No new specific proposals beyond those already on record."
+ },
+ {
+  "id": "governor-hi",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Award Department of Hawaiian Home Lands leases to everyone on the waiting list of nearly 30,000 names; the department expects to offer 4,900 leases next year.",
+    "source": "https://www.hawaiipublicradio.org/local-news/2026-12-08/inauguration-green-vows-to-boost-housing-and-lower-costs-of-healthcare-and-energy"
+   },
+   {
+    "text": "Pardon, before Christmas 2026, people convicted of drug possession tied to addiction and elders arrested for protesting the Thirty Meter Telescope on Maunakea.",
+    "source": "https://www.hawaiipublicradio.org/local-news/2026-12-08/inauguration-green-vows-to-boost-housing-and-lower-costs-of-healthcare-and-energy"
+   },
+   {
+    "text": "Expand housing, reduce homelessness and lower health care and energy costs in the second term.",
+    "source": "https://www.hawaiipublicradio.org/local-news/2026-12-08/inauguration-green-vows-to-boost-housing-and-lower-costs-of-healthcare-and-energy"
+   }
+  ],
+  "themes": [
+   "cost"
+  ],
+  "add_sources": [
+   "https://www.hawaiipublicradio.org/local-news/2026-12-08/inauguration-green-vows-to-boost-housing-and-lower-costs-of-healthcare-and-energy"
+  ],
+  "note": "Hawaii Public Radio (Dec. 8) on his Dec. 7 inauguration speech, where he said success will be measured by whether a young family can afford to stay in Hawaii. No housing unit targets or named bills were reported. Existing election-night quote kept."
+ },
+ {
+  "id": "senate-il",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://www.nprillinois.org/government-politics/2026-11-03/stratton-coasts-to-victory-to-become-illinois-newest-u-s-senator",
+   "date": "2026-11-03",
+   "quote": "Because now, we get to work.",
+   "quote_source": "https://www.nprillinois.org/government-politics/2026-11-03/stratton-coasts-to-victory-to-become-illinois-newest-u-s-senator"
+  },
+  "proposals": [
+   {
+    "text": "Vote against confirming any Trump nominee to the Cabinet or the Supreme Court.",
+    "source": "https://www.nprillinois.org/government-politics/2026-11-03/stratton-coasts-to-victory-to-become-illinois-newest-u-s-senator"
+   },
+   {
+    "text": "Cut taxes for middle-income earners, paid for by a tax increase on people earning at least $1 million a year.",
+    "source": "https://www.nprillinois.org/government-politics/2026-11-03/stratton-coasts-to-victory-to-become-illinois-newest-u-s-senator"
+   },
+   {
+    "text": "Replace ICE with a new immigration agency outside the Department of Homeland Security.",
+    "source": "https://www.nprillinois.org/government-politics/2026-11-03/stratton-coasts-to-victory-to-become-illinois-newest-u-s-senator"
+   }
+  ],
+  "add_sources": [
+   "https://www.nprillinois.org/government-politics/2026-11-03/stratton-coasts-to-victory-to-become-illinois-newest-u-s-senator"
+  ],
+  "note": "NPR Illinois / Capitol News Illinois (Nov. 3) quotes her victory speech at a watch party on Chicago's South Side. The article also says she will not vote for supplemental war funding and will not back Chuck Schumer for another term as leader. These three proposals add to the four already on record."
+ },
+ {
+  "id": "senate-ok",
+  "searched": true,
+  "speech": {
+   "kind": "written statement",
+   "url": "https://okcfox.com/news/local/kevin-hern-wins-us-senate-seat-vacated-by-markwayne-mullin",
+   "date": "2026-11-03",
+   "quote": "I'm ready to hit the ground running on day one as their Senator.",
+   "quote_source": "https://okcfox.com/news/local/kevin-hern-wins-us-senate-seat-vacated-by-markwayne-mullin"
+  },
+  "add_sources": [
+   "https://okcfox.com/news/local/kevin-hern-wins-us-senate-seat-vacated-by-markwayne-mullin"
+  ],
+  "note": "OKC Fox 25 (Nov. 3) carries his statement after the AP call: work with President Trump and Senate colleagues to lower costs, expand energy production and support police and the military. These are general aims, not specific proposals."
+ },
+ {
+  "id": "senate-tn",
+  "searched": true,
+  "add_sources": [
+   "https://www.hagerty.senate.gov/press-releases/2026/12/09/hagerty-introduces-the-protecting-private-job-creators-act/"
+  ],
+  "note": "Searched again. NewsChannel 5's 'Hagerty wins' page turned out to be his 2020 victory story, so it was not used. WSMV, political.org and Fox 17 had already been read with no 2026 victory remarks. Official Senate site read (stored copy Dec. 20): he introduced the Protecting Private Job Creators Act on Dec. 9, 2026, but the page does not say what it would do, so it is not added as a proposal. No victory statement on the site."
+ },
+ {
+  "id": "house-ca-38",
+  "searched": true,
+  "note": "Searched for a victory statement; results were primary-night stories only. Ballotpedia's Hilda Solis page lists no campaign website or 2026 campaign themes."
+ },
+ {
+  "id": "house-me-02",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://foxnews.com/politics/former-gop-governor-heads-capitol-hill-before-election-count-complete-already-work",
+   "date": "2026-11-04",
+   "quote": "People know me and people trust me and know what I'll say, I'll do",
+   "quote_source": "https://foxnews.com/politics/former-gop-governor-heads-capitol-hill-before-election-count-complete-already-work"
+  },
+  "add_sources": [
+   "https://foxnews.com/politics/former-gop-governor-heads-capitol-hill-before-election-count-complete-already-work"
+  ],
+  "note": "Fox News (published Nov. 9) quotes his Nov. 4 interview in Bangor after he declared victory: he hopes to work with Democrats who have 'commonsense' and said Republicans and non-DSA Democrats must work together. No new specific proposals."
+ },
+ {
+  "id": "house-nc-11",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://wlos.com/news/local/jamie-ager-congress-nc-11-democrat-republican-election-2026-politics-priorities-helene-white-house-campaign-community-chuck-edwards",
+   "date": "2026-11-04",
+   "quote": "We're focused on, number one, the lead recovery funding for western North Carolina.",
+   "quote_source": "https://wlos.com/news/local/jamie-ager-congress-nc-11-democrat-republican-election-2026-politics-priorities-helene-white-house-campaign-community-chuck-edwards"
+  },
+  "proposals": [
+   {
+    "text": "Push legislation for more federal disaster recovery money for western North Carolina communities still rebuilding after Hurricane Helene.",
+    "source": "https://wlos.com/news/local/jamie-ager-congress-nc-11-democrat-republican-election-2026-politics-priorities-helene-white-house-campaign-community-chuck-edwards"
+   }
+  ],
+  "add_sources": [
+   "https://wlos.com/news/local/jamie-ager-congress-nc-11-democrat-republican-election-2026-politics-priorities-helene-white-house-campaign-community-chuck-edwards"
+  ],
+  "note": "WLOS (Nov. 4) interview after his win: top focus is Helene recovery funding and the region's high cost of living; he plans to work across party lines. Quote is as WLOS printed it (the word 'lead' may be a transcription of 'lean'; left as printed)."
+ },
+ {
+  "id": "house-tn-04",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Make ending the Iran war and lowering living costs her first priorities in Congress.",
+    "source": "https://www.newschannel5.com/news/newschannel-5-investigates/it-felt-so-good-victoria-broderick-on-her-shocking-upset-of-16-year-gop-incumbent"
+   },
+   {
+    "text": "Close the health coverage gap and keep rural hospitals open.",
+    "source": "https://victoria4tennessee.org/more-about-my-platform"
+   },
+   {
+    "text": "Provide voluntary pre-K for every child.",
+    "source": "https://victoria4tennessee.org/more-about-my-platform"
+   },
+   {
+    "text": "End federal marijuana penalties.",
+    "source": "https://victoria4tennessee.org/more-about-my-platform"
+   }
+  ],
+  "themes": [
+   "cost",
+   "health",
+   "schools"
+  ],
+  "add_sources": [
+   "https://www.newschannel5.com/news/newschannel-5-investigates/it-felt-so-good-victoria-broderick-on-her-shocking-upset-of-16-year-gop-incumbent",
+   "https://victoria4tennessee.org/more-about-my-platform"
+  ],
+  "note": "NewsChannel 5 (Nov. 9) interview after her win; it reports she will not rule out impeaching President Trump. Platform items are headings on her campaign issues page with no further detail. Existing Nov. 16 quote kept."
+ },
+ {
+  "id": "house-al-01",
+  "searched": true,
+  "speech": {
+   "kind": "written statement",
+   "url": "https://www.newsfromthestates.com/article/incumbents-republicans-prevail-alabamas-congressional-elections",
+   "date": "2026-11-03",
+   "quote": "doing great things for each one of you in Washington DC",
+   "quote_source": "https://www.newsfromthestates.com/article/incumbents-republicans-prevail-alabamas-congressional-elections"
+  },
+  "add_sources": [
+   "https://www.newsfromthestates.com/article/incumbents-republicans-prevail-alabamas-congressional-elections"
+  ],
+  "note": "Alabama Reflector via News From The States: a Nov. 3 social media post; the article says his campaign focused on the business climate in Mobile and Baldwin counties and cost of living. No new specific proposals."
+ },
+ {
+  "id": "delegate-dc",
+  "searched": true,
+  "note": "Searched for his general-election statement. WJLA (Nov. 3) reports the AP call for White but carries no quotes, plans, runner-up or vote share. Other results were June primary stories. WAMU's June 18 interview page was read again; only its headline quote ('We have to build national momentum') was available, from before the general election, so not used."
+ },
+ {
+  "id": "house-il-02",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://news.wttw.com/node/55378",
+   "date": "2026-11-04",
+   "quote": "We feel affordability is at issue, we also feel that healthcare is at issue",
+   "quote_source": "https://news.wttw.com/node/55378"
+  },
+  "proposals": [
+   {
+    "text": "Restore the $1 billion in Medicaid funding that was cut, and expand Medicaid.",
+    "source": "https://news.wttw.com/node/55378"
+   },
+   {
+    "text": "Add hearing, vision and dental care to health coverage.",
+    "source": "https://news.wttw.com/node/55378"
+   },
+   {
+    "text": "Back a new airport in Chicago's south suburbs, which she says unions and local officials support.",
+    "source": "https://news.wttw.com/node/55378"
+   }
+  ],
+  "themes": [
+   "health",
+   "cost"
+  ],
+  "add_sources": [
+   "https://news.wttw.com/node/55378"
+  ],
+  "note": "WTTW (Nov. 4) feature on Illinois House winners quotes her on affordability, health care and the district's role as a logistics hub."
+ },
+ {
+  "id": "house-la-05",
+  "searched": true,
+  "note": "Searched again for a post-runoff statement. WWNO (Dec. 12) reports the result, his background and fundraising but no quotes or plans. Earlier passes read Roll Call, Louisiana Illuminator, political.org, WBRZ and his campaign site with the same result."
+ },
+ {
+  "id": "house-nh-01",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://www.nhpr.org/nh-news/2026-11-05/congresswoman-elect-stefany-shaheen-cd1-democrat-priorities-first-term-in-congress",
+   "date": "2026-11-05",
+   "quote": "bring down the price of gas and home heating oil",
+   "quote_source": "https://www.nhpr.org/nh-news/2026-11-05/congresswoman-elect-stefany-shaheen-cd1-democrat-priorities-first-term-in-congress"
+  },
+  "proposals": [
+   {
+    "text": "Set stiff criminal penalties for a president who personally profits from the office.",
+    "source": "https://www.nhpr.org/nh-news/2026-11-05/congresswoman-elect-stefany-shaheen-cd1-democrat-priorities-first-term-in-congress"
+   },
+   {
+    "text": "Ban stock trading by members of Congress as part of an ethics package.",
+    "source": "https://www.nhpr.org/nh-news/2026-11-05/congresswoman-elect-stefany-shaheen-cd1-democrat-priorities-first-term-in-congress"
+   },
+   {
+    "text": "Expand Affordable Care Act tax credits and roll back the Medicaid cuts.",
+    "source": "https://www.nhpr.org/nh-news/2026-11-05/congresswoman-elect-stefany-shaheen-cd1-democrat-priorities-first-term-in-congress"
+   },
+   {
+    "text": "Use Congress's power over war funding to cut off money for the Iran war from day one.",
+    "source": "https://www.nhpr.org/nh-news/2026-11-05/congresswoman-elect-stefany-shaheen-cd1-democrat-priorities-first-term-in-congress"
+   }
+  ],
+  "themes": [
+   "corruption",
+   "health",
+   "cost"
+  ],
+  "add_sources": [
+   "https://www.nhpr.org/nh-news/2026-11-05/congresswoman-elect-stefany-shaheen-cd1-democrat-priorities-first-term-in-congress"
+  ],
+  "note": "NHPR (Nov. 5) interview with the congresswoman-elect on first-term priorities; she also said she will push for Medicare for All and work to reverse tariffs. The quote is a fragment of her sentence on ending the Iran war. The Boston Globe election-night paraphrase is already on record; these proposals add to the three there."
+ },
+ {
+  "id": "house-tn-05",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://www.wsmv.com/2026/11/05/charlie-hatcher-says-minority-status-wont-change-how-he-does-his-job-congress/",
+   "date": "2026-11-05",
+   "quote": "Food security is national security.",
+   "quote_source": "https://www.wsmv.com/2026/11/05/charlie-hatcher-says-minority-status-wont-change-how-he-does-his-job-congress/"
+  },
+  "proposals": [
+   {
+    "text": "Work to protect farmland from loss to development, which he says is disappearing at about 10 acres an hour.",
+    "source": "https://www.wsmv.com/2026/11/05/charlie-hatcher-says-minority-status-wont-change-how-he-does-his-job-congress/"
+   },
+   {
+    "text": "Make bringing down the cost of living and fuel prices his first priority in office.",
+    "source": "https://www.wsmv.com/2026/11/05/charlie-hatcher-says-minority-status-wont-change-how-he-does-his-job-congress/"
+   }
+  ],
+  "add_sources": [
+   "https://www.wsmv.com/2026/11/05/charlie-hatcher-says-minority-status-wont-change-how-he-does-his-job-congress/",
+   "https://tennesseelookout.com/2026/11/03/republican-charlie-hatcher-defeats-molder-to-win-tennessees-5th-congressional-district/"
+  ],
+  "note": "WSMV (Nov. 5) interview after his win: he said losing both chambers was tough, named cost of living and fuel prices as his top issue, and said he would oppose President Trump where he disagrees, such as on beef imports. Tennessee Lookout (Nov. 3) reports his forum positions (backs Trump's tariffs; supports ICE while saying it went too far in some cases)."
+ },
+ {
+  "id": "house-tx-19",
+  "searched": true,
+  "note": "Searched for a general-election statement and platform; results were primary and runoff stories. Ballotpedia's Tom Sell page lists no campaign site and no campaign themes; the Texas Tribune runoff story (May 26) has no positions or quotes from him. No victory statement or proposals found."
+ },
+ {
+  "id": "house-tx-38",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Cut the regulations he says delay home buying, drawing on his work as a mortgage banker.",
+    "source": "https://ballotpedia.org/Texas'_38th_Congressional_District_election,_2026"
+   },
+   {
+    "text": "Build a wall on the border with Mexico.",
+    "source": "https://ballotpedia.org/Texas'_38th_Congressional_District_election,_2026"
+   },
+   {
+    "text": "Prohibit abortion and oppose new restrictions on firearms.",
+    "source": "https://ballotpedia.org/Texas'_38th_Congressional_District_election,_2026"
+   }
+  ],
+  "themes": [
+   "immigration"
+  ],
+  "add_sources": [
+   "https://ballotpedia.org/Texas'_38th_Congressional_District_election,_2026",
+   "https://www.texastribune.org/2026/05/26/texas-19th-38th-congressional-district-republican-primary-runoff/"
+  ],
+  "note": "Searched for a general-election statement; results were May runoff stories only. Proposals are from his campaign messages as summarised on Ballotpedia's district page (stored copy from before the primary). Texas Tribune runoff story (May 26) has only a general campaign line. No victory statement found."
+ },
+ {
+  "id": "house-al-03",
+  "searched": true,
+  "speech": {
+   "kind": "written statement",
+   "url": "https://www.newsfromthestates.com/article/incumbents-republicans-prevail-alabamas-congressional-elections",
+   "date": "2026-11-03",
+   "quote": "Honored to be reelected as your representative in Congress",
+   "quote_source": "https://www.newsfromthestates.com/article/incumbents-republicans-prevail-alabamas-congressional-elections"
+  },
+  "add_sources": [
+   "https://www.newsfromthestates.com/article/incumbents-republicans-prevail-alabamas-congressional-elections"
+  ],
+  "note": "Alabama Reflector via News From The States: a Nov. 3 social media post. His stated October priorities were general (conservative policies), not specific proposals."
+ },
+ {
+  "id": "house-ar-02",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Sponsored H.R. 1612, the Flatside Wilderness Additions Act, which expands the Flatside Wilderness in the Ouachita National Forest; the Senate passed it and sent it to the President.",
+    "source": "https://hill.house.gov/news/documentsingle.aspx?DocumentID=10621"
+   }
+  ],
+  "add_sources": [
+   "https://hill.house.gov/"
+  ],
+  "note": "Official House site read (stored copy Dec. 19): he was chosen as Ranking Member of the House Financial Services Committee for the next Congress. No victory statement found; no news search spent on this seat."
+ },
+ {
+  "id": "house-az-04",
+  "searched": true,
+  "note": "Official House site read (stored copy Dec. 4): only a count of bills, a statement on the permitting bill BAAJA (not shown as sponsor) and Dec. 1 releases; no victory statement."
+ },
+ {
+  "id": "house-ca-05",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Promotes the Proven Forest Management Act, which would extend to the whole National Forest System the fast-track environmental review used for forest thinning projects that helped protect South Lake Tahoe from the Caldor Fire.",
+    "source": "https://mcclintock.house.gov/"
+   },
+   {
+    "text": "Sponsored the Ackerson Meadow Land Interchange Act (H.R. 8454), a land exchange bill that the President signed in December 2026.",
+    "source": "https://mcclintock.house.gov/"
+   }
+  ],
+  "note": "Official House site read (home page, stored copy Dec. 5): proposals from it. No victory statement on the official site; no news search spent on this seat."
+ },
+ {
+  "id": "house-ca-13",
+  "searched": true,
+  "add_sources": [
+   "https://gray.house.gov/"
+  ],
+  "note": "The official site is gray.house.gov (adamgray.house.gov failed). Read (stored copy Dec. 15): he issued statements backing the House Farm Bill and the permitting bill BAAJA but is not shown as sponsor of any bill; no victory statement there. A search found only Ballotpedia's result notice and 2024 coverage."
+ },
+ {
+  "id": "house-ca-19",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Co-introduced the Homeownership Opportunity Act with Rep. Greg Steube, which would allow penalty-free, tax-free early withdrawals from workplace retirement savings for a down payment on a first home.",
+    "source": "https://steube.house.gov/press-releases/rep-steube-introduces-legislation-to-help-americans-achieve-homeownership/"
+   },
+   {
+    "text": "Authored the More Homes on the Market Act, which would raise the tax exclusion on home-sale gains so owners can sell and downsize without a large tax bill.",
+    "source": "https://panetta.house.gov/about/legislation"
+   },
+   {
+    "text": "Authored the Workforce Housing Tax Credit Act, which would create a tax credit for building middle-income housing.",
+    "source": "https://panetta.house.gov/about/legislation"
+   }
+  ],
+  "themes": [
+   "cost"
+  ],
+  "add_sources": [
+   "https://panetta.house.gov/"
+  ],
+  "note": "Official House site read: home page (stored copy Dec. 10) shows his reappointment as Chief Deputy Whip (Dec. 7) and no victory statement; the Legislation page reflects the 118th Congress, so the two bills from it are earlier work. Homeownership bill from Rep. Steube's site. No news search spent on this seat."
+ },
+ {
+  "id": "house-ca-27",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the Everyday Electronics Affordability Act (Dec. 17, 2026), which would give rebates of up to $200 on everyday electronics.",
+    "source": "https://whitesides.house.gov/2026/12/17/rep-whitesides-introduces-bill-to-lower-costs-for-everyday-electronics-through-rebates-of-up-to-200/"
+   },
+   {
+    "text": "Introduced the Public Safety Power Shutoff Data Transparency Act, which would create a national reporting program for utility power shutoffs.",
+    "source": "https://whitesides.house.gov/2026/10/28/rep-whitesides-introduces-bill-to-bring-transparency-and-accountability-to-public-safety-power-shutoffs-after-county-wide-outage/"
+   },
+   {
+    "text": "Co-introduced the Cyber Resilience for Critical Infrastructure Act with Rep. Josh Gottheimer, which would help utilities, hospitals and water systems fix weaknesses against AI-driven cyberattacks.",
+    "source": "https://whitesides.house.gov/2026/11/23/reps-whitesides-gottheimer-introduce-legislation-to-defend-critical-infrastructure-against-ai-driven-cyberattacks/"
+   },
+   {
+    "text": "Co-introduced a bipartisan bill to ban betting on wildfires on prediction markets.",
+    "source": "https://whitesides.house.gov/2026/10/30/reps-whitesides-gallagher-salinas-fong-introduce-bipartisan-legislation-to-ban-betting-on-wildfires-on-prediction-markets/"
+   }
+  ],
+  "themes": [
+   "cost",
+   "tech"
+  ],
+  "add_sources": [
+   "https://whitesides.house.gov/"
+  ],
+  "note": "Official House site read (stored copy Dec. 17): bills listed there, each linked to its press release (press releases themselves not opened). No victory statement on the official site; no news search spent on this seat."
+ },
+ {
+  "id": "house-ca-33",
+  "searched": true,
+  "note": "Official House site read (stored copy Dec. 7): it reports his election as House Majority Whip (Nov. 18, 2026) but lists no sponsored bills beyond a resolution naming GIS Day, which is not a policy proposal. No victory statement found; no news search spent on this seat."
+ },
+ {
+  "id": "house-ca-41",
+  "searched": true,
+  "note": "Official House site read (stored copy Nov. 23): no bills listed on the home page; latest release (Nov. 16) is about tariffs. No victory statement found; no news search spent on this seat."
+ },
+ {
+  "id": "house-ca-47",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Sponsored the Digital Coast Reauthorization Act, a coastal-communities bill that passed Congress and went to the President in December 2026.",
+    "source": "https://min.house.gov/"
+   },
+   {
+    "text": "Co-introduced a bill with Rep. George Whitesides to fight the gold-spotted oak borer, an invasive beetle that raises wildfire risk.",
+    "source": "https://whitesides.house.gov/"
+   },
+   {
+    "text": "Co-introduced a bill with Reps. Whitesides and Vince Fong to protect federal wildland firefighters from hazardous smoke.",
+    "source": "https://whitesides.house.gov/"
+   }
+  ],
+  "add_sources": [
+   "https://min.house.gov/"
+  ],
+  "note": "Official House sites of Min and Whitesides read (stored copies Dec. 17-20). No victory statement on the official site; no news search spent on this seat."
+ },
+ {
+  "id": "house-co-06",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Led an amendment to the defense authorization bill to cut off funding for war with Iran.",
+    "source": "https://crow.house.gov/"
+   }
+  ],
+  "add_sources": [
+   "https://crow.house.gov/"
+  ],
+  "note": "Official House site read (stored copy Dec. 10): no bills listed and no victory statement. No news search spent on this seat."
+ },
+ {
+  "id": "house-fl-01",
+  "searched": true,
+  "note": "Official House site read (stored copy Dec. 7): releases say he 'advanced' the permitting bill BAAJA and a veterans package and cosponsors the Major Richard Star Act; none is a bill he sponsored, so no proposals are recorded. No victory statement found."
+ },
+ {
+  "id": "house-fl-09",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Co-introduced the Locality Pay Adjustment Act, which would set separate federal pay areas for the Orlando and Tampa metro areas.",
+    "source": "https://soto.house.gov/media/press-releases/soto-bilirakis-castor-introduce-locality-pay-adjustment-act-establish-pay"
+   },
+   {
+    "text": "Co-introduced the Firefighter PFAS Injury Compensation Act of 2026, which would compensate families of firefighters made ill by PFAS chemicals.",
+    "source": "https://soto.house.gov/media/press-releases/soto-boyle-larson-booker-introduce-firefighter-pfas-injury-compensation-act"
+   },
+   {
+    "text": "Introduced the Protect Our Homes Act, aimed at improving disaster relief and lowering housing costs.",
+    "source": "https://soto.house.gov/media/press-releases/soto-introduces-protect-our-homes-act-improve-disaster-relief-and-lower"
+   }
+  ],
+  "add_sources": [
+   "https://soto.house.gov/"
+  ],
+  "note": "Official House site read (stored copy Dec. 21): bills from linked press releases (not opened). It reports he was elected chair of the Congressional Hispanic Caucus for the 120th Congress (Dec. 1). No victory statement found."
+ },
+ {
+  "id": "house-fl-17",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Led the GRACE for Military Survivors Act, which gives families of fallen service members more time to make financial decisions; the House passed it by voice vote.",
+    "source": "https://steube.house.gov/press-releases/icymi-house-passes-steubes-bipartisan-grace-for-military-survivors-act/"
+   },
+   {
+    "text": "Introduced the Homeownership Opportunity Act with Rep. Jimmy Panetta, which would allow penalty-free early withdrawals from workplace retirement savings for a first-home down payment or closing costs.",
+    "source": "https://steube.house.gov/press-releases/rep-steube-introduces-legislation-to-help-americans-achieve-homeownership/"
+   }
+  ],
+  "add_sources": [
+   "https://steube.house.gov/"
+  ],
+  "note": "Official House site read (stored copy Dec. 12). No victory statement found."
+ },
+ {
+  "id": "house-fl-26",
+  "searched": true,
+  "note": "Official House site read (stored copy Dec. 12): releases back the permitting law BAAJA and the Connected Vehicle Security Act but do not show him as sponsor, so no proposals are recorded. No victory statement beyond the X post already on record."
+ },
+ {
+  "id": "house-ga-05",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Reintroduced the Sunlight in Workplace Harassment Act (Dec. 8, 2026), which would require large public companies to report each year their settlements and judgments for discrimination, harassment and sexual abuse.",
+    "source": "https://nikemawilliams.house.gov/"
+   },
+   {
+    "text": "Leads the Student Loan Credit Score Rehabilitation Act, which would remove negative credit reports tied to a defaulted student loan once the borrower completes loan rehabilitation.",
+    "source": "https://nikemawilliams.house.gov/"
+   }
+  ],
+  "themes": [
+   "cost",
+   "corruption"
+  ],
+  "add_sources": [
+   "https://nikemawilliams.house.gov/"
+  ],
+  "note": "Official House site read (stored copy Dec. 12). No victory statement found; no news search spent on this seat."
+ },
+ {
+  "id": "house-ga-14",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the Veterans Claims Timeliness, Accountability, and Care Act (Nov. 12, 2026); the page does not describe its terms.",
+    "source": "https://fuller.house.gov/media/press-releases/congressman-fuller-introduces-veterans-claims-timeliness-accountability-and-care-act"
+   }
+  ],
+  "add_sources": [
+   "https://fuller.house.gov/"
+  ],
+  "note": "Official House site read (stored copy Nov. 30). No victory statement found; no news search spent on this seat."
+ },
+ {
+  "id": "house-il-03",
+  "searched": true,
+  "note": "Official House site read (stored copy Dec. 14): recent releases are on FEMA, defense technology, tech companies' DHS contracts and CBP body cameras; no bills listed on the home page and no victory statement."
+ },
+ {
+  "id": "house-il-13",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the America Grows Act (Dec. 15, 2026), which would increase funding for Agriculture Department research; Sens. Durbin and Moran lead the Senate version.",
+    "source": "https://budzinski.house.gov/"
+   }
+  ],
+  "add_sources": [
+   "https://budzinski.house.gov/"
+  ],
+  "note": "Official House site read (stored copy Dec. 18). It also notes her Dec. 11 vote for the bipartisan Farm Bill compromise. No victory statement found."
+ },
+ {
+  "id": "house-in-02",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced a bill to end federal income tax on interest paid on RV loans.",
+    "source": "https://yakym.house.gov/media-center/press-releases/yakym-no-tax-on-rv-loans"
+   },
+   {
+    "text": "Sponsored a foster care bill that passed the House, and a Final Resting Place bill for veterans that the House passed in a veterans package on Nov. 11, 2026.",
+    "source": "https://yakym.house.gov/"
+   }
+  ],
+  "add_sources": [
+   "https://yakym.house.gov/"
+  ],
+  "note": "Official House site read (stored copy Dec. 5); bill details are from press release headlines only. No victory statement found."
+ },
+ {
+  "id": "house-in-09",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the Task Force to End Financial Abuse Act with Rep. Josh Gottheimer (Dec. 16, 2026), aimed at coerced debt as a form of financial abuse.",
+    "source": "https://houchin.house.gov/media/press-releases/houchin-introduces-bipartisan-legislation-combat-financial-abuse"
+   },
+   {
+    "text": "Introduced the 21st Century Dyslexia Act, which would update how schools identify dyslexia so fewer students go undiagnosed.",
+    "source": "https://houchin.house.gov/media/press-releases/congresswoman-houchin-introduces-21st-century-dyslexia-act-help-overlooked"
+   }
+  ],
+  "themes": [
+   "schools"
+  ],
+  "add_sources": [
+   "https://houchin.house.gov/"
+  ],
+  "note": "Official House site read (stored copy Dec. 19)."
+ },
+ {
+  "id": "house-ky-02",
+  "searched": true,
+  "note": "Official House site read (stored copy Dec. 2): one headline about a Mammoth Cave National Park bill advancing from committee, with no description, so no proposal recorded. No victory statement found."
+ },
+ {
+  "id": "house-la-02",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the Working Families Living Wage Act with Reps. Clyburn and Thompson (Dec. 9, 2026), which would raise the federal minimum wage to $25 an hour within two years and raise the tipped wage to $7.34.",
+    "source": "https://troycarter.house.gov/media/press-releases/congressmen-carter-clyburn-thompson-introduce-working-families-living-wage-act"
+   }
+  ],
+  "themes": [
+   "cost"
+  ],
+  "add_sources": [
+   "https://troycarter.house.gov/"
+  ],
+  "note": "Official House site read (stored copy Dec. 11). No victory statement found; no news search spent on this seat."
+ },
+ {
+  "id": "house-ma-07",
+  "searched": true,
+  "note": "Official House site read (stored copy Dec. 18): no bills listed by name; a Dec. 17 post mentions 'our Epstein files bill' without a name or number, so no proposal recorded. No victory statement found."
+ },
+ {
+  "id": "house-md-04",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the Pardon Accountability and Victim Protection Act, which would let crime victims recover court-ordered restitution wiped out by a presidential pardon.",
+    "source": "https://ivey.house.gov/"
+   }
+  ],
+  "themes": [
+   "corruption"
+  ],
+  "add_sources": [
+   "https://ivey.house.gov/"
+  ],
+  "note": "Official House site read (stored copy Dec. 21). No victory statement found."
+ },
+ {
+  "id": "house-mi-02",
+  "searched": true,
+  "note": "Michigan Advance (Nov. 4) read: results only, no Moolenaar quotes or plans. Official House site also read (stored copy Dec. 8): Nov. 12 statement on NVIDIA leadership and Dec. 3 release on a Midland flood study; no bills listed and no victory statement."
+ },
+ {
+  "id": "house-mi-12",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Reintroduced the BOOST Act, which would create a new tax credit for low- and moderate-income working households facing rising living costs.",
+    "source": "https://tlaib.house.gov/posts/rep-tlaib-colleagues-reintroduce-anti-poverty-legislation-helping-218-million-americans"
+   },
+   {
+    "text": "Introduced the Protecting Access to Therapy for Higher Education Students Act (Dec. 16, 2026), which would let students keep seeing their mental health providers after moving to another state.",
+    "source": "https://tlaib.house.gov/"
+   },
+   {
+    "text": "Reintroduced the Environmental Justice for All Act (Dec. 10, 2026) with Sens. Duckworth, Booker and Markey.",
+    "source": "https://tlaib.house.gov/"
+   }
+  ],
+  "themes": [
+   "cost",
+   "health"
+  ],
+  "add_sources": [
+   "https://tlaib.house.gov/"
+  ],
+  "note": "Michigan Advance (Nov. 4) read: results only, no Tlaib quotes or plans. Official House site also read (stored copy Dec. 18): bills from it. No victory statement found."
+ },
+ {
+  "id": "house-mn-08",
+  "searched": true,
+  "note": "Official House site read (stored copy Dec. 15): he was chosen as the top Republican on the House Natural Resources Committee for the 120th Congress (Dec. 8); he applauded the permitting law BAAJA but is not shown as its sponsor. No sponsored bills listed and no victory statement."
+ },
+ {
+  "id": "house-mo-08",
+  "searched": true,
+  "note": "Official House site read (stored copy Nov. 24): November items are on rural health funding; no sponsored bills listed and no victory statement."
+ },
+ {
+  "id": "house-mt-02",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://nbcmontana.com/news/local/montana-sending-mixed-bag-to-washington",
+   "date": "2026-11-04",
+   "quote": "D.C. doesn't really understand a truly rural state",
+   "quote_source": "https://nbcmontana.com/news/local/montana-sending-mixed-bag-to-washington"
+  },
+  "proposals": [
+   {
+    "text": "Make passing a farm bill his top priority in the new term.",
+    "source": "https://nbcmontana.com/news/local/montana-sending-mixed-bag-to-washington"
+   }
+  ],
+  "themes": [
+   "federalism"
+  ],
+  "note": "NBC Montana (Nov. 4): Downing told the station he is honored by the vote and that getting a farm bill passed is his top priority; he spoke of rural health care and agriculture and plans to meet Democrat Forstag (the western district winner) at orientation."
+ },
+ {
+  "id": "house-nc-10",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Co-led a bipartisan bill with Rep. Pat Ryan (Dec. 18, 2026) that would authorize $400 million a year for the federal center that tests advanced AI models for security risks (CAISSI).",
+    "source": "https://harrigan.house.gov/media/press-releases/congressman-pat-harrigan-co-leads-bipartisan-bill-bolster-american-ai-security"
+   },
+   {
+    "text": "Co-introduced a bipartisan bill with Rep. George Whitesides to assess defense acquisition reforms.",
+    "source": "https://whitesides.house.gov/"
+   }
+  ],
+  "themes": [
+   "tech"
+  ],
+  "add_sources": [
+   "https://harrigan.house.gov/"
+  ],
+  "note": "Official House site read (stored copy Dec. 20). No victory statement found. These add to the NC Newsline priorities already on record."
+ },
+ {
+  "id": "house-nj-01",
+  "searched": true,
+  "note": "Official House site read (stored copy Dec. 14): no bills listed; latest release (Nov. 23) is about an Army lead detonation plan. No victory statement found."
+ },
+ {
+  "id": "house-nj-09",
+  "searched": true,
+  "note": "Official House site read (stored copy Dec. 20): releases on flood protections, school funding and Ukraine talks; she hailed House passage of the Water Resources Development Act but is not shown as sponsor. No victory statement found."
+ },
+ {
+  "id": "house-ny-01",
+  "searched": true,
+  "note": "Official House site read (stored copy Dec. 10, latest item Aug. 25): lists bills he voted for, not ones he sponsored. No victory statement found."
+ },
+ {
+  "id": "house-ny-08",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://www.kuow.org/npr-news/2026-11-03/house-democratic-leader-hakeem-jeffries-declares-america-is-back",
+   "date": "2026-11-03",
+   "quote": "This is a change election.",
+   "quote_source": "https://www.kuow.org/npr-news/2026-11-03/house-democratic-leader-hakeem-jeffries-declares-america-is-back"
+  },
+  "themes": [
+   "cost",
+   "corruption"
+  ],
+  "add_sources": [
+   "https://www.kuow.org/npr-news/2026-11-03/house-democratic-leader-hakeem-jeffries-declares-america-is-back"
+  ],
+  "note": "NPR (Nov. 3, carried by KUOW and other stations): election-night remarks to supporters in Washington, where he declared 'America is back', made affordability the main focus and pledged accountability for corruption. NPR lists housing, education, health care and retirement as aims but no named bills. Official House site read (stored copy Dec. 20): no sponsored bills named and no post-election statement."
+ },
+ {
+  "id": "house-ny-18",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Co-led a bipartisan bill with Rep. Pat Harrigan (Dec. 18, 2026) that would authorize $400 million a year for the federal center that tests advanced AI models for security risks (CAISSI).",
+    "source": "https://harrigan.house.gov/media/press-releases/congressman-pat-harrigan-co-leads-bipartisan-bill-bolster-american-ai-security"
+   }
+  ],
+  "themes": [
+   "tech"
+  ],
+  "add_sources": [
+   "https://patryan.house.gov/",
+   "https://harrigan.house.gov/media/press-releases/congressman-pat-harrigan-co-leads-bipartisan-bill-bolster-american-ai-security"
+  ],
+  "note": "Proposal from Rep. Harrigan's official House site press release (Dec. 18). Ryan's own House site also read (stored copy Dec. 18): recent releases on World Cup paywall-free access, the Epstein Files Transparency Act veto override and his Farm Bill vote; no bills listed by name and no victory statement."
+ },
+ {
+  "id": "house-ny-25",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the No Guns for Abusers Act with Rep. Maxwell Frost (Dec. 8, 2026), which would tighten the rules for making domestic abusers give up their guns.",
+    "source": "https://morelle.house.gov/media/press-releases/congressman-morelle-and-congressman-frost-introduce-no-guns-abusers-act"
+   },
+   {
+    "text": "Introduced the Gun Theft Prevention Act with Sen. Lisa Blunt Rochester (Nov. 19, 2026), which would require steps to keep guns from being stolen from dealers.",
+    "source": "https://morelle.house.gov/media/press-releases/congressman-joe-morelle-senator-lisa-blunt-rochester-introduce-legislation"
+   }
+  ],
+  "add_sources": [
+   "https://morelle.house.gov/"
+  ],
+  "note": "Official House site read (stored copy Dec. 12). No victory statement found."
+ },
+ {
+  "id": "house-oh-05",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Co-authored the bipartisan Nuclear REFUEL Act with Rep. Scott Peters (release Nov. 9, 2026); the page does not describe its terms.",
+    "source": "https://latta.house.gov/news/documentsingle.aspx?DocumentID=407914"
+   }
+  ],
+  "add_sources": [
+   "https://latta.house.gov/"
+  ],
+  "note": "Official House site read (stored copy Nov. 30). No victory statement found."
+ },
+ {
+  "id": "house-oh-13",
+  "searched": true,
+  "note": "Official House site read (stored copy Dec. 16): only a Farm Bill passage release; no bills listed. Victory statement already on record from Ohio Capital Journal."
+ },
+ {
+  "id": "house-or-01",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced a bill (Nov. 19, 2026) to remove obstacles that keep people experiencing homelessness from getting SNAP food benefits.",
+    "source": "https://bonamici.house.gov/media/press-releases/bonamici-introduces-bill-help-snap-benefits-reach-people-experiencing"
+   },
+   {
+    "text": "Introduced a bill (Nov. 24, 2026) to support ocean research and coastal restoration.",
+    "source": "https://bonamici.house.gov/media/press-releases/bonamici-introduces-legislation-support-ocean-research-coastal-restoration"
+   }
+  ],
+  "add_sources": [
+   "https://bonamici.house.gov/"
+  ],
+  "note": "Official House site read (stored copy Nov. 26); bill details are from headlines and teasers only. No victory statement found."
+ },
+ {
+  "id": "house-pa-02",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Co-led the Women and Lung Cancer Research and Preventive Services Act with Rep. Brian Fitzpatrick, which passed the House and went to the President.",
+    "source": "https://boyle.house.gov/media-center/press-releases/boyle-fitzpatrick-celebrate-passage-bipartisan-bill-study-and-prevent"
+   },
+   {
+    "text": "Introduced the Ahmad Butler Pediatric Cancer Hope for a Cure Act to help children with cancer.",
+    "source": "https://boyle.house.gov/media-center/press-releases/boyle-introduces-ahmad-butler-pediatric-cancer-hope-cure-act"
+   },
+   {
+    "text": "Announced a bill with Rep. Bellmon to stop scheduled Medicaid cuts from taking effect in December.",
+    "source": "https://boyle.house.gov/media-center/press-releases/icymi-congressman-boyle-rep-bellmon-announce-legislation-fighting-back"
+   }
+  ],
+  "themes": [
+   "health"
+  ],
+  "add_sources": [
+   "https://boyle.house.gov/"
+  ],
+  "note": "Official House site read (stored copy Dec. 7). He also co-introduced the Firefighter PFAS Injury Compensation Act with Rep. Soto (Soto's site). No victory statement found."
+ },
+ {
+  "id": "house-pa-12",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Backs the OLIGARCH Act, which would tax billionaires' extreme wealth at rates tied to the gap between their fortunes and the median household's.",
+    "source": "https://summerlee.house.gov/"
+   },
+   {
+    "text": "Backs the Abolish Super PACs Act, which would close the legal openings that let billionaires and dark-money groups spend without limit in elections.",
+    "source": "https://summerlee.house.gov/"
+   },
+   {
+    "text": "Introduced the Campus Act 2026 (Dec. 17, 2026) to strengthen accountability for racial discrimination on college campuses.",
+    "source": "https://summerlee.house.gov/"
+   }
+  ],
+  "themes": [
+   "oligarchy",
+   "corruption"
+  ],
+  "add_sources": [
+   "https://summerlee.house.gov/"
+  ],
+  "note": "Official House site read (stored copy Dec. 18); the OLIGARCH and Abolish Super PACs bills appear in its money-in-politics section without saying whether she is lead sponsor. She also reintroduced the Environmental Justice for All Act (Dec. 10). No victory statement found."
+ },
+ {
+  "id": "house-ri-01",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Co-sponsored the LIFT AI Act with Rep. Tom Kean Jr., which passed the House and would help teachers build lessons on the safe and responsible use of AI.",
+    "source": "https://amo.house.gov/press-release/amo-kean-secure-house-passage-of-bipartisan-bill-to-empower-teachers-and-students-to-safely-engage-with-ai-in-the-classroom"
+   }
+  ],
+  "themes": [
+   "tech",
+   "schools"
+  ],
+  "add_sources": [
+   "https://amo.house.gov/"
+  ],
+  "note": "Boston Globe election-night story read: no Amo quotes or plans. Official House site also read (stored copy Dec. 15): the AI literacy bill; no victory statement."
+ },
+ {
+  "id": "house-sc-07",
+  "searched": true,
+  "note": "Official House site read (stored copy Dec. 9): home page lists no bills (links to a sponsored-bills page not opened) and no victory statement."
+ },
+ {
+  "id": "house-tx-01",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "His Due Process Act, which strengthens taxpayers' rights in disputes with the IRS, passed Congress.",
+    "source": "https://moran.house.gov/news/documentsingle.aspx?DocumentID=3006"
+   },
+   {
+    "text": "His bipartisan Tax Court Improvement Act passed the House as part of a year-end tax package.",
+    "source": "https://moran.house.gov/news/documentsingle.aspx?DocumentID=3001"
+   }
+  ],
+  "add_sources": [
+   "https://moran.house.gov/"
+  ],
+  "note": "Official House site read; bill details from headlines only (dates shown without year, December). No victory statement found."
+ },
+ {
+  "id": "house-tx-11",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced bipartisan legislation with Sen. Joni Ernst and Rep. Debbie Dingell to improve broadband deployment, transparency and access.",
+    "source": "https://pfluger.house.gov/news/documentsingle.aspx?DocumentID=3063"
+   }
+  ],
+  "add_sources": [
+   "https://pfluger.house.gov/"
+  ],
+  "note": "Official House site read (stored copy Dec. 2); detail from a headline only. No victory statement found."
+ },
+ {
+  "id": "house-tx-18",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the MEASURES Act (Dec. 16, 2026), aimed at safer roads, modern transportation infrastructure and better use of road funding.",
+    "source": "https://menefee.house.gov/media/press-releases/congressman-menefee-introduces-legislation-to-make-america-s-roads-safer"
+   },
+   {
+    "text": "Co-introduced a bill with Rep. Gabe Vasquez (Dec. 10, 2026) to let families use SNAP benefits to buy freshly made warm tortillas.",
+    "source": "https://menefee.house.gov/media/press-releases/congressmembers-menefee-and-vasquez-introduce-common-sense-legislation-to-expand-food-access-for-working-families"
+   }
+  ],
+  "add_sources": [
+   "https://menefee.house.gov/"
+  ],
+  "note": "Official House site read (stored copy Dec. 18). No victory statement found on it."
+ },
+ {
+  "id": "house-tx-28",
+  "searched": true,
+  "note": "Official House site read (stored copy Dec. 19): latest items are Oct. 21 water-infrastructure authorizations; no bills named and no victory statement."
+ },
+ {
+  "id": "house-ut-02",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the Great Salt Lake Solutions Act of 2026, which would set up a Great Salt Lake program office in the EPA to help preserve the lake.",
+    "source": "https://blakemoore.house.gov/media/press-releases/congressman-blake-moore-introduces-bill-to-strengthen-federal-partnership-in-preserving-great-salt-lake"
+   },
+   {
+    "text": "Introduced the Dental Freedom and Tax Savings Act with Rep. Mike Thompson, which would let people use health savings accounts for dental service plans.",
+    "source": "https://blakemoore.house.gov/media/press-releases/congressman-blake-moore-introduces-legislation-to-expand-payment-options-for-dental-service-arrangements"
+   },
+   {
+    "text": "Co-led the Counterfeit Notification Act with Rep. Brad Schneider, aimed at stopping counterfeit imports; the President signed it into law.",
+    "source": "https://blakemoore.house.gov/media/press-releases/president-trump-signs-into-law-congressman-blake-moores-bill-to-halt-counterfeit-imports"
+   }
+  ],
+  "add_sources": [
+   "https://blakemoore.house.gov/"
+  ],
+  "note": "KUTV (Nov. 5) read: no Moore quotes or plans. Official House site also read (stored copy Dec. 10): bills from it; no victory statement there."
+ },
+ {
+  "id": "house-va-06",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced legislation (Oct. 29) to crack down on fraud and restore government accountability; the page does not name the bill.",
+    "source": "https://cline.house.gov/news/documentsingle.aspx?DocumentID=2708"
+   }
+  ],
+  "themes": [
+   "corruption"
+  ],
+  "add_sources": [
+   "https://cline.house.gov/"
+  ],
+  "note": "Virginia Mercury (Nov. 3) read: results only, no Cline quotes or plans. Official House site also read (stored copy Dec. 1): he was elected chairman of the Republican Study Committee (Nov. 18); a small-business bill of his was signed into law (Nov. 12, not named). No victory statement found."
+ },
+ {
+  "id": "house-vt-al",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://www.vermontpublic.org/local-news/2026-11-03/u-s-rep-becca-balint-wins-reelection",
+   "date": "2026-11-03",
+   "quote": "I'm going to continue to do what you have sent me there to do",
+   "quote_source": "https://www.vermontpublic.org/local-news/2026-11-03/u-s-rep-becca-balint-wins-reelection"
+  },
+  "proposals": [
+   {
+    "text": "Reintroduced the Stop Comstock Act, which would repeal an old federal law that she says could be used to impose a national abortion ban.",
+    "source": "https://balint.house.gov/news/documentsingle.aspx?DocumentID=471"
+   },
+   {
+    "text": "Introduced the Combating Loneliness Act with Rep. Paul Tonko to address social isolation.",
+    "source": "https://balint.house.gov/news/documentsingle.aspx?DocumentID=901"
+   }
+  ],
+  "add_sources": [
+   "https://www.vermontpublic.org/local-news/2026-11-03/u-s-rep-becca-balint-wins-reelection",
+   "https://balint.house.gov/"
+  ],
+  "note": "Vermont Public (Nov. 3) quotes her at the Vermont Democrats watch party in Burlington: she will keep holding powerful people accountable and work for economic equality. The article names no bills or pledges. Official House site also read (stored copy Dec. 18): bills from it."
+ },
+ {
+  "id": "house-wa-07",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the Travel Without Fear Act with Rep. Steven Horsford (Dec. 16, 2026), which would limit ICE's ability to operate at airports.",
+    "source": "https://jayapal.house.gov/2026/12/16/jayapal-horsford-introduce-bill-to-limit-ices-ability-to-operate-at-airports/"
+   }
+  ],
+  "themes": [
+   "immigration"
+  ],
+  "add_sources": [
+   "https://jayapal.house.gov/"
+  ],
+  "note": "Official House site read (stored copy Dec. 18). No victory statement found."
+ },
+ {
+  "id": "house-wi-05",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Released a discussion draft that would give the FTC and Justice Department exclusive authority to review or challenge mergers that cross state or national lines.",
+    "source": "https://fitzgerald.house.gov/media/press-releases/rep-fitzgerald-introduces-merger-exclusivity-discussion-draft"
+   },
+   {
+    "text": "Sponsored the Keeping Violent Offenders Off Our Streets Act and the Law-Enforcement Innovate to De-Escalate Act, both of which passed the House.",
+    "source": "https://fitzgerald.house.gov/"
+   },
+   {
+    "text": "Sponsored the NDO Fairness Act, which passed the House; the page does not describe it.",
+    "source": "https://fitzgerald.house.gov/media/press-releases/rep-fitzgeralds-ndo-fairness-act-passes-house-representatives"
+   }
+  ],
+  "add_sources": [
+   "https://fitzgerald.house.gov/"
+  ],
+  "note": "Official House site read (stored copy Dec. 2); bill details from headlines only. No victory statement found."
+ }
+]

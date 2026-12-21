@@ -34,11 +34,11 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://www.newsfromthestates.com/node/436598",
+    "date": "2026-11-03",
+    "quote": "This has been a long journey for me,",
+    "quote_source": "https://www.newsfromthestates.com/node/436598"
    },
    "proposals": [
     {
@@ -70,9 +70,11 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/IA",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Iowa",
-    "https://en.wikipedia.org/wiki/Christina_Bohannan"
+    "https://en.wikipedia.org/wiki/Christina_Bohannan",
+    "https://www.newsfromthestates.com/node/436598"
    ],
-   "notes": "Green Papers lists Iowa SOS certified returns dated Nov 24, 2026. Wikipedia (citing Des Moines Register, Nov 15) shows slightly different, earlier figures: 184,144 to 150,926. Michael Bridgford (no party) 12,376 (3.56%). Iowa SOS canvass page itself not read. Proposals read on Wikipedia, citing Des Moines Register Jan 27, 2026 (https://www.desmoinesregister.com/story/news/politics/2026/01/27/democrat-christina-bohannan-wants-medicare-expansion-iowa-first-district/88359872007/) and Radio Iowa Nov 20, 2025 (https://www.radioiowa.com/2025/11/20/first-district-candidate-bohannan-backs-age-limits-ethics-reforms-for-congress/); underlying articles not fetched. Victory speech not found within the fetch budget."
+   "notes": "Green Papers lists Iowa SOS certified returns dated Nov 24, 2026. Wikipedia (citing Des Moines Register, Nov 15) shows slightly different, earlier figures: 184,144 to 150,926. Michael Bridgford (no party) 12,376 (3.56%). Iowa SOS canvass page itself not read. Proposals read on Wikipedia, citing Des Moines Register Jan 27, 2026 (https://www.desmoinesregister.com/story/news/politics/2026/01/27/democrat-christina-bohannan-wants-medicare-expansion-iowa-first-district/88359872007/) and Radio Iowa Nov 20, 2025 (https://www.radioiowa.com/2025/11/20/first-district-candidate-bohannan-backs-age-limits-ethics-reforms-for-congress/); underlying articles not fetched. Victory speech not found within the fetch budget. Dec 21 pass: Pass 3: Iowa Capital Dispatch (via News From The States, Nov 4, 12:24 a.m. ET, 'Christina Bohannan flips Iowa 1st District seat') quotes her election-night remarks; her only stated next step was to talk with as many Iowans as she can 'to see what they need from me so I am ready.' No new proposals in that story; existing proposals kept.",
+   "searched": true
   },
   {
    "id": "house-ia-02",
@@ -97,16 +99,26 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "written statement",
+    "url": "https://www.newsfromthestates.com/node/436597",
+    "date": "2026-11-03",
+    "quote": "I'm excited to get to work and fight for affordable healthcare, groceries, gas",
+    "quote_source": "https://www.newsfromthestates.com/node/436597"
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Push Congress to pass a new farm bill now; her issues page says farmers 'cannot wait another decade' but does not say what it should contain.",
+     "source": "https://www.lindsayforiowa.com/issues"
+    },
+    {
+     "text": "Back federal action to give parents, not technology companies, control over children's screens; no specific bill is named.",
+     "source": "https://www.lindsayforiowa.com/issues"
+    }
+   ],
    "themes": [
+    "cost",
     "health",
-    "cost"
+    "tech"
    ],
    "fit": "A Democratic flip of the open northeast Iowa seat Ashley Hinson left to run for Senate; James won with a plurality (49.5%) with a Libertarian and an independent on the ballot.",
    "firsts": [],
@@ -116,9 +128,14 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/IA",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Iowa",
-    "https://en.wikipedia.org/wiki/Lindsay_James_(politician)"
+    "https://en.wikipedia.org/wiki/Lindsay_James_(politician)",
+    "https://www.newsfromthestates.com/node/436597",
+    "https://lindsayforiowa.com/",
+    "https://www.lindsayforiowa.com/issues",
+    "https://www.kttc.com/2026/11/04/lindsay-james-takes-iowas-2nd-congressional-district-race/"
    ],
-   "notes": "Open seat: Hinson ran for Senate. Won with a plurality; Rick Stewart (L) 9,505 and Dave Bushaw (no party) 7,477. Wikipedia shows earlier unofficial 171,604 to 157,773. James is a state representative from Dubuque. Wikipedia lists only focus areas from her Aug 2025 launch (health care costs, housing costs, Iowa's cancer rate), not specific proposals, so proposals are left empty. Victory speech not found within the fetch budget."
+   "notes": "Open seat: Hinson ran for Senate. Won with a plurality; Rick Stewart (L) 9,505 and Dave Bushaw (no party) 7,477. Wikipedia shows earlier unofficial 171,604 to 157,773. James is a state representative from Dubuque. Wikipedia lists only focus areas from her Aug 2025 launch (health care costs, housing costs, Iowa's cancer rate), not specific proposals, so proposals are left empty. Victory speech not found within the fetch budget. Dec 21 pass: Pass 3: Iowa Capital Dispatch via News From The States ('Democrat Lindsay James wins Iowa's 2nd Congressional District seat', Nov. 4, 2026, 12:35 a.m. ET) quotes her statement; she closed with 'Let's go fix the road.' KTTC (Nov. 3) has no quotes. Ballotpedia lists no 2026 themes. Her campaign home page has no post-election message; her issues page names goals (cost of living, health care, ending D.C. corruption, getting money out of politics) but few concrete proposals, so the two listed are the most specific found.",
+   "searched": true
   },
   {
    "id": "house-ia-03",
@@ -224,9 +241,11 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/IA",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Iowa"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Iowa",
+    "https://www.kttc.com/2026/11/04/chris-mcgowan-elected-us-house-iowas-4th-district/"
    ],
-   "notes": "Open seat: Feenstra ran for governor and lost the GOP primary. Victory speech and proposals not found within the fetch budget."
+   "notes": "Open seat: Feenstra ran for governor and lost the GOP primary. Victory speech and proposals not found within the fetch budget. Dec 21 pass: Pass 3: one search; read KTTC's election-night story (3 Nov 2026, no quote from him; reports 155,478 to 113,508 for Dave Dawson at the call) and KJAN's June 2026 primary story (he said he would spend the months before November listening to voters; no specific pledges). Searched, no victory statement or proposals found.",
+   "searched": true
   },
   {
    "id": "senate-ia",
@@ -251,11 +270,11 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://www.newsfromthestates.com/node/436551",
+    "date": "2026-11-03",
+    "quote": "I'll say it again, Iowa: You sure do love an underdog",
+    "quote_source": "https://www.newsfromthestates.com/node/436551"
    },
    "proposals": [
     {
@@ -292,9 +311,11 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/IA",
     "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa",
-    "https://en.wikipedia.org/wiki/Josh_Turek"
+    "https://en.wikipedia.org/wiki/Josh_Turek",
+    "https://www.newsfromthestates.com/node/436551"
    ],
-   "notes": "Open seat: Ernst did not seek a third term. Thomas Laehn (L) 41,829 (3.07%). Proposals read on Wikipedia, which cites Des Moines Register (Mar 10, 2026: https://www.desmoinesregister.com/story/news/politics/elections/2026/03/10/us-senate-candidate-josh-turek-des-moines/88946181007/) and Iowa Starting Line (May 4, 2026: https://iowastartingline.com/news/josh-turek-rebuild-rural-iowa/); those underlying articles were not fetched. Turek is a two-time Paralympic gold medalist in wheelchair basketball; no source read states he is the first Paralympian or wheelchair user elected to the Senate, so no such first is claimed. Victory speech not found within the fetch budget."
+   "notes": "Open seat: Ernst did not seek a third term. Thomas Laehn (L) 41,829 (3.07%). Proposals read on Wikipedia, which cites Des Moines Register (Mar 10, 2026: https://www.desmoinesregister.com/story/news/politics/elections/2026/03/10/us-senate-candidate-josh-turek-des-moines/88946181007/) and Iowa Starting Line (May 4, 2026: https://iowastartingline.com/news/josh-turek-rebuild-rural-iowa/); those underlying articles were not fetched. Turek is a two-time Paralympic gold medalist in wheelchair basketball; no source read states he is the first Paralympian or wheelchair user elected to the Senate, so no such first is claimed. Victory speech not found within the fetch budget. Dec 21 pass: Victory speech at his election-night party at the Iowa Historical Building, Des Moines, with former Sen. Tom Harkin on stage (Iowa Capital Dispatch via News From The States, Nov. 3, 2026, by Robin Opsahl). He credited Harkin with changing his life as a disabled boy; he named no specific policy plans in the speech. Existing proposals kept.",
+   "searched": true
   },
   {
    "id": "governor-ia",
@@ -366,7 +387,8 @@
     "https://robsand.com/priorities",
     "https://www.c-span.org/program/campaign-2026/candidate-for-governor-rob-sand-delivers-victory-speech-on-election-night/687394"
    ],
-   "notes": "Open seat: Reynolds did not run. Running mate Dave Muhlbauer. Wikipedia describes campaign themes (a 100-town-hall tour of all 99 counties, \"commonsense\" reform, concern about the economy and young graduates leaving) but no specific proposals; none recorded. Lahn beat Trump-endorsed Randy Feenstra in the GOP primary 37.7% to 36.9%. Victory speech not found within the fetch budget. Second pass (Dec 21): The campaign's press release 'Rob Sand Full Election Night Remarks' (Nov 3, 2026) links a C-SPAN video titled 'Candidate for Governor Rob Sand Delivers Victory Speech on Election Night'; the C-SPAN page could not be fetched and no transcript was found, so no quote. Proposals are from robsand.com/priorities (stored copy Dec 17, 2026). The same page backs a top-four open primary and approval voting as positions, not governor's actions; left out of proposals."
+   "notes": "Open seat: Reynolds did not run. Running mate Dave Muhlbauer. Wikipedia describes campaign themes (a 100-town-hall tour of all 99 counties, \"commonsense\" reform, concern about the economy and young graduates leaving) but no specific proposals; none recorded. Lahn beat Trump-endorsed Randy Feenstra in the GOP primary 37.7% to 36.9%. Victory speech not found within the fetch budget. Second pass (Dec 21): The campaign's press release 'Rob Sand Full Election Night Remarks' (Nov 3, 2026) links a C-SPAN video titled 'Candidate for Governor Rob Sand Delivers Victory Speech on Election Night'; the C-SPAN page could not be fetched and no transcript was found, so no quote. Proposals are from robsand.com/priorities (stored copy Dec 17, 2026). The same page backs a top-four open primary and approval voting as positions, not governor's actions; left out of proposals. Dec 21 pass: Searched again for an exact quote. The campaign release links only to C-SPAN, which refused the fetch. OPB/AP (Nov 4), KUOW/NPR, Scripps and Dakota News Now (first news conference, Nov 9) were read; all paraphrase Sand with no direct post-election quotes. Dakota News Now reports he told Gray Media he wants to expand remote work for state employees, which matches an existing proposal. Quote left null.",
+   "searched": true
   },
   {
    "id": "house-mo-01",
@@ -434,14 +456,29 @@
    },
    "special_circumstances": "Held under the 2022 district lines after a Sept 25, 2026 U.S. Supreme Court ruling; primaries had used the 2025 map.",
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://www.stlpr.org/government-politics-issues/2026-11-03/wellman-topples-wagner-represent-missouris-2nd-congressional-district",
+    "date": "2026-11-03",
+    "quote": "This is truly a revolt, a revolt against the status quo.",
+    "quote_source": "https://www.stlpr.org/government-politics-issues/2026-11-03/wellman-topples-wagner-represent-missouris-2nd-congressional-district"
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Raise the federal minimum wage and pass paid family leave and equal pay measures.",
+     "source": "https://www.stlpr.org/government-politics-issues/2026-11-03/wellman-topples-wagner-represent-missouris-2nd-congressional-district"
+    },
+    {
+     "text": "Restore the Affordable Care Act subsidies and address Medicaid cuts, with universal coverage as a longer-term goal.",
+     "source": "https://www.stlpr.org/government-politics-issues/2026-11-03/wellman-topples-wagner-represent-missouris-2nd-congressional-district"
+    },
+    {
+     "text": "Require congressional approval for military action, such as the war with Iran.",
+     "source": "https://www.stlpr.org/government-politics-issues/2026-11-03/wellman-topples-wagner-represent-missouris-2nd-congressional-district"
+    }
+   ],
    "themes": [
+    "cost",
+    "health",
     "process"
    ],
    "fit": "A Democratic flip of a seven-term Republican incumbent in suburban St. Louis; Missouri Independent called it part of a national Democratic wave. Wellman won St. Louis County by 14 points and cut Wagner's St. Charles County margin from about 16,000 votes in 2024 to about 4,000.",
@@ -453,9 +490,11 @@
     "https://www.thegreenpapers.com/G26/MO",
     "https://www.newstribune.com/news/2026/nov/03/nov-3-election-results-missouri-state-federal-and-circuit-court-offices/",
     "https://news.ballotpedia.org/2026/09/28/supreme-court-rules-missouri-must-use-old-maps-for-nov-3-elections-not-maps-used-in-congressional-primaries/",
-    "https://missouriindependent.com/2026/11/03/democrat-fred-wellman-ousts-republican-ann-wagner-in-missouri-congressional-upset/"
+    "https://missouriindependent.com/2026/11/03/democrat-fred-wellman-ousts-republican-ann-wagner-in-missouri-congressional-upset/",
+    "https://www.stlpr.org/government-politics-issues/2026-11-03/wellman-topples-wagner-represent-missouris-2nd-congressional-district"
    ],
-   "notes": "Missouri SOS certified 4 Dec 2026 per Green Papers; News Tribune election-night/SOS feed shows slightly lower, earlier totals. Missouri SOS results page not read directly. Map: the U.S. Supreme Court ruled Sept 25, 2026 that Missouri must use its 2022 districts for the Nov 3 general election, not the 2025 mid-decade map used in the Aug 4 primaries (Ballotpedia News). Missouri Independent reports the GOP effort to redraw the 5th District to flip it was defeated; referendum vote totals not read. Wellman is a retired military officer; Wagner spent nearly $6 million to his $2.2 million (Missouri Independent). That article quotes no victory remarks and lists no proposals; none found within the fetch budget."
+   "notes": "Missouri SOS certified 4 Dec 2026 per Green Papers; News Tribune election-night/SOS feed shows slightly lower, earlier totals. Missouri SOS results page not read directly. Map: the U.S. Supreme Court ruled Sept 25, 2026 that Missouri must use its 2022 districts for the Nov 3 general election, not the 2025 mid-decade map used in the Aug 4 primaries (Ballotpedia News). Missouri Independent reports the GOP effort to redraw the 5th District to flip it was defeated; referendum vote totals not read. Wellman is a retired military officer; Wagner spent nearly $6 million to his $2.2 million (Missouri Independent). That article quotes no victory remarks and lists no proposals; none found within the fetch budget. Dec 21 pass: Pass 3: St. Louis Public Radio (Nov. 3, 2026, 10:16 p.m. CST) quotes Wellman's election-night speech and summarizes his platform; proposals are the article's summary of his positions, in my words.",
+   "searched": true
   },
   {
    "id": "house-mo-03",
@@ -611,13 +650,18 @@
    },
    "special_circumstances": "Held under the 2022 district lines after a Sept 25, 2026 U.S. Supreme Court ruling; primaries had used the 2025 map.",
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://www.kcur.org/politics-elections-and-government/2026-11-24/chris-stigall-is-missouris-new-6th-district-representative-this-is-what-he-wants-to-focus-on",
+    "date": "2026-11-24",
+    "quote": "If you're just telling everybody how rotten the other guy is",
+    "quote_source": "https://www.kcur.org/politics-elections-and-government/2026-11-24/chris-stigall-is-missouris-new-6th-district-representative-this-is-what-he-wants-to-focus-on"
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Said he will seek a seat on the House Agriculture Committee because the district depends on farming.",
+     "source": "https://www.kcur.org/politics-elections-and-government/2026-11-24/chris-stigall-is-missouris-new-6th-district-representative-this-is-what-he-wants-to-focus-on"
+    }
+   ],
    "themes": [
     "process"
    ],
@@ -630,9 +674,12 @@
     "https://www.thegreenpapers.com/G26/MO",
     "https://www.newstribune.com/news/2026/nov/03/nov-3-election-results-missouri-state-federal-and-circuit-court-offices/",
     "https://news.ballotpedia.org/2026/09/28/supreme-court-rules-missouri-must-use-old-maps-for-nov-3-elections-not-maps-used-in-congressional-primaries/",
-    "https://missouriindependent.com/2026/11/03/democrat-fred-wellman-ousts-republican-ann-wagner-in-missouri-congressional-upset/"
+    "https://missouriindependent.com/2026/11/03/democrat-fred-wellman-ousts-republican-ann-wagner-in-missouri-congressional-upset/",
+    "https://www.kcur.org/politics-elections-and-government/2026-11-24/chris-stigall-is-missouris-new-6th-district-representative-this-is-what-he-wants-to-focus-on",
+    "https://stlpr.org/government-politics-issues/2026-11-03/missouri-congressional-races"
    ],
-   "notes": "Missouri SOS certified 4 Dec 2026 per Green Papers; News Tribune election-night/SOS feed shows slightly lower, earlier totals. Missouri SOS results page not read directly. Open seat: Sam Graves retired. Map: the U.S. Supreme Court ruled Sept 25, 2026 that Missouri must use its 2022 districts for the Nov 3 general election, not the 2025 mid-decade map used in the Aug 4 primaries (Ballotpedia News). Missouri Independent reports the GOP effort to redraw the 5th District to flip it was defeated; referendum vote totals not read. Missouri Independent election-night figure was 66%; certified share is 58.65%. No victory speech or proposals found within the fetch budget."
+   "notes": "Missouri SOS certified 4 Dec 2026 per Green Papers; News Tribune election-night/SOS feed shows slightly lower, earlier totals. Missouri SOS results page not read directly. Open seat: Sam Graves retired. Map: the U.S. Supreme Court ruled Sept 25, 2026 that Missouri must use its 2022 districts for the Nov 3 general election, not the 2025 mid-decade map used in the Aug 4 primaries (Ballotpedia News). Missouri Independent reports the GOP effort to redraw the 5th District to flip it was defeated; referendum vote totals not read. Missouri Independent election-night figure was 66%; certified share is 58.65%. No victory speech or proposals found within the fetch budget. Dec 21 pass: No election-night statement found (St. Louis Public Radio's 3 Nov roundup quotes nothing from him). The quote is from a KCUR post-election interview (24 Nov 2026); it continues '...I don't think that's ever been a winning message', on how Republicans should campaign. He also expects Congress to debate curbing Trump's tariffs but named no bill of his own.",
+   "searched": true
   },
   {
    "id": "house-mo-07",
@@ -718,7 +765,8 @@
     "https://www.newstribune.com/news/2026/nov/03/nov-3-election-results-missouri-state-federal-and-circuit-court-offices/",
     "https://news.ballotpedia.org/2026/09/28/supreme-court-rules-missouri-must-use-old-maps-for-nov-3-elections-not-maps-used-in-congressional-primaries/"
    ],
-   "notes": "Missouri SOS certified 4 Dec 2026 per Green Papers; News Tribune election-night/SOS feed shows slightly lower, earlier totals. Missouri SOS results page not read directly. Map: the U.S. Supreme Court ruled Sept 25, 2026 that Missouri must use its 2022 districts for the Nov 3 general election, not the 2025 mid-decade map used in the Aug 4 primaries (Ballotpedia News). Missouri Independent reports the GOP effort to redraw the 5th District to flip it was defeated; referendum vote totals not read. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches."
+   "notes": "Missouri SOS certified 4 Dec 2026 per Green Papers; News Tribune election-night/SOS feed shows slightly lower, earlier totals. Missouri SOS results page not read directly. Map: the U.S. Supreme Court ruled Sept 25, 2026 that Missouri must use its 2022 districts for the Nov 3 general election, not the 2025 mid-decade map used in the Aug 4 primaries (Ballotpedia News). Missouri Independent reports the GOP effort to redraw the 5th District to flip it was defeated; referendum vote totals not read. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches. Dec 21 pass: Official House site read (stored copy Nov. 24): November items are on rural health funding; no sponsored bills listed and no victory statement.",
+   "searched": true
   },
   {
    "id": "house-ks-01",
@@ -1151,11 +1199,11 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://www.newsfromthestates.com/node/436723",
+    "date": "2026-11-04",
+    "quote": "we showed them that Nebraskans will not be fooled by the socialists.",
+    "quote_source": "https://www.newsfromthestates.com/node/436723"
    },
    "proposals": [
     {
@@ -1174,9 +1222,12 @@
    "sources": [
     "https://electionresults.nebraska.gov/resultsSW.aspx?type=SW&map=CTY",
     "https://www.thegreenpapers.com/G26/NE",
-    "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Nebraska"
+    "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Nebraska",
+    "https://www.newsfromthestates.com/node/436723",
+    "https://www.wowt.com/2026/11/04/republican-pete-ricketts-wins-reelection-us-senate-over-independent-challenger-nebraska/?outputType=amp"
    ],
-   "notes": "Nebraska SOS page titled Official Results read. Osborn ran as an independent (By Petition); Democratic nominee withdrew and the state party endorsed Osborn. Ricketts won with a plurality under 50%. Victory speech and proposals not found within the fetch budget. Second pass (Dec 21): The Wikipedia race article (stored copy Dec 7, 2026) cites The American Prospect (Oct 15, 2026) and News Channel Nebraska for his support of AI data centers and of developing artificial general intelligence; those two source pages were not read (fetch budget). No victory remarks found in the article. Wikipedia also says Republicans have not lost a Nebraska Senate race since 2006 and that Ricketts' share fell 12.74 points from his previous result."
+   "notes": "Nebraska SOS page titled Official Results read. Osborn ran as an independent (By Petition); Democratic nominee withdrew and the state party endorsed Osborn. Ricketts won with a plurality under 50%. Victory speech and proposals not found within the fetch budget. Second pass (Dec 21): The Wikipedia race article (stored copy Dec 7, 2026) cites The American Prospect (Oct 15, 2026) and News Channel Nebraska for his support of AI data centers and of developing artificial general intelligence; those two source pages were not read (fetch budget). No victory remarks found in the article. Wikipedia also says Republicans have not lost a Nebraska Senate race since 2006 and that Ricketts' share fell 12.74 points from his previous result. Dec 21 pass: Pass 3: Nebraska Examiner (via News From The States, Nov 4, 2:51 a.m. ET, 'Pete Ricketts defeats Dan Osborn in bitter Nebraska Senate race') quotes his election-night watch-party remarks, which attacked Osborn and 'the Democrat Social America'; AP called the race 2:27 a.m. Wednesday, 50.3% to 43.9%. Neither that story nor the AP story (WOWT) lists next-term plans. No new proposals.",
+   "searched": true
   },
   {
    "id": "governor-ne",
@@ -1201,14 +1252,25 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://www.newsfromthestates.com/node/436731",
+    "date": "2026-11-03",
+    "quote": "You chose a leader, not a politician, and I will never forget that trust",
+    "quote_source": "https://www.newsfromthestates.com/node/436731"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Find a solution to Nebraska's property tax burden in his second term, which he named as a top priority on election night.",
+     "source": "https://www.newsfromthestates.com/node/436731"
+    },
+    {
+     "text": "Keep the state budget balanced.",
+     "source": "https://www.newsfromthestates.com/node/436731"
+    }
+   ],
+   "themes": [
+    "cost"
+   ],
    "fit": "Republican hold; Pillen won a second term with 50.2% against Democrat Lynne Walz, with an America First ticket taking 4.4%.",
    "firsts": [],
    "tier": 1,
@@ -1216,9 +1278,11 @@
    "verification": "confirmed",
    "sources": [
     "https://electionresults.nebraska.gov/resultsSW.aspx?type=SW&map=CTY",
-    "https://www.thegreenpapers.com/G26/NE"
+    "https://www.thegreenpapers.com/G26/NE",
+    "https://www.newsfromthestates.com/node/436731"
    ],
-   "notes": "Nebraska SOS Official Results page read. America First ticket (Brett Lindstrom) 33,765 (4.39%). Running mate Joe Kelly. Victory speech and proposals not found within the fetch budget."
+   "notes": "Nebraska SOS Official Results page read. America First ticket (Brett Lindstrom) 33,765 (4.39%). Running mate Joe Kelly. Victory speech and proposals not found within the fetch budget. Dec 21 pass: Pass 3: Nebraska Examiner via News From The States ('Nebraska Gov. Jim Pillen wins reelection', Nov. 4, 2026) quotes his election-night speech in Lincoln; AP called the race just before 2 a.m. Nov. 4. He named his priorities as 'kids, taxes, agriculture and values' and gave no further policy detail, so the two proposals are general. MyNorthwest/AP story read; no quotes.",
+   "searched": true
   },
   {
    "id": "house-sd-al",
@@ -1243,14 +1307,16 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "video",
+    "url": "https://www.dakotanewsnow.com/2026/11/04/marty-jackley-wins-south-dakotas-us-house-race/",
+    "date": "2026-11-03",
+    "quote": "I plan to do that as our voice in Congress.",
+    "quote_source": "https://www.dakotanewsnow.com/2026/11/05/south-dakota-republicans-talk-working-with-democrats-after-midterm-blue-wave/"
    },
    "proposals": [],
-   "themes": [],
+   "themes": [
+    "cost"
+   ],
    "fit": "Republican hold of the open at-large seat; Jackley, the state attorney general, replaced Dusty Johnson, who lost the GOP primary for governor.",
    "firsts": [],
    "tier": 1,
@@ -1259,9 +1325,13 @@
    "sources": [
     "https://electionresults.sd.gov/resultsSW.aspx",
     "https://www.thegreenpapers.com/G26/SD",
-    "https://en.wikipedia.org/wiki/Marty_Jackley"
+    "https://en.wikipedia.org/wiki/Marty_Jackley",
+    "https://www.dakotanewsnow.com/2026/11/04/marty-jackley-wins-south-dakotas-us-house-race/",
+    "https://www.dakotanewsnow.com/2026/11/05/south-dakota-republicans-talk-working-with-democrats-after-midterm-blue-wave/",
+    "https://www.newsfromthestates.com/article/attorney-general-south-dakota-wins-election-us-house"
    ],
-   "notes": "South Dakota SOS results page read (all 671 precincts; page still labels results unofficial). Green Papers says certified 10 Nov 2026. Open seat: Johnson ran for governor and lost the GOP primary. No victory remarks or proposals found within the fetch budget; Wikipedia lists none."
+   "notes": "South Dakota SOS results page read (all 671 precincts; page still labels results unofficial). Green Papers says certified 10 Nov 2026. Open seat: Johnson ran for governor and lost the GOP primary. No victory remarks or proposals found within the fetch budget; Wikipedia lists none. Dec 21 pass: Dakota News Now has video of his remarks after the race was called (3 Nov 2026), no transcript. The quote, from a 4 Nov story, refers to working across the aisle with Democrats, drawing on his time chairing bipartisan attorneys-general groups; he named affordability of groceries, gas and health care as key issues. No specific bills or pledges reported; South Dakota Searchlight's election story quotes nothing from him.",
+   "searched": true
   },
   {
    "id": "senate-sd",
@@ -1286,14 +1356,33 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://www.dakotanewsnow.com/2026/11/05/south-dakota-republicans-talk-working-with-democrats-after-midterm-blue-wave/",
+    "date": "2026-11-04",
+    "quote": "We will work together with our Democratic colleagues",
+    "quote_source": "https://www.dakotanewsnow.com/2026/11/05/south-dakota-republicans-talk-working-with-democrats-after-midterm-blue-wave/"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the NIST Nest of AI Expertise Act with Sen. Mark Warner (D-Va.), which would expand public and private sector collaboration on artificial intelligence (Dec. 15, 2026).",
+     "source": "https://www.rounds.senate.gov/newsroom/press-releases"
+    },
+    {
+     "text": "Introduced the Artificial Intelligence Security and Threat Information Sharing Act with Sen. Tina Smith (D-Minn.) to strengthen the security of American AI technology (Dec. 11, 2026).",
+     "source": "https://www.rounds.senate.gov/newsroom/press-releases"
+    },
+    {
+     "text": "Sponsored the RANCH Act with Sen. Amy Klobuchar (D-Minn.), which aims to help rebuild the U.S. cattle herd.",
+     "source": "https://www.rounds.senate.gov/newsroom/press-releases"
+    },
+    {
+     "text": "Sponsored the Robotics Supply Chain Improvement Act with Sen. John Hickenlooper (D-Colo.) to boost U.S. robotics manufacturing.",
+     "source": "https://www.rounds.senate.gov/newsroom/press-releases"
+    }
+   ],
+   "themes": [
+    "tech"
+   ],
    "fit": "Republican hold; Rounds won a third term by about 21 points over an independent, with no Democrat on the ballot.",
    "firsts": [],
    "tier": 1,
@@ -1302,9 +1391,12 @@
    "sources": [
     "https://electionresults.sd.gov/resultsSW.aspx",
     "https://www.thegreenpapers.com/G26/SD",
-    "https://www.dakotanewsnow.com/2026/11/04/mike-rounds-wins-re-election-us-senate/"
+    "https://www.dakotanewsnow.com/2026/11/04/mike-rounds-wins-re-election-us-senate/",
+    "https://www.dakotanewsnow.com/2026/11/05/south-dakota-republicans-talk-working-with-democrats-after-midterm-blue-wave/",
+    "https://www.rounds.senate.gov/newsroom/press-releases"
    ],
-   "notes": "South Dakota SOS results page read (all 671 precincts; page still labels results unofficial). Green Papers says certified 10 Nov 2026. Dakota News Now report contains no quotes from Rounds. Bengs is listed by Green Papers as an independent who previously ran as a Democrat. Victory speech and proposals not found within the fetch budget."
+   "notes": "South Dakota SOS results page read (all 671 precincts; page still labels results unofficial). Green Papers says certified 10 Nov 2026. Dakota News Now report contains no quotes from Rounds. Bengs is listed by Green Papers as an independent who previously ran as a Democrat. Victory speech and proposals not found within the fetch budget. Dec 21 pass: Pass 3: Dakota News Now (Nov. 4, 2026, 6:45 p.m. CST) quotes Rounds the day after the election on working with Democrats under divided government; no formal victory speech text found. Proposals from his Senate press-release list (stored copy Dec. 16, 2026); several bill names are cut off on that page. Most of his recent bills are bipartisan and about AI and technology.",
+   "searched": true
   },
   {
    "id": "governor-sd",
@@ -1329,11 +1421,11 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "video",
+    "url": "https://www.dakotanewsnow.com/2026/11/04/larry-rhoden-elected-south-dakotas-governor/",
+    "date": "2026-11-03",
+    "quote": "I will leverage those relationships to continue to move South Dakota forward.",
+    "quote_source": "https://www.dakotanewsnow.com/2026/11/05/south-dakota-republicans-talk-working-with-democrats-after-midterm-blue-wave/"
    },
    "proposals": [],
    "themes": [
@@ -1348,9 +1440,12 @@
     "https://electionresults.sd.gov/resultsSW.aspx",
     "https://www.thegreenpapers.com/G26/SD",
     "https://www.newsfromthestates.com/node/436564",
-    "https://southdakotasearchlight.com/2026/11/03/republican-gov-larry-rhoden-wins-four-more-years-leading-south-dakota/"
+    "https://southdakotasearchlight.com/2026/11/03/republican-gov-larry-rhoden-wins-four-more-years-leading-south-dakota/",
+    "https://www.dakotanewsnow.com/2026/11/04/larry-rhoden-elected-south-dakotas-governor/",
+    "https://www.dakotanewsnow.com/2026/11/05/south-dakota-republicans-talk-working-with-democrats-after-midterm-blue-wave/"
    ],
-   "notes": "South Dakota SOS results page read (all 671 precincts; page still labels results unofficial). Green Papers says certified 10 Nov 2026. Rhoden became governor in January 2025 when Kristi Noem left; this was his first election to the office. Won a July 28 GOP primary runoff. Running mate Tony Venhuizen. South Dakota Searchlight quotes no election-night remarks. Its record items are past actions, not new proposals, so proposals are left empty. Searchlight notes he may run again in 2030 because his first two years came by succession."
+   "notes": "South Dakota SOS results page read (all 671 precincts; page still labels results unofficial). Green Papers says certified 10 Nov 2026. Rhoden became governor in January 2025 when Kristi Noem left; this was his first election to the office. Won a July 28 GOP primary runoff. Running mate Tony Venhuizen. South Dakota Searchlight quotes no election-night remarks. Its record items are past actions, not new proposals, so proposals are left empty. Searchlight notes he may run again in 2030 because his first two years came by succession. Dec 21 pass: Dakota News Now carries video of his election-night remarks to supporters in Rapid City (3 Nov 2026) but no transcript. The quote is from a Dakota News Now story dated 4 Nov 2026, where he said he would use his ties to the Trump administration and Agriculture Secretary Brooke Rollins for the state and that the new Congress would not change how he governs. No specific proposals stated; he is sworn in 5 Jan 2027.",
+   "searched": true
   },
   {
    "id": "house-nd-al",
@@ -1418,13 +1513,22 @@
    },
    "special_circumstances": "Green Papers says Tedford was sworn in Nov 30, 2026, the day Hern moved to the Senate; whether the Nov 3 vote also served as a special election for the rest of Hern's House term was not confirmed.",
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://www.news9.com/national-politics-oklahoma/the-newest-member-of-oklahomas-congressional-delegation-prepares-for-new-challenge",
+    "date": "2026-11-12",
+    "quote": "I think they've spoken, and we need to listen to them",
+    "quote_source": "https://www.news9.com/national-politics-oklahoma/the-newest-member-of-oklahomas-congressional-delegation-prepares-for-new-challenge"
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Ask for seats on the Energy and Commerce Committee and the Transportation and Infrastructure Committee.",
+     "source": "https://www.news9.com/national-politics-oklahoma/the-newest-member-of-oklahomas-congressional-delegation-prepares-for-new-challenge"
+    },
+    {
+     "text": "Review the Democratic majority's agenda for bills he can support, deciding 'regardless of who's offering the bill'.",
+     "source": "https://www.news9.com/national-politics-oklahoma/the-newest-member-of-oklahomas-congressional-delegation-prepares-for-new-challenge"
+    }
+   ],
    "themes": [],
    "fit": "Republican hold of the open Tulsa-area seat Hern left to run for Senate, by a closer margin (about 4.6 points) than the statewide races.",
    "firsts": [],
@@ -1433,9 +1537,11 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/OK",
-    "https://www.news9.com/oklahoma-politics/oklahoma-election-mazzei-narrow-victory-voter-turnout"
+    "https://www.news9.com/oklahoma-politics/oklahoma-election-mazzei-narrow-victory-voter-turnout",
+    "https://www.news9.com/national-politics-oklahoma/the-newest-member-of-oklahomas-congressional-delegation-prepares-for-new-challenge"
    ],
-   "notes": "Green Papers cites State Election Board returns certified circa 1 Dec 2026. Oklahoma Election Board results page did not list figures in a readable form. Open seat: Hern ran for Senate. Green Papers says Tedford was sworn in 30 Nov 2026. News 9 (Nov 4, unofficial) had 121,260 to 110,521. No victory remarks or proposals found within the fetch budget."
+   "notes": "Green Papers cites State Election Board returns certified circa 1 Dec 2026. Oklahoma Election Board results page did not list figures in a readable form. Open seat: Hern ran for Senate. Green Papers says Tedford was sworn in 30 Nov 2026. News 9 (Nov 4, unofficial) had 121,260 to 110,521. No victory remarks or proposals found within the fetch budget. Dec 21 pass: Pass 3: News 9 interview (Nov 12, 'The newest member of Oklahoma's congressional delegation prepares for new challenge') quotes him after the win; he said voters' frustration over cost of living should guide decisions and that he expected to be sworn in Nov 30, the same day Kevin Hern joins the Senate (a target date, not confirmed in the article).",
+   "searched": true
   },
   {
    "id": "house-ok-02",
@@ -1624,11 +1730,11 @@
    },
    "special_circumstances": "Wikipedia: under Oklahoma law this election also served as the special election for the rest of the term (Inhofe's former seat, held by appointee Alan Armstrong). Green Papers says Hern was sworn in Nov 30, 2026.",
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "written statement",
+    "url": "https://okcfox.com/news/local/kevin-hern-wins-us-senate-seat-vacated-by-markwayne-mullin",
+    "date": "2026-11-03",
+    "quote": "I'm ready to hit the ground running on day one as their Senator.",
+    "quote_source": "https://okcfox.com/news/local/kevin-hern-wins-us-senate-seat-vacated-by-markwayne-mullin"
    },
    "proposals": [],
    "themes": [],
@@ -1642,9 +1748,11 @@
     "https://www.270towin.com/2026-election-results-live/state/oklahoma/",
     "https://www.news9.com/oklahoma-politics/oklahoma-election-mazzei-narrow-victory-voter-turnout",
     "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Oklahoma",
-    "https://en.wikipedia.org/wiki/Kevin_Hern"
+    "https://en.wikipedia.org/wiki/Kevin_Hern",
+    "https://okcfox.com/news/local/kevin-hern-wins-us-senate-seat-vacated-by-markwayne-mullin"
    ],
-   "notes": "Green Papers cites State Election Board returns certified circa 1 Dec 2026. Oklahoma Election Board results page did not list figures in a readable form. Per Green Papers: Mullin confirmed as Homeland Security Secretary 23 Mar 2026; Gov. Stitt appointed Alan Armstrong 24 Mar; Armstrong did not run; Hern sworn into the Senate 30 Nov 2026. Trump endorsed Hern in March 2026. Wikipedia lists no specific proposals and no victory remarks; none found within the fetch budget. No separate senate-ok-special record is written because the regular and special terms were filled by the same election per Wikipedia; whether they were separate ballot lines is not stated."
+   "notes": "Green Papers cites State Election Board returns certified circa 1 Dec 2026. Oklahoma Election Board results page did not list figures in a readable form. Per Green Papers: Mullin confirmed as Homeland Security Secretary 23 Mar 2026; Gov. Stitt appointed Alan Armstrong 24 Mar; Armstrong did not run; Hern sworn into the Senate 30 Nov 2026. Trump endorsed Hern in March 2026. Wikipedia lists no specific proposals and no victory remarks; none found within the fetch budget. No separate senate-ok-special record is written because the regular and special terms were filled by the same election per Wikipedia; whether they were separate ballot lines is not stated. Dec 21 pass: OKC Fox 25 (Nov. 3) carries his statement after the AP call: work with President Trump and Senate colleagues to lower costs, expand energy production and support police and the military. These are general aims, not specific proposals.",
+   "searched": true
   },
   {
    "id": "governor-ok",
