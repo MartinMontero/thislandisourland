@@ -964,8 +964,19 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Sponsored a bipartisan bill to strengthen background checks for police officers, which her office reports has been signed into law.",
+     "source": "https://ross.house.gov/"
+    },
+    {
+     "text": "Is pressing for a bill that would let independent musicians negotiate collectively with AI companies and streaming services, according to a news item her office posted.",
+     "source": "https://ross.house.gov/"
+    }
+   ],
+   "themes": [
+    "tech"
+   ],
    "fit": "North Carolina's delegation moved from 10 R, 4 D to 11 D, 3 R (NC Newsline count) under the map the General Assembly redrew in October 2025.",
    "firsts": [],
    "tier": 2,
@@ -975,9 +986,11 @@
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_North_Carolina",
     "https://ncnewsline.com/2026/11/10/meet-north-carolinas-us-house-members-for-the-120th-congress/",
     "https://abc11.com/post/vote-2026-nc-midterm-election-results-certified-unanimously-state-board-elections/20075312/",
-    "https://www.wect.com/2026/11/24/north-carolina-state-board-certifies-midterm-results-with-2-races-still-under-recount/?outputType=amp"
+    "https://www.wect.com/2026/11/24/north-carolina-state-board-certifies-midterm-results-with-2-races-still-under-recount/?outputType=amp",
+    "https://ross.house.gov/"
    ],
-   "notes": "The NC State Board of Elections unanimously certified the 2026 results on Nov. 24, 2026 (ABC11, WECT). Vote figures are from Wikipedia and match the unofficial margins NC Newsline reported on Nov. 10; the official canvass detail (er.ncsbe.gov) could not be read from this environment, so final certified totals may differ slightly."
+   "notes": "The NC State Board of Elections unanimously certified the 2026 results on Nov. 24, 2026 (ABC11, WECT). Vote figures are from Wikipedia and match the unofficial margins NC Newsline reported on Nov. 10; the official canvass detail (er.ncsbe.gov) could not be read from this environment, so final certified totals may differ slightly. Dec 21 pass: No victory statement found. Her House home page (stored copy Dec. 15, 2026) shows no re-election statement; it lists her appointment to incoming Majority Whip Pete Aguilar's whip team for the 120th Congress and a shadow hearing on North Carolina election security. Her press-release list and individual release pages failed to load (site error), so bill names and numbers could not be confirmed; proposals rest on headlines on her home page.",
+   "searched": true
   },
   {
    "id": "house-nc-03",
@@ -1326,11 +1339,22 @@
    },
    "proposals": [
     {
-     "text": "NC Newsline lists his platform as cutting federal spending and rooting out waste, fraud and abuse.",
-     "source": "https://ncnewsline.com/2026/11/10/meet-north-carolinas-us-house-members-for-the-120th-congress/"
+     "text": "Introduced a bill with Rep. Smith in December 2026 to expand educational opportunities for homeschool students.",
+     "source": "https://markharris.house.gov/"
+    },
+    {
+     "text": "Opposes extending FISA surveillance authority unless a warrant requirement is added.",
+     "source": "https://markharris.house.gov/"
+    },
+    {
+     "text": "Said in his campaign that he has worked on the Farm Bill and on stronger crop insurance for farmers, and pledged to keep cutting unnecessary regulations.",
+     "source": "https://www.axios.com/local/charlotte/2026/10/28/mark-harris-candidate-8th-district-congress"
     }
    ],
-   "themes": [],
+   "themes": [
+    "schools",
+    "tech"
+   ],
    "fit": "Republican first-term incumbent held by 5,179 votes (1.77 points).",
    "firsts": [],
    "tier": 2,
@@ -1340,9 +1364,13 @@
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_North_Carolina",
     "https://ncnewsline.com/2026/11/10/meet-north-carolinas-us-house-members-for-the-120th-congress/",
     "https://abc11.com/post/vote-2026-nc-midterm-election-results-certified-unanimously-state-board-elections/20075312/",
-    "https://www.wect.com/2026/11/24/north-carolina-state-board-certifies-midterm-results-with-2-races-still-under-recount/?outputType=amp"
+    "https://www.wect.com/2026/11/24/north-carolina-state-board-certifies-midterm-results-with-2-races-still-under-recount/?outputType=amp",
+    "https://www.wfae.org/politics/2026-11-03/adams-coasts-to-reelection-democratic-challenger-ager-flips-u-s-house-seat-in-western-n-c",
+    "https://www.axios.com/local/charlotte/2026/10/28/mark-harris-candidate-8th-district-congress",
+    "https://markharris.house.gov/"
    ],
-   "notes": "The NC State Board of Elections unanimously certified the 2026 results on Nov. 24, 2026 (ABC11, WECT). Vote figures are from Wikipedia and match the unofficial margins NC Newsline reported on Nov. 10; the official canvass detail (er.ncsbe.gov) could not be read from this environment, so final certified totals may differ slightly."
+   "notes": "The NC State Board of Elections unanimously certified the 2026 results on Nov. 24, 2026 (ABC11, WECT). Vote figures are from Wikipedia and match the unofficial margins NC Newsline reported on Nov. 10; the official canvass detail (er.ncsbe.gov) could not be read from this environment, so final certified totals may differ slightly. Dec 21 pass: One North Carolina search. WFAE (Nov 3, 2026, 9:21 p.m.) reports him leading Democrat Colby Watson 50.39% to 48.62% with almost all precincts in, with no quote from him; NC Newsline (Nov 10) has no quotes. His House home page (stored copy Dec 20, 2026) has no re-election statement. The homeschool bill release does not say what the bill would do. Campaign pledges are from Axios Charlotte (Oct 28, 2026), before the election. Existing NC Newsline proposal can stay. Victory statement: searched, none found.",
+   "searched": true
   },
   {
    "id": "house-nc-09",
@@ -1826,7 +1854,12 @@
     "quote": "I've always had faith in the voters.",
     "quote_source": "https://scdailygazette.com/2026/11/10/rep-joe-wilson-heads-to-recount-against-25-year-old-first-time-candidate/"
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Introduced, with Democrat Jim Costa, the Albanian People Support Act (Dec. 17, 2026), aimed at helping restore the rule of law in Albania and countering organized crime and drug-trafficking influence in its government.",
+     "source": "https://joewilson.house.gov/media/press-releases/wilson-and-costa-introduce-albanian-people-support-act"
+    }
+   ],
    "themes": [],
    "fit": "A long-serving Republican who won by more than 20 points in the last midterm held on by under one point against a 25-year-old first-time candidate.",
    "firsts": [],
@@ -1836,9 +1869,12 @@
    "sources": [
     "https://scdailygazette.com/2026/11/10/rep-joe-wilson-heads-to-recount-against-25-year-old-first-time-candidate/",
     "https://abcnews4.com/news/local/williamsburg-county/south-carolina-voters-set-to-decide-senate-governor-and-statewide-races-on-election-day",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_South_Carolina"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_South_Carolina",
+    "https://joewilson.house.gov/media/press-releases",
+    "https://joewilson.house.gov/media/press-releases/wilson-statement-his-future-public-service"
    ],
-   "notes": "SC State Election Commission certified statewide results (ABC News 4, Nov. 16, 2026; SC Daily Gazette says certification was Wednesday, Nov. 11). The official results site (enr-scvotes.org) could not be read; district vote totals not obtained. Winner per AP as reported by ABC News 4; nominees per Wikipedia."
+   "notes": "SC State Election Commission certified statewide results (ABC News 4, Nov. 16, 2026; SC Daily Gazette says certification was Wednesday, Nov. 11). The official results site (enr-scvotes.org) could not be read; district vote totals not obtained. Winner per AP as reported by ABC News 4; nominees per Wikipedia. Dec 21 pass: Existing election-period quote kept. His House press releases (Oct. 26 to Dec. 18, 2026) carry no other re-election statement. On Dec. 18, 2026 he announced that the upcoming term will be his final one and that he will step down when it ends in January 2029 (his words, per his release: \"the upcoming term will be my final one\"). One bill found.",
+   "searched": true
   },
   {
    "id": "house-sc-03",
@@ -1869,8 +1905,19 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced three bills (Oct. 2026) to keep Chinese dual-use technology in cellular modules, advanced robotics and biotechnology out of U.S. defense systems; names and numbers not given.",
+     "source": "https://sheribiggs.house.gov/media/press-releases/congresswoman-sheri-biggs-fights-keep-chinese-technology-out-americas-defense"
+    },
+    {
+     "text": "Sponsored the Improving Travel for Military Members Act, which would create dedicated TSA screening lanes for active-duty service members and their families; it cleared House Homeland Security Committee markup.",
+     "source": "https://sheribiggs.house.gov/media/press-releases/congresswoman-sheri-biggs-improving-travel-military-members-act-passes-house"
+    }
+   ],
+   "themes": [
+    "tech"
+   ],
    "fit": "South Carolina's delegation went from 6 R, 1 D to 5 R, 2 D, with the 1st District the only flip.",
    "firsts": [],
    "tier": 2,
@@ -1879,9 +1926,11 @@
    "sources": [
     "https://abcnews4.com/news/local/williamsburg-county/south-carolina-voters-set-to-decide-senate-governor-and-statewide-races-on-election-day",
     "https://abcnews4.com/news/local/2026-11-16-south-carolina-certifies-2026-election-results-with-more-than-2-million-votes-cast-early-voting",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_South_Carolina"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_South_Carolina",
+    "https://sheribiggs.house.gov/"
    ],
-   "notes": "SC State Election Commission certified statewide results (ABC News 4, Nov. 16, 2026; SC Daily Gazette says certification was Wednesday, Nov. 11). The official results site (enr-scvotes.org) could not be read; district vote totals not obtained. Winner per AP as reported by ABC News 4; nominees per Wikipedia."
+   "notes": "SC State Election Commission certified statewide results (ABC News 4, Nov. 16, 2026; SC Daily Gazette says certification was Wednesday, Nov. 11). The official results site (enr-scvotes.org) could not be read; district vote totals not obtained. Winner per AP as reported by ABC News 4; nominees per Wikipedia. Dec 21 pass: No victory statement found: her House home page (stored copy Dec. 7, 2026; latest release Nov. 2) shows no re-election statement. Proposals from home-page release summaries; the military travel bill's release headline says it passed the House while its text describes committee markup, so its stage is unclear.",
+   "searched": true
   },
   {
    "id": "house-sc-04",
@@ -2027,8 +2076,20 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the Working Families Living Wage Act with Reps. Troy Carter and Bennie Thompson on Dec 9, 2026, which would raise the federal minimum wage to $25 an hour over two years.",
+     "source": "https://clyburn.house.gov/"
+    },
+    {
+     "text": "His House site links a video about reintroducing his 'Charleston Loophole' bill; the bill's text and number are not shown there.",
+     "source": "https://clyburn.house.gov/"
+    }
+   ],
+   "themes": [
+    "cost",
+    "left"
+   ],
    "fit": "Safe Democratic hold.",
    "firsts": [],
    "tier": 2,
@@ -2037,9 +2098,13 @@
    "sources": [
     "https://abcnews4.com/news/local/williamsburg-county/south-carolina-voters-set-to-decide-senate-governor-and-statewide-races-on-election-day",
     "https://abcnews4.com/news/local/2026-11-16-south-carolina-certifies-2026-election-results-with-more-than-2-million-votes-cast-early-voting",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_South_Carolina"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_South_Carolina",
+    "https://www.wtoc.com/2026/11/04/rep-jim-clyburn-wins-18th-term-us-house/",
+    "https://abcnews4.com/news/local/james-clyburn-wins-re-election-in-south-carolinas-6th-congressional-district-wciv-abc-news-4-jim-clyburn-south-carolina-house-of-representatives-election-day-election-results-sc-06",
+    "https://clyburn.house.gov/"
    ],
-   "notes": "SC State Election Commission certified statewide results (ABC News 4, Nov. 16, 2026; SC Daily Gazette says certification was Wednesday, Nov. 11). The official results site (enr-scvotes.org) could not be read; district vote totals not obtained. AP called the race at 8:37 p.m. on Nov. 3 (ABC News 4). Clyburn is now one of two Democrats in the delegation."
+   "notes": "SC State Election Commission certified statewide results (ABC News 4, Nov. 16, 2026; SC Daily Gazette says certification was Wednesday, Nov. 11). The official results site (enr-scvotes.org) could not be read; district vote totals not obtained. AP called the race at 8:37 p.m. on Nov. 3 (ABC News 4). Clyburn is now one of two Democrats in the delegation. Dec 21 pass: One South Carolina search. WTOC (Nov 3, 2026, 8:40 p.m.) and ABC News 4 (Nov 3, updated 9:10 p.m.) report his 18th-term win over Republican John Peterson with no quote from him and no vote totals. His House home page (stored copy Dec 14, 2026) has no re-election statement. The 'Charleston Loophole' description (closing the background-check gap) is a common label; the page itself does not describe the bill, so check before publishing. Victory statement: searched, none found.",
+   "searched": true
   },
   {
    "id": "house-sc-07",

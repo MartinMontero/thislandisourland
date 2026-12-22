@@ -544,8 +544,20 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the Allergy & Asthma Patient Protection Act (Nov. 17, 2026), which would require private health plans to cover allergy and asthma diagnostic testing without arbitrary limits and to pay for every medically necessary phase of allergy-shot treatment they cover.",
+     "source": "https://onder.house.gov/media/press-releases/rep-onder-introduces-allergy-asthma-patient-protection-act"
+    },
+    {
+     "text": "Reintroduced, with Democrat Eugene Vindman, the bipartisan Student Loan Disclosure Transparency Act of 2026, aimed at making federal student loan disclosures clearer to borrowers.",
+     "source": "https://onder.house.gov/media/press-releases/reps-onder-and-vindman-reintroduce-student-loan-disclosure-transparency-act"
+    }
+   ],
+   "themes": [
+    "cost",
+    "health"
+   ],
    "fit": "Incumbent party held the seat.",
    "firsts": [],
    "tier": 2,
@@ -554,9 +566,11 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/MO",
     "https://www.newstribune.com/news/2026/nov/03/nov-3-election-results-missouri-state-federal-and-circuit-court-offices/",
-    "https://news.ballotpedia.org/2026/09/28/supreme-court-rules-missouri-must-use-old-maps-for-nov-3-elections-not-maps-used-in-congressional-primaries/"
+    "https://news.ballotpedia.org/2026/09/28/supreme-court-rules-missouri-must-use-old-maps-for-nov-3-elections-not-maps-used-in-congressional-primaries/",
+    "https://onder.house.gov/media/press-releases"
    ],
-   "notes": "Missouri SOS certified 4 Dec 2026 per Green Papers; News Tribune election-night/SOS feed shows slightly lower, earlier totals. Missouri SOS results page not read directly. Map: the U.S. Supreme Court ruled Sept 25, 2026 that Missouri must use its 2022 districts for the Nov 3 general election, not the 2025 mid-decade map used in the Aug 4 primaries (Ballotpedia News). Missouri Independent reports the GOP effort to redraw the 5th District to flip it was defeated; referendum vote totals not read. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches."
+   "notes": "Missouri SOS certified 4 Dec 2026 per Green Papers; News Tribune election-night/SOS feed shows slightly lower, earlier totals. Missouri SOS results page not read directly. Map: the U.S. Supreme Court ruled Sept 25, 2026 that Missouri must use its 2022 districts for the Nov 3 general election, not the 2025 mid-decade map used in the Aug 4 primaries (Ballotpedia News). Missouri Independent reports the GOP effort to redraw the 5th District to flip it was defeated; referendum vote totals not read. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches. Dec 21 pass: No victory statement found: his House press releases (stored copy dated Nov. 24, 2026; items Sept. 17 to Nov. 20) carry no re-election statement. Student loan bill detail is from the release title and listing only.",
+   "searched": true
   },
   {
    "id": "house-mo-04",
@@ -762,8 +776,24 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the Great American Healthcare Act, which he says would expand access to care and lower costs, paid for by redirecting a Federal Reserve payment stream estimated at over $1 trillion over ten years.",
+     "source": "https://burlison.house.gov/"
+    },
+    {
+     "text": "Introduced a bill with Rep. Thomas Massie to bar federal money from buying, installing or running automated license plate readers and biometric surveillance cameras.",
+     "source": "https://burlison.house.gov/"
+    },
+    {
+     "text": "Named UAP whistleblower Jake Barber a senior adviser in November 2026 as part of his push for disclosure of government records on unidentified anomalous phenomena.",
+     "source": "https://burlison.house.gov/"
+    }
+   ],
+   "themes": [
+    "health",
+    "tech"
+   ],
    "fit": "Incumbent party held the seat.",
    "firsts": [],
    "tier": 2,
@@ -772,9 +802,12 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/MO",
     "https://www.newstribune.com/news/2026/nov/03/nov-3-election-results-missouri-state-federal-and-circuit-court-offices/",
-    "https://news.ballotpedia.org/2026/09/28/supreme-court-rules-missouri-must-use-old-maps-for-nov-3-elections-not-maps-used-in-congressional-primaries/"
+    "https://news.ballotpedia.org/2026/09/28/supreme-court-rules-missouri-must-use-old-maps-for-nov-3-elections-not-maps-used-in-congressional-primaries/",
+    "https://www.ky3.com/2026/11/04/ap-call-republican-eric-burlison-wins-reelection-us-house-missouris-7th-congressional-district/",
+    "https://burlison.house.gov/"
    ],
-   "notes": "Missouri SOS certified 4 Dec 2026 per Green Papers; News Tribune election-night/SOS feed shows slightly lower, earlier totals. Missouri SOS results page not read directly. Map: the U.S. Supreme Court ruled Sept 25, 2026 that Missouri must use its 2022 districts for the Nov 3 general election, not the 2025 mid-decade map used in the Aug 4 primaries (Ballotpedia News). Missouri Independent reports the GOP effort to redraw the 5th District to flip it was defeated; referendum vote totals not read. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches."
+   "notes": "Missouri SOS certified 4 Dec 2026 per Green Papers; News Tribune election-night/SOS feed shows slightly lower, earlier totals. Missouri SOS results page not read directly. Map: the U.S. Supreme Court ruled Sept 25, 2026 that Missouri must use its 2022 districts for the Nov 3 general election, not the 2025 mid-decade map used in the Aug 4 primaries (Ballotpedia News). Missouri Independent reports the GOP effort to redraw the 5th District to flip it was defeated; referendum vote totals not read. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches. Dec 21 pass: One Missouri search. KY3's AP-call story (Nov 3, 2026, 9:55 p.m. CST) has no quote from him. His House home page (stored copy Dec 15, 2026) has no re-election statement; proposals come from releases there (bill numbers not given; the healthcare and surveillance-camera releases are undated). Victory statement: searched, none found.",
+   "searched": true
   },
   {
    "id": "house-mo-08",
@@ -1626,8 +1659,15 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced, with Democrat Brittany Pettersen, the bipartisan Protect Infant Formula from Contamination Act (Dec. 2, 2026), aimed at tightening infant formula safety standards and improving contamination reporting.",
+     "source": "https://fedorchak.house.gov/media/press-releases/fedorchak-pettersen-introduce-bipartisan-bill-protect-infant-formula"
+    }
+   ],
+   "themes": [
+    "health"
+   ],
    "fit": "Incumbent party held the seat.",
    "firsts": [],
    "tier": 2,
@@ -1636,9 +1676,11 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/ND",
     "https://www.valleynewslive.com/2026/11/18/north-dakota-canvassing-board-certifies-2026-election-results-one-house-race-qualifies-recount/",
-    "https://www.valleynewslive.com/2026/11/04/rep-julie-fedorchak-reelected-us-house/"
+    "https://www.valleynewslive.com/2026/11/04/rep-julie-fedorchak-reelected-us-house/",
+    "https://fedorchak.house.gov/media/press-releases"
    ],
-   "notes": "ND State Canvassing Board certified results Nov 18, 2026 (Valley News Live). North Dakota had no U.S. Senate or governor race in 2026 (Green Papers). The recount-eligible race was a state House seat (District 41), not this one. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches."
+   "notes": "ND State Canvassing Board certified results Nov 18, 2026 (Valley News Live). North Dakota had no U.S. Senate or governor race in 2026 (Green Papers). The recount-eligible race was a state House seat (District 41), not this one. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches. Dec 21 pass: No victory statement found: Valley News Live (Nov. 3, 2026) reports her win with no words from her, and her House press releases (Oct. 20 to Dec. 3, 2026) carry no re-election statement. One bill found; detail is from the release listing excerpt. She also backed the permitting package signed Dec. 3, 2026, which she did not sponsor.",
+   "searched": true
   },
   {
    "id": "house-ok-01",
@@ -1730,9 +1772,11 @@
    "profiled_on_site": false,
    "verification": "reported",
    "sources": [
-    "https://www.thegreenpapers.com/G26/OK"
+    "https://www.thegreenpapers.com/G26/OK",
+    "https://brecheen.house.gov/"
    ],
-   "notes": "Green Papers cites State Election Board returns certified circa 1 Dec 2026. Oklahoma Election Board results page did not list figures in a readable form. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches."
+   "notes": "Green Papers cites State Election Board returns certified circa 1 Dec 2026. Oklahoma Election Board results page did not list figures in a readable form. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches. Dec 21 pass: No victory statement or specific proposals found. His House home page (stored copy Dec. 20, 2026) lists only vote explanations from Dec. 2026 (against FISA, the NDAA, an NIL bill and the Senate farm bill; for permitting reform), a Nov. 18 service academy item and an Aug. 24 town hall schedule; none names a bill he sponsored. His press-release list failed to load (site error).",
+   "searched": true
   },
   {
    "id": "house-ok-03",
@@ -1763,7 +1807,12 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Sponsors the Retirement Fairness for Charities and Educational Institutions Act, on retirement plans for public charities and educational institutions, and urged colleagues to back it on Nov. 11, 2026.",
+     "source": "https://lucas.house.gov/"
+    }
+   ],
    "themes": [],
    "fit": "Incumbent party held the seat.",
    "firsts": [],
@@ -1771,9 +1820,11 @@
    "profiled_on_site": false,
    "verification": "reported",
    "sources": [
-    "https://www.thegreenpapers.com/G26/OK"
+    "https://www.thegreenpapers.com/G26/OK",
+    "https://lucas.house.gov/"
    ],
-   "notes": "Green Papers cites State Election Board returns certified circa 1 Dec 2026. Oklahoma Election Board results page did not list figures in a readable form. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches."
+   "notes": "Green Papers cites State Election Board returns certified circa 1 Dec 2026. Oklahoma Election Board results page did not list figures in a readable form. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches. Dec 21 pass: No victory statement found: his House home page (stored copy Nov. 30, 2026) shows no re-election statement; his press-release list failed to load (site error). The one bill is described only in a truncated home-page summary, with no number or date.",
+   "searched": true
   },
   {
    "id": "house-ok-04",
@@ -1859,17 +1910,32 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Is an original cosponsor of the Major Richard Star Act, passed by the House in November 2026, which would let veterans with combat-related disabilities receive full retirement pay alongside disability compensation.",
+     "source": "https://bice.house.gov/"
+    },
+    {
+     "text": "Backs the Bipartisan American Affordability and Jobs Act, a permitting overhaul she presents as a way to lower costs.",
+     "source": "https://bice.house.gov/"
+    }
+   ],
+   "themes": [
+    "cost"
+   ],
    "fit": "Republican hold by 1.3 points (3,336 votes), the closest House race in Oklahoma.",
    "firsts": [],
    "tier": 2,
    "profiled_on_site": false,
    "verification": "reported",
    "sources": [
-    "https://www.thegreenpapers.com/G26/OK"
+    "https://www.thegreenpapers.com/G26/OK",
+    "https://okcfox.com/news/local/republican-josh-brecheen-wins-reelection-to-oks-2nd-congressional-district",
+    "https://www.news9.com/oklahoma-city-news/5-things-to-know-oklahoma-midterm-election-results",
+    "https://bice.house.gov/"
    ],
-   "notes": "Green Papers cites State Election Board returns certified circa 1 Dec 2026. Oklahoma Election Board results page did not list figures in a readable form. Margin 3,336 votes; won with a plurality under 50%. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches."
+   "notes": "Green Papers cites State Election Board returns certified circa 1 Dec 2026. Oklahoma Election Board results page did not list figures in a readable form. Margin 3,336 votes; won with a plurality under 50%. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches. Dec 21 pass: One Oklahoma search. OKC Fox 25 (Nov 3, 2026, updated 10:20 p.m.) says she pulled ahead late to win 49% to Democrat Jena Nelson's 48%; News 9 (Nov 4) says she 'narrowly edged out' Nelson. Neither quotes her. Her House home page (stored copy Dec 13, 2026) has no re-election statement and names no bill she led. Victory statement: searched, none found.",
+   "searched": true
   },
   {
    "id": "senate-ok",

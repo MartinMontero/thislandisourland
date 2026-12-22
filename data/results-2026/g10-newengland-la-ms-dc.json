@@ -290,24 +290,50 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://www.wbur.org/news/2026/11/04/katherine-clark-congress-democrat-election",
+    "date": "2026-11-04",
+    "quote": "I'm so grateful that my district has sent me back to Congress",
+    "quote_source": "https://www.wbur.org/news/2026/11/04/katherine-clark-congress-democrat-election"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Said the first goal of the new Democratic majority is to restore Republican cuts to Medicaid, Medicare, veterans' benefits and food programs.",
+     "source": "https://www.wbur.org/news/2026/11/04/katherine-clark-congress-democrat-election"
+    },
+    {
+     "text": "Said House Democrats will examine whether the president, his family and administration officials have profited personally at taxpayers' expense.",
+     "source": "https://www.wbur.org/news/2026/11/04/katherine-clark-congress-democrat-election"
+    },
+    {
+     "text": "Joined Democratic Leader Hakeem Jeffries in offering an amendment to the Republican budget bill to extend Affordable Care Act tax credits for three years and prevent premium increases.",
+     "source": "https://katherineclark.house.gov/"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "cost",
+    "health"
+   ],
    "fit": "Safe Democratic seat held by the incumbent; all nine Massachusetts seats stayed Democratic.",
-   "firsts": [],
+   "firsts": [
+    {
+     "text": "Set to become the first woman to serve as House majority leader (as reported by WBUR and in a Tufts Daily headline listed on her House site).",
+     "source": "https://www.wbur.org/news/2026/11/04/katherine-clark-congress-democrat-election"
+    }
+   ],
    "tier": 2,
    "profiled_on_site": false,
    "verification": "reported",
    "sources": [
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Massachusetts",
-    "https://www.foxnews.com/elections/2026/midterm-results/state/massachusetts"
+    "https://www.foxnews.com/elections/2026/midterm-results/state/massachusetts",
+    "https://www.wbur.org/news/2026/11/04/katherine-clark-congress-democrat-election",
+    "https://www.opb.org/article/2026/11/19/katherine-clark-stresses-unity-among-house-democrats/",
+    "https://katherineclark.house.gov/"
    ],
-   "notes": "Figures from the Wikipedia results table (stored copy retrieved 2026-12-14); the page does not say whether they are certified. The AP call for this seat is confirmed on the Fox News/AP results page. Official Massachusetts results (electionstats.state.ma.us) could not be read in this session. No opponent on the ballot; write-ins took 5,309 votes (2.22%). The page did not give Clark's own vote count in what was read. Clark won the Democratic primary with 73.6% over Jonathan Paz (19.7%) and Tarik Samman (6.6%)."
+   "notes": "Figures from the Wikipedia results table (stored copy retrieved 2026-12-14); the page does not say whether they are certified. The AP call for this seat is confirmed on the Fox News/AP results page. Official Massachusetts results (electionstats.state.ma.us) could not be read in this session. No opponent on the ballot; write-ins took 5,309 votes (2.22%). The page did not give Clark's own vote count in what was read. Clark won the Democratic primary with 73.6% over Jonathan Paz (19.7%) and Tarik Samman (6.6%). Dec 21 pass: Post-election remarks from her WBUR Morning Edition interview on Nov 4, 2026 (stored copy Dec 10); quote is an exact excerpt of a longer sentence. She also called impeachment 'a tool on the table' but made no commitment. NPR/OPB (Nov 19) piece on caucus unity names no specific bills. Her House home page shows no November 2026 election release; the ACA amendment item there is undated.",
+   "searched": true
   },
   {
    "id": "house-ma-07",
@@ -785,8 +811,24 @@
     "quote": "we will fight to root out the corruption in Washington",
     "quote_source": "https://bostonglobe.com/2026/11/03/metro/ri-election-representatives-amo-magaziner-senator-reed-whitehouse"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Sponsors a bipartisan bill to ban members of Congress from trading stocks, and in December 2026 pointed to polling that this is Americans' top priority for Congress.",
+     "source": "https://magaziner.house.gov/"
+    },
+    {
+     "text": "Co-led with Rep. Jen Kiggans the American Battlefield Protection Program Amendments Act, which passed the Senate in December 2026 and went to the President.",
+     "source": "https://magaziner.house.gov/"
+    },
+    {
+     "text": "Reintroduced a bill to crack down on wage theft.",
+     "source": "https://magaziner.house.gov/"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "cost"
+   ],
    "fit": "Democratic incumbent held a seat Republicans contested.",
    "firsts": [],
    "tier": 2,
@@ -794,9 +836,11 @@
    "verification": "reported",
    "sources": [
     "https://bostonglobe.com/2026/11/03/metro/ri-election-representatives-amo-magaziner-senator-reed-whitehouse",
-    "https://www.foxnews.com/elections/2026/midterm-results/state/rhode-island"
+    "https://www.foxnews.com/elections/2026/midterm-results/state/rhode-island",
+    "https://magaziner.house.gov/"
    ],
-   "notes": "AP called the race at 8:36 p.m. (Fox News results page), which showed no vote totals for this seat; totals not obtained. Boston Globe says Magaziner 'beat back a challenge'. He also said Democrats would lower costs and restore health care access (paraphrase)."
+   "notes": "AP called the race at 8:36 p.m. (Fox News results page), which showed no vote totals for this seat; totals not obtained. Boston Globe says Magaziner 'beat back a challenge'. He also said Democrats would lower costs and restore health care access (paraphrase). Dec 21 pass: Existing Boston Globe quote kept. Proposals from his House home page (stored copy Dec 17, 2026); the stock-ban bill was introduced in September 2025 per an NPR item linked there, and the wage-theft item is undated. He also issued a Dec 11 statement on ICE failing to track misconduct complaints.",
+   "searched": true
   },
   {
    "id": "governor-ri",
@@ -1289,8 +1333,24 @@
     "quote": "Government is a trust, and I know whose trust it is.",
     "quote_source": "https://www.nhpr.org/live-updates/election-day-live-blog-newhampshire-voting-2026"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced a bipartisan bill in October 2026 to cut the federal delays that raise the cost of building a home, and continued the push with Rep. Mike Flood in November.",
+     "source": "https://goodlander.house.gov/media/press-releases"
+    },
+    {
+     "text": "Introduced a bill with Sen. Kirsten Gillibrand in November 2026 to expand research on how burn pit exposure affects women and men differently.",
+     "source": "https://goodlander.house.gov/media/press-releases"
+    },
+    {
+     "text": "Won House passage in December 2026 of health care measures she backed on price transparency, less insurance paperwork and support for rural care.",
+     "source": "https://goodlander.house.gov/media/press-releases"
+    }
+   ],
+   "themes": [
+    "cost",
+    "health"
+   ],
    "fit": "Democratic incumbent won a 2024 rematch; AP called it at 11:05 p.m.",
    "firsts": [],
    "tier": 2,
@@ -1298,9 +1358,11 @@
    "verification": "reported",
    "sources": [
     "https://www.bostonglobe.com/2026/11/03/metro/nh-2026-election-goodlander-tang-williams-cd2/",
-    "https://www.nhpr.org/live-updates/election-day-live-blog-newhampshire-voting-2026"
+    "https://www.nhpr.org/live-updates/election-day-live-blog-newhampshire-voting-2026",
+    "https://goodlander.house.gov/media/press-releases"
    ],
-   "notes": "Vote totals not obtained; the Fox News/AP results page showed only the 11:05 p.m. call. Independent Robbie Mahrou also ran. Stated priorities not found in what was read."
+   "notes": "Vote totals not obtained; the Fox News/AP results page showed only the 11:05 p.m. call. Independent Robbie Mahrou also ran. Stated priorities not found in what was read. Dec 21 pass: Existing NHPR quote kept (election-night gathering in Concord, Nov 3, 2026, 11:17 p.m. post); NHPR also quotes 'whether you voted for me or not, I will work for you.' No specific plans were named that night. Proposals are from her House press-release list (page 1 of 25, Oct 9 to Dec 16, 2026); only titles are shown, so bill names and details were not read.",
+   "searched": true
   },
   {
    "id": "governor-vt",
@@ -1898,9 +1960,11 @@
    "verification": "reported",
    "sources": [
     "https://www.foxnews.com/elections/2026/midterm-results/state/mississippi",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Mississippi"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Mississippi",
+    "https://trentkelly.house.gov/news/documentsingle.aspx?DocumentID=9494"
    ],
-   "notes": "AP figures at 100% reporting on the Fox News results page; not certified. Johnny Baucom (other) 3,390 (1.39%). Victory statement and priorities: not searched (budget)."
+   "notes": "AP figures at 100% reporting on the Fox News results page; not certified. Johnny Baucom (other) 3,390 (1.39%). Victory statement and priorities: not searched (budget). Dec 21 pass: No victory statement or specific proposals found. Checked his House home page, press-release list (2026 items through Aug. 4, plus a Dec. 8 release) and Sponsored Legislation page (shows only 117th Congress bills). The Dec. 8, 2026 release says House Republicans chose him as Ranking Member of the House Armed Services Committee for the 120th Congress; it names priorities only in general terms (national defense, resources for servicemembers) and does not mention the election.",
+   "searched": true
   },
   {
    "id": "house-ms-02",
@@ -2032,13 +2096,26 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://www.wlox.com/2026/11/08/rep-mike-ezell-says-he-will-seek-common-ground-republicans-move-house-minority/?outputType=amp",
+    "date": "2026-11-08",
+    "quote": "I'll show up, I'll be there, first one in my chair, going to work.",
+    "quote_source": "https://www.wlox.com/2026/11/08/rep-mike-ezell-says-he-will-seek-common-ground-republicans-move-house-minority/?outputType=amp"
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Said he will keep seeking federal money for drawbridges on hurricane evacuation routes in South Mississippi.",
+     "source": "https://www.wlox.com/2026/11/08/rep-mike-ezell-says-he-will-seek-common-ground-republicans-move-house-minority/?outputType=amp"
+    },
+    {
+     "text": "Co-led a bill with Reps. Maxwell Frost and Kimberlyn King-Hinds to give disaster survivors more time to appeal FEMA denials.",
+     "source": "https://ezell.house.gov/"
+    },
+    {
+     "text": "Introduced a bill to modernize the Marine Mammal Protection Act.",
+     "source": "https://ezell.house.gov/"
+    }
+   ],
    "themes": [],
    "fit": "Seat held by the incumbent's party.",
    "firsts": [],
@@ -2047,9 +2124,13 @@
    "verification": "reported",
    "sources": [
     "https://www.foxnews.com/elections/2026/midterm-results/state/mississippi",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Mississippi"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Mississippi",
+    "https://www.wlox.com/2026/11/08/rep-mike-ezell-says-he-will-seek-common-ground-republicans-move-house-minority/?outputType=amp",
+    "https://mississippitoday.org/2026/11/03/mississippi-us-house-incumbents-all-reelected/",
+    "https://ezell.house.gov/"
    ],
-   "notes": "Winner's name inferred from two fetched sources, not read directly: the Fox News/AP results page's seat breakdown lists this seat as a R win, and Wikipedia (stored copy 2026-12-07) lists Mike Ezell as the only R nominee. Vote totals were not shown on the Fox page and were not obtained. Check before publishing. Runner-up is the other major-party nominee per Wikipedia; not confirmed as second place."
+   "notes": "Winner's name inferred from two fetched sources, not read directly: the Fox News/AP results page's seat breakdown lists this seat as a R win, and Wikipedia (stored copy 2026-12-07) lists Mike Ezell as the only R nominee. Vote totals were not shown on the Fox page and were not obtained. Check before publishing. Runner-up is the other major-party nominee per Wikipedia; not confirmed as second place. Dec 21 pass: WLOX (Nov 8, 2026) interview after the election: he thanked voters, said Republicans will look for common ground on roads, bridges and schools as the House minority. Mississippi Today (Nov 3, 2026) directly confirms Ezell won a third term over Democrat Jeffrey Hulum and independent Carl Boyanton (no vote totals given), which settles the earlier inferred winner name. House-site items are headlines only and undated, so the FEMA and Marine Mammal bills may date from earlier in the 119th Congress.",
+   "searched": true
   },
   {
    "id": "delegate-dc",

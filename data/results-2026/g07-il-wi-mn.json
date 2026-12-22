@@ -1382,17 +1382,35 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Is working with Reps. Danny Davis and Mike Carey to expand housing access for students and veterans who have experienced homelessness (December 2026).",
+     "source": "https://gwenmoore.house.gov/"
+    },
+    {
+     "text": "Supported the December 2026 farm bill for protecting FoodShare (SNAP) and is pressing to repeal the earlier cuts to the program.",
+     "source": "https://gwenmoore.house.gov/"
+    },
+    {
+     "text": "Backed the bipartisan Survivor Justice Tax Prevention Act, which passed the House and gives tax relief to survivors of sexual abuse.",
+     "source": "https://gwenmoore.house.gov/"
+    }
+   ],
+   "themes": [
+    "cost"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
    "profiled_on_site": false,
    "verification": "reported",
    "sources": [
-    "https://www.thegreenpapers.com/G26/WI"
+    "https://www.thegreenpapers.com/G26/WI",
+    "https://urbanmilwaukee.com/2026/11/04/democratic-us-reps-gwen-moore-mark-pocan-cruised-to-victory/",
+    "https://gwenmoore.house.gov/"
    ],
-   "notes": "Numbers from The Green Papers, which lists the Wisconsin Elections Commission returns as certified on 30 Nov 2026. The Commission's own canvass page for 2026 could not be read in this pass, so not confirmed against the official page. Tier 2: victory statement and priorities not searched (shared search budget exhausted)."
+   "notes": "Numbers from The Green Papers, which lists the Wisconsin Elections Commission returns as certified on 30 Nov 2026. The Commission's own canvass page for 2026 could not be read in this pass, so not confirmed against the official page. Tier 2: victory statement and priorities not searched (shared search budget exhausted). Dec 21 pass: One Wisconsin search. Wisconsin Examiner via Urban Milwaukee (Nov 4, 2026) says the AP called her race at 8:49 p.m., with no quote from her. Her House home page (late Dec 2026) has no re-election statement and does not list bills she sponsored; the Survivor act's purpose is taken from Rep. Smucker's House page, where it is described. Victory statement: searched, none found.",
+   "searched": true
   },
   {
    "id": "house-wi-05",
@@ -1479,17 +1497,36 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the bipartisan Medicare Cancer Affordability and Protection (MCAP) Act with Rep. Deborah Ross on Dec 9, 2026 to make oral cancer drugs more affordable for Medicare patients.",
+     "source": "https://grothman.house.gov/"
+    },
+    {
+     "text": "Led House passage of the 2026 Water Resources Development Act provisions that expedite dredging of Two Rivers Harbor.",
+     "source": "https://grothman.house.gov/"
+    },
+    {
+     "text": "Reintroduced a bipartisan resolution recognizing the Hmong New Year in November 2026.",
+     "source": "https://grothman.house.gov/"
+    }
+   ],
+   "themes": [
+    "cost",
+    "health"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
    "profiled_on_site": false,
    "verification": "reported",
    "sources": [
-    "https://www.thegreenpapers.com/G26/WI"
+    "https://www.thegreenpapers.com/G26/WI",
+    "https://www.newsfromthestates.com/article/6th-cd-grothman-wins-reelection-5-way-contest",
+    "https://grothman.house.gov/"
    ],
-   "notes": "Numbers from The Green Papers, which lists the Wisconsin Elections Commission returns as certified on 30 Nov 2026. The Commission's own canvass page for 2026 could not be read in this pass, so not confirmed against the official page. Tier 2: victory statement and priorities not searched (shared search budget exhausted)."
+   "notes": "Numbers from The Green Papers, which lists the Wisconsin Elections Commission returns as certified on 30 Nov 2026. The Commission's own canvass page for 2026 could not be read in this pass, so not confirmed against the official page. Tier 2: victory statement and priorities not searched (shared search budget exhausted). Dec 21 pass: One Wisconsin search. Wisconsin Examiner via News From The States ('In 6th CD, Grothman wins reelection in 5-way contest', Nov 3, 2026, 11:28 p.m.) says the AP called it at 9:35 p.m. with him near 55% at 81% counted; no quote. His House home page (late Dec 2026) has no statement on his House re-election; his Nov 18 release is about re-election to the House Republican Policy Committee and its text is not shown. Victory statement: searched, none found.",
+   "searched": true
   },
   {
    "id": "house-wi-07",
@@ -1595,17 +1632,36 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced a bill (July 21, 2026) to bar former members of Congress from becoming lobbyists or federal contractors for 10 years after leaving office.",
+     "source": "https://wied.house.gov/media/press-releases/wied-introduces-10-year-ban-members-congress-becoming-lobbyists-or-federal"
+    },
+    {
+     "text": "Sponsored the Cybersecurity for Small Businesses Act, passed by the House Nov. 11, 2026, which directs the Small Business Administration to work with CISA to give small businesses cybersecurity guidance.",
+     "source": "https://wied.house.gov/media/press-releases/rep-wied-introduces-bill-strengthen-cybersecurity-and-reduce-costs-small"
+    },
+    {
+     "text": "Sponsored the Reshoring American Manufacturing (RAM) Act, passed by the House Nov. 11, 2026, which would write into law an SBA portal linking small businesses with verified U.S. manufacturers and suppliers.",
+     "source": "https://wied.house.gov/media/press-releases/congressman-wied-introduces-bill-help-restore-us-manufacturing"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "tech"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
    "profiled_on_site": false,
    "verification": "reported",
    "sources": [
-    "https://www.thegreenpapers.com/G26/WI"
+    "https://www.thegreenpapers.com/G26/WI",
+    "https://wied.house.gov/media/press-releases",
+    "https://wied.house.gov/media/press-releases/house-passes-two-congressman-wieds-bills-bipartisan-support"
    ],
-   "notes": "Numbers from The Green Papers, which lists the Wisconsin Elections Commission returns as certified on 30 Nov 2026. The Commission's own canvass page for 2026 could not be read in this pass, so not confirmed against the official page. Tier 2: victory statement and priorities not searched (shared search budget exhausted)."
+   "notes": "Numbers from The Green Papers, which lists the Wisconsin Elections Commission returns as certified on 30 Nov 2026. The Commission's own canvass page for 2026 could not be read in this pass, so not confirmed against the official page. Tier 2: victory statement and priorities not searched (shared search budget exhausted). Dec 21 pass: No victory statement found: his House press releases (Oct. 27 to Dec. 18, 2026, first page) carry no re-election statement. Proposals from that list and the release summaries.",
+   "searched": true
   },
   {
    "id": "governor-mn",
@@ -1893,8 +1949,15 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced, with Reps. Omar, Craig and Morrison, the Federal Law Enforcement Information Sharing Act, which would require federal agencies to cooperate with state and local investigators when federal agents are suspected of breaking state law and bar them from concealing evidence.",
+     "source": "https://mccollum.house.gov/media/press-releases/one-year-after-start-operation-metro-surge-congresswoman-mccollum-joined-reps"
+    }
+   ],
+   "themes": [
+    "federalism"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -1902,9 +1965,11 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/MN",
-    "https://www.sos.mn.gov/elections-voting/election-results/2026/2026-general-election-results/2026-state-canvassing-board-general/"
+    "https://www.sos.mn.gov/elections-voting/election-results/2026/2026-general-election-results/2026-state-canvassing-board-general/",
+    "https://mccollum.house.gov/media/press-releases"
    ],
-   "notes": "The cached copy of the Secretary of State's district page was from before the canvass, so totals are from The Green Papers, which lists Minnesota returns as certified by the State Canvassing Board on 19 Nov 2026. Tier 2: victory statement and priorities not searched (shared search budget exhausted)."
+   "notes": "The cached copy of the Secretary of State's district page was from before the canvass, so totals are from The Green Papers, which lists Minnesota returns as certified by the State Canvassing Board on 19 Nov 2026. Tier 2: victory statement and priorities not searched (shared search budget exhausted). Dec 21 pass: No victory statement found: her House press releases (Nov. 20 to Dec. 11, 2026) carry no re-election statement. One proposal found, introduced Dec. 3, 2026, one year after the federal Operation Metro Surge in Minnesota began. No other bills she sponsored appear in that window.",
+   "searched": true
   },
   {
    "id": "house-mn-05",
@@ -2045,11 +2110,11 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "written statement",
+    "url": "https://www.valleynewslive.com/2026/11/04/rep-fischbach-wins-re-election-minnesotas-7th-district/",
+    "date": "2026-11-03",
+    "quote": "Western Minnesotans made their voices heard loud and clear.",
+    "quote_source": "https://www.valleynewslive.com/2026/11/04/rep-fischbach-wins-re-election-minnesotas-7th-district/"
    },
    "proposals": [],
    "themes": [],
@@ -2061,9 +2126,13 @@
    "sources": [
     "https://electionresults.sos.mn.gov/Results/Index?ersElectionId=201&scenario=USRepresentative&districtId=562",
     "https://www.sos.mn.gov/elections-voting/election-results/2026/2026-general-election-results/2026-state-canvassing-board-general/",
-    "https://www.thegreenpapers.com/G26/MN"
+    "https://www.thegreenpapers.com/G26/MN",
+    "https://www.valleynewslive.com/2026/11/04/rep-fischbach-wins-re-election-minnesotas-7th-district/",
+    "https://www.kaxe.org/elections/2026-11-04/incumbent-fischbach-wins-7th-congressional-district-race",
+    "https://fischbach.house.gov/"
    ],
-   "notes": "Official Minnesota Secretary of State results page read; the State Canvassing Board certified the general election on 19 Nov 2026. The results pages still carry an 'unofficial' banner, but the totals read match the certified figures carried by The Green Papers. Tier 2: victory statement and priorities not searched (shared search budget exhausted)."
+   "notes": "Official Minnesota Secretary of State results page read; the State Canvassing Board certified the general election on 19 Nov 2026. The results pages still carry an 'unofficial' banner, but the totals read match the certified figures carried by The Green Papers. Tier 2: victory statement and priorities not searched (shared search budget exhausted). Dec 21 pass: Election-night written statement quoted by Valley News Live (Nov 3, 2026, 10:30 p.m. CST). She spoke of farmers, small businesses, a secure border and lower costs in general terms only. KAXE (Nov 4) has no quote. Her House home page (stored copy Dec 10, 2026) names no bills she sponsored; her legislation page returned an error. Fox 9 lists a video titled 'Rep. Fischbach wins reelection, speaks to rally' (https://www.fox9.com/video/1543356), not opened. Proposals: searched, none specific found.",
+   "searched": true
   },
   {
    "id": "house-mn-08",

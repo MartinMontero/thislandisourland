@@ -96,8 +96,20 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Her Safe Cloud Storage Act, which helps law enforcement modernize secure storage and processing of digital evidence in child sexual exploitation cases, became law in December 2026.",
+     "source": "https://dean.house.gov/"
+    },
+    {
+     "text": "Demanded with Rep. Jamie Raskin in October 2026 that the Justice Department investigate a former Bard College president's ties to Jeffrey Epstein.",
+     "source": "https://dean.house.gov/"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "tech"
+   ],
    "fit": "Incumbent Democrat re-elected; seat did not change party.",
    "firsts": [],
    "tier": 2,
@@ -105,9 +117,12 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/PA",
-    "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-"
+    "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-",
+    "https://penncapital-star.com/election-2026/blue-wave-erodes-margins-in-pennsylvanias-gop-strongholds/",
+    "https://dean.house.gov/"
    ],
-   "notes": "Totals from The Green Papers, which lists them as Pennsylvania Department of State returns certified about Dec 8, 2026; the Department's certification release (Dec 8) was read but the official returns site (electionreturns.pa.gov) could not be fetched, so these totals were not read on a state page. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+   "notes": "Totals from The Green Papers, which lists them as Pennsylvania Department of State returns certified about Dec 8, 2026; the Department's certification release (Dec 8) was read but the official returns site (electionreturns.pa.gov) could not be fetched, so these totals were not read on a state page. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached. Dec 21 pass: One Pennsylvania search. Pennsylvania Capital-Star (Nov 4, 2026) lists her among Democrats who expanded their margins, with no quote; WHYY's winners story does not mention her. Her House home page (stored copy Dec 9, 2026) has no re-election statement; the press-release page served a stale 2020 copy and was not used. Victory statement: searched, none found.",
+   "searched": true
   },
   {
    "id": "house-pa-05",
@@ -138,8 +153,30 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the No Bonuses in Bankruptcy Act of 2026 (Oct. 30), which would bar companies in bankruptcy from paying bonuses or incentive pay to employees earning $250,000 or more.",
+     "source": "https://scanlon.house.gov/news/documentsingle.aspx?DocumentID=2108"
+    },
+    {
+     "text": "Introduced, with Sen. Elizabeth Warren and Rep. Ayanna Pressley, the Mental Health Justice Act (Nov. 20, 2026), which would let state and local governments send trained mental health professionals to 911 calls involving mental health crises.",
+     "source": "https://scanlon.house.gov/news/documentsingle.aspx?DocumentID=2114"
+    },
+    {
+     "text": "Introduced, with Sen. Chris Van Hollen, the Fair Access to Legal Counsel Act (Dec. 17, 2026), to expand legal representation for low-income people in civil cases.",
+     "source": "https://scanlon.house.gov/news/documentsingle.aspx?DocumentID=2118"
+    },
+    {
+     "text": "Introduced the Teaching Engaged Citizenship Act (Oct. 22, 2026), which would expand evidence-based civic education and service learning in K-12 public schools.",
+     "source": "https://scanlon.house.gov/news/documentsingle.aspx?DocumentID=2106"
+    }
+   ],
+   "themes": [
+    "health",
+    "oligarchy",
+    "process",
+    "schools"
+   ],
    "fit": "Incumbent Democrat re-elected; seat did not change party.",
    "firsts": [],
    "tier": 2,
@@ -147,9 +184,11 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/PA",
-    "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-"
+    "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-",
+    "https://scanlon.house.gov/news/documentquery.aspx?DocumentTypeID=27"
    ],
-   "notes": "Totals from The Green Papers, which lists them as Pennsylvania Department of State returns certified about Dec 8, 2026; the Department's certification release (Dec 8) was read but the official returns site (electionreturns.pa.gov) could not be fetched, so these totals were not read on a state page. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+   "notes": "Totals from The Green Papers, which lists them as Pennsylvania Department of State returns certified about Dec 8, 2026; the Department's certification release (Dec 8) was read but the official returns site (electionreturns.pa.gov) could not be fetched, so these totals were not read on a state page. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached. Dec 21 pass: No victory statement found: her House press releases (Oct. 2 to Dec. 17, 2026) carry no re-election statement. Proposals from that list. She also introduced a ballot-access package (Accessible Voting Act, Dropbox Access Act) on Oct. 2, 2026.",
+   "searched": true
   },
   {
    "id": "house-pa-06",
@@ -180,8 +219,24 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the WARP (Warfighter AI Readiness and Preparedness) Act (Dec. 8, 2026), which would have the Defense Department study how reliance on AI affects troops' skills, decisions and readiness and recommend changes to training and doctrine.",
+     "source": "https://houlahan.house.gov/news/documentsingle.aspx?DocumentID=5278"
+    },
+    {
+     "text": "Introduced, with Reps. Russell Fry and Troy Carter, a bipartisan bill (Nov. 20, 2026) to strengthen early detection of disease outbreaks.",
+     "source": "https://houlahan.house.gov/news/documentsingle.aspx?DocumentID=5274"
+    },
+    {
+     "text": "Introduced, with Rep. Marilyn Strickland and Sen. Richard Blumenthal, bicameral legislation (Oct. 1, 2026) to take politics out of military promotions.",
+     "source": "https://houlahan.house.gov/news/documentsingle.aspx?DocumentID=5229"
+    }
+   ],
+   "themes": [
+    "health",
+    "tech"
+   ],
    "fit": "Incumbent Democrat re-elected; seat did not change party.",
    "firsts": [],
    "tier": 2,
@@ -189,9 +244,11 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/PA",
-    "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-"
+    "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-",
+    "https://houlahan.house.gov/news/documentquery.aspx?DocumentTypeID=27"
    ],
-   "notes": "Totals from The Green Papers, which lists them as Pennsylvania Department of State returns certified about Dec 8, 2026; the Department's certification release (Dec 8) was read but the official returns site (electionreturns.pa.gov) could not be fetched, so these totals were not read on a state page. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+   "notes": "Totals from The Green Papers, which lists them as Pennsylvania Department of State returns certified about Dec 8, 2026; the Department's certification release (Dec 8) was read but the official returns site (electionreturns.pa.gov) could not be fetched, so these totals were not read on a state page. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached. Dec 21 pass: No victory statement found: her House press releases (Oct. 1 to Dec. 8, 2026) carry no re-election statement. The outbreak and promotions bill names are cut off in the list and were not opened.",
+   "searched": true
   },
   {
    "id": "house-pa-09",
@@ -277,8 +334,24 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "His bipartisan Survivor Justice Tax Prevention Act, which gives tax relief to survivors of sexual assault or abuse, was signed into law on Dec 3, 2026 as part of a larger permitting and energy bill.",
+     "source": "https://smucker.house.gov/"
+    },
+    {
+     "text": "Sponsored the bipartisan Claiming Age Clarity Act (H.R. 5284), which passed both chambers and went to the President in late 2026.",
+     "source": "https://smucker.house.gov/"
+    },
+    {
+     "text": "Says data centers should pay their own way and voted for the Ratepayer Protection Act (H.R. 9340) to keep families and small businesses from paying for data centers' grid costs.",
+     "source": "https://smucker.house.gov/"
+    }
+   ],
+   "themes": [
+    "cost",
+    "tech"
+   ],
    "fit": "Incumbent Republican re-elected; seat did not change party.",
    "firsts": [],
    "tier": 2,
@@ -286,9 +359,12 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/PA",
-    "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-"
+    "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-",
+    "https://penncapital-star.com/election-2026/blue-wave-erodes-margins-in-pennsylvanias-gop-strongholds/",
+    "https://smucker.house.gov/"
    ],
-   "notes": "Totals from The Green Papers, which lists them as Pennsylvania Department of State returns certified about Dec 8, 2026; the Department's certification release (Dec 8) was read but the official returns site (electionreturns.pa.gov) could not be fetched, so these totals were not read on a state page. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+   "notes": "Totals from The Green Papers, which lists them as Pennsylvania Department of State returns certified about Dec 8, 2026; the Department's certification release (Dec 8) was read but the official returns site (electionreturns.pa.gov) could not be fetched, so these totals were not read on a state page. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached. Dec 21 pass: One Pennsylvania search. Pennsylvania Capital-Star (Nov 4, 2026) says Democrat Nancy Mannion came within 10 points of him; no quote from him. His House home page (stored copy Dec 10, 2026) has no re-election statement; it reports he was nominated Dec 7 as the top Republican (ranking member) on the House Budget Committee for the 120th Congress. The page gives the Survivor act the number H.R. 2347, which other pages use for the permitting bill, so no number is given here. Victory statement: searched, none found.",
+   "searched": true
   },
   {
    "id": "house-pa-12",
@@ -379,8 +455,27 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Sponsored the Patients First Act of 2026 (H.R. 9693), which had a House Energy and Commerce health subcommittee hearing in September 2026 alongside proposals on Medicare provider payment and health care cybersecurity.",
+     "source": "https://johnjoyce.house.gov/media/press-releases"
+    },
+    {
+     "text": "His Choices for Increased Mobility Act was signed into law in November 2026.",
+     "source": "https://johnjoyce.house.gov/media/press-releases"
+    },
+    {
+     "text": "Asked House agriculture appropriators in November 2026 for emergency disaster aid for Mid-Atlantic farmers who lost crops in the April 2026 freeze.",
+     "source": "https://johnjoyce.house.gov/media/press-releases"
+    },
+    {
+     "text": "Is pressing the Federal Railroad Administration and Norfolk Southern for answers after five train derailments in Blair County in ten months.",
+     "source": "https://johnjoyce.house.gov/media/press-releases"
+    }
+   ],
+   "themes": [
+    "health"
+   ],
    "fit": "Incumbent Republican re-elected; seat did not change party.",
    "firsts": [],
    "tier": 2,
@@ -388,9 +483,12 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/PA",
-    "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-"
+    "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-",
+    "https://penncapital-star.com/election-2026/blue-wave-erodes-margins-in-pennsylvanias-gop-strongholds/",
+    "https://johnjoyce.house.gov/media/press-releases"
    ],
-   "notes": "Totals from The Green Papers, which lists them as Pennsylvania Department of State returns certified about Dec 8, 2026; the Department's certification release (Dec 8) was read but the official returns site (electionreturns.pa.gov) could not be fetched, so these totals were not read on a state page. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+   "notes": "Totals from The Green Papers, which lists them as Pennsylvania Department of State returns certified about Dec 8, 2026; the Department's certification release (Dec 8) was read but the official returns site (electionreturns.pa.gov) could not be fetched, so these totals were not read on a state page. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached. Dec 21 pass: One Pennsylvania search. Pennsylvania Capital-Star (Nov 4, 2026) notes his win with no quote or margin. His House press list (Jul 30 to Dec 1, 2026) has no re-election statement; it does not describe what the Patients First Act or the mobility act do. Victory statement: searched, none found.",
+   "searched": true
   },
   {
    "id": "house-pa-14",
@@ -421,7 +519,16 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Introduced, with Democrat Madeleine Dean, the STOIC (Supporting and Treating Officers in Crisis) Act (Sept. 10, 2025), which would reauthorize COPS grant funding for police officers' mental health care through 2029.",
+     "source": "https://reschenthaler.house.gov/media/press-releases/reschenthaler-dean-introduce-bill-to-support-law-enforcement-officers-improve-mental-health-care"
+    },
+    {
+     "text": "Introduced, with Reps. Chris Deluzio and John Joyce, a bill (July 15, 2025) to move the Energy Department's Office of Fossil Energy and Carbon Management to Pittsburgh.",
+     "source": "https://reschenthaler.house.gov/media/press-releases/reps-reschenthaler-deluzio-and-joyce-introduce-legislation-to-relocate-department-of-energy-office-to-the-keystone-state"
+    }
+   ],
    "themes": [],
    "fit": "Incumbent Republican re-elected; seat did not change party.",
    "firsts": [],
@@ -430,9 +537,11 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/PA",
-    "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-"
+    "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-",
+    "https://reschenthaler.house.gov/media/press-releases"
    ],
-   "notes": "Totals from The Green Papers, which lists them as Pennsylvania Department of State returns certified about Dec 8, 2026; the Department's certification release (Dec 8) was read but the official returns site (electionreturns.pa.gov) could not be fetched, so these totals were not read on a state page. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+   "notes": "Totals from The Green Papers, which lists them as Pennsylvania Department of State returns certified about Dec 8, 2026; the Department's certification release (Dec 8) was read but the official returns site (electionreturns.pa.gov) could not be fetched, so these totals were not read on a state page. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached. Dec 21 pass: No victory statement found: his House press releases (Oct. 13 to Dec. 1, 2026) carry no re-election statement and name no new bill he sponsored; both proposals are 2025 bills from earlier releases on the same page. He backed a Pennsylvania delegation letter (Nov. 16, 2026) supporting the state's bid to host the U.S. Space Academy.",
+   "searched": true
   },
   {
    "id": "house-pa-15",
@@ -463,8 +572,23 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced, with Democrat Kim Schrier, the Forest Bioeconomy Act (Nov. 2026), which would expand commercial uses for low-value timber to cut wildfire risk, support local timber jobs and help lower housing costs.",
+     "source": "https://thompson.house.gov/media-center/press-releases/thompson-schrier-introduce-legislation-improve-forest-management"
+    },
+    {
+     "text": "Introduced, with Democrat Andrea Salinas, the Mass Timber Growth and Innovation Act (Oct. 22, 2026), offering targeted incentives to expand U.S. mass timber production to lower housing costs.",
+     "source": "https://thompson.house.gov/media-center/press-releases/thompson-salinas-introduce-bipartisan-bill-lower-housing-costs-and"
+    },
+    {
+     "text": "Joined colleagues in introducing the bipartisan Brews to Barns Act (Oct. 2026), which would give brewers a beer excise tax credit for donating spent grain to local farms.",
+     "source": "https://thompson.house.gov/media-center/press-releases/thompson-colleagues-introduce-bipartisan-legislation-support-small"
+    }
+   ],
+   "themes": [
+    "cost"
+   ],
    "fit": "Incumbent Republican re-elected; seat did not change party.",
    "firsts": [],
    "tier": 2,
@@ -472,9 +596,11 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/PA",
-    "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-"
+    "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-",
+    "https://thompson.house.gov/media-center/press-releases"
    ],
-   "notes": "Totals from The Green Papers, which lists them as Pennsylvania Department of State returns certified about Dec 8, 2026; the Department's certification release (Dec 8) was read but the official returns site (electionreturns.pa.gov) could not be fetched, so these totals were not read on a state page. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+   "notes": "Totals from The Green Papers, which lists them as Pennsylvania Department of State returns certified about Dec 8, 2026; the Department's certification release (Dec 8) was read but the official returns site (electionreturns.pa.gov) could not be fetched, so these totals were not read on a state page. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached. Dec 21 pass: No victory statement found: his House press releases (Oct. 5 to Dec. 16, 2026) carry no re-election statement. He issued a statement after House passage of the farm bill (H.R. 11270) on Dec. 11; the page does not say he sponsored it. Proposals from that list and its summaries.",
+   "searched": true
   },
   {
    "id": "house-pa-16",
@@ -565,8 +691,29 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the 'Five and Dime' Wealth Tax in December 2026, a two-bracket annual tax on the largest fortunes that he says would raise about $6.8 trillion over ten years.",
+     "source": "https://deluzio.house.gov/media/press-releases"
+    },
+    {
+     "text": "Introduced the BEEF Act in December 2026 to take on consolidation in meatpacking, where four companies control about 85% of the beef market, and lower meat prices.",
+     "source": "https://deluzio.house.gov/media/press-releases"
+    },
+    {
+     "text": "Co-led the Pets Over Profits Act with Sen. Elizabeth Warren to keep Wall Street investors from pricing families out of veterinary care.",
+     "source": "https://deluzio.house.gov/media/press-releases"
+    },
+    {
+     "text": "Urged, with Reps. Houlahan and Rutinel, the creation of a House select committee on artificial intelligence.",
+     "source": "https://deluzio.house.gov/media/press-releases"
+    }
+   ],
+   "themes": [
+    "cost",
+    "oligarchy",
+    "tech"
+   ],
    "fit": "Incumbent Democrat re-elected; seat did not change party.",
    "firsts": [],
    "tier": 2,
@@ -574,9 +721,13 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/PA",
-    "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-"
+    "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-",
+    "https://penncapital-star.com/election-2026/blue-wave-erodes-margins-in-pennsylvanias-gop-strongholds/",
+    "https://www.wpxi.com/news/local/election-2026-pennsylvania-candidates-speak-out-results-roll/XOG2DUFVTBDRZPKTZ2JNN4OWIY/",
+    "https://deluzio.house.gov/media/press-releases"
    ],
-   "notes": "Totals from The Green Papers, which lists them as Pennsylvania Department of State returns certified about Dec 8, 2026; the Department's certification release (Dec 8) was read but the official returns site (electionreturns.pa.gov) could not be fetched, so these totals were not read on a state page. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+   "notes": "Totals from The Green Papers, which lists them as Pennsylvania Department of State returns certified about Dec 8, 2026; the Department's certification release (Dec 8) was read but the official returns site (electionreturns.pa.gov) could not be fetched, so these totals were not read on a state page. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached. Dec 21 pass: One Pennsylvania search. Pennsylvania Capital-Star (Nov 4, 2026) says he expanded his margin but has no quote; WPXI (Nov 4) embeds a Facebook post from him whose text did not load. A CBS Pittsburgh story found by search was from 2024 and was not used. His House press list (Dec 10-21, 2026) has no election statement. Victory statement: searched; a post exists on WPXI but its words could not be read.",
+   "searched": true
   },
   {
    "id": "governor-pa",
@@ -1085,7 +1236,12 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Sponsored H.R. 1744, the U.S. Commission on International Religious Freedom Reauthorization Act of 2026, which renews the commission and was signed into law in November 2026.",
+     "source": "https://chrissmith.house.gov/news/documentsingle.aspx?DocumentID=415927"
+    }
+   ],
    "themes": [],
    "fit": "Incumbent Republican re-elected; seat did not change party.",
    "firsts": [],
@@ -1094,9 +1250,11 @@
    "verification": "confirmed",
    "sources": [
     "https://nj.gov/state/elections/assets/pdf/election-results/2026/2026-official-general-results-us-house.pdf",
-    "https://www.thegreenpapers.com/G26/NJ"
+    "https://www.thegreenpapers.com/G26/NJ",
+    "https://chrissmith.house.gov/news"
    ],
-   "notes": "Official totals from the New Jersey Division of Elections 'Official List' dated 12/02/2026; percentages computed from the district total on that list. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+   "notes": "Official totals from the New Jersey Division of Elections 'Official List' dated 12/02/2026; percentages computed from the district total on that list. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached. Dec 21 pass: No victory statement found: his House news page (items to Nov. 20, 2026) and press-release list carry no re-election statement. His Sponsored Legislation page only links out to congress.gov, which was not read. One bill found, from a House Foreign Affairs Committee release posted on his site.",
+   "searched": true
   },
   {
    "id": "house-nj-05",
@@ -1242,8 +1400,30 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the AI Safety Commission Act in December 2026, which would create an independent federal commission able to curb harmful AI practices and compensate harmed consumers.",
+     "source": "https://menendez.house.gov/media/press-releases"
+    },
+    {
+     "text": "Introduced the Patients Before Algorithms Act with Reps. Chu and Landsman, which would bar insurers from finalizing AI-generated denials of prescribed care without review by a qualified medical professional.",
+     "source": "https://menendez.house.gov/media/press-releases"
+    },
+    {
+     "text": "Introduced the Socket Full of Sunshine Act, which would give rebates for plug-in solar panels, protect renters' access to them and push states to remove needless barriers.",
+     "source": "https://menendez.house.gov/media/press-releases"
+    },
+    {
+     "text": "Introduced the bipartisan Stop SIM Box Scams Act with Rep. Shreve, which would ban hardware that lets scammers disguise robocalls as local numbers.",
+     "source": "https://menendez.house.gov/media/press-releases"
+    }
+   ],
+   "themes": [
+    "cost",
+    "health",
+    "immigration",
+    "tech"
+   ],
    "fit": "Incumbent Democrat re-elected; seat did not change party.",
    "firsts": [],
    "tier": 2,
@@ -1251,9 +1431,12 @@
    "verification": "confirmed",
    "sources": [
     "https://nj.gov/state/elections/assets/pdf/election-results/2026/2026-official-general-results-us-house.pdf",
-    "https://www.thegreenpapers.com/G26/NJ"
+    "https://www.thegreenpapers.com/G26/NJ",
+    "https://www.newsfromthestates.com/article/rep-rob-menendez-wins-reelection-third-term",
+    "https://menendez.house.gov/media/press-releases"
    ],
-   "notes": "Official totals from the New Jersey Division of Elections 'Official List' dated 12/02/2026; percentages computed from the district total on that list. No Republican nominee; Aristotle Eliopoulos (independent, described by The Green Papers as Republican-endorsed) received 5,359 votes, just behind Honts. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+   "notes": "Official totals from the New Jersey Division of Elections 'Official List' dated 12/02/2026; percentages computed from the district total on that list. No Republican nominee; Aristotle Eliopoulos (independent, described by The Green Papers as Republican-endorsed) received 5,359 votes, just behind Honts. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached. Dec 21 pass: One New Jersey search. New Jersey Monitor via News From The States ('Rep. Rob Menendez wins reelection to third term', Nov 3, 2026, 8:12 p.m.) has no quote from him. His House press list (Sept 21 to Dec 18, 2026) has no election statement; it shows his 23rd oversight visit to the Delaney Hall immigration detention center and his Dec 17 appointment to Majority Leader-elect Clark's Leader's Council. Victory statement: searched, none found.",
+   "searched": true
   },
   {
    "id": "house-nj-09",
@@ -1387,8 +1570,15 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced, with Reps. Lou Correa and Sydney Kamlager-Dove, the Removing Unqualified and Dangerous DHS Agents Act (Dec. 8, 2026), which would set baseline screening and training standards for Homeland Security agents, apply them to current agents, and create a way to remove recent hires who used excessive force.",
+     "source": "https://mejia.house.gov/media/press-releases/reps-analilia-mejia-lou-correa-and-sydney-kamlager-dove-introduce-bill-to-keep-unqualified-dangerous-agents-out-of-ice"
+    }
+   ],
+   "themes": [
+    "immigration"
+   ],
    "fit": "Incumbent Democrat re-elected; seat did not change party.",
    "firsts": [],
    "tier": 2,
@@ -1396,9 +1586,11 @@
    "verification": "confirmed",
    "sources": [
     "https://nj.gov/state/elections/assets/pdf/election-results/2026/2026-official-general-results-us-house.pdf",
-    "https://www.thegreenpapers.com/G26/NJ"
+    "https://www.thegreenpapers.com/G26/NJ",
+    "https://mejia.house.gov/"
    ],
-   "notes": "Official totals from the New Jersey Division of Elections 'Official List' dated 12/02/2026; percentages computed from the district total on that list. Mejia first won this seat in a special election on April 16, 2026 (The Green Papers), so she ran as the incumbent but is in her first year in Congress. The site may want a fuller profile; not researched here. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+   "notes": "Official totals from the New Jersey Division of Elections 'Official List' dated 12/02/2026; percentages computed from the district total on that list. Mejia first won this seat in a special election on April 16, 2026 (The Green Papers), so she ran as the incumbent but is in her first year in Congress. The site may want a fuller profile; not researched here. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached. Dec 21 pass: No victory statement found: her House home page (stored copy Dec. 14, 2026) shows only December items and no re-election statement. One bill found. She also took part in a Dec. 7 oversight visit to the Delaney Hall ICE facility.",
+   "searched": true
   },
   {
    "id": "senate-nj",
@@ -1900,7 +2092,16 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Pushed the Curtis Creek Navigational Certainty Act, passed by the House inside the 2026 Water Resources Development Act, which would have the Army Corps keep the Curtis Creek channel dredged to 27 feet for the Coast Guard's newer ships.",
+     "source": "https://elfreth.house.gov/media/press-releases"
+    },
+    {
+     "text": "Secured $28.3 million she requested for stormwater management and climate resilience at the U.S. Naval Academy in the December 2026 funding package.",
+     "source": "https://elfreth.house.gov/media/press-releases"
+    }
+   ],
    "themes": [],
    "fit": "Incumbent Democrat re-elected; seat did not change party.",
    "firsts": [],
@@ -1909,9 +2110,13 @@
    "verification": "confirmed",
    "sources": [
     "https://elections.maryland.gov/elections/2026/general_Results/gen_results_2026_4.html",
-    "https://www.thegreenpapers.com/G26/MD"
+    "https://www.thegreenpapers.com/G26/MD",
+    "https://foxbaltimore.com/news/local/election-results-sarah-elfreth-wins-2026-maryland-3rd-congressional-district",
+    "https://marylandmatters.org/2026/11/04/harris-holds-on-against-spirited-challenge-from-schwartz-other-house-members-cruise-to-wins/",
+    "https://elfreth.house.gov/media/press-releases"
    ],
-   "notes": "Official totals from the Maryland State Board of Elections page titled 'Official 2026 Gubernatorial General Election Results', last refreshed 12/09/2026. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached."
+   "notes": "Official totals from the Maryland State Board of Elections page titled 'Official 2026 Gubernatorial General Election Results', last refreshed 12/09/2026. Victory statement and stated priorities not searched: the shared web search budget ran out before Tier 2 seats were reached. Dec 21 pass: One Maryland search. Fox Baltimore (Nov 3, 2026) and Maryland Matters (Nov 4) report her re-election with no quote from her; her House press list (Dec 1-16, 2026) has no election statement. Fox Baltimore says she co-chairs the Maryland Maritime Task Force. The Curtis Creek release does not say outright that she sponsored the act, so it is worded as 'pushed'. Victory statement: searched, none found.",
+   "searched": true
   },
   {
    "id": "house-md-04",

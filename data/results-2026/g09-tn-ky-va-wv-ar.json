@@ -38,8 +38,19 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Several of her legislative priorities were in the health care package the House passed in December 2026, which the American Pharmacists Association says adds Medicare coverage for care provided by pharmacists.",
+     "source": "https://harshbarger.house.gov/"
+    },
+    {
+     "text": "Joined colleagues and families in December 2026 in pushing the DEA to crack down on kratom.",
+     "source": "https://harshbarger.house.gov/"
+    }
+   ],
+   "themes": [
+    "health"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -48,9 +59,11 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/TN",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee",
-    "https://www.elections.tn.gov/district/congressional"
+    "https://www.elections.tn.gov/district/congressional",
+    "https://harshbarger.house.gov/"
    ],
-   "notes": "Certified totals as listed by The Green Papers, which cites the Tennessee Division of Elections returns and says non-gubernatorial offices were certified 1 December 2026. The state's own results site (elections.tn.gov) still labels the races 'Final Unofficial Results' and its candidate tables did not render for this fetch, so the numbers were not read from the state page itself. Wikipedia notes her share fell from 78.1% in 2024."
+   "notes": "Certified totals as listed by The Green Papers, which cites the Tennessee Division of Elections returns and says non-gubernatorial offices were certified 1 December 2026. The state's own results site (elections.tn.gov) still labels the races 'Final Unofficial Results' and its candidate tables did not render for this fetch, so the numbers were not read from the state page itself. Wikipedia notes her share fell from 78.1% in 2024. Dec 21 pass: One Tennessee search; the East Tennessee story it found (AOL) was from 2024 and was not used. No 2026 victory statement found. Her House home page (stored copy late Dec 2026) has no re-election statement and does not name the priorities in the Dec 14 health package; the pharmacist-coverage item is a third-party APhA release she posted. Victory statement: searched, none found.",
+   "searched": true
   },
   {
    "id": "house-tn-02",
@@ -81,8 +94,16 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the Community Control of Data Centers Act (Nov. 10, 2026), which would bar federal money from building or running data centers until the affected state and local governments approve.",
+     "source": "https://burchett.house.gov/media/press-releases/immediate-release-rep-burchett-introduces-bill-give-municipalities-control"
+    }
+   ],
+   "themes": [
+    "federalism",
+    "tech"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -91,9 +112,11 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/TN",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee",
-    "https://www.elections.tn.gov/district/congressional"
+    "https://www.elections.tn.gov/district/congressional",
+    "https://burchett.house.gov/media/press-releases"
    ],
-   "notes": "Certified totals as listed by The Green Papers, which cites the Tennessee Division of Elections returns and says non-gubernatorial offices were certified 1 December 2026. The state's own results site (elections.tn.gov) still labels the races 'Final Unofficial Results' and its candidate tables did not render for this fetch, so the numbers were not read from the state page itself. Wikipedia notes his share fell from 69.3% in 2024."
+   "notes": "Certified totals as listed by The Green Papers, which cites the Tennessee Division of Elections returns and says non-gubernatorial offices were certified 1 December 2026. The state's own results site (elections.tn.gov) still labels the races 'Final Unofficial Results' and its candidate tables did not render for this fetch, so the numbers were not read from the state page itself. Wikipedia notes his share fell from 69.3% in 2024. Dec 21 pass: No victory statement found: his House press releases (stored copy Nov. 27, 2026; first page only) carry no re-election statement. One bill found.",
+   "searched": true
   },
   {
    "id": "house-tn-03",
@@ -124,7 +147,16 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Sponsored H.R. 2768, the Benton MacKaye National Scenic Trail Feasibility Study Act of 2026, which the House passed in June 2026 as a step toward designating the trail a National Scenic Trail.",
+     "source": "https://fleischmann.house.gov/media/press-releases/house-passes-congressman-fleischmann-s-benton-mackaye-act"
+    },
+    {
+     "text": "As chairman of the Energy and Water appropriations subcommittee, wrote the FY27 Energy and Water spending bill (May 2026), with $58.5 billion in discretionary funding, $461 million above the FY26 level.",
+     "source": "https://fleischmann.house.gov/media/press-releases/rep-fleischmann-chairman-of-the-energy-and-water-appropriations-subcommittee-releases-fy27-legislation"
+    }
+   ],
    "themes": [],
    "fit": null,
    "firsts": [],
@@ -134,9 +166,11 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/TN",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee",
-    "https://www.elections.tn.gov/district/congressional"
+    "https://www.elections.tn.gov/district/congressional",
+    "https://fleischmann.house.gov/media/press-releases"
    ],
-   "notes": "Certified totals as listed by The Green Papers, which cites the Tennessee Division of Elections returns and says non-gubernatorial offices were certified 1 December 2026. The state's own results site (elections.tn.gov) still labels the races 'Final Unofficial Results' and its candidate tables did not render for this fetch, so the numbers were not read from the state page itself. Wikipedia notes his share fell from 67.5% in 2024."
+   "notes": "Certified totals as listed by The Green Papers, which cites the Tennessee Division of Elections returns and says non-gubernatorial offices were certified 1 December 2026. The state's own results site (elections.tn.gov) still labels the races 'Final Unofficial Results' and its candidate tables did not render for this fetch, so the numbers were not read from the state page itself. Wikipedia notes his share fell from 67.5% in 2024. Dec 21 pass: No victory statement found: his House press releases (stored copy Dec. 5, 2026; newest item Sept. 23) carry no re-election statement. Both proposals predate the election. He also co-led the Integrity for Taxpayers Act on federal health care fraud with Rep. David Taylor (per https://taylor.house.gov/media/press-releases).",
+   "searched": true
   },
   {
    "id": "house-tn-04",
@@ -386,9 +420,9 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
+    "kind": "reported remarks",
+    "url": "https://www.wsmv.com/2026/11/04/kustoff-claims-victory-race-tennessees-redrawn-us-house-district-8/",
+    "date": "2026-11-03",
     "quote": null,
     "quote_source": null
    },
@@ -401,10 +435,12 @@
    "verification": "reported",
    "sources": [
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee",
-    "https://www.elections.tn.gov/district/congressional"
+    "https://www.elections.tn.gov/district/congressional",
+    "https://www.wsmv.com/2026/11/04/kustoff-claims-victory-race-tennessees-redrawn-us-house-district-8/",
+    "https://kustoff.house.gov/"
    ],
-   "notes": "The Green Papers page was cut off before TN-8 and TN-9; totals here are from Wikipedia (stored copy of 14 Dec 2026), which matches The Green Papers for TN-1 to TN-7. Certification status not confirmed from a page for this district. Sixth term per Wikipedia. The 8th now includes part of Memphis after the May 2026 redistricting (per WSMV)."
+   "notes": "The Green Papers page was cut off before TN-8 and TN-9; totals here are from Wikipedia (stored copy of 14 Dec 2026), which matches The Green Papers for TN-1 to TN-7. Certification status not confirmed from a page for this district. Sixth term per Wikipedia. The 8th now includes part of Memphis after the May 2026 redistricting (per WSMV). Dec 21 pass: WSMV (Nov 3, 2026, 11:09 p.m. CST, 'Kustoff claims victory in race for Tennessee's redrawn US House District 8') reports he declared victory but gives no quote. At 11 p.m. he led Democrat Heidi Kuhn 51.6% to 46.4% with votes still being counted. WSMV says the May 2026 map split Memphis into three districts; his Memphis-based district now reaches north to Gibson County and east to Perry County, and Democrats called the plan a racial gerrymander. His House home page (stored copy Dec 10, 2026) names no bills he sponsored (items: academy nominations, FCC prison cellphone jamming, a $20.3 million rail grant). Proposals: searched, none found.",
+   "searched": true
   },
   {
    "id": "house-tn-09",
@@ -1114,9 +1150,11 @@
     "https://www.thegreenpapers.com/G26/VA",
     "https://virginiamercury.com/2026/11/03/warner-wins-fourth-term-luria-ousts-kiggans-in-va-02-taylor-triumphs-in-va-01/",
     "https://www.wdbj7.com/2026/12/07/virginia-board-elections-certifies-2026-midterm-election-results/",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia",
+    "https://bobbyscott.house.gov/media-center/press-releases"
    ],
-   "notes": "Certified totals as listed by The Green Papers, citing the Virginia Department of Elections, certified 7 December 2026 (the State Board of Elections certification meeting is also reported by WDBJ). The state's results site could not be read (it is a script-rendered page and direct access was refused), so verification is 'reported'. The state ran its risk-limiting audit in District 3 (WDBJ)."
+   "notes": "Certified totals as listed by The Green Papers, citing the Virginia Department of Elections, certified 7 December 2026 (the State Board of Elections certification meeting is also reported by WDBJ). The state's results site could not be read (it is a script-rendered page and direct access was refused), so verification is 'reported'. The state ran its risk-limiting audit in District 3 (WDBJ). Dec 21 pass: No victory statement or new proposals found. Virginia Mercury (Nov. 3, 2026) lists his result without quoting him. His House press releases (Oct. 9 to Dec. 11, 2026) are vote explanations and statements (on PBM transparency, the EEOC, the NLRB, and a call for a watchdog probe of HHS) plus an Oct. 21 report on barriers to graduation; none names a bill he introduced in 2025-26. The SAFE Justice Act on his site dates from 2015-2017, so it is not recorded.",
+   "searched": true
   },
   {
    "id": "house-va-04",
@@ -1213,8 +1251,24 @@
     "quote": "This was a tough race, but by the grace of God we won!",
     "quote_source": "https://virginiamercury.com/2026/11/04/spanberger-saw-a-path-to-four-house-flips-democrats-have-won-two/"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Sponsored the Wintergreen Emergency Egress Act, passed by the House, which would have the Interior Department grant a right-of-way across National Park Service land so Wintergreen can build a second evacuation route.",
+     "source": "https://mcguire.house.gov/"
+    },
+    {
+     "text": "Backed the Bipartisan American Affordability and Jobs Act of 2026, the House-passed permitting overhaul.",
+     "source": "https://mcguire.house.gov/"
+    },
+    {
+     "text": "Supported House passage of the Stop Insider Trading Act.",
+     "source": "https://mcguire.house.gov/"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "cost"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -1224,9 +1278,11 @@
     "https://www.thegreenpapers.com/G26/VA",
     "https://virginiamercury.com/2026/11/03/warner-wins-fourth-term-luria-ousts-kiggans-in-va-02-taylor-triumphs-in-va-01/",
     "https://www.wdbj7.com/2026/12/07/virginia-board-elections-certifies-2026-midterm-election-results/",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia",
+    "https://mcguire.house.gov/"
    ],
-   "notes": "Certified totals as listed by The Green Papers, citing the Virginia Department of Elections, certified 7 December 2026 (the State Board of Elections certification meeting is also reported by WDBJ). The state's results site could not be read (it is a script-rendered page and direct access was refused), so verification is 'reported'. Margin about 5,700 votes. Perriello is a former U.S. representative (2009-2011)."
+   "notes": "Certified totals as listed by The Green Papers, citing the Virginia Department of Elections, certified 7 December 2026 (the State Board of Elections certification meeting is also reported by WDBJ). The state's results site could not be read (it is a script-rendered page and direct access was refused), so verification is 'reported'. Margin about 5,700 votes. Perriello is a former U.S. representative (2009-2011). Dec 21 pass: Existing Virginia Mercury quote kept. Virginia Mercury (Nov 3, 2026, updated) gives him 50.19% to Democrat Tom Perriello's 48.01% per state data, with the AP call on Nov 5. His House home page (stored copy Dec 4, 2026) has no re-election statement; the Wintergreen and insider-trading items are undated.",
+   "searched": true
   },
   {
    "id": "house-va-06",
@@ -1310,8 +1366,28 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced a bill on Nov 19, 2026 to require airlines to seat families together at no extra cost.",
+     "source": "https://vindman.house.gov/"
+    },
+    {
+     "text": "Introduced a package of four bills on Nov 18, 2026 to lower electricity costs and hold utility companies accountable, and joined the Virginia delegation in urging rejection of the NextEra-Dominion merger.",
+     "source": "https://vindman.house.gov/"
+    },
+    {
+     "text": "Introduced the Government Corruption and Bribery Accountability Act on Dec 10, 2026 to crack down on federal contracting corruption, plus a bill to stiffen penalties for senior federal officials and judges who commit tax fraud.",
+     "source": "https://vindman.house.gov/"
+    },
+    {
+     "text": "Co-led a bipartisan bill with Rep. Bob Onder in December 2026 to make the federal student loan process more transparent.",
+     "source": "https://vindman.house.gov/"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "cost"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -1321,9 +1397,12 @@
     "https://www.thegreenpapers.com/G26/VA",
     "https://virginiamercury.com/2026/11/03/warner-wins-fourth-term-luria-ousts-kiggans-in-va-02-taylor-triumphs-in-va-01/",
     "https://www.wdbj7.com/2026/12/07/virginia-board-elections-certifies-2026-midterm-election-results/",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia",
+    "https://news.ballotpedia.org/2026/11/05/rep-eugene-vindman-defeated-douglas-ollivant-and-four-other-candidates-in-the-general-election-for-virginias-7th-congressional-district/",
+    "https://vindman.house.gov/"
    ],
-   "notes": "Certified totals as listed by The Green Papers, citing the Virginia Department of Elections, certified 7 December 2026 (the State Board of Elections certification meeting is also reported by WDBJ). The state's results site could not be read (it is a script-rendered page and direct access was refused), so verification is 'reported'."
+   "notes": "Certified totals as listed by The Green Papers, citing the Virginia Department of Elections, certified 7 December 2026 (the State Board of Elections certification meeting is also reported by WDBJ). The state's results site could not be read (it is a script-rendered page and direct access was refused), so verification is 'reported'. Dec 21 pass: One Virginia search. Virginia Mercury (Nov 3, 2026) reports his second-term win over Republican Douglas Ollivant (59.65% to 37.80%) with no quote; Ballotpedia News (Nov 5) has no post-result statement. His House press list (Nov 13 to Dec 11, 2026) has no re-election statement. A WVTF 'Vindman claims victory' story found by search is from 2024 and was not used. Victory statement: searched, none found.",
+   "searched": true
   },
   {
    "id": "house-va-08",
@@ -1354,8 +1433,23 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Co-led, with Republican Jay Obernolte, the CREATE AI Act, which would set up a National Artificial Intelligence Research Resource to open AI research tools to more researchers; the House passed it in December 2026.",
+     "source": "https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9328"
+    },
+    {
+     "text": "Released, with Reps. Sara Jacobs and Celeste Maloy, discussion-draft text of the SAFE AI Act (Safe and Accountable Federal Evaluations of Artificial Intelligence Act), an AI safety bill; it had not been formally introduced as of Dec. 7, 2026.",
+     "source": "https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9324"
+    },
+    {
+     "text": "Backed the compromise ROTOR Act on helicopter and aviation safety after the Flight 5342 midair collision, an effort his office says he previously led.",
+     "source": "https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9332"
+    }
+   ],
+   "themes": [
+    "tech"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -1365,9 +1459,11 @@
     "https://www.thegreenpapers.com/G26/VA",
     "https://virginiamercury.com/2026/11/03/warner-wins-fourth-term-luria-ousts-kiggans-in-va-02-taylor-triumphs-in-va-01/",
     "https://www.wdbj7.com/2026/12/07/virginia-board-elections-certifies-2026-midterm-election-results/",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia",
+    "https://beyer.house.gov/news/documentquery.aspx?DocumentTypeID=27"
    ],
-   "notes": "Certified totals as listed by The Green Papers, citing the Virginia Department of Elections, certified 7 December 2026 (the State Board of Elections certification meeting is also reported by WDBJ). The state's results site could not be read (it is a script-rendered page and direct access was refused), so verification is 'reported'."
+   "notes": "Certified totals as listed by The Green Papers, citing the Virginia Department of Elections, certified 7 December 2026 (the State Board of Elections certification meeting is also reported by WDBJ). The state's results site could not be read (it is a script-rendered page and direct access was refused), so verification is 'reported'. Dec 21 pass: No victory statement found: his House press releases (Dec. 4 to Dec. 17, 2026) carry no re-election statement. Proposals from that list; his exact role on the ROTOR Act is unclear from the page. He also urged Fairfax County to uphold denial of a proposed data center substation (Dec. 15).",
+   "searched": true
   },
   {
    "id": "house-va-09",
@@ -1398,8 +1494,15 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Worked with Democrat Jake Auchincloss on the bipartisan Faster Clinical Trials Act (introduced Oct. 2026), which aims to streamline clinical trials, cut regulatory burdens and strengthen FDA capacity; his release does not say he is the formal sponsor.",
+     "source": "https://morgangriffith.house.gov/news/documentsingle.aspx?DocumentID=405901"
+    }
+   ],
+   "themes": [
+    "health"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -1409,9 +1512,11 @@
     "https://www.thegreenpapers.com/G26/VA",
     "https://virginiamercury.com/2026/11/03/warner-wins-fourth-term-luria-ousts-kiggans-in-va-02-taylor-triumphs-in-va-01/",
     "https://www.wdbj7.com/2026/12/07/virginia-board-elections-certifies-2026-midterm-election-results/",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia",
+    "https://morgangriffith.house.gov/news/documentquery.aspx?DocumentTypeID=2235"
    ],
-   "notes": "Certified totals as listed by The Green Papers, citing the Virginia Department of Elections, certified 7 December 2026 (the State Board of Elections certification meeting is also reported by WDBJ). The state's results site could not be read (it is a script-rendered page and direct access was refused), so verification is 'reported'."
+   "notes": "Certified totals as listed by The Green Papers, citing the Virginia Department of Elections, certified 7 December 2026 (the State Board of Elections certification meeting is also reported by WDBJ). The state's results site could not be read (it is a script-rendered page and direct access was refused), so verification is 'reported'. Dec 21 pass: No victory statement found: Virginia Mercury (Nov. 3, 2026) lists his result without quoting him, and his House press releases (Dec. 10 to Dec. 21, 2026) carry no re-election statement; most are federal grant announcements. He also helped advance the bipartisan National Plan for Epilepsy Act on the House floor (Dec. 10).",
+   "searched": true
   },
   {
    "id": "house-va-10",
@@ -1442,8 +1547,15 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Said (Dec. 9, 2026) that he will push in the next Congress for a stronger law banning stock trading by members of Congress, the President and federal judges, calling the bill then before the House weak on loopholes and enforcement.",
+     "source": "https://subramanyam.house.gov/media/press-releases/rep-subramanyam-statement-banning-congressional-presidential-and-judicial"
+    }
+   ],
+   "themes": [
+    "corruption"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -1453,9 +1565,11 @@
     "https://www.thegreenpapers.com/G26/VA",
     "https://virginiamercury.com/2026/11/03/warner-wins-fourth-term-luria-ousts-kiggans-in-va-02-taylor-triumphs-in-va-01/",
     "https://www.wdbj7.com/2026/12/07/virginia-board-elections-certifies-2026-midterm-election-results/",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia",
+    "https://subramanyam.house.gov/media/press-releases"
    ],
-   "notes": "Certified totals as listed by The Green Papers, citing the Virginia Department of Elections, certified 7 December 2026 (the State Board of Elections certification meeting is also reported by WDBJ). The state's results site could not be read (it is a script-rendered page and direct access was refused), so verification is 'reported'."
+   "notes": "Certified totals as listed by The Green Papers, citing the Virginia Department of Elections, certified 7 December 2026 (the State Board of Elections certification meeting is also reported by WDBJ). The state's results site could not be read (it is a script-rendered page and direct access was refused), so verification is 'reported'. Dec 21 pass: No victory statement found: Virginia Mercury (Nov. 3, 2026) lists his result without quoting him, and his House press releases (Dec. 1 to Dec. 18, 2026) carry no re-election statement and name no bill he sponsored. He held his first Policy Pitch Day on Dec. 8, 2026 and opposed the permitting bill (BAAJA) on Dec. 1.",
+   "searched": true
   },
   {
    "id": "house-va-11",
@@ -1486,8 +1600,24 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Moved in December 2026 to restore union rights for about one million federal workers.",
+     "source": "https://walkinshaw.house.gov/"
+    },
+    {
+     "text": "His bipartisan, bicameral bill to strengthen technology training for veterans passed Congress in December 2026.",
+     "source": "https://walkinshaw.house.gov/"
+    },
+    {
+     "text": "Is demanding answers from the IRS over holiday tax-refund delays that followed DOGE staff cuts.",
+     "source": "https://walkinshaw.house.gov/"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "cost"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -1497,9 +1627,11 @@
     "https://www.thegreenpapers.com/G26/VA",
     "https://virginiamercury.com/2026/11/03/warner-wins-fourth-term-luria-ousts-kiggans-in-va-02-taylor-triumphs-in-va-01/",
     "https://www.wdbj7.com/2026/12/07/virginia-board-elections-certifies-2026-midterm-election-results/",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia",
+    "https://walkinshaw.house.gov/"
    ],
-   "notes": "Certified totals as listed by The Green Papers, citing the Virginia Department of Elections, certified 7 December 2026 (the State Board of Elections certification meeting is also reported by WDBJ). The state's results site could not be read (it is a script-rendered page and direct access was refused), so verification is 'reported'. Walkinshaw won a special election on 9 September 2025 to fill the seat of the late Gerald Connolly (Green Papers). Dianne Blais (Green) took 1.27%. Virginia Mercury's election-night figures were 72.78% to 25.43%."
+   "notes": "Certified totals as listed by The Green Papers, citing the Virginia Department of Elections, certified 7 December 2026 (the State Board of Elections certification meeting is also reported by WDBJ). The state's results site could not be read (it is a script-rendered page and direct access was refused), so verification is 'reported'. Walkinshaw won a special election on 9 September 2025 to fill the seat of the late Gerald Connolly (Green Papers). Dianne Blais (Green) took 1.27%. Virginia Mercury's election-night figures were 72.78% to 25.43%. Dec 21 pass: One Virginia search. Virginia Mercury (Nov 3, 2026) reports his first full-term win over Republican Arthur Purves (72.78% to 25.43%) with no quote. His House press list (Dec 9-18, 2026) has no re-election statement; bill details come from headlines only. He also issued statements on the Epstein Files Transparency Act II veto and Oversight Democrats' Epstein plan. Victory statement: searched, none found.",
+   "searched": true
   },
   {
    "id": "senate-va",
@@ -1578,16 +1710,31 @@
     "kind": "reported remarks",
     "url": "https://www.newsfromthestates.com/article/carol-miller-will-continue-serve-us-house",
     "date": "2026-11-03",
-    "quote": null,
-    "quote_source": null
+    "quote": "It has absolutely been my honor to serve the people of West Virginia",
+    "quote_source": "https://www.newsfromthestates.com/article/carol-miller-will-continue-serve-us-house"
    },
    "proposals": [
     {
      "text": "Miller said she will keep working to improve access to rural health care and make life more affordable for West Virginians.",
      "source": "https://www.newsfromthestates.com/article/carol-miller-will-continue-serve-us-house"
+    },
+    {
+     "text": "Introduced, with Democrat Paul Tonko, the No Red Tape for Addiction Treatment Act (H.R. 11184, Dec. 2026), which would require state Medicaid programs to cover at least one form of medication-assisted addiction treatment.",
+     "source": "https://miller.house.gov/media/press-releases/miller-tonko-introduce-no-red-tape-addiction-treatment-act"
+    },
+    {
+     "text": "Introduced, with Democrat April McClain Delaney, the AGRI-FLOOD Resilience and Infrastructure Act (Nov. 19, 2026), to restore watersheds and modernize rural flood prevention.",
+     "source": "https://miller.house.gov/media/press-releases/miller-delaney-introduce-agri-flood-resilience-and-infrastructure-act"
+    },
+    {
+     "text": "Introduced the bipartisan We Can't Wait Act (Sept. 2, 2026), which would let approved Social Security disability recipients start benefits right away instead of after a five-month wait, in exchange for a slightly lower monthly payment.",
+     "source": "https://miller.house.gov/media/press-releases/miller-introduces-bipartisan-bill-give-disabled-americans-faster-access-social"
     }
    ],
-   "themes": [],
+   "themes": [
+    "cost",
+    "health"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -1596,9 +1743,11 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/WV",
     "https://www.newsfromthestates.com/article/carol-miller-will-continue-serve-us-house",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_West_Virginia"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_West_Virginia",
+    "https://miller.house.gov/media/press-releases"
    ],
-   "notes": "Certified totals as listed by The Green Papers, citing West Virginia Secretary of State returns certified 14 December 2026. The state's own results page was not read. Belinda Fox-Spencer (Constitution) took 3.32%. Miller won 66.4% in 2024 (Wikipedia). The quoted statement in the source runs over 15 words, so no quote is recorded."
+   "notes": "Certified totals as listed by The Green Papers, citing West Virginia Secretary of State returns certified 14 December 2026. The state's own results page was not read. Belinda Fox-Spencer (Constitution) took 3.32%. Miller won 66.4% in 2024 (Wikipedia). The quoted statement in the source runs over 15 words, so no quote is recorded. Dec 21 pass: Quote is the opening words (13 of a longer sentence) of her election-night statement as printed by West Virginia Watch (Nov. 3, 2026, via News From The States), copied word for word. The Medicaid-coverage description of H.R. 11184 comes from Rep. Tonko's release (https://tonko.house.gov/news/documentsingle.aspx?DocumentID=4686); her own release says it aims to remove barriers to addiction treatment. Other proposals from her House press releases.",
+   "searched": true
   },
   {
    "id": "house-wv-02",

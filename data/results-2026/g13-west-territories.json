@@ -172,14 +172,34 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://www.kuer.org/politics-government/2026-11-03/election-2026-utah-results-3rd-district-celeste-maloy-kent-udell",
+    "date": "2026-11-03",
+    "quote": "Serving Utahns in Congress has been one of the greatest honors of my life.",
+    "quote_source": "https://www.kuer.org/politics-government/2026-11-03/election-2026-utah-results-3rd-district-celeste-maloy-kent-udell"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Said she will use her seat on the House Appropriations Committee to win federal money for Utah, including for the Great Salt Lake.",
+     "source": "https://www.ksl.com/article/51643138/celeste-maloy-wins-election-in-3rd-district-ap-projects"
+    },
+    {
+     "text": "Introduced the ATOMIC Act to strengthen security where artificial intelligence meets nuclear systems (the page gives only the title).",
+     "source": "https://maloy.house.gov/"
+    },
+    {
+     "text": "Introduced a bill to fix a scheduling disparity affecting rural EMS agencies.",
+     "source": "https://maloy.house.gov/"
+    },
+    {
+     "text": "Introduced a resolution to give local residents a larger voice in managing Grand Staircase-Escalante National Monument.",
+     "source": "https://maloy.house.gov/"
+    }
+   ],
+   "themes": [
+    "federalism",
+    "tech"
+   ],
    "fit": "A Republican hold in southern Utah after Maloy beat Phil Lyman in the June primary (65.8% to 34.2%, per Wikipedia).",
    "firsts": [],
    "tier": 2,
@@ -188,9 +208,13 @@
    "sources": [
     "https://www.thegreenpapers.com/G26/UT",
     "https://www.kpcw.org/state-regional/2026-11-24/election-results-certified-for-utah-blue-wave",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Utah"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Utah",
+    "https://www.kuer.org/politics-government/2026-11-03/election-2026-utah-results-3rd-district-celeste-maloy-kent-udell",
+    "https://www.ksl.com/article/51643138/celeste-maloy-wins-election-in-3rd-district-ap-projects",
+    "https://maloy.house.gov/"
    ],
-   "notes": "Utah's map was redrawn by court order before 2026 (Judge Dianna Gibson adopted a map drawn by civil groups on Nov 10, 2025, per Wikipedia). Incumbents were renumbered: Moore moved from the old 1st to the new 2nd, Maloy stayed in the 3rd (formerly 2nd per Wikipedia), Kennedy moved from the old 3rd to the new 4th; Burgess Owens (R) did not run. The Green Papers lists the state results as certified 7 December 2026; KPCW and Utah News Dispatch report the State Board of Canvassers certified on 23 November 2026. Victory statement and priorities not found (Tier 2; search budget exhausted)."
+   "notes": "Utah's map was redrawn by court order before 2026 (Judge Dianna Gibson adopted a map drawn by civil groups on Nov 10, 2025, per Wikipedia). Incumbents were renumbered: Moore moved from the old 1st to the new 2nd, Maloy stayed in the 3rd (formerly 2nd per Wikipedia), Kennedy moved from the old 3rd to the new 4th; Burgess Owens (R) did not run. The Green Papers lists the state results as certified 7 December 2026; KPCW and Utah News Dispatch report the State Board of Canvassers certified on 23 November 2026. Victory statement and priorities not found (Tier 2; search budget exhausted). Dec 21 pass: KUER (Nov 3, 2026; AP call 10:03 p.m. MST) quotes her watch-party remarks in St. George, a KUER interview, and a Nov 4 X post; the quote is from the X post as quoted by KUER, so kind could also be 'written statement'. She said she had to introduce herself to about 700,000 new constituents in the redrawn 19-county district. KSL (Nov 3) paraphrases her plans. House-site items show no year (likely 2026 for the July ATOMIC Act item; earlier ones may be 2025).",
+   "searched": true
   },
   {
    "id": "house-ut-04",
@@ -215,14 +239,29 @@
    },
    "special_circumstances": "AP called the race Nov 5 at 6:43 p.m. after a slowed count (KUER).",
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
+    "kind": "reported remarks",
+    "url": "https://www.kuer.org/politics-government/2026-11-04/election-2026-utah-ballot-counting-blake-moore-mike-kennedy",
+    "date": "2026-11-03",
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced, with Reps. George Whitesides, Doris Matsui and Mariannette Miller-Meeks, the bipartisan Protecting Kids from Human-Like Chatbots Act (Oct. 2, 2026), which would by default bar chatbots from talking to minors in a human-like way, including claiming to be human or simulating emotions.",
+     "source": "https://mikekennedy.house.gov/media/press-releases/rep-kennedy-introduces-bipartisan-legislation-protect-children-human-ai"
+    },
+    {
+     "text": "Sponsored the License to Drill Act, which passed both chambers by unanimous consent and was sent to the President in October 2026.",
+     "source": "https://mikekennedy.house.gov/media/press-releases/rep-kennedys-license-drill-act-its-way-presidents-desk"
+    },
+    {
+     "text": "Wrote the Geothermal Royalty Reform Act, which was folded into the Bipartisan American Affordability and Jobs Act passed in December 2026.",
+     "source": "https://mikekennedy.house.gov/media/press-releases/bipartisan-american-affordability-and-jobs-act-includes-rep-kennedys"
+    }
+   ],
+   "themes": [
+    "tech"
+   ],
    "fit": "A Republican hold after a slow count; AP called it Nov 5, two days after the election.",
    "firsts": [],
    "tier": 2,
@@ -232,9 +271,11 @@
     "https://www.thegreenpapers.com/G26/UT",
     "https://www.kpcw.org/state-regional/2026-11-24/election-results-certified-for-utah-blue-wave",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Utah",
-    "https://www.kuer.org/politics-government/2026-11-04/election-2026-utah-ballot-counting-blake-moore-mike-kennedy"
+    "https://www.kuer.org/politics-government/2026-11-04/election-2026-utah-ballot-counting-blake-moore-mike-kennedy",
+    "https://mikekennedy.house.gov/media/press-releases"
    ],
-   "notes": "Utah's map was redrawn by court order before 2026 (Judge Dianna Gibson adopted a map drawn by civil groups on Nov 10, 2025, per Wikipedia). Incumbents were renumbered: Moore moved from the old 1st to the new 2nd, Maloy stayed in the 3rd (formerly 2nd per Wikipedia), Kennedy moved from the old 3rd to the new 4th; Burgess Owens (R) did not run. The Green Papers lists the state results as certified 7 December 2026; KPCW and Utah News Dispatch report the State Board of Canvassers certified on 23 November 2026. Green Papers lists CD4 as an open seat because Owens did not run; Kennedy is a sitting member moved by renumbering, so incumbent is set true. Victory statement and priorities not found (Tier 2)."
+   "notes": "Utah's map was redrawn by court order before 2026 (Judge Dianna Gibson adopted a map drawn by civil groups on Nov 10, 2025, per Wikipedia). Incumbents were renumbered: Moore moved from the old 1st to the new 2nd, Maloy stayed in the 3rd (formerly 2nd per Wikipedia), Kennedy moved from the old 3rd to the new 4th; Burgess Owens (R) did not run. The Green Papers lists the state results as certified 7 December 2026; KPCW and Utah News Dispatch report the State Board of Canvassers certified on 23 November 2026. Green Papers lists CD4 as an open seat because Owens did not run; Kennedy is a sitting member moved by renumbering, so incumbent is set true. Victory statement and priorities not found (Tier 2). Dec 21 pass: KUER (Nov. 4, 2026) reports he gave a brief election-night speech at the Utah GOP watch party but was hesitant to celebrate early; it quotes none of his words. The AP called the race for him at 6:43 p.m. on Nov. 5. His House releases carry no re-election statement. He was elected co-chair of the GOP Doctors Caucus (Nov. 13) and to the House Republican Policy Committee (Nov. 19). License to Drill and Geothermal Royalty Reform provisions not described in the releases.",
+   "searched": true
   },
   {
    "id": "governor-id",
@@ -1004,14 +1045,36 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "reported remarks",
+    "url": "https://www.fox13seattle.com/news/rep-suzan-delbene-midterm-success-legislative-priorities",
+    "date": "2026-11-16",
+    "quote": "That's really what propelled this victory all across the country.",
+    "quote_source": "https://www.fox13seattle.com/news/rep-suzan-delbene-midterm-success-legislative-priorities"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Said the new Democratic House will hold votes to roll back President Trump's tariffs.",
+     "source": "https://www.fox13seattle.com/news/rep-suzan-delbene-midterm-success-legislative-priorities"
+    },
+    {
+     "text": "Said Democrats will move legislation to reverse the Medicaid cuts in the 2025 Republican tax and spending law.",
+     "source": "https://www.fox13seattle.com/news/rep-suzan-delbene-midterm-success-legislative-priorities"
+    },
+    {
+     "text": "Wants Congress to put guardrails on artificial intelligence and strengthen consumer data privacy rules in the new Congress.",
+     "source": "https://www.fox13seattle.com/news/rep-suzan-delbene-midterm-success-legislative-priorities"
+    },
+    {
+     "text": "Said Congress should challenge the war with Iran, which it did not authorize.",
+     "source": "https://www.fox13seattle.com/news/rep-suzan-delbene-midterm-success-legislative-priorities"
+    }
+   ],
+   "themes": [
+    "cost",
+    "health",
+    "process",
+    "tech"
+   ],
    "fit": "A safe Democratic hold.",
    "firsts": [],
    "tier": 2,
@@ -1019,9 +1082,11 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/WA",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington",
+    "https://www.fox13seattle.com/news/rep-suzan-delbene-midterm-success-legislative-priorities"
    ],
-   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. Victory statement and priorities not found (Tier 2; search budget exhausted)."
+   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. Victory statement and priorities not found (Tier 2; search budget exhausted). Dec 21 pass: Fox 13 Seattle (Nov 16, 2026) reports her Good Day Seattle interview as chair of the Democratic Congressional Campaign Committee; the quote is about the national Democratic win (she named cost of living as the top issue), not her own race, which the article does not mention. A KOMO story ('Rep. DelBene says Democrats will focus on costs, health care after retaking House') could not be fetched because its address is too long. A HeraldNet story with an election-night statement is from 2024 and was not used. 'fit' could note she ran House Democrats' campaign arm in the cycle that won the majority.",
+   "searched": true
   },
   {
    "id": "house-wa-02",
@@ -1052,8 +1117,19 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Sponsored comprehensive aviation safety legislation responding to the 2025 midair collision near Reagan National Airport, which the House passed 413-9 and Congress sent to the President on Dec. 17, 2026.",
+     "source": "https://larsen.house.gov/news/documentsingle.aspx?DocumentID=4319"
+    },
+    {
+     "text": "Reintroduced, with Rep. Lucy McBath, the Summer Meals Act of 2026 (Dec. 10), to expand students' access to healthy meals and snacks during the summer and the rest of the year.",
+     "source": "https://larsen.house.gov/news/documentsingle.aspx?DocumentID=4311"
+    }
+   ],
+   "themes": [
+    "schools"
+   ],
    "fit": "A safe Democratic hold.",
    "firsts": [],
    "tier": 2,
@@ -1061,9 +1137,11 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/WA",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington",
+    "https://larsen.house.gov/news/documentquery.aspx?DocumentTypeID=27"
    ],
-   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. Victory statement and priorities not found (Tier 2; search budget exhausted)."
+   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. Victory statement and priorities not found (Tier 2; search budget exhausted). Dec 21 pass: No victory statement found: his House press releases (Dec. 10 to Dec. 21, 2026) carry no re-election statement. Proposals from that list; the aviation bill's name is not given there. He also joined colleagues on Dec. 21 demanding the unredacted contract for a $380+ million Tacoma ICE detention center purchase.",
+   "searched": true
   },
   {
    "id": "house-wa-03",
@@ -1094,8 +1172,20 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Her Reliability for Ratepayers Act became law on Dec. 4, 2026 as part of a larger legislative package; the page does not describe its provisions.",
+     "source": "https://gluesenkampperez.house.gov/"
+    },
+    {
+     "text": "Won adoption by the House Democratic Caucus (Dec. 9, 2026) of her amendment setting automatic consequences for members found to have committed sexual misconduct.",
+     "source": "https://gluesenkampperez.house.gov/"
+    }
+   ],
+   "themes": [
+    "cost",
+    "process"
+   ],
    "fit": "A Democratic hold in what Wikipedia calls the state's most competitive district; Gluesenkamp Perez beat Republican state Sen. John Braun by about 8 points.",
    "firsts": [],
    "tier": 2,
@@ -1103,9 +1193,11 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/WA",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington",
+    "https://gluesenkampperez.house.gov/"
    ],
-   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. Braun's description as a state senator is not in the fetched sources; the site should say only 'John Braun (R)' unless confirmed. Victory statement and priorities not found (Tier 2)."
+   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. Braun's description as a state senator is not in the fetched sources; the site should say only 'John Braun (R)' unless confirmed. Victory statement and priorities not found (Tier 2). Dec 21 pass: No victory statement found: her House home page (stored copy Dec. 20, 2026) shows only December items and no re-election statement; her press-release list failed to load (site error), and item URLs were not available. Proposals rest on home-page headlines.",
+   "searched": true
   },
   {
    "id": "house-wa-04",
@@ -1251,8 +1343,19 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Called on CMS in December 2026 to extend Affordable Care Act enrollment deadlines.",
+     "source": "https://randall.house.gov/"
+    },
+    {
+     "text": "Joined more than 100 Democrats in December 2026 in calling for the reversal of Medicaid work-reporting requirements before they take effect.",
+     "source": "https://randall.house.gov/"
+    }
+   ],
+   "themes": [
+    "health"
+   ],
    "fit": "A safe Democratic hold.",
    "firsts": [],
    "tier": 2,
@@ -1260,9 +1363,11 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/WA",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington",
+    "https://randall.house.gov/"
    ],
-   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. Victory statement and priorities not found (Tier 2; search budget exhausted)."
+   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. Victory statement and priorities not found (Tier 2; search budget exhausted). Dec 21 pass: One Washington search found no statement from her. Her House home page (stored copy Dec 18, 2026) has no re-election statement and names no bills she sponsored; it also reports a $5.2 million federal grant she helped secure for a Hood Canal substation. Victory statement: searched, none found; proposals are positions, not her own bills.",
+   "searched": true
   },
   {
    "id": "house-wa-07",
@@ -1344,7 +1449,16 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Introduced a bipartisan bill on Dec 16, 2026 to strengthen Washington State's use of aircraft against wildfires (the page gives only the title).",
+     "source": "https://schrier.house.gov/"
+    },
+    {
+     "text": "Voted for the bipartisan farm bill the House passed in December 2026 and points to provisions in it on agricultural trade and nutrition assistance for Washington farmers.",
+     "source": "https://schrier.house.gov/"
+    }
+   ],
    "themes": [],
    "fit": "A Democratic hold.",
    "firsts": [],
@@ -1353,9 +1467,11 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/WA",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington",
+    "https://schrier.house.gov/"
    ],
-   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. Victory statement and priorities not found (Tier 2; search budget exhausted)."
+   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. Victory statement and priorities not found (Tier 2; search budget exhausted). Dec 21 pass: One Washington search. Results were 2024 coverage (HeraldNet) and a DCCC statement on her re-election that is not her own words; no 2026 victory statement from her found. Her House home page (stored copy Dec 20, 2026) has no re-election statement. Victory statement: searched, none found.",
+   "searched": true
   },
   {
    "id": "house-wa-09",
@@ -1386,8 +1502,15 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced, with Rep. Ilhan Omar, the Somalia TPS Act (Dec. 14, 2026), which would extend temporary protected status for Somalia by 18 months, retroactive to March 17, 2026.",
+     "source": "https://adamsmith.house.gov/news/press-releases/rep-smith-rep-omar-introduce-bill-extend-temporary-protected-status-somalia"
+    }
+   ],
+   "themes": [
+    "immigration"
+   ],
    "fit": "A safe Democratic hold.",
    "firsts": [],
    "tier": 2,
@@ -1395,9 +1518,11 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/WA",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington",
+    "https://adamsmith.house.gov/"
    ],
-   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. Victory statement and priorities not found (Tier 2; search budget exhausted)."
+   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. Victory statement and priorities not found (Tier 2; search budget exhausted). Dec 21 pass: No victory statement found: his House home page (stored copy Dec. 15, 2026) shows no re-election statement and only one recent release; his press-release list failed to load (site error). One bill found.",
+   "searched": true
   },
   {
    "id": "house-wa-10",
@@ -1428,8 +1553,24 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced, with Republican David Joyce, the bipartisan Multigenerational HOMES Act (Oct. 1, 2026), which would give homeowners a tax credit for renovating their homes to house an elderly family member.",
+     "source": "https://strickland.house.gov/2026/10/01/strickland-introduces-bipartisan-intergenerational-housing-bill/"
+    },
+    {
+     "text": "Introduced the CARE for Parenting Students Act (May 1, 2026), which would expand federal child care assistance for student parents.",
+     "source": "https://strickland.house.gov/2026/05/01/strickland-introduces-childcare-access-bill/"
+    },
+    {
+     "text": "Co-introduced, with Rep. Chrissy Houlahan and Sen. Richard Blumenthal, bicameral legislation (Oct. 1, 2026) to take politics out of military promotions.",
+     "source": "https://houlahan.house.gov/news/documentsingle.aspx?DocumentID=5229"
+    }
+   ],
+   "themes": [
+    "cost",
+    "schools"
+   ],
    "fit": "A safe Democratic hold.",
    "firsts": [],
    "tier": 2,
@@ -1437,9 +1578,11 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/WA",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington",
+    "https://strickland.house.gov/category/press_release/"
    ],
-   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. Victory statement and priorities not found (Tier 2; search budget exhausted)."
+   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. Victory statement and priorities not found (Tier 2; search budget exhausted). Dec 21 pass: No victory statement found: her House press releases (stored copy Nov. 26, 2026; items to Nov. 10) carry no re-election statement. She was elected Vice Chair for Communications of the New Democrat Coalition (Nov. 10, 2026). Proposals from her release list and Rep. Houlahan's release list.",
+   "searched": true
   },
   {
    "id": "senate-or",
@@ -1650,8 +1793,27 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Sponsored a bill to expand the city of The Dalles' water supply, which has had a hearing in Congress.",
+     "source": "https://bentz.house.gov/"
+    },
+    {
+     "text": "Secured $80 million in the December 2026 stopgap funding bill for the F-35A training unit at Kingsley Field in Klamath Falls.",
+     "source": "https://bentz.house.gov/"
+    },
+    {
+     "text": "Backed the Bipartisan American Affordability and Jobs Act, the permitting law signed Dec 3, 2026, as a way to curb lawsuits that delay infrastructure projects.",
+     "source": "https://bentz.house.gov/"
+    },
+    {
+     "text": "Opposes removing the lower Snake River dams and is working on upkeep of the Columbia River system.",
+     "source": "https://bentz.house.gov/"
+    }
+   ],
+   "themes": [
+    "cost"
+   ],
    "fit": "A safe Republican hold; Oregon's only Republican-held House seat.",
    "firsts": [],
    "tier": 2,
@@ -1659,9 +1821,13 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/OR",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Oregon"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Oregon",
+    "https://www.opb.org/article/2026/11/03/oregon-voters-return-cliff-bentz-to-congress-for-a-fourth-term/",
+    "https://katu.com/news/local/oregon-6-us-house-races-secured-by-incumbent-candidates-democrat-republican-vote-midterm-election-results-2026",
+    "https://bentz.house.gov/"
    ],
-   "notes": "Percentages from The Green Papers (Oregon Secretary of State returns); the page says 'certified circa 12 December 2026' and is not explicit that certification happened, so status is marked certified with that caveat. House vote counts were not captured (only percentages read before the fetch budget ran out). Victory statement and priorities not found (Tier 2)."
+   "notes": "Percentages from The Green Papers (Oregon Secretary of State returns); the page says 'certified circa 12 December 2026' and is not explicit that certification happened, so status is marked certified with that caveat. House vote counts were not captured (only percentages read before the fetch budget ran out). Victory statement and priorities not found (Tier 2). Dec 21 pass: One Oregon search. OPB (Nov 3-4, 2026) reports his fourth-term win over Democrat Chris Beck (157,071 votes, 61.3%, to 98,874, 38.6%, as of 9:35 p.m. election night) with no quote; it reports he broke with the president on tariffs, defended Medicaid work requirements in H.R. 1 and supported the attack on Iran. KATU (Nov 4) has no quote. His House home page (stored copy Dec 11, 2026) has no re-election statement; the Dalles and Snake River items are undated. Victory statement: searched, none found.",
+   "searched": true
   },
   {
    "id": "house-or-03",
@@ -1692,8 +1858,16 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Urged Congress (Nov. 20, 2026) to stop further funding for Oracle's VA electronic health record contract, whose spending cap rose from $10 billion to more than $27 billion, after her committee motion to subpoena Oracle executives passed 19-0.",
+     "source": "https://dexter.house.gov/media/press-releases/congresswoman-maxine-dexter-md-confronts-oracle-ceo-harm-veterans-and-urges"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "oligarchy"
+   ],
    "fit": "A safe Democratic hold.",
    "firsts": [],
    "tier": 2,
@@ -1701,9 +1875,11 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/OR",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Oregon"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Oregon",
+    "https://dexter.house.gov/media/press-releases"
    ],
-   "notes": "Percentages from The Green Papers (Oregon Secretary of State returns); the page says 'certified circa 12 December 2026' and is not explicit that certification happened, so status is marked certified with that caveat. House vote counts were not captured (only percentages read before the fetch budget ran out). Victory statement and priorities not found (Tier 2)."
+   "notes": "Percentages from The Green Papers (Oregon Secretary of State returns); the page says 'certified circa 12 December 2026' and is not explicit that certification happened, so status is marked certified with that caveat. House vote counts were not captured (only percentages read before the fetch budget ran out). Victory statement and priorities not found (Tier 2). Dec 21 pass: No victory statement found: her House press releases (Nov. 19 to Dec. 17, 2026) carry no re-election statement and name no bill she sponsored. She was elected Vice Chair of the Congressional Progressive Caucus (Dec. 16) and a Vice Chair of the Democratic Women's Caucus (Dec. 1) for the 120th Congress, and questioned Larry Ellison under oath on Dec. 10 about a no-bid VA contract ceiling increase.",
+   "searched": true
   },
   {
    "id": "house-or-04",
@@ -1734,7 +1910,20 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Introduced the Southwest Oregon Watershed and Salmon Protection Act (Dec. 8, 2026), which would close federal land in Southwest Oregon to new mining claims.",
+     "source": "https://hoyle.house.gov/media/press-releases/rep-hoyle-introduces-bill-to-protect-sw-oregon-rivers-from-mining-pollution"
+    },
+    {
+     "text": "Introduced, with Reps. Ryan Zinke and Kim Schrier, the bipartisan Northwest Wetlands Voluntary Incentives Program Act (Oct. 2026), to support wetland habitat restoration and invasive species control.",
+     "source": "https://hoyle.house.gov/media/press-releases/rep-hoyle-joins-rep-zinke-and-rep-schrier-to-introduce-bipartisan-northwest-wetlands-vip-act"
+    },
+    {
+     "text": "Released a discussion draft of the GAINS (Growth for Apprenticeships in New Sectors) Act on Nov. 30, 2026, to help more people finish registered apprenticeships and expand the model to new fields.",
+     "source": "https://hoyle.house.gov/media/press-releases/rep-val-hoyle-releases-discussion-draft-of-legislation-to-expand-access-to-high-quality-registered-apprenticeship-programs"
+    }
+   ],
    "themes": [],
    "fit": "A Democratic hold by about 11 points.",
    "firsts": [],
@@ -1743,9 +1932,11 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/OR",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Oregon"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Oregon",
+    "https://hoyle.house.gov/media/press-releases"
    ],
-   "notes": "Percentages from The Green Papers (Oregon Secretary of State returns); the page says 'certified circa 12 December 2026' and is not explicit that certification happened, so status is marked certified with that caveat. House vote counts were not captured (only percentages read before the fetch budget ran out). Victory statement and priorities not found (Tier 2)."
+   "notes": "Percentages from The Green Papers (Oregon Secretary of State returns); the page says 'certified circa 12 December 2026' and is not explicit that certification happened, so status is marked certified with that caveat. House vote counts were not captured (only percentages read before the fetch budget ran out). Victory statement and priorities not found (Tier 2). Dec 21 pass: No victory statement found: her House press releases (Oct. 7 to Dec. 14, 2026) carry no re-election statement. Proposals from that list and its summaries. She also issued statements on getting money out of politics (Dec. 10) and on holding oil companies accountable for climate harm (Nov. 16), not opened.",
+   "searched": true
   },
   {
    "id": "house-or-05",
@@ -1832,8 +2023,24 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the Right to Re-Enroll Act with Rep. Ryan Mackenzie on Nov 5, 2026, to protect patients when their insurance company drops their doctors or other providers.",
+     "source": "https://salinas.house.gov/"
+    },
+    {
+     "text": "Voted on Nov 10, 2026 to advance the impeachment of Defense Secretary Pete Hegseth.",
+     "source": "https://salinas.house.gov/"
+    },
+    {
+     "text": "Helped launch a bipartisan Mental Health Caucus in the House.",
+     "source": "https://salinas.house.gov/"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "health"
+   ],
    "fit": "A Democratic hold.",
    "firsts": [],
    "tier": 2,
@@ -1841,9 +2048,12 @@
    "verification": "reported",
    "sources": [
     "https://www.thegreenpapers.com/G26/OR",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Oregon"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Oregon",
+    "https://katu.com/news/local/oregon-6-us-house-races-secured-by-incumbent-candidates-democrat-republican-vote-midterm-election-results-2026",
+    "https://salinas.house.gov/"
    ],
-   "notes": "Percentages from The Green Papers (Oregon Secretary of State returns); the page says 'certified circa 12 December 2026' and is not explicit that certification happened, so status is marked certified with that caveat. House vote counts were not captured (only percentages read before the fetch budget ran out). Victory statement and priorities not found (Tier 2)."
+   "notes": "Percentages from The Green Papers (Oregon Secretary of State returns); the page says 'certified circa 12 December 2026' and is not explicit that certification happened, so status is marked certified with that caveat. House vote counts were not captured (only percentages read before the fetch budget ran out). Victory statement and priorities not found (Tier 2). Dec 21 pass: One Oregon search. KATU (Nov 4, 2026) reports her third-term win over Republican David Russ with no quote. A Salem Reporter 'declares victory' story surfaced in search but describes her 2024 race, so its quotes were not used. Her House home page (stored copy Nov 26, 2026) has no re-election statement; the Mental Health Caucus item is undated. Victory statement: searched, none found.",
+   "searched": true
   },
   {
    "id": "governor-hi",

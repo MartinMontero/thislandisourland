@@ -218,8 +218,23 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Will lead House Homeland Security Republicans as the committee's ranking member in the 120th Congress, elected Dec 8, 2026.",
+     "source": "https://garbarino.house.gov/"
+    },
+    {
+     "text": "Led a bipartisan letter with Rep. Gabe Vasquez in December 2026 asking Interior Secretary Doug Burgum to drop a call for public land sales from the department's 2026-2030 strategic plan.",
+     "source": "https://garbarino.house.gov/"
+    },
+    {
+     "text": "Voted for the seven-year reauthorization of the Terrorism Risk Insurance Act (S. 4395), which passed Congress in December 2026.",
+     "source": "https://garbarino.house.gov/"
+    }
+   ],
+   "themes": [
+    "process"
+   ],
    "fit": "A Republican hold on Long Island by about 6,000 votes (51.1% to 48.8%).",
    "firsts": [],
    "tier": 2,
@@ -227,9 +242,11 @@
    "verification": "reported",
    "sources": [
     "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_York"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_York",
+    "https://garbarino.house.gov/"
    ],
-   "notes": "Close margin on the AP figures shown by NBC; no recount reported in the sources I read. Victory statement and priorities not found: search budget ran out."
+   "notes": "Close margin on the AP figures shown by NBC; no recount reported in the sources I read. Victory statement and priorities not found: search budget ran out. Dec 21 pass: One New York-wide search; amNY's results story does not mention him. His House home page (late Dec 2026) has no re-election statement and names no bill he introduced. Victory statement: searched, none found. The record's note about a close margin stands; no recount found.",
+   "searched": true
   },
   {
    "id": "house-ny-03",
@@ -260,8 +277,24 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Co-led the bipartisan Romance Scam Prevention Act (H.R. 2481), signed into law in October 2026, which requires online dating platforms to notify users who have interacted with someone banned for fraud.",
+     "source": "https://suozzi.house.gov/media/press-releases/bipartisan-bill-co-led-suozzi-protect-americans-online-dating-scams-signed-law"
+    },
+    {
+     "text": "Co-led the bipartisan Tax Relief for Fraud Victims Act (H.R. 9500), passed by the House on Sept. 15, 2026, which would keep fraud victims from owing taxes on money stolen from them.",
+     "source": "https://suozzi.house.gov/media/press-releases/house-passes-suozzi-led-bipartisan-bill-protect-fraud-victims-tax-penalties"
+    },
+    {
+     "text": "Introduced, with Republican Claudia Tenney, the bipartisan Health Care Fraud Prevention and Enforcement Act (Sept. 10, 2026), aimed at waste, fraud and abuse in government health programs.",
+     "source": "https://suozzi.house.gov/media/press-releases/suozzi-introduces-bipartisan-bill-crack-down-health-care-fraud"
+    }
+   ],
+   "themes": [
+    "health",
+    "tech"
+   ],
    "fit": "A Democratic hold of a Long Island swing seat rated Lean D before the election.",
    "firsts": [],
    "tier": 2,
@@ -269,9 +302,11 @@
    "verification": "reported",
    "sources": [
     "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_York"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_York",
+    "https://suozzi.house.gov/media/press-releases"
    ],
-   "notes": "Winner listed on NBC as Thomas Suozzi. Victory statement and priorities not found: search budget ran out."
+   "notes": "Winner listed on NBC as Thomas Suozzi. Victory statement and priorities not found: search budget ran out. Dec 21 pass: No victory statement found: his House press releases (Oct. 5 to Nov. 12, 2026; stored copy Dec. 21) carry no re-election statement. Proposals from that list; the H.R. 9500 and health-fraud bill releases were described in the list and not opened individually.",
+   "searched": true
   },
   {
    "id": "house-ny-04",
@@ -302,8 +337,19 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Co-led, with Republican Nick Begich, the bipartisan Air Traffic Situational Enhancement Act, which the House passed unanimously in December 2026, to close gaps in safety technology at contract-tower airports that lack modern surveillance systems.",
+     "source": "https://gillen.house.gov/media/press-releases/house-passes-reps-gillen-and-begichs-bipartisan-bill-strengthen-air-traffic"
+    },
+    {
+     "text": "Introduced, with Republican Claudia Tenney, the National Fire Apparatus Assessment Act (Dec. 1, 2026), which would have the U.S. Fire Administration study why fire truck costs and delivery delays are rising.",
+     "source": "https://gillen.house.gov/media/press-releases/reps-gillen-and-tenney-introduce-bipartisan-bill-lower-cost-fire-trucks"
+    }
+   ],
+   "themes": [
+    "cost"
+   ],
    "fit": "A Democratic hold of the Nassau County seat Gillen flipped in 2024.",
    "firsts": [],
    "tier": 2,
@@ -311,9 +357,12 @@
    "verification": "reported",
    "sources": [
     "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_York"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_York",
+    "https://gillen.house.gov/media/press-releases",
+    "https://gillen.house.gov/media/press-releases/rep-gillen-reflects-her-first-term-congress-delivering-long-islanders-and"
    ],
-   "notes": "Victory statement and priorities not found: search budget ran out."
+   "notes": "Victory statement and priorities not found: search budget ran out. Dec 21 pass: No victory statement found: her House press releases (Nov. 19 to Dec. 16, 2026) carry no re-election statement. Her Dec. 16 end-of-first-term release looks ahead to a new Congress only in general terms (no election reference, no pledges), so it is not recorded as a victory statement. She also pressed the FAA over the relocation of Long Island air traffic controllers (Nov. 19 and Dec. 2).",
+   "searched": true
   },
   {
    "id": "house-ny-05",
@@ -396,8 +445,28 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the Ending Stolen SNAP Benefits Act (H.R. 9359) with Rep. Brian Fitzpatrick, which would help states upgrade EBT card security and let the federal government replace stolen SNAP benefits.",
+     "source": "https://meng.house.gov/media-center/press-releases"
+    },
+    {
+     "text": "Introduced the Stamps for Staying Connected Act (H.R. 10129), which would provide postage to incarcerated people who cannot afford it.",
+     "source": "https://meng.house.gov/media-center/press-releases"
+    },
+    {
+     "text": "Reintroduced the Diwali Day Act in November 2026, which would make Diwali a federal holiday.",
+     "source": "https://meng.house.gov/media-center/press-releases"
+    },
+    {
+     "text": "Co-led with Rep. María Elvira Salazar the bipartisan Pray Safe Act (H.R. 5645), which the House passed unanimously in December 2026.",
+     "source": "https://meng.house.gov/media-center/press-releases"
+    }
+   ],
+   "themes": [
+    "cost",
+    "tech"
+   ],
    "fit": "A safe Democratic hold in Queens; Meng had a contested primary, winning 56.8% to 42.9% over Chuck Park.",
    "firsts": [],
    "tier": 2,
@@ -405,9 +474,12 @@
    "verification": "reported",
    "sources": [
     "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_York"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_York",
+    "https://www.amny.com/politics/nyc-midterm-election-results-governor-house-11032026/",
+    "https://meng.house.gov/media-center/press-releases"
    ],
-   "notes": "Victory statement and priorities not found: search budget ran out."
+   "notes": "Victory statement and priorities not found: search budget ran out. Dec 21 pass: One New York-wide search. amNY's results story (Nov 3-4, 2026) lists her as a projected winner with no quotes. Her House press list (Jul 23 to Dec 9, 2026; page 1 only) has no election statement. As ranking member of the Appropriations CJS subcommittee she questioned the Commerce Department's handling of AI chip diversion cases (Nov 13). The Pray Safe Act's provisions are not described on that page. Victory statement: searched, none found.",
+   "searched": true
   },
   {
    "id": "house-ny-07",
@@ -532,8 +604,19 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Led a letter from more than 70 colleagues to HHS Secretary Kennedy and CMS Administrator Oz about Medicaid funding for Democratic-led states.",
+     "source": "https://clarke.house.gov/"
+    },
+    {
+     "text": "Joined Rep. Frank Pallone in calling for an FCC oversight hearing.",
+     "source": "https://clarke.house.gov/"
+    }
+   ],
+   "themes": [
+    "health"
+   ],
    "fit": "A safe Democratic hold in Brooklyn.",
    "firsts": [],
    "tier": 2,
@@ -541,9 +624,12 @@
    "verification": "reported",
    "sources": [
     "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_York"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_York",
+    "https://www.amny.com/politics/nyc-midterm-election-results-governor-house-11032026/",
+    "https://clarke.house.gov/"
    ],
-   "notes": "NBC lists the runner-up as Joel Azumah; Wikipedia as Joel Anabilah-Azumah. Victory statement and priorities not found: search budget ran out."
+   "notes": "NBC lists the runner-up as Joel Azumah; Wikipedia as Joel Anabilah-Azumah. Victory statement and priorities not found: search budget ran out. Dec 21 pass: One New York-wide search. amNY (Nov 3-4, 2026) lists her as a projected winner with no quote. Her House home page (Dec 2026) has no re-election statement and lists no sponsored bills; the two items above come from social posts shown there, undated. Victory statement: searched, none found; proposals are thin.",
+   "searched": true
   },
   {
    "id": "house-ny-10",
@@ -641,7 +727,20 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Sponsored the bipartisan Recovery of Stolen Checks Act (H.R. 1155), on recovering stolen tax refunds, which was signed into law in December 2026.",
+     "source": "https://malliotakis.house.gov/media/press-releases/malliotakis-bill-recover-stolen-tax-refunds-signed-law"
+    },
+    {
+     "text": "Wrote the Protecting Taxpayers from Ghost Preparers Act, folded into H.R. 11373 (SECURE 2.0 Technical Corrections Act of 2026), which passed both chambers in December 2026.",
+     "source": "https://malliotakis.house.gov/media/press-releases/malliotakis-bill-protect-taxpayers-ghost-preparers-passes-both-houses-heads"
+    },
+    {
+     "text": "Introduced a bill (Dec. 3, 2026) to require national security vetting for members of Congress; the release gives no bill name or number.",
+     "source": "https://malliotakis.house.gov/media/press-releases/malliotakis-introduces-bill-require-national-security-vetting-members-congress"
+    }
+   ],
    "themes": [],
    "fit": "A Republican hold of the Staten Island-based seat, the only New York City district Republicans held.",
    "firsts": [],
@@ -649,9 +748,11 @@
    "profiled_on_site": false,
    "verification": "reported",
    "sources": [
-    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
+    "https://malliotakis.house.gov/media/press-releases"
    ],
-   "notes": "Runner-up's party not shown on the NBC page and not checked elsewhere. Victory statement and priorities not found: search budget ran out."
+   "notes": "Runner-up's party not shown on the NBC page and not checked elsewhere. Victory statement and priorities not found: search budget ran out. Dec 21 pass: No victory statement found: her House press releases (Dec. 2 to Dec. 20, 2026) carry no re-election statement. Bill details are from release titles; the releases do not describe provisions. Runner-up party still unchecked.",
+   "searched": true
   },
   {
    "id": "house-ny-12",
@@ -822,17 +923,42 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Reintroduced, with Sen. Tina Smith, the Homes Act (Dec. 3, 2026), which would create a national Housing Development Authority to buy and build permanently affordable housing with tenant protections.",
+     "source": "https://ocasio-cortez.house.gov/media/press-releases/representative-ocasio-cortez-and-senator-smith-reintroduce-legislation-build"
+    },
+    {
+     "text": "Introduced, with Sen. Adam Schiff, a resolution (Dec. 10, 2026) declaring that taxpayers should not bail out AI companies, executives or investors if an AI bubble bursts.",
+     "source": "https://ocasio-cortez.house.gov/media/press-releases/representative-ocasio-cortez-and-senator-schiff-introduce-new-measure-protect"
+    },
+    {
+     "text": "Introduced, with Republican Riley Moore, the No Betting on Patients Act (Dec. 16, 2026), which would bar prediction markets from offering bets on clinical trials and FDA decisions.",
+     "source": "https://ocasio-cortez.house.gov/media/press-releases/ocasio-cortez-and-moore-introduce-legislation-ban-prediction-market-bets"
+    },
+    {
+     "text": "Reintroduced, with Rep. Nydia Velázquez, the Puerto Rico Self-Determination Act of 2026 (Dec. 10), which would set up a democratic process for Puerto Ricans to decide their political status.",
+     "source": "https://ocasio-cortez.house.gov/media/press-releases/ocasio-cortez-and-velazquez-reintroduce-puerto-rico-self-determination-act"
+    }
+   ],
+   "themes": [
+    "cost",
+    "left",
+    "oligarchy",
+    "tech"
+   ],
    "fit": "A safe Democratic hold in the Bronx and Queens.",
    "firsts": [],
    "tier": 2,
    "profiled_on_site": false,
    "verification": "reported",
    "sources": [
-    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
+    "https://ocasio-cortez.house.gov/media/press-releases",
+    "https://aljazeera.com/economy/2026/11/4/democrats-dominate-nyc-races-hochul-re-elected-new-york-governor"
    ],
-   "notes": "Victory statement and priorities not found: search budget ran out. City & State carried a headline 'DSA eyes replacement for AOC in Congress' (not read)."
+   "notes": "Victory statement and priorities not found: search budget ran out. City & State carried a headline 'DSA eyes replacement for AOC in Congress' (not read). Dec 21 pass: No victory statement found: one search returned only 2020, 2024 and 2025 coverage (the AOL handmaiden-to-billionaires story is about the 2025 elections); Al Jazeera (Nov. 4, 2026) reports her win without quoting her; her House press releases (Nov. 27 to Dec. 16, 2026) carry no re-election statement. Proposals from those releases. The City & State headline about DSA eyeing a replacement was not read.",
+   "searched": true
   },
   {
    "id": "house-ny-15",
@@ -919,8 +1045,28 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the POINT Act (Protecting Our Integrity and Nation from Tyranny) in March 2026, which would bar the President or any executive branch agent from trying to influence or block the running of a U.S. election.",
+     "source": "https://latimer.house.gov/media/press-releases"
+    },
+    {
+     "text": "Introduced the Stroke Education and EMS Care Improvement Act of 2026 with Rep. Debbie Dingell, which would have HHS create a standard stroke training program for EMS clinicians.",
+     "source": "https://latimer.house.gov/media/press-releases"
+    },
+    {
+     "text": "Introduced the bipartisan Electric and Hybrid Vehicle Battery Safety Act of 2026 with Rep. Brian Fitzpatrick to reduce deaths from battery fires after crashes and help firefighters put them out safely.",
+     "source": "https://latimer.house.gov/media/press-releases"
+    },
+    {
+     "text": "Introduced the Bridges Not Bumpers Act with Rep. Rob Bresnahan Jr. to prevent large trucks from striking low-clearance bridges.",
+     "source": "https://latimer.house.gov/media/press-releases"
+    }
+   ],
+   "themes": [
+    "health",
+    "process"
+   ],
    "fit": "A safe Democratic hold in Westchester and the Bronx.",
    "firsts": [],
    "tier": 2,
@@ -928,9 +1074,12 @@
    "verification": "reported",
    "sources": [
     "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
-    "https://abc7ny.com/post/conley-wins-ny-17-bennett-defeats-kean-nj-7/20014683/"
+    "https://abc7ny.com/post/conley-wins-ny-17-bennett-defeats-kean-nj-7/20014683/",
+    "https://latimer.house.gov/media/press-releases",
+    "https://latimer.house.gov/"
    ],
-   "notes": "Westchester voting machines failed to scan ballots on Election Day (programming error; ballots held in emergency bags and counted from Nov 4, per ABC 7), which affected counting in this district too. Victory statement and priorities not found: search budget ran out."
+   "notes": "Westchester voting machines failed to scan ballots on Election Day (programming error; ballots held in emergency bags and counted from Nov 4, per ABC 7), which affected counting in this district too. Victory statement and priorities not found: search budget ran out. Dec 21 pass: One New York-wide search; amNY's results story has no quotes from him. His House site (home page stored Dec 10, press list stored Dec 9, 2026) has no victory statement. The home page lists a Nov 13, 2026 NY1 'Power & Politics' interview that quotes him saying 'if I do have a second term', which reads as pre-election and was not used. Victory statement: searched, none found.",
+   "searched": true
   },
   {
    "id": "house-ny-17",
@@ -1075,23 +1224,38 @@
    },
    "special_circumstances": null,
    "speech": {
-    "kind": "none found",
-    "url": null,
-    "date": null,
-    "quote": null,
-    "quote_source": null
+    "kind": "written statement",
+    "url": "https://spectrumlocalnews.com/central-ny/news/2026/11/04/josh-riley-ny19-reelection",
+    "date": "2026-11-03",
+    "quote": "getting stuff done for upstate New Yorkers",
+    "quote_source": "https://spectrumlocalnews.com/central-ny/news/2026/11/04/josh-riley-ny19-reelection"
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Wants the new Congress to pass anti-corruption legislation right away that would end corporate PACs, set congressional term limits and ban members of Congress from owning or trading stocks.",
+     "source": "https://spectrumlocalnews.com/central-ny/news/2026/11/04/josh-riley-ny19-reelection"
+    },
+    {
+     "text": "Says he will keep fighting utility rate increases, including through the lawsuits he has brought against New York's Public Service Commission and utility companies.",
+     "source": "https://spectrumlocalnews.com/central-ny/news/2026/11/04/josh-riley-ny19-reelection"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "cost"
+   ],
    "fit": "A Democratic hold of an upstate swing seat Riley flipped in 2024, now by about 16 points.",
    "firsts": [],
    "tier": 2,
    "profiled_on_site": false,
    "verification": "reported",
    "sources": [
-    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
+    "https://spectrumlocalnews.com/central-ny/news/2026/11/04/josh-riley-ny19-reelection",
+    "https://www.wamc.org/news/2026-11-03/election-2026-new-york-josh-riley-wins-reelectino-congress"
    ],
-   "notes": "Victory statement and priorities not found: search budget ran out."
+   "notes": "Victory statement and priorities not found: search budget ran out. Dec 21 pass: Victory statement quoted by Spectrum News (published Nov 4, 2026, 3:26 a.m.); the article does not say whether it was spoken or written, so kind is a guess. Quote is an exact excerpt of: 'This has always been about bringing people together, rolling up our sleeves and getting stuff done for upstate New Yorkers.' WAMC (Nov 3) has only pre-election interview quotes. A DCCC statement on his victory exists but is not his own words.",
+   "searched": true
   },
   {
    "id": "house-ny-20",
@@ -1122,17 +1286,34 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced, with Republican Carol Miller, the No Red Tape for Addiction Treatment Act (H.R. 11184, Dec. 3, 2026), which would require state Medicaid programs to cover at least one form of medication-assisted addiction treatment.",
+     "source": "https://tonko.house.gov/news/documentsingle.aspx?DocumentID=4686"
+    },
+    {
+     "text": "Reintroduced, with Sen. Martin Heinrich, the BUPE for Recovery Act (Nov. 24, 2026), aimed at removing a barrier to buprenorphine treatment for opioid addiction.",
+     "source": "https://tonko.house.gov/news/documentsingle.aspx?DocumentID=4679"
+    },
+    {
+     "text": "Co-leads the bipartisan, bicameral Alzheimer's Screening and Prevention (ASAP) Act and urged Congress on Dec. 3, 2026 to include it in the year-end health package.",
+     "source": "https://tonko.house.gov/news/documentsingle.aspx?DocumentID=4687"
+    }
+   ],
+   "themes": [
+    "health"
+   ],
    "fit": "A safe Democratic hold in the Capital Region.",
    "firsts": [],
    "tier": 2,
    "profiled_on_site": false,
    "verification": "reported",
    "sources": [
-    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
+    "https://tonko.house.gov/news/documentquery.aspx?DocumentTypeID=27"
    ],
-   "notes": "Victory statement and priorities not found: search budget ran out."
+   "notes": "Victory statement and priorities not found: search budget ran out. Dec 21 pass: No victory statement found: his House press releases (Oct. 30 to Dec. 6, 2026) carry no re-election statement. Proposals from that list; bill details from release summaries.",
+   "searched": true
   },
   {
    "id": "house-ny-21",
@@ -1225,7 +1406,16 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Cosponsored the bipartisan Ronald Reagan Peace Through Strength Act of 2026 (Oct. 27), which he says would block the administration's Russian diesel deal and reaffirm U.S. intelligence sharing with Ukraine.",
+     "source": "https://mannion.house.gov/media/press-releases/representative-mannion-cosponsors-bipartisan-ronald-reagan-peace-through"
+    },
+    {
+     "text": "Joined a bipartisan letter (Nov. 19, 2026) to the U.S. International Trade Commission about Chinese candle imports, seeking protection for the U.S. candle industry and Syracuse jobs.",
+     "source": "https://mannion.house.gov/media/press-releases/representative-mannion-seeks-protection-us-candle-industry-and-syracuse-jobs"
+    }
+   ],
    "themes": [],
    "fit": "A Democratic hold of the Syracuse-area seat Mannion flipped in 2024.",
    "firsts": [],
@@ -1233,9 +1423,11 @@
    "profiled_on_site": false,
    "verification": "reported",
    "sources": [
-    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
+    "https://mannion.house.gov/media/press-releases"
    ],
-   "notes": "Victory statement and priorities not found: search budget ran out."
+   "notes": "Victory statement and priorities not found: search budget ran out. Dec 21 pass: No victory statement found: his House press releases (Oct. 27 to Dec. 17, 2026) carry no re-election statement. He was elected a Regional Whip for the 120th Congress (Nov. 18). The only bill he sponsored in that window renames a Syracuse post office; the proposals are a cosponsorship and a trade letter, marked as such. Candle letter details are from the list summary.",
+   "searched": true
   },
   {
    "id": "house-ny-23",
@@ -1331,17 +1523,34 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Her End Tax Penalties on American Hostages Act, which shields Americans held hostage or wrongfully detained abroad from IRS penalties for missed tax deadlines, was signed into law in December 2026.",
+     "source": "https://tenney.house.gov/"
+    },
+    {
+     "text": "Pushed the Fort Ontario National Historical Park Act, which passed the House in December 2026 and would make the Fort Ontario Holocaust refugee shelter in Oswego a national historical park.",
+     "source": "https://tenney.house.gov/"
+    },
+    {
+     "text": "Voted for the Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347), which would speed federal permitting for energy and infrastructure projects.",
+     "source": "https://tenney.house.gov/"
+    }
+   ],
+   "themes": [
+    "cost"
+   ],
    "fit": "A safe Republican hold in upstate New York.",
    "firsts": [],
    "tier": 2,
    "profiled_on_site": false,
    "verification": "reported",
    "sources": [
-    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
+    "https://tenney.house.gov/"
    ],
-   "notes": "Victory statement and priorities not found: search budget ran out."
+   "notes": "Victory statement and priorities not found: search budget ran out. Dec 21 pass: Two New York searches found no 2026 victory statement from her; results that surfaced (AP race-call copies, WKBW, Spectrum) were from 2022 or 2024 and were not used. Her House home page (stored copy Dec 10, 2026) has no re-election statement. The release titles call the hostage-tax and Fort Ontario bills 'Congresswoman Tenney's', but the page does not say outright that she was lead sponsor. Victory statement: searched, none found.",
+   "searched": true
   },
   {
    "id": "house-ny-25",
@@ -1424,17 +1633,35 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced legislation in late November to ban the use of remote-control locomotives outside of certain rail settings, arguing that real train crews mean real safety (the page cuts off the full title).",
+     "source": "https://kennedy.house.gov/"
+    },
+    {
+     "text": "Is demanding, with the New York delegation, that DHS release $87 million in counterterrorism funding still owed to New York.",
+     "source": "https://kennedy.house.gov/"
+    },
+    {
+     "text": "Is pressing DHS over a $1.5 billion contract and a $17 million expansion at the ICE detention facility in Batavia, which he visited unannounced.",
+     "source": "https://kennedy.house.gov/"
+    }
+   ],
+   "themes": [
+    "health",
+    "immigration"
+   ],
    "fit": "A safe Democratic hold in the Buffalo area.",
    "firsts": [],
    "tier": 2,
    "profiled_on_site": false,
    "verification": "reported",
    "sources": [
-    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/"
+    "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
+    "https://kennedy.house.gov/"
    ],
-   "notes": "Victory statement and priorities not found: search budget ran out."
+   "notes": "Victory statement and priorities not found: search budget ran out. Dec 21 pass: Two searches (one New York-wide, one on his race) turned up only coverage of his 2024 special election and an AP race-call copy; no 2026 victory statement found. His House home page (stored copy Dec 3, 2026) has no re-election statement and shows no years on its items, so the locomotive bill is assumed to be from Nov 2026 (it sits next to a Dec 1, 2026 App Challenge item). He also warned with 1199SEIU and Western New York health leaders about Medicaid work requirements. Victory statement: searched, none found.",
+   "searched": true
   },
   {
    "id": "house-ct-01",

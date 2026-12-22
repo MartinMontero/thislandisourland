@@ -227,8 +227,27 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced a bill in October 2026 to repeal the Diversity Immigrant Visa Lottery, which grants permanent residence to up to 55,000 people a year.",
+     "source": "https://keithself.house.gov/"
+    },
+    {
+     "text": "Introduced the Super Pay-As-You-Go Act in July 2026 to strengthen the 2010 statutory PAYGO rule that limits the deficit effect of new laws.",
+     "source": "https://keithself.house.gov/"
+    },
+    {
+     "text": "Introduced the DesigNAIT Act in November 2026, which would direct the Treasury to designate the North American Islamic Trust and its affiliates as Specially Designated Global Terrorists.",
+     "source": "https://keithself.house.gov/"
+    },
+    {
+     "text": "Introduced a concurrent resolution in September 2026 denouncing Sharia law and opposing its use in the United States.",
+     "source": "https://keithself.house.gov/"
+    }
+   ],
+   "themes": [
+    "immigration"
+   ],
    "fit": "",
    "firsts": [],
    "tier": 2,
@@ -236,9 +255,11 @@
    "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/TX",
-    "https://electionresults.sos.state.tx.us/results.html"
+    "https://electionresults.sos.state.tx.us/results.html",
+    "https://keithself.house.gov/"
    ],
-   "notes": "Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out."
+   "notes": "Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Dec 21 pass: One Texas-wide search found no statement from him. His House press list (stored copy Dec 8, 2026; Jul 22 to Nov 12, 2026) has no re-election statement. Victory statement: searched, none found.",
+   "searched": true
   },
   {
    "id": "house-tx-04",
@@ -269,8 +290,23 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the National Coordination Center and Commercial Cyber Capabilities Codification Act (Oct. 15, 2026), which would write into law a joint Justice-Homeland Security center against cartels and transnational gangs and a policy letting private companies help the government respond to cyberattacks.",
+     "source": "https://fallon.house.gov/news/documentsingle.aspx?DocumentID=1694"
+    },
+    {
+     "text": "Sponsored the Ensuring Federal Purchasing Efficiency Act, passed by the House July 22, 2026, which would have federal purchasing dollar thresholds adjusted for inflation every three years instead of five.",
+     "source": "https://fallon.house.gov/news/documentsingle.aspx?DocumentID=1690"
+    },
+    {
+     "text": "Introduced the Espionage Prevention Act (June 3, 2026), which would restrict intelligence-community funding to colleges with ties to certain Chinese government-linked entities.",
+     "source": "https://fallon.house.gov/news/documentsingle.aspx?DocumentID=1681"
+    }
+   ],
+   "themes": [
+    "tech"
+   ],
    "fit": "",
    "firsts": [],
    "tier": 2,
@@ -278,9 +314,11 @@
    "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/TX",
-    "https://electionresults.sos.state.tx.us/results.html"
+    "https://electionresults.sos.state.tx.us/results.html",
+    "https://fallon.house.gov/news/documentquery.aspx?DocumentTypeID=27"
    ],
-   "notes": "Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out."
+   "notes": "Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Dec 21 pass: No victory statement found: his House press releases (stored copy Nov. 30, 2026; latest item Oct. 15) carry no re-election statement. Proposals from that list; the second and third are from the list summaries, not opened individually.",
+   "searched": true
   },
   {
    "id": "house-tx-05",
@@ -311,8 +349,15 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the End Gas Station Heroin Act (Sept. 24, 2026), which would permanently schedule the synthetic opioids found in synthetic kratom products, including synthetic 7-OH, and target the makers and distributors who sell them.",
+     "source": "https://gooden.house.gov/press-releases?id=CFE4B8A7-8DFB-4DB9-B115-9EA4AA58C6FC"
+    }
+   ],
+   "themes": [
+    "health"
+   ],
    "fit": "",
    "firsts": [],
    "tier": 2,
@@ -320,9 +365,11 @@
    "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/TX",
-    "https://electionresults.sos.state.tx.us/results.html"
+    "https://electionresults.sos.state.tx.us/results.html",
+    "https://gooden.house.gov/"
    ],
-   "notes": "Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out."
+   "notes": "Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Dec 21 pass: No victory statement found: his House home page (stored copy Dec. 14, 2026) shows no re-election statement. On Dec. 4, 2026 he announced a bid for Ranking Member of the House Judiciary Committee in a release titled \"Gooden Vindicated\"; that release failed to load (site error), so what he says he was vindicated of was not read. One bill found.",
+   "searched": true
   },
   {
    "id": "house-tx-06",
@@ -362,9 +409,11 @@
    "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/TX",
-    "https://electionresults.sos.state.tx.us/results.html"
+    "https://electionresults.sos.state.tx.us/results.html",
+    "https://ellzey.house.gov/"
    ],
-   "notes": "Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out."
+   "notes": "Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Dec 21 pass: No victory statement or specific proposals found. His House home page (stored copy; latest item June 26, 2026) shows only vote and committee items (FY2027 appropriations, the farm bill, the SAVE Act) and no re-election statement; his press-release page failed to load (site error); his Votes and Legislation page only links to congress.gov, which was not read.",
+   "searched": true
   },
   {
    "id": "house-tx-07",
@@ -395,8 +444,24 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the bipartisan Coastal Resilience Investment Act with Rep. Randy Weber in November 2026, which would create a national program to support coastal communities and resources.",
+     "source": "https://fletcher.house.gov/"
+    },
+    {
+     "text": "Led Texas Democrats in November 2026 in demanding that ICE release Miguel Parra Hernández from custody.",
+     "source": "https://fletcher.house.gov/"
+    },
+    {
+     "text": "Voted for the Bipartisan American Affordability and Jobs Act, the permitting overhaul she says she pushed for years to lower costs.",
+     "source": "https://fletcher.house.gov/"
+    }
+   ],
+   "themes": [
+    "cost",
+    "immigration"
+   ],
    "fit": "",
    "firsts": [],
    "tier": 2,
@@ -404,9 +469,12 @@
    "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/TX",
-    "https://electionresults.sos.state.tx.us/results.html"
+    "https://electionresults.sos.state.tx.us/results.html",
+    "https://www.tpr.org/government-politics/2026-11-04/texas-republicans-gerrymander-backfires-as-democrats-gain-ground-in-u-s-house-delegation",
+    "https://fletcher.house.gov/"
    ],
-   "notes": "Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out."
+   "notes": "Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Dec 21 pass: One Texas-wide search; Texas Public Radio's Nov 4, 2026 delegation story does not mention her race. Her House home page (stored copy Dec 9, 2026; items show month and day only) has no re-election statement; the coastal bill summary is cut off. Victory statement: searched, none found.",
+   "searched": true
   },
   {
    "id": "house-tx-08",
@@ -641,7 +709,12 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Introduced a bill with Rep. Marc Veasey in September 2026 to name a post office after former Rep. Kay Granger.",
+     "source": "https://craiggoldman.house.gov/"
+    }
+   ],
    "themes": [],
    "fit": "",
    "firsts": [],
@@ -650,9 +723,11 @@
    "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/TX",
-    "https://electionresults.sos.state.tx.us/results.html"
+    "https://electionresults.sos.state.tx.us/results.html",
+    "https://craiggoldman.house.gov/"
    ],
-   "notes": "Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out."
+   "notes": "Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Dec 21 pass: One Texas-wide search found no statement from him. His House site (craiggoldman.house.gov, stored copy Dec 2, 2026) has nothing after Oct 26, 2026 and no re-election statement; its other items praise a $600 million Carrier plant and an F-35 agreement in Fort Worth, and it names the 'Working Families Tax Cut' as a priority without saying he sponsored it. The only bill found is ceremonial. Victory statement and substantive proposals: searched, none found.",
+   "searched": true
   },
   {
    "id": "house-tx-13",
@@ -683,7 +758,12 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Sponsored the SAFE CATTLE Act (H.R. 7466), which would tighten coordination between the Agriculture and Interior departments to contain New World screwworm in wildlife and protect livestock; the House Natural Resources Committee advanced it Nov. 18, 2026.",
+     "source": "https://jackson.house.gov/news/documentsingle.aspx?DocumentID=2631"
+    }
+   ],
    "themes": [],
    "fit": "",
    "firsts": [],
@@ -692,9 +772,11 @@
    "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/TX",
-    "https://electionresults.sos.state.tx.us/results.html"
+    "https://electionresults.sos.state.tx.us/results.html",
+    "https://jackson.house.gov/news/documentquery.aspx?DocumentTypeID=27"
    ],
-   "notes": "Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out."
+   "notes": "Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Dec 21 pass: No victory statement found: his House press releases (Oct. 6 to Nov. 18, 2026) carry no re-election statement. He discussed Republican priorities for the 120th Congress on Kudlow on Nov. 11 (release title only; not opened). One bill found.",
+   "searched": true
   },
   {
    "id": "house-tx-14",
@@ -725,7 +807,20 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Introduced H.R. 9325, the Lone Star Coastal National Recreation Area Act (June 17, 2026), which would create a national recreation area on the Upper Texas Gulf Coast for recreation, conservation and coastal resilience.",
+     "source": "https://weber.house.gov/news/documentsingle.aspx?DocumentID=3737"
+    },
+    {
+     "text": "Sponsors H.R. 6832, the bipartisan Packaging and Claims Knowledge (PACK) Act, to make packaging claims consistent nationwide; the Energy and Commerce Committee approved it 25-18 on Sept. 16, 2026.",
+     "source": "https://weber.house.gov/news/documentsingle.aspx?DocumentID=3882"
+    },
+    {
+     "text": "Introduced, with Democrat Dave Min, the bipartisan Tax Relief for First Responder Beneficiaries Act (June 11, 2026), so families of fallen public safety officers receive benefits without added tax.",
+     "source": "https://weber.house.gov/news/documentsingle.aspx?DocumentID=3732"
+    }
+   ],
    "themes": [],
    "fit": "",
    "firsts": [],
@@ -734,9 +829,11 @@
    "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/TX",
-    "https://electionresults.sos.state.tx.us/results.html"
+    "https://electionresults.sos.state.tx.us/results.html",
+    "https://weber.house.gov/news/documentquery.aspx?DocumentTypeID=27"
    ],
-   "notes": "Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out."
+   "notes": "Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Dec 21 pass: No victory statement found: his House press releases (stored copy Nov. 7, 2026; newest item Oct. 28) carry no re-election statement. All proposals predate the election and come from that list's summaries. He also led H.R. 9338, the Pipeline Safety Authorization Act of 2026, which cleared committee July 21, 2026.",
+   "searched": true
   },
   {
    "id": "house-tx-15",
@@ -881,7 +978,20 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Introduced the American Procurement Improvement Act (H.R. 10443) with Rep. Steny Hoyer in September 2026 (the page does not describe its provisions).",
+     "source": "https://sessions.house.gov/"
+    },
+    {
+     "text": "Announced legislation with Texas Agriculture Commissioner Sid Miller in February 2026 to set up 'Agriculture Freedom Zones' nationwide.",
+     "source": "https://sessions.house.gov/"
+    },
+    {
+     "text": "Launched a bipartisan Military and Veteran Housing Caucus in August 2026.",
+     "source": "https://sessions.house.gov/"
+    }
+   ],
    "themes": [],
    "fit": "",
    "firsts": [],
@@ -890,9 +1000,11 @@
    "verification": "confirmed",
    "sources": [
     "https://m.thegreenpapers.com/G26/TX",
-    "https://electionresults.sos.state.tx.us/results.html"
+    "https://electionresults.sos.state.tx.us/results.html",
+    "https://sessions.house.gov/"
    ],
-   "notes": "Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out."
+   "notes": "Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Dec 21 pass: One Texas-wide search found no statement from him. His House home page (stored copy Nov 11, 2026) has nothing after Sept 17, 2026 and no re-election statement; bill details are not given there. Victory statement: searched, none found.",
+   "searched": true
   },
   {
    "id": "house-tx-18",
@@ -1021,8 +1133,25 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Is urging Congress to take up his Stop the Settlements Act, which would impose measures on Israeli settlers in the West Bank (full provisions cut off on the page).",
+     "source": "https://castro.house.gov/media-center/press-releases"
+    },
+    {
+     "text": "Demanded an independent investigation and public release of body-camera footage after an ICE agent shot José Marcos Izaguirre in San Antonio in December 2026.",
+     "source": "https://castro.house.gov/media-center/press-releases"
+    },
+    {
+     "text": "Led 12 Texas Democrats in November 2026 in demanding that USDA clear the state's SNAP application backlog, and joined a similar letter to HHS on the Medicaid backlog.",
+     "source": "https://castro.house.gov/media-center/press-releases"
+    }
+   ],
+   "themes": [
+    "cost",
+    "health",
+    "immigration"
+   ],
    "fit": "",
    "firsts": [],
    "tier": 2,
@@ -1030,9 +1159,11 @@
    "verification": "confirmed",
    "sources": [
     "https://m.thegreenpapers.com/G26/TX",
-    "https://electionresults.sos.state.tx.us/results.html"
+    "https://electionresults.sos.state.tx.us/results.html",
+    "https://castro.house.gov/media-center/press-releases"
    ],
-   "notes": "Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out."
+   "notes": "Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Dec 21 pass: One Texas-wide search found no statement from him. His House press list (Oct 15 to Dec 16, 2026, page 1 of 67) has no re-election statement. Victory statement: searched, none found.",
+   "searched": true
   },
   {
    "id": "house-tx-21",
@@ -1230,8 +1361,19 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the H-1B Visa Fraud Crackdown Act (Oct. 5, 2026), which would raise penalties for abuse of the H-1B visa program.",
+     "source": "https://vanduyne.house.gov/press-releases?id=6604F2EC-654E-4DD3-A369-188517ABAA1C"
+    },
+    {
+     "text": "Introduced the bipartisan Beverage Regulatory Parity Act (Aug. 10, 2026), aimed at setting clear federal rules for hemp-derived beverages.",
+     "source": "https://vanduyne.house.gov/press-releases?id=609F32E3-6006-4937-9744-620E7B8AFCF3"
+    }
+   ],
+   "themes": [
+    "immigration"
+   ],
    "fit": "",
    "firsts": [],
    "tier": 2,
@@ -1239,9 +1381,11 @@
    "verification": "confirmed",
    "sources": [
     "https://m.thegreenpapers.com/G26/TX",
-    "https://electionresults.sos.state.tx.us/results.html"
+    "https://electionresults.sos.state.tx.us/results.html",
+    "https://vanduyne.house.gov/"
    ],
-   "notes": "Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out."
+   "notes": "Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Dec 21 pass: No victory statement found: her House home page (stored copy Dec. 5, 2026) carries no re-election statement; her press-release list page is a stale 2021 copy. Proposals from home-page release summaries. She also chaired a Dec. 2 Small Business subcommittee hearing on the creator economy and welcomed House passage of the American Franchise Act (sponsorship not stated).",
+   "searched": true
   },
   {
    "id": "house-tx-25",
@@ -1272,7 +1416,16 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Sponsored H.R. 10329, the Combating Foreign Threats to Main Street Act of 2026, which the House passed in November 2026.",
+     "source": "https://williams.house.gov/media-center/press-releases/congressman-williams-celebrates-house-passage-legislation-protect-and"
+    },
+    {
+     "text": "Sponsored H.R. 10375, the 504 Modernization and Small Manufacturer Enhancement Act of 2026, on the SBA 504 loan program and small manufacturers, which the House passed in November 2026.",
+     "source": "https://williams.house.gov/media-center/press-releases/congressman-williams-celebrates-house-passage-legislation-protect-and"
+    }
+   ],
    "themes": [],
    "fit": "",
    "firsts": [],
@@ -1281,9 +1434,12 @@
    "verification": "confirmed",
    "sources": [
     "https://m.thegreenpapers.com/G26/TX",
-    "https://electionresults.sos.state.tx.us/results.html"
+    "https://electionresults.sos.state.tx.us/results.html",
+    "https://williams.house.gov/",
+    "https://williams.house.gov/media-center/press-releases/congressman-williams-selected-serve-republican-leader-house-committee"
    ],
-   "notes": "Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out."
+   "notes": "Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Dec 21 pass: No victory statement found: his House home page (stored copy Dec. 9, 2026) shows no re-election statement; his press-release list failed to load (site error). House Republicans chose him as Republican leader of the Small Business Committee for the 120th Congress (Dec. 7, 2026). Bill details are from the titles only; provisions not described. He also co-led the Integrity for Taxpayers Act with Rep. David Taylor (per https://taylor.house.gov/media/press-releases).",
+   "searched": true
   },
   {
    "id": "house-tx-26",
@@ -1365,8 +1521,28 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the EGGS Act (Egg Grower Grading Modernization Act) with Rep. Joe Morelle on Nov 30, 2026, which would remove federal rules that stop farmers from selling fresh ungraded eggs to local restaurants and grocers.",
+     "source": "https://cloud.house.gov/"
+    },
+    {
+     "text": "Sponsors the Federal Agency Sunset Commission Act (H.R. 2199), which would set every federal agency on a path to expire unless Congress reauthorizes it.",
+     "source": "https://cloud.house.gov/"
+    },
+    {
+     "text": "Led members of Congress in December 2026 in urging the Supreme Court to hear states' challenge to abortion-pill shield laws.",
+     "source": "https://cloud.house.gov/"
+    },
+    {
+     "text": "Introduced a bill in November 2026 to name the Victoria, Texas VA clinic after Medal of Honor recipient Master Sgt. Roy P. Benavidez.",
+     "source": "https://cloud.house.gov/"
+    }
+   ],
+   "themes": [
+    "cost",
+    "process"
+   ],
    "fit": "",
    "firsts": [],
    "tier": 2,
@@ -1374,9 +1550,11 @@
    "verification": "confirmed",
    "sources": [
     "https://m.thegreenpapers.com/G26/TX",
-    "https://electionresults.sos.state.tx.us/results.html"
+    "https://electionresults.sos.state.tx.us/results.html",
+    "https://cloud.house.gov/"
    ],
-   "notes": "Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out."
+   "notes": "Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Dec 21 pass: One Texas-wide search found no statement from him. His House home page (stored copy Dec 20, 2026) has no re-election statement; a Nov 17 newsletter is titled 'Welcome to the New TX-27' (redrawn district), contents not read. Victory statement: searched, none found.",
+   "searched": true
   },
   {
    "id": "house-tx-28",
@@ -1451,8 +1629,25 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the Lorenzo Salgado Araujo Construction Injury Prevention Act on Nov 24, 2026 (the page does not describe its provisions).",
+     "source": "https://sylviagarcia.house.gov/"
+    },
+    {
+     "text": "Her Women Veterans Cancer Care Coordinator Act passed the House unanimously.",
+     "source": "https://sylviagarcia.house.gov/"
+    },
+    {
+     "text": "Joined Leader Hakeem Jeffries and Rep. Christian Menefee in Houston in October 2026 to argue that ICE enforcement is making the affordability crisis worse.",
+     "source": "https://sylviagarcia.house.gov/"
+    }
+   ],
+   "themes": [
+    "cost",
+    "health",
+    "immigration"
+   ],
    "fit": "",
    "firsts": [],
    "tier": 2,
@@ -1460,9 +1655,11 @@
    "verification": "confirmed",
    "sources": [
     "https://m.thegreenpapers.com/G26/TX",
-    "https://electionresults.sos.state.tx.us/results.html"
+    "https://electionresults.sos.state.tx.us/results.html",
+    "https://sylviagarcia.house.gov/"
    ],
-   "notes": "Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out."
+   "notes": "Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Dec 21 pass: One Texas-wide search found no statement from her. Her House home page (stored copy Dec 7, 2026) has no re-election statement; the veterans cancer bill item is undated. Victory statement: searched, none found.",
+   "searched": true
   },
   {
    "id": "house-tx-30",
@@ -1566,9 +1763,11 @@
    "verification": "confirmed",
    "sources": [
     "https://m.thegreenpapers.com/G26/TX",
-    "https://electionresults.sos.state.tx.us/results.html"
+    "https://electionresults.sos.state.tx.us/results.html",
+    "https://carter.house.gov/"
    ],
-   "notes": "Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out."
+   "notes": "Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Dec 21 pass: No victory statement or 2025-26 proposals found. His House home page (stored copy Nov. 23, 2026) shows only an Aug. 26, 2026 release on Fort Hood's selection for the Army's Janus nuclear microreactor program; his press-release list page shows only items from 2013 to 2024. No bill he sponsored in the 119th Congress was found.",
+   "searched": true
   },
   {
    "id": "house-tx-32",
@@ -1715,7 +1914,20 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
+   "proposals": [
+    {
+     "text": "Introduced a bill (Dec. 9, 2026) to let the Export-Import Bank offer more small businesses financing tools.",
+     "source": "https://gonzalez.house.gov/media/press-releases/congressman-vicente-gonzalez-introduces-bill-increase-capital-small-businesses"
+    },
+    {
+     "text": "Co-led, with Republican Andrew Garbarino, the bipartisan Advocating for Small Business Act, which passed the House in December 2026 and awaits Senate action.",
+     "source": "https://gonzalez.house.gov/media/press-releases/house-passes-gonzalez-garbarinos-bipartisan-advocating-small-business-act"
+    },
+    {
+     "text": "Sponsors the Hands Off Our Boca Chica Beach Act, which would write the beach's name into federal law; it cleared the Natural Resources Committee Nov. 18, 2026.",
+     "source": "https://gonzalez.house.gov/media/press-releases/congressman-gonzalezs-hands-our-boca-chica-beach-act-advances-out-natural"
+    }
+   ],
    "themes": [],
    "fit": "",
    "firsts": [],
@@ -1725,9 +1937,12 @@
    "sources": [
     "https://m.thegreenpapers.com/G26/TX",
     "https://electionresults.sos.state.tx.us/results.html",
-    "https://www.sacurrent.com/news/texas-gerrymander-blows-up-in-republicans-faces-as-dems-win-u-s-house-seats/"
+    "https://www.sacurrent.com/news/texas-gerrymander-blows-up-in-republicans-faces-as-dems-win-u-s-house-seats/",
+    "https://gonzalez.house.gov/media/press-releases",
+    "https://www.tpr.org/text/government-politics/2026-11-04/texas-republicans-gerrymander-backfires-as-democrats-gain-ground-in-u-s-house-delegation"
    ],
-   "notes": "Re-elected incumbent; San Antonio Current reports Gonzalez held his South Texas seat. Green and Libertarian candidates took 2.3% each. Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out."
+   "notes": "Re-elected incumbent; San Antonio Current reports Gonzalez held his South Texas seat. Green and Libertarian candidates took 2.3% each. Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Dec 21 pass: No victory statement found: one Texas search; Texas Public Radio (Nov. 4, 2026) reports he and Henry Cuellar survived a redraw that added Trump voters to their districts but quotes neither; KSAT's Texas roundup does not mention him; his House press releases (Oct. 27 to Dec. 11, 2026) carry no re-election statement. He joined the Texas Democratic delegation (Nov. 9) in demanding the state clear its SNAP backlog.",
+   "searched": true
   },
   {
    "id": "house-tx-35",
@@ -1860,8 +2075,25 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced the Home Team Act with Sen. Bernie Sanders, which would give communities the chance to buy their sports team before a billionaire owner can move it away.",
+     "source": "https://casar.house.gov/"
+    },
+    {
+     "text": "Led a Dec 1, 2026 demand with Reps. Balint and Jayapal for a Justice Department investigation into Google's AI requirements for students.",
+     "source": "https://casar.house.gov/"
+    },
+    {
+     "text": "Argues in an op-ed for taxing AI to create jobs, and POLITICO (Oct 29, 2026) reported AI labs would be a target for progressives in a Democratic House.",
+     "source": "https://casar.house.gov/"
+    }
+   ],
+   "themes": [
+    "left",
+    "oligarchy",
+    "tech"
+   ],
    "fit": "",
    "firsts": [],
    "tier": 2,
@@ -1869,9 +2101,13 @@
    "verification": "confirmed",
    "sources": [
     "https://m.thegreenpapers.com/G26/TX",
-    "https://electionresults.sos.state.tx.us/results.html"
+    "https://electionresults.sos.state.tx.us/results.html",
+    "https://cbsaustin.com/news/local/greg-casar-wins-reelection-to-us-house-seat-in-texas-redrawn-37th-district",
+    "https://www.tpr.org/government-politics/2026-11-04/texas-republicans-gerrymander-backfires-as-democrats-gain-ground-in-u-s-house-delegation",
+    "https://casar.house.gov/"
    ],
-   "notes": "Greg Casar was a sitting member (previously District 35) who moved to the open 37th after Rep. Lloyd Doggett did not seek re-election (Green Papers); incumbent=false for this seat, new_member=false because he already served in the House. Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out."
+   "notes": "Greg Casar was a sitting member (previously District 35) who moved to the open 37th after Rep. Lloyd Doggett did not seek re-election (Green Papers); incumbent=false for this seat, new_member=false because he already served in the House. Tier 2: re-elected incumbent; victory statement and stated priorities not searched because the shared search and fetch budgets ran out. Dec 21 pass: One Texas-wide search. CBS Austin (Nov 3, 2026, 11:25 p.m.) and Texas Public Radio (Nov 4) report his win in the redrawn 37th, succeeding Lloyd Doggett, with no quote from him. A Community Impact story found by search was from 2024 (District 35) and was not used. His House home page (stored copy Dec 10, 2026) has no election statement; it also shows him urging Austin parking-lot owners to bar ICE staging (Nov 13). Victory statement: searched, none found.",
+   "searched": true
   },
   {
    "id": "house-tx-38",

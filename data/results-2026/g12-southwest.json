@@ -1280,8 +1280,27 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced a resolution (Dec. 11, 2026) to overturn the CFTC's new rule permitting sports-event contracts on prediction markets.",
+     "source": "https://titus.house.gov/news/documentsingle.aspx?DocumentID=5944"
+    },
+    {
+     "text": "Sponsored the End Tax Penalties on American Hostages Act, signed into law in December 2026, which keeps Americans held hostage or wrongfully detained abroad from owing late-payment tax penalties for that time.",
+     "source": "https://titus.house.gov/news/documentsingle.aspx?DocumentID=5946"
+    },
+    {
+     "text": "Introduced a bill (Oct. 15, 2026) requiring the Transportation Department to study tougher fuel-efficiency rules and reinstate penalties on automakers that miss them.",
+     "source": "https://titus.house.gov/news/documentsingle.aspx?DocumentID=5939"
+    },
+    {
+     "text": "Sponsors the FAIR BET Act, which would restore the full deduction for gambling losses, and asked House leaders on Nov. 5, 2026 to fast-track it.",
+     "source": "https://titus.house.gov/news/documentsingle.aspx?DocumentID=5940"
+    }
+   ],
+   "themes": [
+    "cost"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -1291,9 +1310,11 @@
     "https://thenevadaindependent.com/elections/2026/general/results/key-races",
     "https://www.bhfs.com/wp-content/uploads/2026/11/SG-FINAL-Nevada-2026-Election-Results-and-Analysis.pdf",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Nevada",
-    "https://news.ballotpedia.org/2026/11/06/rep-dina-titus-defeated-carrie-buck-and-two-other-candidates-in-the-general-election-for-nevadas-1st-congressional-district/"
+    "https://news.ballotpedia.org/2026/11/06/rep-dina-titus-defeated-carrie-buck-and-two-other-candidates-in-the-general-election-for-nevadas-1st-congressional-district/",
+    "https://titus.house.gov/news/documentquery.aspx?DocumentTypeID=27"
    ],
-   "notes": "Vote counts from The Nevada Independent's results pages, which label the data as Nevada Secretary of State results but give no as-of time and do not say whether they are certified; percentages computed here from those counts over all listed candidates (including 'None of These Candidates' where shown). Early figures in the Brownstein Hyatt Farber Schreck alert of Nov 4 differ somewhat. Certified statewide canvass not fetched in this pass. Two minor candidates (No Political Party): Steven St John 4,112; Afzal Khan 3,261."
+   "notes": "Vote counts from The Nevada Independent's results pages, which label the data as Nevada Secretary of State results but give no as-of time and do not say whether they are certified; percentages computed here from those counts over all listed candidates (including 'None of These Candidates' where shown). Early figures in the Brownstein Hyatt Farber Schreck alert of Nov 4 differ somewhat. Certified statewide canvass not fetched in this pass. Two minor candidates (No Political Party): Steven St John 4,112; Afzal Khan 3,261. Dec 21 pass: No victory statement found: Ballotpedia News (Nov. 6, 2026) quotes only pre-election words from her, and her House press releases (Oct. 1 to Dec. 11, 2026) carry no re-election statement. Proposals from that list and its summaries.",
+   "searched": true
   },
   {
    "id": "house-nv-03",
@@ -1376,8 +1397,19 @@
     "quote": null,
     "quote_source": null
    },
-   "proposals": [],
-   "themes": [],
+   "proposals": [
+    {
+     "text": "Introduced a Congressional Review Act resolution in December 2026 to overturn a CFTC rule that lets prediction-market platforms offer sports bets nationwide.",
+     "source": "https://horsford.house.gov/"
+    },
+    {
+     "text": "Sponsors the TIPS Act, his bill aimed at protecting tipped workers, some of whom still earn a $2.13 hourly base wage.",
+     "source": "https://horsford.house.gov/"
+    }
+   ],
+   "themes": [
+    "cost"
+   ],
    "fit": null,
    "firsts": [],
    "tier": 2,
@@ -1386,9 +1418,12 @@
    "sources": [
     "https://thenevadaindependent.com/elections/2026/general/results/statewide",
     "https://www.bhfs.com/wp-content/uploads/2026/11/SG-FINAL-Nevada-2026-Election-Results-and-Analysis.pdf",
-    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Nevada"
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Nevada",
+    "https://www.ktnv.com/news/political/elections-local/democratic-incumbents-dina-titus-susie-lee-steven-horsford-hold-on-to-us-house-seats",
+    "https://horsford.house.gov/"
    ],
-   "notes": "Vote counts from The Nevada Independent's results pages, which label the data as Nevada Secretary of State results but give no as-of time and do not say whether they are certified; percentages computed here from those counts over all listed candidates (including 'None of These Candidates' where shown). Early figures in the Brownstein Hyatt Farber Schreck alert of Nov 4 differ somewhat. Certified statewide canvass not fetched in this pass. Russell Best (Independent American) 2,515; William Johnson (No Political Party) 2,267."
+   "notes": "Vote counts from The Nevada Independent's results pages, which label the data as Nevada Secretary of State results but give no as-of time and do not say whether they are certified; percentages computed here from those counts over all listed candidates (including 'None of These Candidates' where shown). Early figures in the Brownstein Hyatt Farber Schreck alert of Nov 4 differ somewhat. Certified statewide canvass not fetched in this pass. Russell Best (Independent American) 2,515; William Johnson (No Political Party) 2,267. Dec 21 pass: One Nevada search. KTNV (Nov 4, 2026) reports his win over Republican Cody Whipple with no quote from him. A Nevada Independent story found by search was from 2022 and was not used. His House home page (stored copy Dec 18, 2026) has no re-election statement; the TIPS Act's provisions are not described there. A Nevada Democratic Party chair statement on the District 4 result exists (nvdems.com) but is not his own words and was not opened. Victory statement: searched, none found.",
+   "searched": true
   },
   {
    "id": "senate-nm",
