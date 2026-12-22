@@ -1,0 +1,2377 @@
+{
+ "group": "g06-ohio-michigan-indiana",
+ "retrieved": "2026-12-21",
+ "states": [
+  "OH",
+  "MI",
+  "IN"
+ ],
+ "records": [
+  {
+   "id": "house-oh-01",
+   "office": "house",
+   "state": "OH",
+   "district": "1",
+   "winner": "Greg Landsman",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Greg Landsman (D)",
+   "runner_up": "Eric Conroy (R)",
+   "result": {
+    "winner_pct": 54.4,
+    "runner_up_pct": 42.9,
+    "winner_votes": 176453,
+    "runner_up_votes": 139343,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://electiondayresults.org/midterms-2026/oh/house-1/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "written statement",
+    "url": "https://landsman.house.gov/media/press-releases/landsman-lays-out-governing-agenda-to-fix-what-s-broken-in-america",
+    "date": "2026-11-25",
+    "quote": "I'm not okay with the status quo, and none of us should be.",
+    "quote_source": "https://landsman.house.gov/media/press-releases/landsman-lays-out-governing-agenda-to-fix-what-s-broken-in-america"
+   },
+   "proposals": [
+    {
+     "text": "Introduced a bill (Dec. 17, 2026) that would require states to set up and fund automatic voter registration when residents turn 18.",
+     "source": "https://landsman.house.gov/media/press-releases/landsman-introduces-bill-to-make-voter-registration-easier-for-americans"
+    },
+    {
+     "text": "Introduced a bill (Dec. 16, 2026) to create an independent federal agency to oversee and investigate new AI models.",
+     "source": "https://landsman.house.gov/media/press-releases/landsman-bill-would-create-independent-federal-ai-agency"
+    },
+    {
+     "text": "Introduced a bill (Dec. 11, 2026) on data center noise that would require clear federal guidance to protect nearby communities.",
+     "source": "https://landsman.house.gov/media/press-releases/landsman-introduces-bill-targeting-data-center-noise"
+    },
+    {
+     "text": "Introduced, with Republican Rudy Yakym, a bipartisan bill (Dec. 9, 2026) to expand foster youth access to mental health therapies through Medicaid.",
+     "source": "https://landsman.house.gov/media/press-releases/landsman-introduces-bipartisan-bill-to-cover-mental-health-therapies-for-foster-youth"
+    }
+   ],
+   "themes": [
+    "health",
+    "oligarchy",
+    "process",
+    "tech"
+   ],
+   "fit": "Democratic hold in a district the October 2025 Ohio redistricting commission map made more Republican-friendly.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://electiondayresults.org/midterms-2026/oh/house-1/",
+    "https://www.newsfromthestates.com/node/436734",
+    "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Ohio",
+    "https://landsman.house.gov/media/press-releases"
+   ],
+   "notes": "Numbers are the 100%-reporting unofficial count shown by electiondayresults.org, which says it collects from official state sites. Ohio's Secretary of State certified the results on Dec. 4, 2026 (https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04), but the certified-results PDF could not be read, so certified totals are not recorded here. Libertarian Nathan Weise 8,675 (2.7%). The October 2025 commission map made the 1st District more Republican-friendly, according to Wikipedia's Ohio House elections page; Landsman held it. Victory statement and stated priorities not found. See gaps on search limits. Dec 21 pass: No election-night statement found. The speech entry is his Nov. 25, 2026 post-election release laying out his governing agenda (it says voters made clear they want change and names concentration of wealth and power as the problem); it is not a victory statement as such and does not mention his own race. It points to his 10-bill Our Great American Moment plan without listing the bills. Proposals from his House releases, Dec. 2026; bill names and numbers not given in the list. Official-results pass (Dec 22): Ohio's official results could not be read: the Secretary of State certified the results on Dec 4, 2026 (press release on ohiosos.gov), but the certified results PDF (2026-11-03-certified-election-results.pdf) returned no readable text and the data.ohiosos.gov results portal loads by script. Recorded figures left as they are.",
+   "searched": true
+  },
+  {
+   "id": "house-oh-02",
+   "office": "house",
+   "state": "OH",
+   "district": "2",
+   "winner": "David Taylor",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "David Taylor (R)",
+   "runner_up": "Jennifer Mazzuckelli (D)",
+   "result": {
+    "winner_pct": 64.2,
+    "runner_up_pct": 35.8,
+    "winner_votes": 175411,
+    "runner_up_votes": 97638,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://electiondayresults.org/midterms-2026/oh/house-2/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Introduced the Acquired Lands Revenue Modernization Act (Oct. 15, 2026), which would raise the share of energy revenue from federally acquired lands returned to states, doubling the share from Wayne National Forest returned to southern Ohio.",
+     "source": "https://taylor.house.gov/media/press-releases/congressman-taylor-introduces-bill-return-more-federal-lands-revenue-ohio"
+    },
+    {
+     "text": "Backed legislation (Nov. 13, 2026) to write the Department of Homeland Security's commercial driver's license fraud tipline into law.",
+     "source": "https://taylor.house.gov/media/press-releases/congressman-taylor-champions-legislation-codify-cdl-fraud-tipline"
+    },
+    {
+     "text": "Co-led the Integrity for Taxpayers Act (Oct. 1, 2026), aimed at holding bad actors accountable for misconduct in federal health care programs.",
+     "source": "https://taylor.house.gov/media/press-releases/taylor-leads-bill-fight-fraud-federal-healthcare-systems"
+    }
+   ],
+   "themes": [
+    "federalism"
+   ],
+   "fit": "Republican hold in a year when Ohio Democrats flipped three House seats (7th, 10th, 15th).",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://electiondayresults.org/midterms-2026/oh/house-2/",
+    "https://www.newsfromthestates.com/node/436734",
+    "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04",
+    "https://taylor.house.gov/media/press-releases"
+   ],
+   "notes": "Numbers are the 100%-reporting unofficial count shown by electiondayresults.org, which says it collects from official state sites. Ohio's Secretary of State certified the results on Dec. 4, 2026 (https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04), but the certified-results PDF could not be read, so certified totals are not recorded here. Sources spell the runner-up 'Jen Mazzuckelli' and 'Jennifer Mazzuckelli'. Victory statement and stated priorities not found. See gaps on search limits. Dec 21 pass: No victory statement found: the Ohio Capital Journal election story (Nov. 4, 2026) lists his win without quoting him, and his House press releases (Oct. 1 to Dec. 21, 2026) carry no re-election statement. Proposals from that list and its summaries; his exact role on the CDL tipline bill (sponsor or supporter) is not stated. Official-results pass (Dec 22): Ohio's official results could not be read: the Secretary of State certified the results on Dec 4, 2026 (press release on ohiosos.gov), but the certified results PDF (2026-11-03-certified-election-results.pdf) returned no readable text and the data.ohiosos.gov results portal loads by script. Recorded figures left as they are.",
+   "searched": true
+  },
+  {
+   "id": "house-oh-03",
+   "office": "house",
+   "state": "OH",
+   "district": "3",
+   "winner": "Joyce Beatty",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Joyce Beatty (D)",
+   "runner_up": "Cleophus Dulaney (R)",
+   "result": {
+    "winner_pct": 77.2,
+    "runner_up_pct": 22.8,
+    "winner_votes": 231925,
+    "runner_up_votes": 68407,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://electiondayresults.org/midterms-2026/oh/house-3/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Introduced the bipartisan HOME for Foster Youth Act (Housing Opportunities for Moving to Empowerment) in June 2026 to help young people leaving foster care find stable housing.",
+     "source": "https://beatty.house.gov/media-center/press-releases"
+    },
+    {
+     "text": "Introduced a bipartisan bill in July 2026 so that students working toward aviation degrees can get financial aid that reflects the true cost of that training.",
+     "source": "https://beatty.house.gov/media-center/press-releases"
+    }
+   ],
+   "themes": [
+    "cost",
+    "schools"
+   ],
+   "fit": "Democratic hold in a year when Ohio Democrats flipped three House seats (7th, 10th, 15th).",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://electiondayresults.org/midterms-2026/oh/house-3/",
+    "https://www.newsfromthestates.com/node/436734",
+    "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04",
+    "https://beatty.house.gov/media-center/press-releases"
+   ],
+   "notes": "Numbers are the 100%-reporting unofficial count shown by electiondayresults.org, which says it collects from official state sites. Ohio's Secretary of State certified the results on Dec. 4, 2026 (https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04), but the certified-results PDF could not be read, so certified totals are not recorded here. One law-firm summary spells the runner-up 'Cleophus Delaney'; the results feed and Wikipedia use 'Dulaney'. Victory statement and stated priorities not found. See gaps on search limits. Dec 21 pass: Pass 3: Her House press-release list (stored copy Dec. 11, 2026) shows nothing after Aug. 25, 2026 and no election statement. The 'wins sixth term' item on her House site is a 2022 article, not 2026. Cleveland 19's Nov. 4 live page does not mention her. No 2026 victory statement found. Official-results pass (Dec 22): Ohio's official results could not be read: the Secretary of State certified the results on Dec 4, 2026 (press release on ohiosos.gov), but the certified results PDF (2026-11-03-certified-election-results.pdf) returned no readable text and the data.ohiosos.gov results portal loads by script. Recorded figures left as they are.",
+   "searched": true
+  },
+  {
+   "id": "house-oh-04",
+   "office": "house",
+   "state": "OH",
+   "district": "4",
+   "winner": "Jim Jordan",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Jim Jordan (R)",
+   "runner_up": "Joshua Kolasinski (D)",
+   "result": {
+    "winner_pct": 64.5,
+    "runner_up_pct": 31.3,
+    "winner_votes": 197084,
+    "runner_up_votes": 95497,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://electiondayresults.org/midterms-2026/oh/house-4/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "written statement",
+    "url": "https://www.aljazeera.com/news/2026/11/10/republicans-elect-trump-ally-jim-jordan-as-new-us-house-minority-leader",
+    "date": "2026-11-04",
+    "quote": "We need a Leadership team that is active and engaged, forward-thinking and straight-shooting.",
+    "quote_source": "https://www.aljazeera.com/news/2026/11/10/republicans-elect-trump-ally-jim-jordan-as-new-us-house-minority-leader"
+   },
+   "proposals": [
+    {
+     "text": "Ran for House Republican leader after the election and was elected minority leader on Nov 10, 2026, succeeding Mike Johnson; he pledged to keep the Republican conference unified and coordinate its response to the new Democratic majority.",
+     "source": "https://www.aljazeera.com/news/2026/11/10/republicans-elect-trump-ally-jim-jordan-as-new-us-house-minority-leader"
+    },
+    {
+     "text": "As Judiciary Committee chairman he moved legislation in March 2026 to penalize localities that refuse to honor federal immigration detainers (so-called sanctuary cities).",
+     "source": "https://jordan.house.gov/"
+    }
+   ],
+   "themes": [
+    "immigration",
+    "process"
+   ],
+   "fit": "Republican hold in a year when Ohio Democrats flipped three House seats (7th, 10th, 15th).",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://electiondayresults.org/midterms-2026/oh/house-4/",
+    "https://www.newsfromthestates.com/node/436734",
+    "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04",
+    "https://www.aljazeera.com/news/2026/11/10/republicans-elect-trump-ally-jim-jordan-as-new-us-house-minority-leader",
+    "https://spectrumlocalnews.com/columbus/news/2026/11/05/jim-jordan-house-gop-leader",
+    "https://www.cleveland19.com/2026/10/27/small-business-owners-challenge-incumbent-represent-ohio-district-4/",
+    "https://jordan.house.gov/"
+   ],
+   "notes": "Numbers are the 100%-reporting unofficial count shown by electiondayresults.org, which says it collects from official state sites. Ohio's Secretary of State certified the results on Dec. 4, 2026 (https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04), but the certified-results PDF could not be read, so certified totals are not recorded here. Independent Tracey Tackett 13,005 (4.3%). Victory statement and stated priorities not found. See gaps on search limits. Dec 21 pass: No victory statement on his own race found: Cleveland 19 (updated Nov 4, 2026) reports his win with no quote, and his House site's only Nov 2026 item is a Nov 4 'Dear Colleague' letter on the minority leader race. The quote is from that letter as reported by Al Jazeera (Nov 10, 2026); Spectrum News Columbus (Nov 5) quotes it too: 'That will not cut it against an emboldened and energetic Democratic majority.' Al Jazeera says he beat Steve Scalise in a secret ballot; no vote count given. 'fit' should note he is now House minority leader for the 120th Congress. Official-results pass (Dec 22): Ohio's official results could not be read: the Secretary of State certified the results on Dec 4, 2026 (press release on ohiosos.gov), but the certified results PDF (2026-11-03-certified-election-results.pdf) returned no readable text and the data.ohiosos.gov results portal loads by script. Recorded figures left as they are.",
+   "searched": true
+  },
+  {
+   "id": "house-oh-05",
+   "office": "house",
+   "state": "OH",
+   "district": "5",
+   "winner": "Bob Latta",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Bob Latta (R)",
+   "runner_up": "Brian Shaver (D)",
+   "result": {
+    "winner_pct": 54.3,
+    "runner_up_pct": 42.6,
+    "winner_votes": 163382,
+    "runner_up_votes": 128142,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://electiondayresults.org/midterms-2026/oh/house-5/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Co-authored the bipartisan Nuclear REFUEL Act with Rep. Scott Peters (release Nov. 9, 2026); the page does not describe its terms.",
+     "source": "https://latta.house.gov/news/documentsingle.aspx?DocumentID=407914"
+    }
+   ],
+   "themes": [],
+   "fit": "Republican hold in a year when Ohio Democrats flipped three House seats (7th, 10th, 15th).",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://electiondayresults.org/midterms-2026/oh/house-5/",
+    "https://www.newsfromthestates.com/node/436734",
+    "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04",
+    "https://latta.house.gov/"
+   ],
+   "notes": "Numbers are the 100%-reporting unofficial count shown by electiondayresults.org, which says it collects from official state sites. Ohio's Secretary of State certified the results on Dec. 4, 2026 (https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04), but the certified-results PDF could not be read, so certified totals are not recorded here. Libertarian Michael Veloff 9,577 (3.2%). Margin (11.7 points) is narrower than the 'Solid R' pre-election rating. Victory statement and stated priorities not found. See gaps on search limits. Dec 21 pass: Official House site read (stored copy Nov. 30). No victory statement found. Official-results pass (Dec 22): Ohio's official results could not be read: the Secretary of State certified the results on Dec 4, 2026 (press release on ohiosos.gov), but the certified results PDF (2026-11-03-certified-election-results.pdf) returned no readable text and the data.ohiosos.gov results portal loads by script. Recorded figures left as they are.",
+   "searched": true
+  },
+  {
+   "id": "house-oh-06",
+   "office": "house",
+   "state": "OH",
+   "district": "6",
+   "winner": "Michael Rulli",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Michael Rulli (R)",
+   "runner_up": "Elizabeth Kirtley (D)",
+   "result": {
+    "winner_pct": 60.4,
+    "runner_up_pct": 39.6,
+    "winner_votes": 163675,
+    "runner_up_votes": 107310,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://electiondayresults.org/midterms-2026/oh/house-6/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Introduced a bipartisan bill in September 2026 to strengthen Medicare payments to community health centers.",
+     "source": "https://rulli.house.gov/"
+    },
+    {
+     "text": "Introduced a bill in September 2026 meant to stop foreign censors from infringing on Americans' First Amendment rights (bill name cut off on the page).",
+     "source": "https://rulli.house.gov/"
+    },
+    {
+     "text": "Introduced a bill in July 2026 aimed at curbing frivolous lawsuits (bill name cut off on the page).",
+     "source": "https://rulli.house.gov/"
+    }
+   ],
+   "themes": [
+    "health",
+    "tech"
+   ],
+   "fit": "Republican hold in a year when Ohio Democrats flipped three House seats (7th, 10th, 15th).",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://electiondayresults.org/midterms-2026/oh/house-6/",
+    "https://www.newsfromthestates.com/node/436734",
+    "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04",
+    "https://www.cleveland19.com/2026/10/28/us-house-district-6-up-grabs-ohio/?outputType=apps",
+    "https://rulli.house.gov/"
+   ],
+   "notes": "Numbers are the 100%-reporting unofficial count shown by electiondayresults.org, which says it collects from official state sites. Ohio's Secretary of State certified the results on Dec. 4, 2026 (https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04), but the certified-results PDF could not be read, so certified totals are not recorded here. Victory statement and stated priorities not found. See gaps on search limits. Dec 21 pass: Two searches (Ohio-wide and one on his race). Cleveland 19 reports his re-election with no quote; other results were 2024 coverage and were not used. His House home page (stored copy Dec 21, 2026) has no post-election items; bill descriptions come from release headlines only. Victory statement: searched, none found. Official-results pass (Dec 22): Ohio's official results could not be read: the Secretary of State certified the results on Dec 4, 2026 (press release on ohiosos.gov), but the certified results PDF (2026-11-03-certified-election-results.pdf) returned no readable text and the data.ohiosos.gov results portal loads by script. Recorded figures left as they are.",
+   "searched": true
+  },
+  {
+   "id": "house-oh-08",
+   "office": "house",
+   "state": "OH",
+   "district": "8",
+   "winner": "Warren Davidson",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Warren Davidson (R)",
+   "runner_up": "Vanessa Enoch (D)",
+   "result": {
+    "winner_pct": 52.1,
+    "runner_up_pct": 47.9,
+    "winner_votes": 168689,
+    "runner_up_votes": 154828,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://electiondayresults.org/midterms-2026/oh/house-8/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Introduced a bill (Sept. 8, 2026) to block enforcement of foreign censorship orders against Americans.",
+     "source": "https://davidson.house.gov/press-releases"
+    },
+    {
+     "text": "Sponsored a bill to protect borrowers' freedom to shop for loans, which passed committee on Sept. 16, 2026.",
+     "source": "https://davidson.house.gov/press-releases"
+    },
+    {
+     "text": "Introduced a bill (July 23, 2026) to expand insurance options for credit unions.",
+     "source": "https://davidson.house.gov/press-releases"
+    }
+   ],
+   "themes": [
+    "tech"
+   ],
+   "fit": "Republican hold by 4.2 points in a district rated safe Republican, as Ohio Democrats flipped three other seats.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://electiondayresults.org/midterms-2026/oh/house-8/",
+    "https://www.newsfromthestates.com/node/436734",
+    "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04",
+    "https://davidson.house.gov/press-releases"
+   ],
+   "notes": "Numbers are the 100%-reporting unofficial count shown by electiondayresults.org, which says it collects from official state sites. Ohio's Secretary of State certified the results on Dec. 4, 2026 (https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04), but the certified-results PDF could not be read, so certified totals are not recorded here. Margin 4.2 points in a district rated 'Solid R' before the election. Victory statement and stated priorities not found. See gaps on search limits. Dec 21 pass: No victory statement found: the Ohio Capital Journal election story (Nov. 4, 2026, via News From The States) reports his win with no words from him, and the stored copy of his House press releases covers only July to September 2026, with no item URLs. Proposals are pre-election bills named in release titles; bill names and numbers not given. Official-results pass (Dec 22): Ohio's official results could not be read: the Secretary of State certified the results on Dec 4, 2026 (press release on ohiosos.gov), but the certified results PDF (2026-11-03-certified-election-results.pdf) returned no readable text and the data.ohiosos.gov results portal loads by script. Recorded figures left as they are.",
+   "searched": true
+  },
+  {
+   "id": "house-oh-09",
+   "office": "house",
+   "state": "OH",
+   "district": "9",
+   "winner": "Marcy Kaptur",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Marcy Kaptur (D)",
+   "runner_up": "Derek Merrin (R)",
+   "result": {
+    "winner_pct": 52.7,
+    "runner_up_pct": 47.2,
+    "winner_votes": 159306,
+    "runner_up_votes": 142830,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://electiondayresults.org/midterms-2026/oh/house-9/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "written statement",
+    "url": "https://ohiocapitaljournal.com/2026/11/04/ohio-democrats-flip-two-us-congressional-districts-delegation-stands-at-7-7-with-1-race-undecided/",
+    "date": "2026-11-04",
+    "quote": "the people of Northwest Ohio have placed their trust in me",
+    "quote_source": "https://ohiocapitaljournal.com/2026/11/04/ohio-democrats-flip-two-us-congressional-districts-delegation-stands-at-7-7-with-1-race-undecided/"
+   },
+   "proposals": [
+    {
+     "text": "Asked, with Sen. Patty Murray (Nov. 20, 2026), the Energy Department inspector general, the Defense Nuclear Facilities Safety Board and the GAO to investigate the department's Project Velocity rewrite of 46 operating directives and cancellation of four safety orders, and to answer within 30 days.",
+     "source": "https://kaptur.house.gov/media-center/press-releases/kaptur-murray-call-independent-review-does-sweeping-rewrite-safety-and"
+    }
+   ],
+   "themes": [],
+   "fit": "Democratic hold in a district the October 2025 commission map made more Republican-friendly; rated a toss-up.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://electiondayresults.org/midterms-2026/oh/house-9/",
+    "https://www.newsfromthestates.com/node/436734",
+    "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04",
+    "https://ohiocapitaljournal.com/2026/11/04/ohio-democrats-flip-two-us-congressional-districts-delegation-stands-at-7-7-with-1-race-undecided/",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Ohio",
+    "https://kaptur.house.gov/media-center/press-releases"
+   ],
+   "notes": "Numbers are the 100%-reporting unofficial count shown by electiondayresults.org, which says it collects from official state sites. Ohio's Secretary of State certified the results on Dec. 4, 2026 (https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04), but the certified-results PDF could not be read, so certified totals are not recorded here. Rematch of 2024. The electiondayresults.org page wrongly labels Merrin as the winner while showing Kaptur ahead by 16,476 votes; the Ohio Capital Journal reports the AP projected Kaptur the winner on Wednesday morning, Nov. 4. Other candidate Kathy McKinstry 175 votes (Wikipedia's pre-election list named a Libertarian, Matthew Althaus). The October 2025 commission map made the 9th more Republican-friendly. Ohio Capital Journal calls Kaptur, in office since 1983, the longest-serving woman in congressional history. Stated priorities not found. See gaps on search limits. Dec 21 pass: Existing election-night statement and quote kept (Ohio Capital Journal; the News From The States copy also quotes a second line from her). Her House press releases (Oct. 28 to Dec. 11, 2026) name no bill she sponsored; they are mostly federal grant announcements for Northwest Ohio and statements. The one proposal recorded is an oversight request, not a bill. Official-results pass (Dec 22): Ohio's official results could not be read: the Secretary of State certified the results on Dec 4, 2026 (press release on ohiosos.gov), but the certified results PDF (2026-11-03-certified-election-results.pdf) returned no readable text and the data.ohiosos.gov results portal loads by script. Recorded figures left as they are.",
+   "searched": true
+  },
+  {
+   "id": "house-oh-11",
+   "office": "house",
+   "state": "OH",
+   "district": "11",
+   "winner": "Shontel Brown",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Shontel Brown (D)",
+   "runner_up": "Mike Kirchner (R)",
+   "result": {
+    "winner_pct": 83.5,
+    "runner_up_pct": 16.5,
+    "winner_votes": 219971,
+    "runner_up_votes": 43373,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://electiondayresults.org/midterms-2026/oh/house-11/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Joined more than 200 House Democrats in December 2026 urging immediate action to stop SNAP food-aid costs from being shifted onto states.",
+     "source": "https://shontelbrown.house.gov/media/press-releases"
+    },
+    {
+     "text": "Cosponsored the Major Richard Star Act (H.R. 2102), which would stop the clawback of retirement pay from combat-injured veterans, and signed the discharge petition that forced the House vote; it passed in November 2026.",
+     "source": "https://shontelbrown.house.gov/media/press-releases"
+    },
+    {
+     "text": "Says she will run the House Agriculture Committee, which she was elected to chair on Dec. 10, 2026, with a focus on affordability and accountability; she voted for the 2026 Farm Bill.",
+     "source": "https://shontelbrown.house.gov/media/press-releases"
+    }
+   ],
+   "themes": [
+    "cost"
+   ],
+   "fit": "Democratic hold in a year when Ohio Democrats flipped three House seats (7th, 10th, 15th).",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://electiondayresults.org/midterms-2026/oh/house-11/",
+    "https://www.newsfromthestates.com/node/436734",
+    "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04",
+    "https://shontelbrown.house.gov/media/press-releases",
+    "https://www.news5cleveland.com/news/local-news/shontel-brown-wins-continues-to-represent-ohios-11th-congressional-district-unofficial-results-show"
+   ],
+   "notes": "Numbers are the 100%-reporting unofficial count shown by electiondayresults.org, which says it collects from official state sites. Ohio's Secretary of State certified the results on Dec. 4, 2026 (https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04), but the certified-results PDF could not be read, so certified totals are not recorded here. Wikipedia's pre-election list spells the runner-up 'Mike Krichner'. The results feed shows the race as 'Leading' rather than 'Called', but the Ohio Capital Journal and Cleveland 19 report Brown as the winner. Victory statement and stated priorities not found. See gaps on search limits. Dec 21 pass: Pass 3: News 5 Cleveland (Nov. 3, 2026) and Cleveland 19's live page carry no post-result words from Brown. Her House press-release list (stored copy Dec. 20, 2026) has no re-election statement; it shows her elected chair of the House Agriculture Committee on Dec. 10, 2026 (release title: 'Brown Elected House Ag Chair'), worth adding to fit. No victory quote found. Official-results pass (Dec 22): Ohio's official results could not be read: the Secretary of State certified the results on Dec 4, 2026 (press release on ohiosos.gov), but the certified results PDF (2026-11-03-certified-election-results.pdf) returned no readable text and the data.ohiosos.gov results portal loads by script. Recorded figures left as they are.",
+   "searched": true
+  },
+  {
+   "id": "house-oh-12",
+   "office": "house",
+   "state": "OH",
+   "district": "12",
+   "winner": "Troy Balderson",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Troy Balderson (R)",
+   "runner_up": "Jerrad Christian (D)",
+   "result": {
+    "winner_pct": 59.4,
+    "runner_up_pct": 40.6,
+    "winner_votes": 191926,
+    "runner_up_votes": 131211,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://electiondayresults.org/midterms-2026/oh/house-12/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Sponsored the Load Forecasting Enhancement Act (H.R. 9332), passed unanimously by the House in September 2026, which would give states and utilities better tools to forecast electricity demand and plan the grid to protect ratepayers.",
+     "source": "https://balderson.house.gov/media/press-releases"
+    },
+    {
+     "text": "Co-led with Rep. Nanette Barragán the AADAPT Act (H.R. 3747), passed by the House in July 2026, which would renew and strengthen the Project ECHO program to help primary care doctors diagnose and manage Alzheimer's and dementia.",
+     "source": "https://balderson.house.gov/media/press-releases"
+    },
+    {
+     "text": "Backed the Bipartisan American Affordability and Jobs Act, the House-passed permitting package meant to speed energy and infrastructure projects.",
+     "source": "https://balderson.house.gov/media/press-releases"
+    }
+   ],
+   "themes": [
+    "cost",
+    "health"
+   ],
+   "fit": "Republican hold in a year when Ohio Democrats flipped three House seats (7th, 10th, 15th).",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://electiondayresults.org/midterms-2026/oh/house-12/",
+    "https://www.newsfromthestates.com/node/436734",
+    "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04",
+    "https://www.cleveland19.com/2026/10/27/ohios-12th-congressional-district-candidates-face-off-rematch/",
+    "https://balderson.house.gov/media/press-releases"
+   ],
+   "notes": "Numbers are the 100%-reporting unofficial count shown by electiondayresults.org, which says it collects from official state sites. Ohio's Secretary of State certified the results on Dec. 4, 2026 (https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04), but the certified-results PDF could not be read, so certified totals are not recorded here. Victory statement and stated priorities not found. See gaps on search limits. Dec 21 pass: One Ohio-wide search. Cleveland 19's race page reports his rematch win with no quote from him; it lists his campaign's top issues as border security, energy and the economy. His House press list (through Dec 21, 2026) has no November items and no re-election statement. Victory statement: searched, none found. Official-results pass (Dec 22): Ohio's official results could not be read: the Secretary of State certified the results on Dec 4, 2026 (press release on ohiosos.gov), but the certified results PDF (2026-11-03-certified-election-results.pdf) returned no readable text and the data.ohiosos.gov results portal loads by script. Recorded figures left as they are.",
+   "searched": true
+  },
+  {
+   "id": "house-oh-13",
+   "office": "house",
+   "state": "OH",
+   "district": "13",
+   "winner": "Emilia Sykes",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Emilia Sykes (D)",
+   "runner_up": "Carey Coleman (R)",
+   "result": {
+    "winner_pct": 60.0,
+    "runner_up_pct": 38.4,
+    "winner_votes": 190593,
+    "runner_up_votes": 122078,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://electiondayresults.org/midterms-2026/oh/house-13/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "written statement",
+    "url": "https://ohiocapitaljournal.com/2026/11/04/ohio-democrats-flip-two-us-congressional-districts-delegation-stands-at-7-7-with-1-race-undecided/",
+    "date": "2026-11-04",
+    "quote": "It is my great honor to be re-elected to represent my community.",
+    "quote_source": "https://ohiocapitaljournal.com/2026/11/04/ohio-democrats-flip-two-us-congressional-districts-delegation-stands-at-7-7-with-1-race-undecided/"
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Democratic hold in a year when Ohio Democrats flipped three House seats (7th, 10th, 15th).",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://electiondayresults.org/midterms-2026/oh/house-13/",
+    "https://www.newsfromthestates.com/node/436734",
+    "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04",
+    "https://ohiocapitaljournal.com/2026/11/04/ohio-democrats-flip-two-us-congressional-districts-delegation-stands-at-7-7-with-1-race-undecided/"
+   ],
+   "notes": "Numbers are the 100%-reporting unofficial count shown by electiondayresults.org, which says it collects from official state sites. Ohio's Secretary of State certified the results on Dec. 4, 2026 (https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04), but the certified-results PDF could not be read, so certified totals are not recorded here. Independent Sandeep Dixit 5,104 (1.6%). Wikipedia says the October 2025 map made the 13th slightly more Democratic. Stated priorities not found. See gaps on search limits. Dec 21 pass: Official House site read (stored copy Dec. 16): only a Farm Bill passage release; no bills listed. Victory statement already on record from Ohio Capital Journal. Official-results pass (Dec 22): Ohio's official results could not be read: the Secretary of State certified the results on Dec 4, 2026 (press release on ohiosos.gov), but the certified results PDF (2026-11-03-certified-election-results.pdf) returned no readable text and the data.ohiosos.gov results portal loads by script. Recorded figures left as they are.",
+   "searched": true
+  },
+  {
+   "id": "house-oh-14",
+   "office": "house",
+   "state": "OH",
+   "district": "14",
+   "winner": "David Joyce",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "David Joyce (R)",
+   "runner_up": "Maria Jukic (D)",
+   "result": {
+    "winner_pct": 55.0,
+    "runner_up_pct": 45.0,
+    "winner_votes": 179467,
+    "runner_up_votes": 146651,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://electiondayresults.org/midterms-2026/oh/house-14/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Co-introduced the Defend American Manufacturing Act 2.0 in November 2026 with Reps. Davids, Turner, Lofgren and McBride, which would strengthen the federal Hollings Manufacturing Extension Partnership for small and mid-sized manufacturers.",
+     "source": "https://joyce.house.gov/"
+    },
+    {
+     "text": "Reintroduced with Rep. Deborah Ross the bipartisan, bicameral Fighting Post-Traumatic Stress Disorder Act of 2026 to address PTSD among first responders.",
+     "source": "https://joyce.house.gov/"
+    },
+    {
+     "text": "Sponsored the PEARL Act, passed by the House in September 2026, which would have Customs and Border Protection run a pilot program adopting shelter dogs and training them as support dogs.",
+     "source": "https://joyce.house.gov/"
+    },
+    {
+     "text": "Led the Ohio delegation in urging the Air Force to base a new squadron in Youngstown.",
+     "source": "https://joyce.house.gov/"
+    }
+   ],
+   "themes": [
+    "health"
+   ],
+   "fit": "Republican hold in a year when Ohio Democrats flipped three House seats (7th, 10th, 15th).",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://electiondayresults.org/midterms-2026/oh/house-14/",
+    "https://www.newsfromthestates.com/node/436734",
+    "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04",
+    "https://www.cleveland19.com/2026/10/27/republican-incumbent-dave-joyce-faces-democrat-maria-jukic-ohios-14th-congressional-race/",
+    "https://joyce.house.gov/"
+   ],
+   "notes": "Numbers are the 100%-reporting unofficial count shown by electiondayresults.org, which says it collects from official state sites. Ohio's Secretary of State certified the results on Dec. 4, 2026 (https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04), but the certified-results PDF could not be read, so certified totals are not recorded here. Victory statement and stated priorities not found. See gaps on search limits. Dec 21 pass: One Ohio-wide search. Cleveland 19 reports his re-election over Democrat Maria Jukic with no quote; it summarizes his campaign priorities (Great Lakes, opioids, tax cuts, skilled trades, rural health, veterans, border). His House home page (stored copy Dec 2, 2026) has no re-election statement. Victory statement: searched, none found. Official-results pass (Dec 22): Ohio's official results could not be read: the Secretary of State certified the results on Dec 4, 2026 (press release on ohiosos.gov), but the certified results PDF (2026-11-03-certified-election-results.pdf) returned no readable text and the data.ohiosos.gov results portal loads by script. Recorded figures left as they are.",
+   "searched": true
+  },
+  {
+   "id": "house-oh-07",
+   "office": "house",
+   "state": "OH",
+   "district": "7",
+   "winner": "Brian Poindexter",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Max Miller (R)",
+   "runner_up": "Max Miller (R)",
+   "result": {
+    "winner_pct": 54.9,
+    "runner_up_pct": 45.0,
+    "winner_votes": 180614,
+    "runner_up_votes": 148177,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://electiondayresults.org/midterms-2026/oh/house-7/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "written statement",
+    "url": "https://ohiocapitaljournal.com/2026/11/04/ohio-democrats-flip-two-us-congressional-districts-delegation-stands-at-7-7-with-1-race-undecided/",
+    "date": "2026-11-04",
+    "quote": "Starting tomorrow, I'm getting to work on what I promised from day one",
+    "quote_source": "https://ohiocapitaljournal.com/2026/11/04/ohio-democrats-flip-two-us-congressional-districts-delegation-stands-at-7-7-with-1-race-undecided/"
+   },
+   "proposals": [
+    {
+     "text": "Ban stock trading by members of Congress.",
+     "source": "https://ohiocapitaljournal.com/2026/11/04/ohio-democrats-flip-two-us-congressional-districts-delegation-stands-at-7-7-with-1-race-undecided/"
+    },
+    {
+     "text": "Remove corporate and dark money from politics.",
+     "source": "https://ohiocapitaljournal.com/2026/11/04/ohio-democrats-flip-two-us-congressional-districts-delegation-stands-at-7-7-with-1-race-undecided/"
+    },
+    {
+     "text": "End blanket tariffs, which he says raise the cost of food, housing and construction.",
+     "source": "https://www.cleveland19.com/2026/10/28/embattled-miller-challenged-by-poindexter-what-know-about-ohio-7th-district-candidates/?outputType=apps"
+    },
+    {
+     "text": "Strengthen bargaining rights for workers, especially health care workers, to bring down health costs, and work toward a more universal health care system.",
+     "source": "https://www.cleveland19.com/2026/10/28/embattled-miller-challenged-by-poindexter-what-know-about-ohio-7th-district-candidates/?outputType=apps"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "oligarchy",
+    "cost",
+    "health"
+   ],
+   "fit": "A Democratic flip of a redrawn district Trump carried 55.1% to 44.1% in 2024, after the Republican incumbent faced abuse allegations in July 2026 that he denies and stayed on the ballot past the replacement deadline.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://electiondayresults.org/midterms-2026/oh/house-7/",
+    "https://ohiocapitaljournal.com/2026/11/04/ohio-democrats-flip-two-us-congressional-districts-delegation-stands-at-7-7-with-1-race-undecided/",
+    "https://news.ballotpedia.org/2026/11/06/brian-poindexter-d-defeated-incumbent-max-miller-r-thahbia-asad-independent-write-in-and-andrey-martinichin-independent-write-in-in-the-general-election-for-ohios-7th-congressional-dis/",
+    "https://www.cleveland19.com/2026/10/28/embattled-miller-challenged-by-poindexter-what-know-about-ohio-7th-district-candidates/?outputType=apps",
+    "https://www.news5cleveland.com/politics/america-votes/poindexter-declared-winner-in-ohios-hotly-contested-7th-district-race",
+    "https://ohiocapitaljournal.com/2026/11/04/ohio-2026-general-election-live-updates/",
+    "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04"
+   ],
+   "notes": "Numbers are the 100%-reporting unofficial count shown by electiondayresults.org, which says it collects from official state sites. Ohio's Secretary of State certified the results on Dec. 4, 2026 (https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04), but the certified-results PDF could not be read, so certified totals are not recorded here. Write-ins Andrey Martinichin 237 and Thahbia Asad 5. AP projection at 1:49 a.m. Nov. 4 (Ohio Capital Journal live updates). Poindexter is a union ironworker, apprenticeship instructor, and Brook Park city councilman elected in 2017 (Ballotpedia). Cleveland 19 paraphrases him as saying gas prices could be lowered by ending the war in Iran; that is a campaign argument, not recorded as a proposal. A law-firm summary (Bricker) lists Miller as the winner in its table while its text says Miller lost; all news reports say Poindexter won. Official-results pass (Dec 22): Ohio's official results could not be read: the Secretary of State certified the results on Dec 4, 2026 (press release on ohiosos.gov), but the certified results PDF (2026-11-03-certified-election-results.pdf) returned no readable text and the data.ohiosos.gov results portal loads by script. Recorded figures left as they are."
+  },
+  {
+   "id": "house-oh-10",
+   "office": "house",
+   "state": "OH",
+   "district": "10",
+   "winner": "Kristina Knickerbocker",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Mike Turner (R)",
+   "runner_up": "Mike Turner (R)",
+   "result": {
+    "winner_pct": 49.3,
+    "runner_up_pct": 47.7,
+    "winner_votes": 149024,
+    "runner_up_votes": 144086,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://electiondayresults.org/midterms-2026/oh/house-10/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.daytondailynews.com/local/congressional-vote-knickerbocker-leads-turner-landsman-projected-to-win/article_a92bfa17-40e2-5964-9979-40f92b6d437f.html",
+    "date": "2026-11-03",
+    "quote": "Today we are seeing everyday people stand up against the status quo of Washington",
+    "quote_source": "https://www.daytondailynews.com/local/congressional-vote-knickerbocker-leads-turner-landsman-projected-to-win/article_a92bfa17-40e2-5964-9979-40f92b6d437f.html"
+   },
+   "proposals": [],
+   "themes": [
+    "health",
+    "cost"
+   ],
+   "fit": "A Democratic flip of a Republican-held seat, decided by about 5,000 votes; Turner kept Greene County and the Butler County area added in redistricting while Knickerbocker carried Montgomery County.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://electiondayresults.org/midterms-2026/oh/house-10/",
+    "https://www.daytondailynews.com/local/congressional-vote-knickerbocker-leads-turner-landsman-projected-to-win/article_a92bfa17-40e2-5964-9979-40f92b6d437f.html",
+    "https://ohiocapitaljournal.com/2026/11/04/ohio-democrats-flip-two-us-congressional-districts-delegation-stands-at-7-7-with-1-race-undecided/",
+    "https://www.newsfromthestates.com/node/436734",
+    "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04",
+    "https://ballotpedia.org/Kristina_Knickerbocker"
+   ],
+   "notes": "Numbers are the 100%-reporting unofficial count shown by electiondayresults.org, which says it collects from official state sites. Ohio's Secretary of State certified the results on Dec. 4, 2026 (https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04), but the certified-results PDF could not be read, so certified totals are not recorded here. Libertarian Thomas McMasters 8,906 (2.9%). Remarks were made late Nov. 3 at her campaign party at Coco's Bistro in Dayton (Dayton Daily News). Decision Desk HQ projected her the winner; as of 10:30 a.m. Nov. 4 the AP had not called the race and no Turner concession was reported (Dayton Daily News). A later AP call was not found. Background per Dayton Daily News: Air Force veteran and former officer, 35, neuro-oncology nurse practitioner at Ohio State's Wexner center, first campaign, beat five candidates in the May primary. Proposals: no specific policy proposals found; the DCCC said she would work to make care affordable. Her written statement (Ohio Capital Journal) adds: 'you trusted me with your stories, and I'm taking every one of them to Washington.' Dec 21 pass: Pass 3: Ballotpedia read; her candidate survey names issue areas (health care, veterans, criminal justice, AI and tech regulation, labor, anti-corruption) and calls for legislation to lower costs, but names no specific bill or policy, and the page lists no campaign website. Cleveland 19's Nov. 4 live page does not mention her. No specific proposals found; existing quote kept. Official-results pass (Dec 22): Ohio's official results could not be read: the Secretary of State certified the results on Dec 4, 2026 (press release on ohiosos.gov), but the certified results PDF (2026-11-03-certified-election-results.pdf) returned no readable text and the data.ohiosos.gov results portal loads by script. Recorded figures left as they are.",
+   "searched": true
+  },
+  {
+   "id": "house-oh-15",
+   "office": "house",
+   "state": "OH",
+   "district": "15",
+   "winner": "Don Leonard",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Mike Carey (R)",
+   "runner_up": "Mike Carey (R)",
+   "result": {
+    "winner_pct": 51.9,
+    "runner_up_pct": 45.3,
+    "winner_votes": 149287,
+    "runner_up_votes": 130225,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://electiondayresults.org/midterms-2026/oh/house-15/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "written statement",
+    "url": "https://ohiocapitaljournal.com/2026/11/04/ohio-democrats-flip-two-us-congressional-districts-delegation-stands-at-7-7-with-1-race-undecided/",
+    "date": "2026-11-04",
+    "quote": "We've built something real. Let's get to work.",
+    "quote_source": "https://ohiocapitaljournal.com/2026/11/04/ohio-democrats-flip-two-us-congressional-districts-delegation-stands-at-7-7-with-1-race-undecided/"
+   },
+   "proposals": [
+    {
+     "text": "Cut out-of-pocket costs of private health insurance in half and make a public option available to all Americans.",
+     "source": "https://ballotpedia.org/Don_Leonard"
+    },
+    {
+     "text": "Create a 21st-century GI Bill for building starter homes.",
+     "source": "https://ballotpedia.org/Don_Leonard"
+    },
+    {
+     "text": "Expand Head Start and subsidize private child care.",
+     "source": "https://ballotpedia.org/Don_Leonard"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "cost",
+    "health"
+   ],
+   "fit": "A Democratic flip of a Republican-held seat rated Lean Republican in October; one of three Ohio House seats Democrats took, moving the delegation from 10-5 Republican to 8-7 Democratic.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://electiondayresults.org/midterms-2026/oh/house-15/",
+    "https://ohiocapitaljournal.com/2026/11/04/ohio-democrats-flip-two-us-congressional-districts-delegation-stands-at-7-7-with-1-race-undecided/",
+    "https://ohiocapitaljournal.com/2026/11/04/ohio-2026-general-election-live-updates/",
+    "https://www.newsfromthestates.com/node/436734",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Ohio",
+    "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04",
+    "https://ballotpedia.org/Don_Leonard"
+   ],
+   "notes": "Numbers are the 100%-reporting unofficial count shown by electiondayresults.org, which says it collects from official state sites. Ohio's Secretary of State certified the results on Dec. 4, 2026 (https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04), but the certified-results PDF could not be read, so certified totals are not recorded here. Libertarian Brennan Barrington 8,135 (2.8%); two minor candidates 109 combined. AP projected the race at 11:00 p.m. Nov. 3 (Ohio Capital Journal live updates). Leonard previously taught regional and city planning at Ohio State (Ohio Capital Journal). A law-firm summary misspells him 'Don Leaonard'. Proposals: none found in three sources checked (Ohio Capital Journal results story and live updates, WTOP primary story); campaign site not reached. Second pass (Dec 21): Proposals are from Leonard's own answers to Ballotpedia's Candidate Connection survey (page still shows the May 5, 2026 primary). He states a goal that Congress 'can put $1000/mo back in the pockets of working families' and also names getting money out of politics (overturning Citizens United) and support for family caregivers. Official-results pass (Dec 22): Ohio's official results could not be read: the Secretary of State certified the results on Dec 4, 2026 (press release on ohiosos.gov), but the certified results PDF (2026-11-03-certified-election-results.pdf) returned no readable text and the data.ohiosos.gov results portal loads by script. Recorded figures left as they are."
+  },
+  {
+   "id": "governor-oh",
+   "office": "governor",
+   "state": "OH",
+   "district": null,
+   "winner": "Amy Acton",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Mike DeWine (R)",
+   "runner_up": "Vivek Ramaswamy (R)",
+   "result": {
+    "winner_pct": 52.3,
+    "runner_up_pct": 44.4,
+    "winner_votes": 2404178,
+    "runner_up_votes": 2039730,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://electiondayresults.org/midterms-2026/oh/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "An open-seat Democratic gain; Republican Gov. Mike DeWine was term-limited.",
+   "firsts": [
+    {
+     "text": "First woman and first Jewish governor of Ohio (as reported)",
+     "source": "https://ohiocapitaljournal.com/2026/11/04/repub/midterm-winners-include-several-who-made-history/"
+    }
+   ],
+   "tier": 1,
+   "profiled_on_site": true,
+   "verification": "reported",
+   "sources": [
+    "https://electiondayresults.org/midterms-2026/oh/",
+    "https://www.bricker.com/insights/publications/2026-ohio-general-election-results-and-analysis",
+    "https://en.wikipedia.org/wiki/2026_United_States_gubernatorial_elections",
+    "https://ohiocapitaljournal.com/2026/11/03/democrat-amy-acton-wins-race-for-ohio-governor-the-associated-press-projects/",
+    "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04"
+   ],
+   "notes": "Numbers are the 100%-reporting unofficial count shown by electiondayresults.org, which says it collects from official state sites. Ohio's Secretary of State certified the results on Dec. 4, 2026 (https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04), but the certified-results PDF could not be read, so certified totals are not recorded here. Libertarian Don Kissick 151,874 (3.3%). Bricker law firm gives Acton 52.31% and Ramaswamy 44.38%; Wikipedia 52.3% and 44.4%; all agree. Already profiled on the site; speech and proposals not re-researched. Official-results pass (Dec 22): Ohio's official results could not be read: the Secretary of State certified the results on Dec 4, 2026 (press release on ohiosos.gov), but the certified results PDF (2026-11-03-certified-election-results.pdf) returned no readable text and the data.ohiosos.gov results portal loads by script. Recorded figures left as they are."
+  },
+  {
+   "id": "senate-oh-special",
+   "office": "senate",
+   "state": "OH",
+   "district": null,
+   "winner": "Sherrod Brown",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Jon Husted (R), appointed",
+   "runner_up": "Jon Husted (R)",
+   "result": {
+    "winner_pct": 50.0,
+    "runner_up_pct": 45.1,
+    "winner_votes": 2301042,
+    "runner_up_votes": 2077748,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://electiondayresults.org/midterms-2026/oh/"
+   },
+   "special_circumstances": "Special election for the remainder of JD Vance's term; Brown serves two years.",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Democratic gain: the appointed Republican senator lost the special election.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": true,
+   "verification": "reported",
+   "sources": [
+    "https://electiondayresults.org/midterms-2026/oh/",
+    "https://www.bricker.com/insights/publications/2026-ohio-general-election-results-and-analysis",
+    "https://en.wikipedia.org/wiki/2026_United_States_Senate_elections",
+    "https://ohiocapitaljournal.com/2026/11/03/democrat-sherrod-brown-defeats-republican-jon-husted-in-ohio-us-senate-race-ap-projects/",
+    "https://www.cleveland19.com/2026/11/04/live-election-results-2026-ohio-is-counting-votes-now/?outputType=apps",
+    "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04"
+   ],
+   "notes": "Numbers are the 100%-reporting unofficial count shown by electiondayresults.org, which says it collects from official state sites. Ohio's Secretary of State certified the results on Dec. 4, 2026 (https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04), but the certified-results PDF could not be read, so certified totals are not recorded here. Libertarian William Redpath 128,272 (2.8%), Greg Levy 94,509 (2.1%). Source conflict: electiondayresults.org shows 50.0% to 45.1% and Bricker 50.01% to 45.15%, while Wikipedia's Senate elections page shows 50.2% to 44.9% (ratings table: 50.16%). Brown is a former U.S. senator (not the incumbent of this seat). Already profiled on the site. Official-results pass (Dec 22): Ohio's official results could not be read: the Secretary of State certified the results on Dec 4, 2026 (press release on ohiosos.gov), but the certified results PDF (2026-11-03-certified-election-results.pdf) returned no readable text and the data.ohiosos.gov results portal loads by script. Recorded figures left as they are."
+  },
+  {
+   "id": "house-mi-01",
+   "office": "house",
+   "state": "MI",
+   "district": "1",
+   "winner": "Jack Bergman",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Jack Bergman (R)",
+   "runner_up": "Callie Barr (D)",
+   "result": {
+    "winner_pct": 53.78,
+    "runner_up_pct": 44.23,
+    "winner_votes": 217741,
+    "runner_up_votes": 179114,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "written statement",
+    "url": "https://michiganadvance.com/2026/11/04/bergman-defeats-barr-once-more-winning-6th-term-representing-michigans-1st-congressional-district",
+    "date": "2026-11-04",
+    "quote": "They deserve leaders who will listen, stand firm, and deliver results.",
+    "quote_source": "https://michiganadvance.com/2026/11/04/bergman-defeats-barr-once-more-winning-6th-term-representing-michigans-1st-congressional-district"
+   },
+   "proposals": [
+    {
+     "text": "Introduced a bipartisan bill with Rep. Dina Titus in December 2026 to address cancer among nuclear weapons technicians.",
+     "source": "https://bergman.house.gov/"
+    },
+    {
+     "text": "Introduced a bipartisan bill with Rep. Raul Ruiz in November 2026 to preserve drug discounts for safety-net health providers.",
+     "source": "https://bergman.house.gov/"
+    },
+    {
+     "text": "Is pressing for a veterans cemetery in Michigan's Upper Peninsula.",
+     "source": "https://bergman.house.gov/"
+    },
+    {
+     "text": "Introduced a bill with Reps. Thompson, Steube and Vargas to extend the time military survivors have to claim benefits.",
+     "source": "https://bergman.house.gov/"
+    }
+   ],
+   "themes": [
+    "cost",
+    "health"
+   ],
+   "fit": "Republican hold in a year when Michigan Democrats flipped three House seats (4th, 7th, 10th) and moved the delegation from 7-6 Republican to 9-4 Democratic.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan",
+    "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/",
+    "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election",
+    "https://michiganadvance.com/2026/11/04/bergman-defeats-barr-once-more-winning-6th-term-representing-michigans-1st-congressional-district",
+    "https://bergman.house.gov/"
+   ],
+   "notes": "Vote totals are from Wikipedia's Michigan House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Michigan's Board of State Canvassers certified the election on Nov. 23, 2026 (https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election), and no recount petitions had been filed as of that afternoon (Michigan Public). The official Michigan results site could not be reached. Michigan Advance (unofficial, Nov. 4) gave 53.2% to 44.7%. Bergman wins a sixth term. Victory statement and stated priorities not found. See gaps on search limits. Dec 21 pass: Statement he posted to Facebook on election night, quoted by Michigan Advance (Kyle Davidson, Nov 4, 2026); it names no specific plans. Proposals are bills listed on his House home page (stored copy Dec 14, 2026); descriptions come from release titles only. His Dec 7 release says he was nominated as Ranking Member of the House Veterans' Affairs Committee. Official-results pass (Dec 22): Michigan's Board of State Canvassers certified the 2026 general election on Nov. 23, 2026 (michigan.gov SOS release), but the release gives no candidate figures, and the official results pages it points to (mvic.sos.state.mi.us vote history; mielections.us) did not load. No official figures recorded; status in the input is 'unofficial' but the state has since certified.",
+   "searched": true
+  },
+  {
+   "id": "house-mi-02",
+   "office": "house",
+   "state": "MI",
+   "district": "2",
+   "winner": "John Moolenaar",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "John Moolenaar (R)",
+   "runner_up": "Benjamin Ambrose (D)",
+   "result": {
+    "winner_pct": 61.47,
+    "runner_up_pct": 36.97,
+    "winner_votes": 220696,
+    "runner_up_votes": 132695,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Republican hold in a year when Michigan Democrats flipped three House seats (4th, 7th, 10th) and moved the delegation from 7-6 Republican to 9-4 Democratic.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan",
+    "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/",
+    "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election"
+   ],
+   "notes": "Vote totals are from Wikipedia's Michigan House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Michigan's Board of State Canvassers certified the election on Nov. 23, 2026 (https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election), and no recount petitions had been filed as of that afternoon (Michigan Public). The official Michigan results site could not be reached. Seventh term (Michigan Advance). Victory statement and stated priorities not found. See gaps on search limits. Dec 21 pass: Michigan Advance (Nov. 4) read: results only, no Moolenaar quotes or plans. Official House site also read (stored copy Dec. 8): Nov. 12 statement on NVIDIA leadership and Dec. 3 release on a Midland flood study; no bills listed and no victory statement. Official-results pass (Dec 22): Michigan's Board of State Canvassers certified the 2026 general election on Nov. 23, 2026 (michigan.gov SOS release), but the release gives no candidate figures, and the official results pages it points to (mvic.sos.state.mi.us vote history; mielections.us) did not load. No official figures recorded; status in the input is 'unofficial' but the state has since certified.",
+   "searched": true
+  },
+  {
+   "id": "house-mi-03",
+   "office": "house",
+   "state": "MI",
+   "district": "3",
+   "winner": "Hillary Scholten",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Hillary Scholten (D)",
+   "runner_up": "Terri DeBoer (R)",
+   "result": {
+    "winner_pct": 57.17,
+    "runner_up_pct": 41.39,
+    "winner_votes": 211664,
+    "runner_up_votes": 153247,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Introduced the Right-of-Way Infrastructure Development Act, which would open unused interstate rights-of-way to electric transmission and broadband lines.",
+     "source": "https://scholten.house.gov/media/press-releases/congresswoman-scholten-introduces-right-way-infrastructure-development-act-cut"
+    },
+    {
+     "text": "Introduced four bills to improve health care and child care for servicemembers and address shortages of military aviation maintenance workers.",
+     "source": "https://scholten.house.gov/media/press-releases/congresswoman-scholten-introduces-four-bills-improve-health-care-child-care"
+    }
+   ],
+   "themes": [
+    "health",
+    "tech"
+   ],
+   "fit": "Democratic hold in a year when Michigan Democrats flipped three House seats (4th, 7th, 10th) and moved the delegation from 7-6 Republican to 9-4 Democratic.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan",
+    "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/",
+    "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election",
+    "https://scholten.house.gov/media/press-releases"
+   ],
+   "notes": "Vote totals are from Wikipedia's Michigan House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Michigan's Board of State Canvassers certified the election on Nov. 23, 2026 (https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election), and no recount petitions had been filed as of that afternoon (Michigan Public). The official Michigan results site could not be reached. Third term (Michigan Advance). Victory statement and stated priorities not found. See gaps on search limits. Dec 21 pass: No victory statement found: Michigan Advance's Nov 4, 2026 roundup reports her third-term win (57.3% to 41.2%, unofficial) with no quote; her House releases (Nov 13 to Dec 4, 2026) carry none. A Nov 16 small-business bill was found but its contents were not shown, so it is not recorded. Official-results pass (Dec 22): Michigan's Board of State Canvassers certified the 2026 general election on Nov. 23, 2026 (michigan.gov SOS release), but the release gives no candidate figures, and the official results pages it points to (mvic.sos.state.mi.us vote history; mielections.us) did not load. No official figures recorded; status in the input is 'unofficial' but the state has since certified.",
+   "searched": true
+  },
+  {
+   "id": "house-mi-05",
+   "office": "house",
+   "state": "MI",
+   "district": "5",
+   "winner": "Tim Walberg",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Tim Walberg (R)",
+   "runner_up": "Christian Vukasovich (D)",
+   "result": {
+    "winner_pct": 59.12,
+    "runner_up_pct": 38.55,
+    "winner_votes": 199538,
+    "runner_up_votes": 130126,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Sponsored the Responsible Cormorant Management and Control Act (H.R. 8195), which would have the Interior Department set up regional, science-based plans for managing double-crested cormorants to protect Great Lakes fisheries; the House passed it Nov. 17 and the Senate Dec. 16, 2026.",
+     "source": "https://walberg.house.gov/media/press-releases/house-passes-walbergs-bill-protect-health-great-lakes-fisheries"
+    },
+    {
+     "text": "Co-led, with Democrat Gary Peters, the bipartisan PLAN for Broadband (Proper Leadership to Align Networks) Act, aimed at improving digital connectivity, which the House passed unanimously on Dec. 14, 2026.",
+     "source": "https://walberg.house.gov/media/press-releases/house-passes-walberg-and-peters-bipartisan-legislation-improve-digital"
+    }
+   ],
+   "themes": [],
+   "fit": "Republican hold in a year when Michigan Democrats flipped three House seats (4th, 7th, 10th) and moved the delegation from 7-6 Republican to 9-4 Democratic.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan",
+    "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/",
+    "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election",
+    "https://walberg.house.gov/media/press-releases",
+    "https://walberg.house.gov/media/press-releases/senate-unanimously-passes-walbergs-legislation-protect-great-lakes-fisheries"
+   ],
+   "notes": "Vote totals are from Wikipedia's Michigan House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Michigan's Board of State Canvassers certified the election on Nov. 23, 2026 (https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election), and no recount petitions had been filed as of that afternoon (Michigan Public). The official Michigan results site could not be reached. Michigan Advance (unofficial) gave Walberg 64.4%, which conflicts with Wikipedia's 59.12%. Ninth term. Victory statement and stated priorities not found. See gaps on search limits. Dec 21 pass: No victory statement found: Michigan Advance (Nov. 4) reports his win with no quote from him; one search returned only 2022 and 2024 race-call stories (ABC57 2022, MLive 2024 via Ground News); his House press releases (Nov. 16 to Dec. 18, 2026) carry no re-election statement. Proposals from his House press releases. PLAN for Broadband Act details are from the release title and summary only. Official-results pass (Dec 22): Michigan's Board of State Canvassers certified the 2026 general election on Nov. 23, 2026 (michigan.gov SOS release), but the release gives no candidate figures, and the official results pages it points to (mvic.sos.state.mi.us vote history; mielections.us) did not load. No official figures recorded; status in the input is 'unofficial' but the state has since certified.",
+   "searched": true
+  },
+  {
+   "id": "house-mi-06",
+   "office": "house",
+   "state": "MI",
+   "district": "6",
+   "winner": "Debbie Dingell",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Debbie Dingell (D)",
+   "runner_up": "Heather Smiley (R)",
+   "result": {
+    "winner_pct": 67.46,
+    "runner_up_pct": 30.3,
+    "winner_votes": 274871,
+    "runner_up_votes": 123438,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Sponsored with Rep. John Moolenaar the Connected Vehicle Security Act (H.R. 8730), which would ban the import and sale of vehicles and connected car technology tied to China or other foreign adversaries; it passed both chambers and went to the President in December 2026.",
+     "source": "https://debbiedingell.house.gov/news/documentsingle.aspx?DocumentID=7699"
+    },
+    {
+     "text": "Introduced the Stop Medical Deepfakes Act, which would ban sharing AI-generated content that poses as doctors or other medical professionals and let the FTC penalize violations.",
+     "source": "https://debbiedingell.house.gov/news/documentsingle.aspx?DocumentID=7671"
+    },
+    {
+     "text": "Introduced with Rep. Kathy Castor legislation to strengthen American solar manufacturing (December 15, 2026).",
+     "source": "https://debbiedingell.house.gov/news/documentsingle.aspx?DocumentID=7694"
+    }
+   ],
+   "themes": [
+    "health",
+    "tech"
+   ],
+   "fit": "Democratic hold in a year when Michigan Democrats flipped three House seats (4th, 7th, 10th) and moved the delegation from 7-6 Republican to 9-4 Democratic.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan",
+    "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/",
+    "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election",
+    "https://debbiedingell.house.gov/news/documentsingle.aspx?DocumentID=7699",
+    "https://debbiedingell.house.gov/news/documentsingle.aspx?DocumentID=7671"
+   ],
+   "notes": "Vote totals are from Wikipedia's Michigan House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Michigan's Board of State Canvassers certified the election on Nov. 23, 2026 (https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election), and no recount petitions had been filed as of that afternoon (Michigan Public). The official Michigan results site could not be reached. Michigan Advance (unofficial) gave 71.8% to 25.8%, which conflicts with Wikipedia's 67.46% to 30.30%. Victory statement and stated priorities not found. See gaps on search limits. Dec 21 pass: Searched for a 2026 victory statement; results were AP race-call reposts and 2022/2024 stories (FOX 2 'sixth straight term' piece is from Nov 2024), so no 2026 quote found. Her House site has no November 2026 statement. Solar bill described from its headline only. Official-results pass (Dec 22): Michigan's Board of State Canvassers certified the 2026 general election on Nov. 23, 2026 (michigan.gov SOS release), but the release gives no candidate figures, and the official results pages it points to (mvic.sos.state.mi.us vote history; mielections.us) did not load. No official figures recorded; status in the input is 'unofficial' but the state has since certified.",
+   "searched": true
+  },
+  {
+   "id": "house-mi-08",
+   "office": "house",
+   "state": "MI",
+   "district": "8",
+   "winner": "Kristen McDonald Rivet",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Kristen McDonald Rivet (D)",
+   "runner_up": "Thomas Smith (R)",
+   "result": {
+    "winner_pct": 55.52,
+    "runner_up_pct": 41.91,
+    "winner_votes": 195946,
+    "runner_up_votes": 147908,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Introduced the Working Parents Tax Relief Act, which would return up to an extra $5,500 per child under age four to working parents.",
+     "source": "https://mcdonaldrivet.house.gov/media/press-releases/congresswoman-mcdonald-rivet-introduces-bill-cut-taxes-working-families"
+    },
+    {
+     "text": "Introduced the bipartisan No Profiting from Public Service Act, aimed at stopping public officials from profiting from their office, including through insider stock trading.",
+     "source": "https://mcdonaldrivet.house.gov/media/press-releases/rep-mcdonald-rivet-leads-bipartisan-effort-stop-insider-trading-public"
+    },
+    {
+     "text": "Led a bipartisan call with Rep. Michelle Fischbach for federal disaster assistance for sugarbeet farmers (Dec. 8, 2026).",
+     "source": "https://mcdonaldrivet.house.gov/media/press-releases/reps-mcdonald-rivet-fischbach-lead-bipartisan-call-disaster-assistance"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "cost"
+   ],
+   "fit": "Democratic hold in a year when Michigan Democrats flipped three House seats (4th, 7th, 10th) and moved the delegation from 7-6 Republican to 9-4 Democratic.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan",
+    "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/",
+    "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election",
+    "https://mcdonaldrivet.house.gov/"
+   ],
+   "notes": "Vote totals are from Wikipedia's Michigan House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Michigan's Board of State Canvassers certified the election on Nov. 23, 2026 (https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election), and no recount petitions had been filed as of that afternoon (Michigan Public). The official Michigan results site could not be reached. Second term (Michigan Advance). Victory statement and stated priorities not found. See gaps on search limits. Dec 21 pass: No victory statement found: her House home page (December 2026 releases) has none. Proposals read from release summaries on that page; individual releases not opened, and the two featured bill releases are undated. Official-results pass (Dec 22): Michigan's Board of State Canvassers certified the 2026 general election on Nov. 23, 2026 (michigan.gov SOS release), but the release gives no candidate figures, and the official results pages it points to (mvic.sos.state.mi.us vote history; mielections.us) did not load. No official figures recorded; status in the input is 'unofficial' but the state has since certified.",
+   "searched": true
+  },
+  {
+   "id": "house-mi-09",
+   "office": "house",
+   "state": "MI",
+   "district": "9",
+   "winner": "Lisa McClain",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Lisa McClain (R)",
+   "runner_up": "Ray Pooley (D)",
+   "result": {
+    "winner_pct": 62.64,
+    "runner_up_pct": 34.71,
+    "winner_votes": 247845,
+    "runner_up_votes": 137349,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Republican hold in a year when Michigan Democrats flipped three House seats (4th, 7th, 10th) and moved the delegation from 7-6 Republican to 9-4 Democratic.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan",
+    "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/",
+    "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election",
+    "https://mcclain.house.gov/",
+    "https://lisamcclainforcongress.com/"
+   ],
+   "notes": "Vote totals are from Wikipedia's Michigan House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Michigan's Board of State Canvassers certified the election on Nov. 23, 2026 (https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election), and no recount petitions had been filed as of that afternoon (Michigan Public). The official Michigan results site could not be reached. Michigan Advance (unofficial) gave McClain 61.7%. Fourth term. Victory statement and stated priorities not found. See gaps on search limits. Dec 21 pass: Searched, none found. One Michigan search; Michigan Advance's Nov 4 statewide story has no quote from her. Her House home page (stored copy Dec 14, 2026) has no election statement and names no bills she sponsored (items: a Nov 2 op-ed on the 119th Congress, $2.25 million for the Armada fire station, a condemnation of a Senate vote on the Ratepayer Protection Act). Her press-release page returned an error. Ballotpedia's page predates the result and lists no campaign themes. Campaign site lisamcclainforcongress.com has slogans only and no victory message. Official-results pass (Dec 22): Michigan's Board of State Canvassers certified the 2026 general election on Nov. 23, 2026 (michigan.gov SOS release), but the release gives no candidate figures, and the official results pages it points to (mvic.sos.state.mi.us vote history; mielections.us) did not load. No official figures recorded; status in the input is 'unofficial' but the state has since certified.",
+   "searched": true
+  },
+  {
+   "id": "house-mi-12",
+   "office": "house",
+   "state": "MI",
+   "district": "12",
+   "winner": "Rashida Tlaib",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Rashida Tlaib (D)",
+   "runner_up": "James Hooper (R)",
+   "result": {
+    "winner_pct": 84.8,
+    "runner_up_pct": 12.7,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-11-04",
+    "source": "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Reintroduced the BOOST Act, which would create a new tax credit for low- and moderate-income working households facing rising living costs.",
+     "source": "https://tlaib.house.gov/posts/rep-tlaib-colleagues-reintroduce-anti-poverty-legislation-helping-218-million-americans"
+    },
+    {
+     "text": "Introduced the Protecting Access to Therapy for Higher Education Students Act (Dec. 16, 2026), which would let students keep seeing their mental health providers after moving to another state.",
+     "source": "https://tlaib.house.gov/"
+    },
+    {
+     "text": "Reintroduced the Environmental Justice for All Act (Dec. 10, 2026) with Sens. Duckworth, Booker and Markey.",
+     "source": "https://tlaib.house.gov/"
+    }
+   ],
+   "themes": [
+    "cost",
+    "health"
+   ],
+   "fit": "Democratic hold with 84.8% of the vote, in a year when Michigan Democrats flipped three House seats.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/",
+    "https://www.newsfromthestates.com/node/436809",
+    "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election",
+    "https://tlaib.house.gov/"
+   ],
+   "notes": "Percentages are unofficial AP figures reported by Michigan Advance on Nov. 4; vote totals not found (Wikipedia page text was cut off before this district). Fifth term. Michigan certified results Nov. 23. Victory statement and stated priorities not found. See gaps on search limits. Dec 21 pass: Michigan Advance (Nov. 4) read: results only, no Tlaib quotes or plans. Official House site also read (stored copy Dec. 18): bills from it. No victory statement found. Official-results pass (Dec 22): Michigan's Board of State Canvassers certified the 2026 general election on Nov. 23, 2026 (michigan.gov SOS release), but the release gives no candidate figures, and the official results pages it points to (mvic.sos.state.mi.us vote history; mielections.us) did not load. No official figures recorded; status in the input is 'unofficial' but the state has since certified.",
+   "searched": true
+  },
+  {
+   "id": "house-mi-04",
+   "office": "house",
+   "state": "MI",
+   "district": "4",
+   "winner": "Sean McCann",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Bill Huizenga (R)",
+   "runner_up": "Bill Huizenga (R)",
+   "result": {
+    "winner_pct": 50.12,
+    "runner_up_pct": 48.34,
+    "winner_votes": 184338,
+    "runner_up_votes": 177785,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "written statement",
+    "url": "https://michiganadvance.com/2026/11/04/mccann-declares-victory-against-huizenga-delivering-michigans-4th-congressional-district-for-dems/",
+    "date": "2026-11-04",
+    "quote": "This victory belongs to the people all across Southwest Michigan",
+    "quote_source": "https://michiganadvance.com/2026/11/04/mccann-declares-victory-against-huizenga-delivering-michigans-4th-congressional-district-for-dems/"
+   },
+   "proposals": [
+    {
+     "text": "Push for right-to-repair legislation so farmers can fix their own equipment, and pass the Farm Bill reauthorization.",
+     "source": "https://seanmccannforcongress.com/issues/"
+    },
+    {
+     "text": "Extend the Affordable Care Act tax credits and lower prescription drug costs.",
+     "source": "https://seanmccannforcongress.com/issues/"
+    },
+    {
+     "text": "Overhaul ICE and hold agents accountable for illegal actions.",
+     "source": "https://seanmccannforcongress.com/issues/"
+    },
+    {
+     "text": "Fight cuts at the VA made under DOGE.",
+     "source": "https://seanmccannforcongress.com/issues/"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "cost",
+    "health",
+    "immigration"
+   ],
+   "fit": "A Democratic flip of a seat held by a Republican in the House since 2011; Cook moved the race from Likely Republican to toss-up. Pollster Richard Czuba linked it to Democratic gains along the Lake Michigan shoreline.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan",
+    "https://michiganadvance.com/2026/11/04/mccann-declares-victory-against-huizenga-delivering-michigans-4th-congressional-district-for-dems/",
+    "https://bridgemi.com/?p=82751",
+    "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/",
+    "https://clickondetroit.com/news/local/2026/11/04/pollster-richard-czuba-breaks-down-how-michigan-democrats-won/",
+    "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election",
+    "https://seanmccannforcongress.com/",
+    "https://seanmccannforcongress.com/issues/"
+   ],
+   "notes": "Vote totals are from Wikipedia's Michigan House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Michigan's Board of State Canvassers certified the election on Nov. 23, 2026 (https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election), and no recount petitions had been filed as of that afternoon (Michigan Public). The official Michigan results site could not be reached. AP called the race at 1:13 p.m. Nov. 4; Huizenga conceded that evening (Michigan Advance). McCann is a Kalamazoo state senator who has served in the Legislature on and off since 2011 (Bridge Michigan). Proposals: no specific policy proposals found; his statement says he will 'take on the corruption and policies shortchanging our families' and 'protect the American Dream for our children'. Campaign site not reached. Dec 21 pass: Campaign site found via the contact email on Ballotpedia. The home page lists a Nov. 4, 2026 press release headlined 'SEAN McCANN WINS MICHIGAN'S FOURTH CONGRESSIONAL DISTRICT RACE' (body not shown). Proposals from the campaign issues page; no bill numbers named. Existing Michigan Advance statement kept. Official-results pass (Dec 22): Michigan's Board of State Canvassers certified the 2026 general election on Nov. 23, 2026 (michigan.gov SOS release), but the release gives no candidate figures, and the official results pages it points to (mvic.sos.state.mi.us vote history; mielections.us) did not load. No official figures recorded; status in the input is 'unofficial' but the state has since certified.",
+   "searched": true
+  },
+  {
+   "id": "house-mi-07",
+   "office": "house",
+   "state": "MI",
+   "district": "7",
+   "winner": "William Lawrence",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Tom Barrett (R)",
+   "runner_up": "Tom Barrett (R)",
+   "result": {
+    "winner_pct": 51.05,
+    "runner_up_pct": 47.7,
+    "winner_votes": 202800,
+    "runner_up_votes": 189500,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://bridgemi.com/?p=82751",
+    "date": "2026-11-04",
+    "quote": "took on the richest and most powerful people in the world, and we won",
+    "quote_source": "https://bridgemi.com/?p=82751"
+   },
+   "proposals": [],
+   "themes": [
+    "left",
+    "oligarchy",
+    "cost",
+    "tech",
+    "corruption"
+   ],
+   "fit": "A Democratic flip of a mid-Michigan seat by a progressive organizer who beat two centrists in the August primary.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan",
+    "https://michiganadvance.com/2026/11/04/lawrence-says-democrats-must-deliver-bold-change-after-election-victories/",
+    "https://bridgemi.com/?p=82751",
+    "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/",
+    "https://www.newsfromthestates.com/node/436809",
+    "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election"
+   ],
+   "notes": "Vote totals are from Wikipedia's Michigan House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Michigan's Board of State Canvassers certified the election on Nov. 23, 2026 (https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election), and no recount petitions had been filed as of that afternoon (Michigan Public). The official Michigan results site could not be reached. Bridge Michigan calls him Will Lawrence; it describes him as a progressive community organizer who campaigned against high prices, the Iran war and data centers. AP called the race at 2:05 p.m. Nov. 4; Barrett conceded shortly after 2 a.m. and phoned Lawrence (Michigan Advance, Bridge). The day after, outside his Lansing campaign office, he said 'People in my district are tired of these endless wars' and named constituent services, ending foreign wars, accountability for big tech, economic security and anticorruption measures as priorities; Michigan Advance reports no specific policy proposals from him, so proposals is left empty. Barrett had described Lawrence as supporting defunding the police and looser immigration restrictions; that is the opponent's characterization, not Lawrence's stated platform. Dec 21 pass: No new search this pass: the record already has a quote, and Michigan Advance reported he named no specific policy proposals. Proposals remain empty: his stated priorities (ending foreign wars, accountability for big tech, anticorruption) are topics, not specific measures. Official-results pass (Dec 22): Michigan's Board of State Canvassers certified the 2026 general election on Nov. 23, 2026 (michigan.gov SOS release), but the release gives no candidate figures, and the official results pages it points to (mvic.sos.state.mi.us vote history; mielections.us) did not load. No official figures recorded; status in the input is 'unofficial' but the state has since certified.",
+   "searched": true
+  },
+  {
+   "id": "house-mi-10",
+   "office": "house",
+   "state": "MI",
+   "district": "10",
+   "winner": "Christina Hines",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "John James (R)",
+   "runner_up": "Michael Bouchard Jr. (R)",
+   "result": {
+    "winner_pct": 52.45,
+    "runner_up_pct": 45.25,
+    "winner_votes": 188207,
+    "runner_up_votes": 162380,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "written statement",
+    "url": "https://michiganadvance.com/2026/11/04/in-michigans-10th-congressional-district-hines-claims-victory/?channel=brytalocals",
+    "date": "2026-11-04",
+    "quote": "working families in our district are sick of being left behind",
+    "quote_source": "https://michiganadvance.com/2026/11/04/in-michigans-10th-congressional-district-hines-claims-victory/?channel=brytalocals"
+   },
+   "proposals": [
+    {
+     "text": "Back a change to House rules that would forbid members from trading stocks, a proposal she has signed on to.",
+     "source": "https://www.michiganpublic.org/section/stateside/2026-11-17/christina-hines-discusses-her-priorities-for-michigans-10th-district"
+    },
+    {
+     "text": "Support more border security together with bipartisan immigration reform that includes an earned pathway to citizenship.",
+     "source": "https://www.michiganpublic.org/section/stateside/2026-11-17/christina-hines-discusses-her-priorities-for-michigans-10th-district"
+    },
+    {
+     "text": "Make the criminal legal system more victim-centered and fully fund law enforcement and victim services.",
+     "source": "https://www.michiganpublic.org/section/stateside/2026-11-17/christina-hines-discusses-her-priorities-for-michigans-10th-district"
+    },
+    {
+     "text": "Write rules for big tech and AI to protect children, citing social media's harm to their mental health.",
+     "source": "https://michiganadvance.com/2026/11/04/as-voters-task-dems-with-delivering-affordability-hines-keeps-her-family-close-to-heart/"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "cost",
+    "health",
+    "immigration",
+    "tech"
+   ],
+   "fit": "A Democratic gain of an open Republican seat in southern Macomb and part of Oakland County, left open when John James ran for governor.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Michigan",
+    "https://michiganadvance.com/2026/11/04/in-michigans-10th-congressional-district-hines-claims-victory/?channel=brytalocals",
+    "https://bridgemi.com/?p=82751",
+    "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/",
+    "https://clickondetroit.com/news/local/2026/11/04/pollster-richard-czuba-breaks-down-how-michigan-democrats-won/",
+    "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election",
+    "https://www.michiganpublic.org/section/stateside/2026-11-17/christina-hines-discusses-her-priorities-for-michigans-10th-district",
+    "https://michiganadvance.com/2026/11/04/as-voters-task-dems-with-delivering-affordability-hines-keeps-her-family-close-to-heart/"
+   ],
+   "notes": "Vote totals are from Wikipedia's Michigan House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Michigan's Board of State Canvassers certified the election on Nov. 23, 2026 (https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election), and no recount petitions had been filed as of that afternoon (Michigan Public). The official Michigan results site could not be reached. Other candidates: Andrea Kirby (Working Class) 3,984; Mike Saliba (L) 3,089; Kwabena Nkromo (G) 1,175. Hines won the Democratic primary with 47.01% over Eric Chung and Tim Greimel. Statement sent just before 4 a.m. Nov. 4; Bouchard conceded about 4:30 a.m.; AP called it before 12:30 p.m. Source conflict on background: Michigan Advance calls her a former prosecutor in Wayne and Washtenaw counties, Bridge Michigan a former prosecuting attorney in Macomb and Oakland counties. Proposals: none specific found; her campaign focused on bringing down costs (Michigan Advance). Dec 21 pass: Pass 3: Michigan Public Stateside interview (Nov 17) and Michigan Advance profile (Nov 4) read. She names health care as the central issue of her first term but cites no specific health bill and does not endorse Medicare for All. No named bills beyond the stock-trading rules change. Existing election-night statement and quote kept. Official-results pass (Dec 22): Michigan's Board of State Canvassers certified the 2026 general election on Nov. 23, 2026 (michigan.gov SOS release), but the release gives no candidate figures, and the official results pages it points to (mvic.sos.state.mi.us vote history; mielections.us) did not load. No official figures recorded; status in the input is 'unofficial' but the state has since certified.",
+   "searched": true
+  },
+  {
+   "id": "house-mi-11",
+   "office": "house",
+   "state": "MI",
+   "district": "11",
+   "winner": "Jeremy Moss",
+   "party": "D",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Haley Stevens (D)",
+   "runner_up": "Ethan Baker (party not confirmed)",
+   "result": {
+    "winner_pct": 59.6,
+    "runner_up_pct": null,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-11-04",
+    "source": "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "written statement",
+    "url": "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/",
+    "date": "2026-11-04",
+    "quote": "I will work hard every day to lower costs",
+    "quote_source": "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/"
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Democratic hold of an open seat; Haley Stevens ran for Senate and lost the primary.",
+   "firsts": [
+    {
+     "text": "Michigan's first openly LGBTQ+ member of Congress (as reported)",
+     "source": "https://www.newsfromthestates.com/node/436809"
+    }
+   ],
+   "tier": 1,
+   "profiled_on_site": true,
+   "verification": "reported",
+   "sources": [
+    "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/",
+    "https://www.newsfromthestates.com/node/436809",
+    "https://michiganadvance.com/2026/11/03/moss-wins-election-to-congress-takes-seat-currently-held-by-haley-stevens/",
+    "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election"
+   ],
+   "notes": "Percentage is unofficial AP data reported by Michigan Advance; runner-up share and vote totals not found (Wikipedia page text cut off before this district). Runner-up's party not stated in the sources read. Already profiled on the site. Official-results pass (Dec 22): Michigan's Board of State Canvassers certified the 2026 general election on Nov. 23, 2026 (michigan.gov SOS release), but the release gives no candidate figures, and the official results pages it points to (mvic.sos.state.mi.us vote history; mielections.us) did not load. No official figures recorded; status in the input is 'unofficial' but the state has since certified."
+  },
+  {
+   "id": "house-mi-13",
+   "office": "house",
+   "state": "MI",
+   "district": "13",
+   "winner": "Donavan McKinney",
+   "party": "D",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Shri Thanedar (D)",
+   "runner_up": "T.P. Nykoriak (R)",
+   "result": {
+    "winner_pct": 75.5,
+    "runner_up_pct": null,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-11-03",
+    "source": "https://michiganadvance.com/2026/11/03/from-lansing-to-washington-donavan-mckinney-wins-congressional-seat/"
+   },
+   "special_circumstances": "Beat incumbent Shri Thanedar in the August Democratic primary.",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Says he would like to abolish U.S. Immigration and Customs Enforcement (Wikipedia, citing BridgeDetroit).",
+     "source": "https://en.wikipedia.org/wiki/Donavan_McKinney"
+    },
+    {
+     "text": "In the Michigan House, co-sponsored a bipartisan package to ban political contributions from utilities such as DTE Energy and Consumers Energy and from major state contractors.",
+     "source": "https://en.wikipedia.org/wiki/Donavan_McKinney"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "immigration",
+    "left"
+   ],
+   "fit": "A Democratic hold in Detroit by a state representative and labor organizer, backed by the Working Families Party, who unseated the sitting member in the primary.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://michiganadvance.com/2026/11/03/from-lansing-to-washington-donavan-mckinney-wins-congressional-seat/",
+    "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/",
+    "https://bridgemi.com/?p=82751",
+    "https://en.wikipedia.org/wiki/Michigan%27s_13th_congressional_district",
+    "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election",
+    "https://en.wikipedia.org/wiki/Donavan_McKinney",
+    "https://jacobin.com/2026/11/mckinney-detroit-democratic-socialism-congress"
+   ],
+   "notes": "AP called the race at 10:33 p.m. Nov. 3; 75.5% is unofficial AP data. Runner-up share and vote totals not found. Sources spell his first name Donavan (Michigan Advance) and Donovan (Bridge Michigan). Speech: none found in Michigan Advance's win story or Bridge Michigan. Proposals: none found in his own words; Michigan Democratic Party chair Curtis Hertel said his leadership would be key to 'making the wealthy pay their fair share, expanding access to healthcare and housing', and the Working Families Party said he would 'stand up to corporate greed'. Primary vote totals not found. Dec 21 pass: Pass 3: Wikipedia biography (stored copy Dec 7) read for positions; it says his campaign focused on lowering costs, especially car insurance and child care. The utility-contribution item is his state legislative record, not a congressional bill. Jacobin (Nov 3) interview was written before the result and its full text is paywalled; CBS Detroit's story is about his August primary win. No post-election quote found; spelling 'Donavan' matches Wikipedia. Official-results pass (Dec 22): Michigan's Board of State Canvassers certified the 2026 general election on Nov. 23, 2026 (michigan.gov SOS release), but the release gives no candidate figures, and the official results pages it points to (mvic.sos.state.mi.us vote history; mielections.us) did not load. No official figures recorded; status in the input is 'unofficial' but the state has since certified.",
+   "searched": true
+  },
+  {
+   "id": "governor-mi",
+   "office": "governor",
+   "state": "MI",
+   "district": null,
+   "winner": "Jocelyn Benson",
+   "party": "D",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Gretchen Whitmer (D)",
+   "runner_up": "John James (R)",
+   "result": {
+    "winner_pct": 54.5,
+    "runner_up_pct": 43.8,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_gubernatorial_elections"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://michiganadvance.com/2026/11/04/benson-promises-bipartisan-approach-as-she-prepares-to-take-office-with-democratic-trifecta/",
+    "date": "2026-11-04",
+    "quote": "I'm going to Lansing not to play political games but to get things done.",
+    "quote_source": "https://michiganadvance.com/2026/11/04/benson-promises-bipartisan-approach-as-she-prepares-to-take-office-with-democratic-trifecta/"
+   },
+   "proposals": [
+    {
+     "text": "Voluntarily make the governor's office subject to public records requests.",
+     "source": "https://michiganadvance.com/2026/11/04/benson-promises-bipartisan-approach-as-she-prepares-to-take-office-with-democratic-trifecta/"
+    },
+    {
+     "text": "Evaluate ways to reduce Michigan's gas tax.",
+     "source": "https://michiganadvance.com/2026/11/04/benson-promises-bipartisan-approach-as-she-prepares-to-take-office-with-democratic-trifecta/"
+    },
+    {
+     "text": "Announce a first-100-days agenda in the weeks after the election, focused on lowering costs and improving public schools.",
+     "source": "https://michiganadvance.com/2026/11/04/benson-promises-bipartisan-approach-as-she-prepares-to-take-office-with-democratic-trifecta/"
+    }
+   ],
+   "themes": [
+    "cost",
+    "schools",
+    "corruption"
+   ],
+   "fit": "Democratic hold of an open seat (Whitmer term-limited) after independent Mike Duggan suspended his campaign in May 2026; Democrats also regained the state House to form a trifecta.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_gubernatorial_elections",
+    "https://en.wikipedia.org/wiki/2026_Michigan_gubernatorial_election",
+    "https://michiganadvance.com/2026/11/04/benson-promises-bipartisan-approach-as-she-prepares-to-take-office-with-democratic-trifecta/",
+    "https://fox2detroit.com/news/election-2026-michigan-results-who-won",
+    "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/",
+    "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election"
+   ],
+   "notes": "Percentages from Wikipedia's 2026 gubernatorial elections page; vote totals not found. Other candidates: Anthony Hudson (L) 0.9%, Donna Brandenburg (U.S. Taxpayers) 0.4%, Douglas Campbell (G) 0.4%. Running mate Winnie Brinks. James conceded by phone (Michigan Advance). Remarks were at a press conference the morning of Nov. 4. Michigan Democratic Party chair Curtis Hertel said the Democratic legislative majorities were the largest since 1978. Michigan certified Nov. 23. Official-results pass (Dec 22): Michigan's Board of State Canvassers certified the 2026 general election on Nov. 23, 2026 (michigan.gov SOS release), but the release gives no candidate figures, and the official results pages it points to (mvic.sos.state.mi.us vote history; mielections.us) did not load. No official figures recorded; status in the input is 'unofficial' but the state has since certified."
+  },
+  {
+   "id": "senate-mi",
+   "office": "senate",
+   "state": "MI",
+   "district": null,
+   "winner": "Abdul El-Sayed",
+   "party": "D",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Gary Peters (D)",
+   "runner_up": "Mike Rogers (R)",
+   "result": {
+    "winner_pct": 52.6,
+    "runner_up_pct": 45.4,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_Senate_elections"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Democratic hold of an open seat (Peters retired) after a progressive won the August primary over Rep. Haley Stevens by under one point; Stevens later endorsed Republican Mike Rogers.",
+   "firsts": [
+    {
+     "text": "Michigan elected the first Muslim senator (as reported)",
+     "source": "https://ohiocapitaljournal.com/2026/11/04/repub/midterm-winners-include-several-who-made-history/"
+    }
+   ],
+   "tier": 1,
+   "profiled_on_site": true,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_Senate_elections",
+    "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Michigan",
+    "https://fox2detroit.com/news/election-2026-michigan-results-who-won",
+    "https://clickondetroit.com/news/local/2026/11/04/pollster-richard-czuba-breaks-down-how-michigan-democrats-won/",
+    "https://michiganadvance.com/2026/11/04/blue-wave-washes-over-michigan-as-dems-flip-key-congressional-battlegrounds/",
+    "https://ohiocapitaljournal.com/2026/11/04/repub/midterm-winners-include-several-who-made-history/",
+    "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election"
+   ],
+   "notes": "Percentages from Wikipedia's 2026 Senate elections page (ratings table: 52.56%); vote totals not found. Others: Lydia Christensen (L) 1.0%, Tim Long (U.S. Taxpayers) 0.6%, Douglas P. Marsh (G) 0.3%, Walter P. Kristy (Natural Law) 0.2%. Democratic primary Aug. 4: El-Sayed 744,952 (48.45%), Stevens 731,160 (47.55%). Already profiled on the site. Official-results pass (Dec 22): Michigan's Board of State Canvassers certified the 2026 general election on Nov. 23, 2026 (michigan.gov SOS release), but the release gives no candidate figures, and the official results pages it points to (mvic.sos.state.mi.us vote history; mielections.us) did not load. No official figures recorded; status in the input is 'unofficial' but the state has since certified."
+  },
+  {
+   "id": "house-in-01",
+   "office": "house",
+   "state": "IN",
+   "district": "1",
+   "winner": "Frank Mrvan",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Frank Mrvan (D)",
+   "runner_up": "Barb Regnitz (R)",
+   "result": {
+    "winner_pct": 63.0,
+    "runner_up_pct": 37.0,
+    "winner_votes": 142213,
+    "runner_up_votes": 83468,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Indiana"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Introduced the Utility Affordability and Transparency Act (H.R. 10687, October 2026), which would give utility customers more information and keep taxpayers and ratepayers from paying to keep outdated or costly power plants open.",
+     "source": "https://mrvan.house.gov/media/press-releases/rep-frank-j-mrvan-introduces-utility-affordability-and-transparency-act"
+    },
+    {
+     "text": "Joined other Indiana members in a November 2026 letter asking NOAA to create a National Estuarine Research Reserve in Northwest Indiana.",
+     "source": "https://mrvan.house.gov/media/press-releases/members-delegation-send-letter-noaa-requesting-nerr-northwest-indiana"
+    }
+   ],
+   "themes": [
+    "cost"
+   ],
+   "fit": "Democratic hold of a seat a failed 2025 Republican redistricting push had targeted.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Indiana",
+    "https://indianacapitalchronicle.com/2026/11/04/indiana-democrats-gained-congressional-seat-gop-incumbents-lead-elsewhere/",
+    "https://electiondayresults.org/midterms-2026/in/",
+    "https://mrvan.house.gov/media/press-releases"
+   ],
+   "notes": "Vote totals are from Wikipedia's Indiana House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Indiana Capital Chronicle's AP figures from Nov. 4 (partial reporting) are consistent. Indiana's official results site was not reached and certification was not confirmed. Wikipedia says Trump urged a redraw in late 2025 aimed partly at unseating Mrvan; the Indiana Senate rejected it 31-19 on Dec. 11, 2025. Victory statement and stated priorities not found. See gaps on search limits. Dec 21 pass: Indiana Capital Chronicle (Nov 4, 2026) reports he beat Porter County Commissioner Barb Regnitz (R) and that his campaign stressed infrastructure money, union jobs, reproductive rights and lower drug prices, but quotes nothing from him after the result. His official press list (Oct 1 to Dec 18, 2026) has no re-election statement. No election-night statement found. Official-results pass (Dec 22): Indiana's official figures could not be read: the Election Division's results site (enr.indianavoters.in.gov) says results for the November 2026 general election are 'final, subject to pending local recounts/special elections' but loads its figures by script, and the Election Commission's results page lists nothing after 2020. Recorded figures left as they are.",
+   "searched": true
+  },
+  {
+   "id": "house-in-02",
+   "office": "house",
+   "state": "IN",
+   "district": "2",
+   "winner": "Rudy Yakym",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Rudy Yakym (R)",
+   "runner_up": "Jamee Decio (D)",
+   "result": {
+    "winner_pct": 51.2,
+    "runner_up_pct": 46.1,
+    "winner_votes": 98917,
+    "runner_up_votes": 89072,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://electiondayresults.org/midterms-2026/in/house-2/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Introduced a bill to end federal income tax on interest paid on RV loans.",
+     "source": "https://yakym.house.gov/media-center/press-releases/yakym-no-tax-on-rv-loans"
+    },
+    {
+     "text": "Sponsored a foster care bill that passed the House, and a Final Resting Place bill for veterans that the House passed in a veterans package on Nov. 11, 2026.",
+     "source": "https://yakym.house.gov/"
+    }
+   ],
+   "themes": [],
+   "fit": "Republican hold by about 5 points on an unchanged map.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://electiondayresults.org/midterms-2026/in/house-2/",
+    "https://indianacapitalchronicle.com/2026/11/04/indiana-democrats-gained-congressional-seat-gop-incumbents-lead-elsewhere/",
+    "https://electiondayresults.org/midterms-2026/in/",
+    "https://yakym.house.gov/"
+   ],
+   "notes": "Vote totals are from Wikipedia's Indiana House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Indiana Capital Chronicle's AP figures from Nov. 4 (partial reporting) are consistent. Indiana's official results site was not reached and certification was not confirmed. Wikipedia's page has no 2nd District tally, so figures are from electiondayresults.org (marked 'Leading', not called, date unclear). Libertarian William Eric Henry 5,209 (2.7%). Indiana Capital Chronicle reported Yakym at 51.86% with 86% in on Nov. 4 and that the race was later called. Victory statement and stated priorities not found. See gaps on search limits. Dec 21 pass: Official House site read (stored copy Dec. 5); bill details are from press release headlines only. No victory statement found. Official-results pass (Dec 22): Indiana's official figures could not be read: the Election Division's results site (enr.indianavoters.in.gov) says results for the November 2026 general election are 'final, subject to pending local recounts/special elections' but loads its figures by script, and the Election Commission's results page lists nothing after 2020. Recorded figures left as they are.",
+   "searched": true
+  },
+  {
+   "id": "house-in-03",
+   "office": "house",
+   "state": "IN",
+   "district": "3",
+   "winner": "Marlin Stutzman",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Marlin Stutzman (R)",
+   "runner_up": "Kelly Thompson (D)",
+   "result": {
+    "winner_pct": 54.9,
+    "runner_up_pct": 45.1,
+    "winner_votes": 109692,
+    "runner_up_votes": 90180,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Indiana"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Introduced legislation that would bar the federal government from building a vehicle 'fingerprinting' database from Flock license-plate camera data.",
+     "source": "https://stutzman.house.gov/media/press-releases/rep-stutzman-introduces-legislation-prohibiting-federal-governments-creation"
+    },
+    {
+     "text": "Introduced the No Leniency for Fentanyl Dealers Act, the House companion to Sen. John Kennedy's Fairness in Fentanyl Sentencing Act.",
+     "source": "https://stutzman.house.gov/media/press-releases/rep-stutzman-introduces-no-leniency-fentanyl-dealers-act"
+    }
+   ],
+   "themes": [
+    "tech"
+   ],
+   "fit": "Republican hold on Indiana's unchanged map; the state Senate rejected a mid-decade redraw in December 2025.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Indiana",
+    "https://indianacapitalchronicle.com/2026/11/04/indiana-democrats-gained-congressional-seat-gop-incumbents-lead-elsewhere/",
+    "https://electiondayresults.org/midterms-2026/in/",
+    "https://stutzman.house.gov/media/press-releases"
+   ],
+   "notes": "Vote totals are from Wikipedia's Indiana House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Indiana Capital Chronicle's AP figures from Nov. 4 (partial reporting) are consistent. Indiana's official results site was not reached and certification was not confirmed. Victory statement and stated priorities not found. See gaps on search limits. Dec 21 pass: No victory statement found: Indiana Capital Chronicle's Nov 4, 2026 roundup quotes no post-result words from him and only paraphrases his platform (cutting federal spending, border security, gun rights, less federal role in education, another try at redrawing Indiana's map). His House releases (June 3 to Dec 14, 2026) carry no election statement. The Flock bill is described from its title only. Official-results pass (Dec 22): Indiana's official figures could not be read: the Election Division's results site (enr.indianavoters.in.gov) says results for the November 2026 general election are 'final, subject to pending local recounts/special elections' but loads its figures by script, and the Election Commission's results page lists nothing after 2020. Recorded figures left as they are.",
+   "searched": true
+  },
+  {
+   "id": "house-in-04",
+   "office": "house",
+   "state": "IN",
+   "district": "4",
+   "winner": "Jim Baird",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Jim Baird (R)",
+   "runner_up": "Drew Cox (D)",
+   "result": {
+    "winner_pct": 54.2,
+    "runner_up_pct": 45.8,
+    "winner_votes": 115014,
+    "runner_up_votes": 97142,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Indiana"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Introduced the Sudan IMPACT Act (H.R. 10795, Oct 2026), which would set up a U.S.-Sudan agriculture and minerals partnership tied to better protection of civilians in Sudan.",
+     "source": "https://baird.house.gov/news/documentquery.aspx?DocumentTypeID=27"
+    },
+    {
+     "text": "Sponsored four bills that cleared the House Foreign Affairs Committee in July 2026, including the No Official Palestine Entry (NOPE) Act and the Passports for Purple Hearts and Medals of Honor Act; the release does not describe their provisions.",
+     "source": "https://baird.house.gov/news/documentquery.aspx?DocumentTypeID=27"
+    }
+   ],
+   "themes": [],
+   "fit": "Republican hold on Indiana's unchanged map; the state Senate rejected a mid-decade redraw in December 2025.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Indiana",
+    "https://indianacapitalchronicle.com/2026/11/04/indiana-democrats-gained-congressional-seat-gop-incumbents-lead-elsewhere/",
+    "https://electiondayresults.org/midterms-2026/in/",
+    "https://baird.house.gov/news/documentquery.aspx?DocumentTypeID=27"
+   ],
+   "notes": "Vote totals are from Wikipedia's Indiana House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Indiana Capital Chronicle's AP figures from Nov. 4 (partial reporting) are consistent. Indiana's official results site was not reached and certification was not confirmed. Victory statement and stated priorities not found. See gaps on search limits. Dec 21 pass: Searched for a victory statement: Indiana Capital Chronicle's Nov 4, 2026 roundup has no post-result quote from Baird (it lists pre-election priorities only), and his House press list (to Nov 24, 2026) has none. Official-results pass (Dec 22): Indiana's official figures could not be read: the Election Division's results site (enr.indianavoters.in.gov) says results for the November 2026 general election are 'final, subject to pending local recounts/special elections' but loads its figures by script, and the Election Commission's results page lists nothing after 2020. Recorded figures left as they are.",
+   "searched": true
+  },
+  {
+   "id": "house-in-06",
+   "office": "house",
+   "state": "IN",
+   "district": "6",
+   "winner": "Jefferson Shreve",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Jefferson Shreve (R)",
+   "runner_up": "Cynthia Wirth (D)",
+   "result": {
+    "winner_pct": 55.1,
+    "runner_up_pct": 44.9,
+    "winner_votes": 111116,
+    "runner_up_votes": 90576,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Indiana"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Introduced the Freight Rail Cybersecurity Enhancement Act (H.R. 11119), which would create a federal grant program to help short line and regional railroads protect systems used to move military equipment and hazardous materials.",
+     "source": "https://shreve.house.gov/media/press-releases/shreve-introduces-bill-protect-freight-rail-cyberattacks"
+    },
+    {
+     "text": "Sponsored the Dismantle Foreign Scam Syndicates Act (H.R. 5490), which would have the State Department lead a federal task force against overseas fraud networks; the House passed it unanimously on November 20, 2026.",
+     "source": "https://shreve.house.gov/media/press-releases/house-unanimously-passes-shreve-bill-shut-down-foreign-scam-syndicates"
+    }
+   ],
+   "themes": [
+    "tech"
+   ],
+   "fit": "Republican hold on Indiana's unchanged map; the state Senate rejected a mid-decade redraw in December 2025.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Indiana",
+    "https://indianacapitalchronicle.com/2026/11/04/indiana-democrats-gained-congressional-seat-gop-incumbents-lead-elsewhere/",
+    "https://electiondayresults.org/midterms-2026/in/",
+    "https://shreve.house.gov/media/press-releases/shreve-introduces-bill-protect-freight-rail-cyberattacks",
+    "https://shreve.house.gov/media/press-releases/house-unanimously-passes-shreve-bill-shut-down-foreign-scam-syndicates"
+   ],
+   "notes": "Vote totals are from Wikipedia's Indiana House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Indiana Capital Chronicle's AP figures from Nov. 4 (partial reporting) are consistent. Indiana's official results site was not reached and certification was not confirmed. Indiana Capital Chronicle gives the runner-up's name as Cynthia 'Cinde' Wirth. Victory statement and stated priorities not found. See gaps on search limits. Dec 21 pass: Searched for a 2026 victory statement; Indiana Capital Chronicle (Nov 4) has no Shreve quote, and the WISH-TV 'after Pence retires' story found is from 2024. House site home page shows no post-election statement. Proposals from his House site, described there (not read on the individual release pages). Official-results pass (Dec 22): Indiana's official figures could not be read: the Election Division's results site (enr.indianavoters.in.gov) says results for the November 2026 general election are 'final, subject to pending local recounts/special elections' but loads its figures by script, and the Election Commission's results page lists nothing after 2020. Recorded figures left as they are.",
+   "searched": true
+  },
+  {
+   "id": "house-in-07",
+   "office": "house",
+   "state": "IN",
+   "district": "7",
+   "winner": "André Carson",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "André Carson (D)",
+   "runner_up": "Patrick McAuley (R)",
+   "result": {
+    "winner_pct": 77.0,
+    "runner_up_pct": 20.4,
+    "winner_votes": 159211,
+    "runner_up_votes": 42208,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Indiana"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Joined Rep. Rick Larsen and other House Democrats in a Nov. 24, 2026 letter pressing the FAA to make the rollout of its new SMART air traffic control program safe and transparent.",
+     "source": "https://carson.house.gov/media/press-releases/ranking-members-larsen-carson-house-democrats-faa-smart-rollout-must-be-safe"
+    }
+   ],
+   "themes": [],
+   "fit": "Democratic hold of a seat a failed 2025 Republican redistricting push had targeted.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Indiana",
+    "https://indianacapitalchronicle.com/2026/11/04/indiana-democrats-gained-congressional-seat-gop-incumbents-lead-elsewhere/",
+    "https://electiondayresults.org/midterms-2026/in/",
+    "https://carson.house.gov/"
+   ],
+   "notes": "Vote totals are from Wikipedia's Indiana House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Indiana Capital Chronicle's AP figures from Nov. 4 (partial reporting) are consistent. Indiana's official results site was not reached and certification was not confirmed. Libertarian James Sceniak also ran. Wikipedia says the failed 2025 redraw was aimed partly at unseating Carson. Victory statement and stated priorities not found. See gaps on search limits. Dec 21 pass: No victory statement found: his House home page (Nov-Dec 2026) has none. No bill he sponsored in the 119th Congress was found; his 'legislation signed into law' page was last updated in October 2022. He is ranking member of the Aviation Subcommittee. The one item is a letter, not a bill. Official-results pass (Dec 22): Indiana's official figures could not be read: the Election Division's results site (enr.indianavoters.in.gov) says results for the November 2026 general election are 'final, subject to pending local recounts/special elections' but loads its figures by script, and the Election Commission's results page lists nothing after 2020. Recorded figures left as they are.",
+   "searched": true
+  },
+  {
+   "id": "house-in-08",
+   "office": "house",
+   "state": "IN",
+   "district": "8",
+   "winner": "Mark Messmer",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Mark Messmer (R)",
+   "runner_up": "Mary Allen (D)",
+   "result": {
+    "winner_pct": 55.2,
+    "runner_up_pct": 44.8,
+    "winner_votes": 117667,
+    "runner_up_votes": 95317,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Indiana"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Introduced the Ready Reserve Force Modernization Accountability Act (September 2026), which would push the Navy and the Maritime Administration to finish designs for replacement Ready Reserve Force cargo ships and report to Congress on a 10-ship construction program.",
+     "source": "https://messmer.house.gov/news/documentsingle.aspx?DocumentID=327"
+    }
+   ],
+   "themes": [],
+   "fit": "Republican hold on Indiana's unchanged map; the state Senate rejected a mid-decade redraw in December 2025.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Indiana",
+    "https://indianacapitalchronicle.com/2026/11/04/indiana-democrats-gained-congressional-seat-gop-incumbents-lead-elsewhere/",
+    "https://electiondayresults.org/midterms-2026/in/",
+    "https://messmer.house.gov/"
+   ],
+   "notes": "Vote totals are from Wikipedia's Indiana House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Indiana Capital Chronicle's AP figures from Nov. 4 (partial reporting) are consistent. Indiana's official results site was not reached and certification was not confirmed. Victory statement and stated priorities not found. See gaps on search limits. Dec 21 pass: Indiana Capital Chronicle (Nov 4, 2026) reports he beat Evansville City Council member Mary Allen (D) but gives no words from him and no platform. His official press-release list failed to load; the home page news list (Sep to Nov 24, 2026) has no re-election statement and names only one bill in that period. No election-night statement found. Official-results pass (Dec 22): Indiana's official figures could not be read: the Election Division's results site (enr.indianavoters.in.gov) says results for the November 2026 general election are 'final, subject to pending local recounts/special elections' but loads its figures by script, and the Election Commission's results page lists nothing after 2020. Recorded figures left as they are.",
+   "searched": true
+  },
+  {
+   "id": "house-in-09",
+   "office": "house",
+   "state": "IN",
+   "district": "9",
+   "winner": "Erin Houchin",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Erin Houchin (R)",
+   "runner_up": "Brad Meyer (D)",
+   "result": {
+    "winner_pct": 54.0,
+    "runner_up_pct": 43.5,
+    "winner_votes": 122326,
+    "runner_up_votes": 98480,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Indiana"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "written statement",
+    "url": "https://indianacapitalchronicle.com/2026/11/04/indiana-democrats-gained-congressional-seat-gop-incumbents-lead-elsewhere/",
+    "date": "2026-11-04",
+    "quote": "I will continue working to hold government accountable, lower the cost of healthcare",
+    "quote_source": "https://indianacapitalchronicle.com/2026/11/04/indiana-democrats-gained-congressional-seat-gop-incumbents-lead-elsewhere/"
+   },
+   "proposals": [
+    {
+     "text": "Introduced the Task Force to End Financial Abuse Act with Rep. Josh Gottheimer (Dec. 16, 2026), aimed at coerced debt as a form of financial abuse.",
+     "source": "https://houchin.house.gov/media/press-releases/houchin-introduces-bipartisan-legislation-combat-financial-abuse"
+    },
+    {
+     "text": "Introduced the 21st Century Dyslexia Act, which would update how schools identify dyslexia so fewer students go undiagnosed.",
+     "source": "https://houchin.house.gov/media/press-releases/congresswoman-houchin-introduces-21st-century-dyslexia-act-help-overlooked"
+    }
+   ],
+   "themes": [
+    "schools"
+   ],
+   "fit": "Republican hold on Indiana's unchanged map; the state Senate rejected a mid-decade redraw in December 2025.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Indiana",
+    "https://indianacapitalchronicle.com/2026/11/04/indiana-democrats-gained-congressional-seat-gop-incumbents-lead-elsewhere/",
+    "https://electiondayresults.org/midterms-2026/in/",
+    "https://houchin.house.gov/"
+   ],
+   "notes": "Vote totals are from Wikipedia's Indiana House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Indiana Capital Chronicle's AP figures from Nov. 4 (partial reporting) are consistent. Indiana's official results site was not reached and certification was not confirmed. Libertarian Tonya Hudson also ran. Stated priorities not found. See gaps on search limits. Dec 21 pass: Official House site read (stored copy Dec. 19). Official-results pass (Dec 22): Indiana's official figures could not be read: the Election Division's results site (enr.indianavoters.in.gov) says results for the November 2026 general election are 'final, subject to pending local recounts/special elections' but loads its figures by script, and the Election Commission's results page lists nothing after 2020. Recorded figures left as they are.",
+   "searched": true
+  },
+  {
+   "id": "house-in-05",
+   "office": "house",
+   "state": "IN",
+   "district": "5",
+   "winner": "J.D. Ford",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Victoria Spartz (R)",
+   "runner_up": "Victoria Spartz (R)",
+   "result": {
+    "winner_pct": 51.7,
+    "runner_up_pct": 48.3,
+    "winner_votes": 134476,
+    "runner_up_votes": 125851,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Indiana"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "written statement",
+    "url": "https://indianacapitalchronicle.com/2026/11/03/democrat-j-d-ford-declared-win-over-victoria-spartz-in-major-upset-for-indianas-5th-district/",
+    "date": "2026-11-03",
+    "quote": "This victory belongs to every person who has felt ignored by Washington",
+    "quote_source": "https://indianacapitalchronicle.com/2026/11/03/democrat-j-d-ford-declared-win-over-victoria-spartz-in-major-upset-for-indianas-5th-district/"
+   },
+   "proposals": [
+    {
+     "text": "Restrict purchases of housing by large corporations and international investors.",
+     "source": "https://indianacapitalchronicle.com/2026/11/03/democrat-j-d-ford-declared-win-over-victoria-spartz-in-major-upset-for-indianas-5th-district/"
+    },
+    {
+     "text": "Require data centers to pay their own utility and water costs instead of shifting them to existing customers.",
+     "source": "https://indianacapitalchronicle.com/2026/11/03/democrat-j-d-ford-declared-win-over-victoria-spartz-in-major-upset-for-indianas-5th-district/"
+    },
+    {
+     "text": "Protect Medicaid funding, preserve rural hospitals and lower prescription drug costs.",
+     "source": "https://indianacapitalchronicle.com/2026/11/03/democrat-j-d-ford-declared-win-over-victoria-spartz-in-major-upset-for-indianas-5th-district/"
+    },
+    {
+     "text": "Hold regular town halls and strengthen congressional oversight of federal agencies.",
+     "source": "https://indianacapitalchronicle.com/2026/11/03/democrat-j-d-ford-declared-win-over-victoria-spartz-in-major-upset-for-indianas-5th-district/"
+    }
+   ],
+   "themes": [
+    "cost",
+    "health",
+    "tech"
+   ],
+   "fit": "The only Indiana seat to change party: a Democratic flip of a suburban Indianapolis district Spartz won by more than 18 points in 2024, on a map the state Senate refused to redraw. Cook moved it from Likely to Lean Republican days before the vote.",
+   "firsts": [
+    {
+     "text": "Ford was Indiana's first openly gay state legislator (as reported); no source read calls him Indiana's first openly gay member of Congress.",
+     "source": "https://indianacapitalchronicle.com/2026/11/03/democrat-j-d-ford-declared-win-over-victoria-spartz-in-major-upset-for-indianas-5th-district/"
+    }
+   ],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Indiana",
+    "https://indianacapitalchronicle.com/2026/11/03/democrat-j-d-ford-declared-win-over-victoria-spartz-in-major-upset-for-indianas-5th-district/",
+    "https://indianacapitalchronicle.com/2026/11/04/indiana-democrats-gained-congressional-seat-gop-incumbents-lead-elsewhere/",
+    "https://electiondayresults.org/midterms-2026/in/"
+   ],
+   "notes": "Vote totals are from Wikipedia's Indiana House elections page (stored copy dated Dec. 14, 2026), which does not say whether they are certified; Indiana Capital Chronicle's AP figures from Nov. 4 (partial reporting) are consistent. Indiana's official results site was not reached and certification was not confirmed. AP called the race early Nov. 4. Ford is a state senator from Indianapolis (District 29) since 2018 and voted against the proposed congressional map. He also criticized Trump's tariffs. Spartz, first elected in 2020, blamed changing Hamilton County demographics, Democratic spending and what she called a dishonest campaign; no concession was reported. Possible historic first (first openly gay member of Congress from Indiana) is not stated in any source read and needs checking. Official-results pass (Dec 22): Indiana's official figures could not be read: the Election Division's results site (enr.indianavoters.in.gov) says results for the November 2026 general election are 'final, subject to pending local recounts/special elections' but loads its figures by script, and the Election Commission's results page lists nothing after 2020. Recorded figures left as they are."
+  }
+ ],
+ "gaps": [
+  "No result is marked certified. Ohio certified on Dec. 4, 2026 and Michigan on Nov. 23, 2026, but the Ohio certified-results PDF (www.ohiosos.gov) and Michigan's official results site could not be read from this environment; Indiana's official results site was not reached. All figures are unofficial counts from electiondayresults.org (Ohio, IN-2), Wikipedia (Michigan, Indiana), or AP figures reported by news outlets. Verification is therefore 'reported' for every record.",
+  "The shared web search budget ran out early in this run and the fetch budget was repeatedly exhausted, so Tier 2 incumbents did not get a dedicated search for a victory statement or stated priorities. Statements were filled only where they appeared in articles already read (Kaptur, Sykes, Houchin).",
+  "Vote totals missing for MI-11, MI-12, MI-13, the Michigan governor race and the Michigan Senate race (percentages only); runner-up percentages missing for MI-11 and MI-13.",
+  "Proposals not found for Kristina Knickerbocker (OH-10), Don Leonard (OH-15), Sean McCann (MI-4), William Lawrence (MI-7), Christina Hines (MI-10) and Donavan McKinney (MI-13); their campaign websites were not reached. No victory speech or statement found for McKinney.",
+  "No video of any victory speech was found; speech records are written statements or reported remarks.",
+  "Indiana had no U.S. Senate race in 2026 (Indiana Capital Chronicle: Senators Todd Young and Jim Banks were not on the ballot). No source read mentions an Indiana governor race in 2026, and none was listed; this was not separately confirmed.",
+  "House seat count: Ohio 15 of 15, Michigan 13 of 13, Indiana 9 of 9 records present."
+ ]
+}

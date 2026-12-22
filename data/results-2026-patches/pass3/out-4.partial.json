@@ -1,0 +1,510 @@
+[
+ {
+  "id": "governor-ar",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Said she wants another state tax cut, possibly early in 2027, citing a strong economy.",
+    "source": "https://www.axios.com/local/nw-arkansas/2026/07/07/gov-sanders-leans-on-first-term-in-reelection-pitch"
+   },
+   {
+    "text": "Still backs building a new state prison in Franklin County despite local and legislative opposition, alongside a recidivism-reduction pilot.",
+    "source": "https://www.axios.com/local/nw-arkansas/2026/07/07/gov-sanders-leans-on-first-term-in-reelection-pitch"
+   },
+   {
+    "text": "Wants tougher state limits on China-linked ownership of farmland, critical infrastructure and land near military bases.",
+    "source": "https://www.axios.com/local/nw-arkansas/2026/07/07/gov-sanders-leans-on-first-term-in-reelection-pitch"
+   }
+  ],
+  "themes": [
+   "cost"
+  ],
+  "add_sources": [
+   "https://www.axios.com/local/nw-arkansas/2026/07/07/gov-sanders-leans-on-first-term-in-reelection-pitch"
+  ],
+  "note": "Re-read KY3 (no specific second-term policies). Proposals are from an Axios Northwest Arkansas campaign interview (July 2026, page undated, stored copy), so they are campaign pledges made before the election, not post-election announcements."
+ },
+ {
+  "id": "governor-ia",
+  "searched": true,
+  "note": "Searched again for an exact quote. The campaign release links only to C-SPAN, which refused the fetch. OPB/AP (Nov 4), KUOW/NPR, Scripps and Dakota News Now (first news conference, Nov 9) were read; all paraphrase Sand with no direct post-election quotes. Dakota News Now reports he told Gray Media he wants to expand remote work for state employees, which matches an existing proposal. Quote left null."
+ },
+ {
+  "id": "senate-mt",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Says his first bill would stop congressional pay whenever Congress fails to pass a balanced budget.",
+    "source": "https://nbcmontana.com/news/local/sen-elect-kurt-alme-outlines-priorities-for-montana"
+   },
+   {
+    "text": "Pledged never to agree to sell any federal public land, in response to an Interior Department plan to reduce federal land holdings.",
+    "source": "https://nbcmontana.com/news/local/sen-elect-kurt-alme-outlines-priorities-for-montana"
+   },
+   {
+    "text": "Wants a new farm bill and protection for Montana growers from unfair trade practices, and to keep expanding pulse-crop exports to India and other markets.",
+    "source": "https://nbcmontana.com/news/local/sen-elect-kurt-alme-outlines-priorities-for-montana"
+   },
+   {
+    "text": "Says he will work against any Democratic effort to loosen border enforcement and wants removals focused on violent and other criminal offenders.",
+    "source": "https://nbcmontana.com/news/local/sen-elect-kurt-alme-outlines-priorities-for-montana"
+   }
+  ],
+  "themes": [
+   "cost",
+   "immigration",
+   "federalism"
+  ],
+  "add_sources": [
+   "https://nbcmontana.com/news/local/sen-elect-kurt-alme-outlines-priorities-for-montana"
+  ],
+  "note": "Proposals from NBC Montana's post-election interview 'Sen.-elect Kurt Alme outlines priorities for Montana' (Nov 15, 2026). Ballotpedia's page has no campaign site or survey."
+ },
+ {
+  "id": "governor-or",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://opb.org/article/2026/11/03/oregon-governors-race-election-results-kotek-drazan/",
+   "date": "2026-11-03",
+   "quote": "Because of your work and support, I am proud to stand here as your next governor",
+   "quote_source": "https://opb.org/article/2026/11/03/oregon-governors-race-election-results-kotek-drazan/"
+  },
+  "proposals": [
+   {
+    "text": "Wants state rules on data centers' energy and water use, energy sources and host-community agreements passed within the first 60 days of the 2027 session.",
+    "source": "https://newsfromthestates.com/article/oregon-gov-kotek-says-data-center-rules-universal-preschool-among-priorities-next-4-years"
+   },
+   {
+    "text": "Pledged universal statewide child care by the end of her second term and free preschool access for all Oregonians.",
+    "source": "https://newsfromthestates.com/article/oregon-gov-kotek-says-data-center-rules-universal-preschool-among-priorities-next-4-years"
+   },
+   {
+    "text": "Plans a fast-track permitting program requiring state agencies to approve or deny applications within set deadlines.",
+    "source": "https://newsfromthestates.com/article/oregon-gov-kotek-says-data-center-rules-universal-preschool-among-priorities-next-4-years"
+   },
+   {
+    "text": "Wants to lengthen Oregon's school year and keep funding her early-literacy initiative.",
+    "source": "https://newsfromthestates.com/article/oregon-gov-kotek-says-data-center-rules-universal-preschool-among-priorities-next-4-years"
+   }
+  ],
+  "themes": [
+   "tech",
+   "schools",
+   "cost"
+  ],
+  "add_sources": [
+   "https://opb.org/article/2026/11/03/oregon-governors-race-election-results-kotek-drazan/",
+   "https://newsfromthestates.com/article/oregon-gov-kotek-says-data-center-rules-universal-preschool-among-priorities-next-4-years"
+  ],
+  "note": "Speech: remarks at the Democratic Party of Oregon election-night party in Portland, about 9:20 p.m. Nov 3, quoted by OPB (published Nov 4). Proposals from an Oregon Capital Chronicle story via News From The States (Nov 6, 2026). She said she has made no commitments on how to pay for her agenda."
+ },
+ {
+  "id": "house-az-01",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://www.kjzz.org/elections/2026-11-05/democrat-amish-shah-wins-arizona-congressional-district-1-seat-over-jay-feely-elex",
+   "date": "2026-11-03",
+   "quote": "I pledge to be a representative whether or not they voted for me.",
+   "quote_source": "https://www.kjzz.org/elections/2026-11-05/democrat-amish-shah-wins-arizona-congressional-district-1-seat-over-jay-feely-elex"
+  },
+  "proposals": [
+   {
+    "text": "Work to roll back the Trump administration's tariffs to lower prices.",
+    "source": "https://www.amishforarizona.com/issues"
+   },
+   {
+    "text": "Reverse the Medicaid cuts and protect Medicare and Social Security.",
+    "source": "https://www.amishforarizona.com/issues"
+   },
+   {
+    "text": "Stop data centers from being built in his district, citing water.",
+    "source": "https://www.amishforarizona.com/issues"
+   },
+   {
+    "text": "Press the Pentagon for a full plan and options to end the war in Iran, and limit the president's war-making authority.",
+    "source": "https://www.azfamily.com/2026/11/05/arizona-cd1-goes-blue-amish-shah-defeats-jay-feely/"
+   }
+  ],
+  "themes": [
+   "cost",
+   "health",
+   "tech",
+   "process"
+  ],
+  "add_sources": [
+   "https://www.kjzz.org/elections/2026-11-05/democrat-amish-shah-wins-arizona-congressional-district-1-seat-over-jay-feely-elex",
+   "https://www.azfamily.com/2026/11/05/arizona-cd1-goes-blue-amish-shah-defeats-jay-feely/"
+  ],
+  "note": "Quote from his election-night watch party remarks (Nov 3) as quoted by KJZZ; KJZZ also quotes a Nov 4 campaign statement ('Now it's time to get to work'). Iran-war proposal from a Nov 6 Good Morning Arizona interview reported by AZFamily. The fourth earlier proposal (codify Roe, dark money, gerrymandering) is still backed by amishforarizona.com/issues and can be kept; it was swapped out here only to stay within four. Campaign home page carried no post-election message."
+ },
+ {
+  "id": "delegate-gu",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://newswav.com/article/guam-delegate-elect-praises-filipinos-A2611_cwhelI",
+   "date": "2026-11-07",
+   "quote": "The Filipino community is part of Guam's family",
+   "quote_source": "https://newswav.com/article/guam-delegate-elect-praises-filipinos-A2611_cwhelI"
+  },
+  "proposals": [
+   {
+    "text": "Seek a federal review of whether eligible Philippine visitors can be added to the Guam-CNMI visa waiver program, with screening safeguards.",
+    "source": "https://newswav.com/article/guam-delegate-elect-praises-filipinos-A2611_cwhelI"
+   },
+   {
+    "text": "Seek compensation for Guam residents under the Radiation Exposure Compensation Act.",
+    "source": "https://newswav.com/article/guam-delegate-elect-praises-filipinos-A2611_cwhelI"
+   },
+   {
+    "text": "Seek extension of Supplemental Security Income benefits to Guam.",
+    "source": "https://newswav.com/article/guam-delegate-elect-praises-filipinos-A2611_cwhelI"
+   },
+   {
+    "text": "Seek fairer Medicaid funding and federal housing rules that account for Guam's construction costs.",
+    "source": "https://newswav.com/article/guam-delegate-elect-praises-filipinos-A2611_cwhelI"
+   }
+  ],
+  "themes": [
+   "health",
+   "cost",
+   "immigration"
+  ],
+  "add_sources": [
+   "https://newswav.com/article/guam-delegate-elect-praises-filipinos-A2611_cwhelI",
+   "https://pina.com.fj/?p=78582"
+  ],
+  "note": "Not a victory speech: post-election remarks to The Manila Times (Nov 7, 2026), read on Newswav's republication, in which she also clarified that she is CHamoru, not Filipina. PINA (Nov 5) reports Moylan conceded and congratulated her but quotes her nothing. Guam PDN not tried (blocked in earlier pass)."
+ },
+ {
+  "id": "house-mi-07",
+  "searched": true,
+  "note": "No new search this pass: the record already has a quote, and Michigan Advance reported he named no specific policy proposals. Proposals remain empty: his stated priorities (ending foreign wars, accountability for big tech, anticorruption) are topics, not specific measures."
+ },
+ {
+  "id": "house-nc-14",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://www.wsoctv.com/news/local/didnt-expect-it-gaston-county-gets-its-first-black-congresswoman-after-surprising-nc-14-election/WM6EZTWA5VGYFOKULSKHIMHBTQ/?outputType=amp",
+   "date": "2026-11-05",
+   "quote": "A lot of people underestimated this race",
+   "quote_source": "https://www.wsoctv.com/news/local/didnt-expect-it-gaston-county-gets-its-first-black-congresswoman-after-surprising-nc-14-election/WM6EZTWA5VGYFOKULSKHIMHBTQ/?outputType=amp"
+  },
+  "proposals": [
+   {
+    "text": "Supports statehood for Washington, D.C.",
+    "source": "https://www.wfae.org/politics/2026-12-08/lakesha-womack-from-housing-insecure-to-the-u-s-house"
+   }
+  ],
+  "themes": [
+   "health",
+   "process"
+  ],
+  "firsts": [
+   {
+    "text": "First Black congresswoman from Gaston County (as reported by WSOC-TV)",
+    "source": "https://www.wsoctv.com/news/local/didnt-expect-it-gaston-county-gets-its-first-black-congresswoman-after-surprising-nc-14-election/WM6EZTWA5VGYFOKULSKHIMHBTQ/?outputType=amp"
+   }
+  ],
+  "add_sources": [
+   "https://www.wsoctv.com/news/local/didnt-expect-it-gaston-county-gets-its-first-black-congresswoman-after-surprising-nc-14-election/WM6EZTWA5VGYFOKULSKHIMHBTQ/?outputType=amp",
+   "https://www.wfae.org/politics/2026-12-08/lakesha-womack-from-housing-insecure-to-the-u-s-house"
+  ],
+  "note": "WSOC-TV (Nov 5) quotes her post-result; she said her top priority is making health care affordable and that Moore outspent her 34 to 1. WFAE profile (Dec 8) names no bills; it reports she may join the New Democrat Coalition, supports D.C. statehood and is wary of expanding the Supreme Court. The 'first' comes from WSOC's headline and refers to Gaston County, not the whole district."
+ },
+ {
+  "id": "house-tx-15",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://www.tpr.org/government-politics/2026-11-03/bobby-pulido-declares-victory-over-monica-de-la-cruz-in-south-texas-congressional-race",
+   "date": "2026-11-03",
+   "quote": "Tonight, one of those moments happened right here in Texas.",
+   "quote_source": "https://www.tpr.org/government-politics/2026-11-03/bobby-pulido-declares-victory-over-monica-de-la-cruz-in-south-texas-congressional-race"
+  },
+  "themes": [
+   "immigration",
+   "cost"
+  ],
+  "add_sources": [
+   "https://www.tpr.org/government-politics/2026-11-03/bobby-pulido-declares-victory-over-monica-de-la-cruz-in-south-texas-congressional-race",
+   "https://www.ksat.com/news/texas/2026/11/04/tejano-musician-bobby-pulido-unseats-gop-rep-monica-de-la-cruz-flipping-key-south-texas-district/"
+  ],
+  "note": "Victory declaration quoted by Texas Public Radio (Nov 3) and KSAT (Nov 4, 'you trusted me with your future'). Neither names a specific policy; TPR says he campaigned as a conservative Democrat on immigration reform, border security, affordability and health care. Campaign site not found within budget, so proposals left empty."
+ },
+ {
+  "id": "house-ca-11",
+  "searched": true,
+  "speech": {
+   "kind": "written statement",
+   "url": "https://missionlocal.org/2026/11/scott-wiener-san-francisco-congress-race-connie-chan/",
+   "date": "2026-11-04",
+   "quote": "humbled to carry forward the powerful legacy of this seat",
+   "quote_source": "https://missionlocal.org/2026/11/scott-wiener-san-francisco-congress-race-connie-chan/"
+  },
+  "themes": [
+   "tech",
+   "health",
+   "cost"
+  ],
+  "firsts": [
+   {
+    "text": "First openly gay person to represent San Francisco in Congress (as reported by the San Francisco Standard and The Advocate)",
+    "source": "https://sfstandard.com/2026/11/04/wiener-wins-connie-chan-concedes-congressional-race-succeed-pelosi/"
+   }
+  ],
+  "add_sources": [
+   "https://missionlocal.org/2026/11/scott-wiener-san-francisco-congress-race-connie-chan/",
+   "https://sfstandard.com/2026/11/04/wiener-wins-connie-chan-concedes-congressional-race-succeed-pelosi/",
+   "https://www.lgbtqnation.com/2026/11/scott-wiener-declares-victory-in-race-to-succeed-nancy-pelosi-in-congress/",
+   "https://www.advocate.com/politics/election/scott-weiner-california-congress"
+  ],
+  "note": "Quote from his X post (Nov 4) as quoted by Mission Local; LGBTQ Nation quotes a Nov 5 social-media statement calling the win historic. His post named housing, universal health care, the threat of AI and holding Trump accountable as topics, but no specific bills, so proposals left empty. Connie Chan conceded Nov 4."
+ },
+ {
+  "id": "house-fl-07",
+  "searched": true,
+  "speech": {
+   "kind": "written statement",
+   "url": "https://flvoicenews.com/?p=147482",
+   "date": "2026-11-07",
+   "quote": "We have secured a winning margin of votes",
+   "quote_source": "https://flvoicenews.com/?p=147482"
+  },
+  "proposals": [
+   {
+    "text": "Says he will push to restrict members of Congress from trading individual stocks and to crack down on fraud.",
+    "source": "https://political.org/2026/11/14/ryan-elijah-republican-who-ousted-rep-cory-mills-in-primary-vows-to-target-fraud-and-congressional-stock-trading-as-he-heads-to-congress/"
+   }
+  ],
+  "themes": [
+   "corruption"
+  ],
+  "add_sources": [
+   "https://flvoicenews.com/?p=147482",
+   "https://political.org/2026/11/14/ryan-elijah-republican-who-ousted-rep-cory-mills-in-primary-vows-to-target-fraud-and-congressional-stock-trading-as-he-heads-to-congress/"
+  ],
+  "note": "Florida Voice (Nov 7, 2026): statement after the Florida Department of State told his campaign no recount was needed; his margin was outside the 0.5% threshold (recounts were held in CD-27 and HD-33, not here). This resolves the earlier recount question. The stock-trading proposal comes from Political.org (Nov 14), which paraphrases an interview published elsewhere; treat it as secondhand. Florida Voice says he campaigned on budget discipline, tax cuts, energy and school choice."
+ },
+ {
+  "id": "house-ga-10",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Pledges to end insider stock trading by members of Congress.",
+    "source": "https://houstongaines.com/issues/"
+   },
+   {
+    "text": "Says he will work in Congress to cut off federal funding for Planned Parenthood.",
+    "source": "https://houstongaines.com/issues/"
+   },
+   {
+    "text": "Wants clear federal rules for stablecoins, building on his co-sponsorship of Georgia's version of the GENIUS Act.",
+    "source": "https://houstongaines.com/issues/"
+   }
+  ],
+  "themes": [
+   "corruption",
+   "immigration"
+  ],
+  "add_sources": [
+   "https://houstongaines.com/issues/",
+   "https://www.wabe.org/meet-georgias-4-new-members-of-congress/",
+   "https://www.atlantanewsfirst.com/2026/11/04/houston-gaines-jumps-state-house-congress-georgias-10th/"
+  ],
+  "note": "No victory statement or quote found: WABE (Nov 4) and Atlanta News First (Nov 4) quote him nothing, and his campaign home page (houstongaines.com) carries no post-election message. Proposals from his campaign issues page (stored copy Dec 16, 2026)."
+ },
+ {
+  "id": "house-il-07",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://news.wttw.com/node/55378",
+   "date": null,
+   "quote": "so that we can expand Social Security and protect SNAP benefits for states",
+   "quote_source": "https://news.wttw.com/node/55378"
+  },
+  "proposals": [
+   {
+    "text": "Wants to end tax breaks for billionaires and use the money to expand Social Security, protect SNAP benefits and pay for health care.",
+    "source": "https://news.wttw.com/node/55378"
+   }
+  ],
+  "themes": [
+   "oligarchy",
+   "cost",
+   "health"
+  ],
+  "add_sources": [
+   "https://news.wttw.com/node/55378"
+  ],
+  "note": "WTTW's post-election story 'US House Winners From Illinois on Midterms, Legacy and Making Change in Washington' quotes him as a winner; the publication date was not captured, so date is null. The quote is the second half of his sentence ('We have to figure out how we're gonna take away the tax break to the billionaires...'). He also named helping end the war in Iran and continuing Danny Davis's legacy, which are not specific measures. Oak Park article read was pre-election."
+ },
+ {
+  "id": "house-md-05",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://marylandmatters.org/2026/11/29/move-over-boomer-a-new-generation-is-headed-to-capitol-hill/",
+   "date": "2026-11-29",
+   "quote": "I have a responsibility to head to Washington and speak for",
+   "quote_source": "https://marylandmatters.org/2026/11/29/move-over-boomer-a-new-generation-is-headed-to-capitol-hill/"
+  },
+  "proposals": [
+   {
+    "text": "Would ban hedge funds from buying up single-family homes, a bill he says he introduced in the Maryland legislature and would pursue in Congress.",
+    "source": "https://marylandmatters.org/voter-guides/contests/5th-district/"
+   },
+   {
+    "text": "Supports Medicare for All with a private option.",
+    "source": "https://marylandmatters.org/voter-guides/contests/5th-district/"
+   },
+   {
+    "text": "Would raise the federal minimum wage from $7.25 to $15 an hour and tie future increases to inflation.",
+    "source": "https://marylandmatters.org/voter-guides/contests/5th-district/"
+   },
+   {
+    "text": "Says ICE must be abolished in its current form and federal immigration officers must be clearly identifiable.",
+    "source": "https://marylandmatters.org/voter-guides/contests/5th-district/"
+   }
+  ],
+  "themes": [
+   "cost",
+   "health",
+   "immigration",
+   "oligarchy"
+  ],
+  "add_sources": [
+   "https://marylandmatters.org/2026/11/29/move-over-boomer-a-new-generation-is-headed-to-capitol-hill/",
+   "https://marylandmatters.org/voter-guides/contests/5th-district/",
+   "https://wjla.com/news/elections/dnp-xxxx-wins-marylands-5th-district-replacing-retiring-rep-steny-hoyer"
+  ],
+  "note": "No victory speech found: WJLA's election-night story (Nov 3) quotes him nothing. The quote is from a post-election Capital News Service interview republished by Maryland Matters (Nov 29) and is cut mid-sentence in the article itself; he named fears about AI, an economy unfair to young people and home affordability. Proposals from his answers in the Maryland Matters voter guide (pre-election). Campaign site: adrianboafo.com (not read)."
+ },
+ {
+  "id": "house-ny-13",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Campaigned to abolish Immigration and Customs Enforcement (ICE).",
+    "source": "https://latination.com/afro-latina-congresswoman-took-on-political-veteran/"
+   },
+   {
+    "text": "Supports Medicare for All.",
+    "source": "https://latination.com/afro-latina-congresswoman-took-on-political-veteran/"
+   },
+   {
+    "text": "Wants to shift military spending toward public education and health care.",
+    "source": "https://latination.com/afro-latina-congresswoman-took-on-political-veteran/"
+   }
+  ],
+  "themes": [
+   "left",
+   "immigration",
+   "health"
+  ],
+  "firsts": [
+   {
+    "text": "First woman, and first Dominican woman, to represent the district (as reported by Latination)",
+    "source": "https://latination.com/afro-latina-congresswoman-took-on-political-veteran/"
+   }
+  ],
+  "add_sources": [
+   "https://latination.com/afro-latina-congresswoman-took-on-political-veteran/",
+   "https://ny1.com/nyc/all-boroughs/inside-city-hall/2026/06/25/darializa-avila-chevalier-shares-her-priorities-for-congress"
+  ],
+  "note": "No post-election quote found: Latination (Nov 5, 2026) quotes only Mamdani and her opponent; NY1's June 25 interview names no specific proposals. Proposals are Latination's summary of her platform, not her own words; a small outlet, so worth confirming against her campaign site. The 'first' claim is Latination's and was not confirmed elsewhere. Semafor (Aug 2026) reported she plans to join the Congressional Black Caucus (headline only, not read)."
+ },
+ {
+  "id": "house-tx-02",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Signed the U.S. Term Limits pledge to support a constitutional amendment limiting congressional terms.",
+    "source": "https://ballotpedia.org/Steve_Toth"
+   }
+  ],
+  "themes": [
+   "process"
+  ],
+  "add_sources": [
+   "https://political.org/2026/11/06/steve-toth-wins-open-texas-2nd-district-house-seat-vacated-by-dan-crenshaws-primary-loss/",
+   "https://ballotpedia.org/Steve_Toth"
+  ],
+  "note": "No post-general-election statement found: Political.org (Nov 6) quotes only his March primary-night line. Ballotpedia (stored copy, pre-primary) lists no 2026 campaign themes or survey and no current campaign site; it says he signed the U.S. Term Limits pledge without describing its terms, so the proposal wording describes that organization's standard pledge and should be checked. His 2016 state-house positions were not used."
+ },
+ {
+  "id": "house-tx-22",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Calls finishing and expanding State Highway 99 through Brazoria, Fort Bend and Harris counties a top priority, along with flood-control projects.",
+    "source": "https://ballotpedia.org/Trever_Nehls"
+   },
+   {
+    "text": "Wants to end catch-and-release at the border and keep drug cartels designated as foreign terrorist organizations.",
+    "source": "https://ballotpedia.org/Trever_Nehls"
+   },
+   {
+    "text": "Pledges to vote to eliminate diversity, equity and inclusion mandates in education.",
+    "source": "https://ballotpedia.org/Trever_Nehls"
+   }
+  ],
+  "themes": [
+   "immigration",
+   "schools"
+  ],
+  "add_sources": [
+   "https://ballotpedia.org/Trever_Nehls",
+   "https://political.org/2026/11/04/trever-nehls-projected-to-win-texas-22nd-district-succeeding-twin-brother-troy-nehls-in-the-u-s-house/"
+  ],
+  "note": "No victory statement found: Political.org (Nov 4) quotes him nothing. Proposals are from campaign-website text that Ballotpedia reproduces, dated Jan 16, 2026. He succeeds his twin brother, Rep. Troy Nehls."
+ },
+ {
+  "id": "house-wi-07",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://www.wpr.org/news/republican-michael-alfonso-wins-northern-wisconsin-district",
+   "date": "2026-11-03",
+   "quote": "I will be the hardest working member of Congress",
+   "quote_source": "https://www.wpr.org/news/republican-michael-alfonso-wins-northern-wisconsin-district"
+  },
+  "proposals": [
+   {
+    "text": "Backs President Trump's effort to eliminate the U.S. Department of Education.",
+    "source": "https://wisconsinexaminer.com/2026/11/03/republican-michael-alfonso-wins-wisconsins-7th-congressional-district"
+   },
+   {
+    "text": "Supports building the new segment of the Enbridge Line 5 oil pipeline, saying it would create jobs in the district.",
+    "source": "https://wisconsinexaminer.com/2026/11/03/republican-michael-alfonso-wins-wisconsins-7th-congressional-district"
+   },
+   {
+    "text": "Wants to move funding from public universities to trade schools.",
+    "source": "https://wisconsinexaminer.com/2026/11/03/republican-michael-alfonso-wins-wisconsins-7th-congressional-district"
+   },
+   {
+    "text": "Has proposed a 'Medicare voucher' program.",
+    "source": "https://www.wpr.org/news/republican-michael-alfonso-wins-northern-wisconsin-district"
+   }
+  ],
+  "themes": [
+   "schools",
+   "health"
+  ],
+  "firsts": [
+   {
+    "text": "Youngest member of Congress (as reported by WPR; WPR does not cite a source for this)",
+    "source": "https://www.wpr.org/news/republican-michael-alfonso-wins-northern-wisconsin-district"
+   }
+  ],
+  "add_sources": [
+   "https://www.wpr.org/news/republican-michael-alfonso-wins-northern-wisconsin-district",
+   "https://wisconsinexaminer.com/2026/11/03/republican-michael-alfonso-wins-wisconsins-7th-congressional-district"
+  ],
+  "note": "Election-night remarks to reporters quoted by WPR (Nov 3, updated Nov 4). Proposals are campaign positions as described by Wisconsin Examiner and WPR, not his post-election words. Ballotpedia page has no themes or survey."
+ }
+]

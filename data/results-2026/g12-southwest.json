@@ -1,0 +1,1710 @@
+{
+ "group": "g12-southwest",
+ "retrieved": "2026-12-21",
+ "states": [
+  "AZ",
+  "NV",
+  "NM",
+  "CO"
+ ],
+ "records": [
+  {
+   "id": "governor-az",
+   "office": "governor",
+   "state": "AZ",
+   "district": null,
+   "winner": "Katie Hobbs",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Katie Hobbs (D)",
+   "runner_up": "Andy Biggs (R)",
+   "result": {
+    "winner_pct": 55.6,
+    "runner_up_pct": 42.7,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-11-04",
+    "source": "https://ktar.com/arizona-politics-news/election/katie-hobbs-win-andy-biggs-race-arizonas-governor"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.kold.com/2026/11/05/gov-katie-hobbs-celebrates-win-vows-work-every-arizonan/",
+    "date": "2026-11-04",
+    "quote": "I am honored to stand before you as your governor for four more years.",
+    "quote_source": "https://www.kold.com/2026/11/05/gov-katie-hobbs-celebrates-win-vows-work-every-arizonan/"
+   },
+   "proposals": [],
+   "themes": [
+    "cost"
+   ],
+   "fit": "The first Democrat re-elected governor of Arizona since Janet Napolitano in 2006 (KTAR), winning by double digits over Rep. Andy Biggs; in her speech she said Arizona was also sending Democratic majorities to both legislative chambers for the first time in 60 years.",
+   "firsts": [
+    {
+     "text": "First Arizona governor's race run on a joint governor and lieutenant governor ticket (as reported)",
+     "source": "https://ktar.com/arizona-politics-news/election/katie-hobbs-win-andy-biggs-race-arizonas-governor"
+    },
+    {
+     "text": "Running mate John Giles expected to become Arizona's first lieutenant governor, a newly created office (as reported)",
+     "source": "https://www.azfamily.com/2026/11/04/katie-hobbs-defeats-andy-biggs-win-second-term-arizona-governor/"
+    }
+   ],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://ktar.com/arizona-politics-news/election/katie-hobbs-win-andy-biggs-race-arizonas-governor",
+    "https://www.kjzz.org/text/elections/2026-11-03/arizona-governor-election-results-elex",
+    "https://www.kold.com/2026/11/05/gov-katie-hobbs-celebrates-win-vows-work-every-arizonan/",
+    "https://www.azfamily.com/2026/11/04/katie-hobbs-defeats-andy-biggs-win-second-term-arizona-governor/",
+    "https://news.ballotpedia.org/2026/11/08/incumbent-katie-hobbs-d-defeated-andy-biggs-r-risa-lombardo-g-and-teri-hourihan-no-labels-party-in-the-general-election-for-governor-of-arizona/",
+    "https://www.multistate.us/elections/results/arizona-2026",
+    "https://kjzz.org/elections/2026-11-23/arizonas-leaders-certify-midterm-results-counties-dont-claim-fraud"
+   ],
+   "notes": "Percentages are KTAR's as of Wednesday morning Nov 4 (lead of nearly 278,000 votes). Source conflict: KJZZ had Hobbs at 'nearly 57%' and Biggs 41.6% at the AP call (1:25 a.m. MST Nov 4); MultiState reports a margin of about 13 points. Decision Desk HQ and CBS projected the win Tuesday night. No certified vote totals were retrieved; Arizona certified its canvass Nov 23. Other candidates: Risa Lombardo (Green), Teri Hourihan (No Labels) per Ballotpedia News. Running mate: former Mesa Mayor John Giles. KOLD reports she named the cost of groceries, housing, gas and prescriptions as voters' top priorities, but the articles retrieved give no specific second-term proposals, so proposals is empty. Her 60-year legislative-majority claim is her own statement in the speech (KOLD); not independently checked. Dec 21 pass: Pass 3: azfamily (Nov 4) read: quotes her X post of Nov 4 morning ('Arizona, thank you for trusting me to serve you for four more years.') and says she would discuss what comes next at a celebration; no second-term plans or pledges named. Existing KOLD quote kept. Proposals: searched, none specific found. Official-results pass (Dec 22): Arizona's official statewide canvass for the Nov. 3, 2026 general (azsos.gov, signed Nov. 23, 2026: apps.azsos.gov/election/2026/canvass/2026-GE-Canvass-Signed.pdf) is a scanned PDF with no readable text, so no figures could be read; the input's 'unofficial' status is out of date since the canvass is signed. No official figures recorded.",
+   "searched": true
+  },
+  {
+   "id": "house-az-01",
+   "office": "house",
+   "state": "AZ",
+   "district": "1",
+   "winner": "Amish Shah",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "David Schweikert (R)",
+   "runner_up": "Jay Feely (R)",
+   "result": {
+    "winner_pct": 52.36,
+    "runner_up_pct": 45.4,
+    "winner_votes": 185813,
+    "runner_up_votes": 161118,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Arizona"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.kjzz.org/elections/2026-11-05/democrat-amish-shah-wins-arizona-congressional-district-1-seat-over-jay-feely-elex",
+    "date": "2026-11-03",
+    "quote": "I pledge to be a representative whether or not they voted for me.",
+    "quote_source": "https://www.kjzz.org/elections/2026-11-05/democrat-amish-shah-wins-arizona-congressional-district-1-seat-over-jay-feely-elex"
+   },
+   "proposals": [
+    {
+     "text": "Work to roll back the Trump administration's tariffs to lower prices.",
+     "source": "https://www.amishforarizona.com/issues"
+    },
+    {
+     "text": "Reverse the Medicaid cuts and protect Medicare and Social Security.",
+     "source": "https://www.amishforarizona.com/issues"
+    },
+    {
+     "text": "Stop data centers from being built in his district, citing water.",
+     "source": "https://www.amishforarizona.com/issues"
+    },
+    {
+     "text": "Press the Pentagon for a full plan and options to end the war in Iran, and limit the president's war-making authority.",
+     "source": "https://www.azfamily.com/2026/11/05/arizona-cd1-goes-blue-amish-shah-defeats-jay-feely/"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "cost",
+    "health",
+    "process",
+    "tech"
+   ],
+   "fit": "An open Republican seat in metro Phoenix that flipped to Democrats; Arizona's delegation moved from 6-3 Republican to 5-4 Democratic.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Arizona",
+    "https://ktar.com/arizona-politics-news/election/arizona-elections-2026-congressional-results",
+    "https://kjzz.org/elections/2026-11-23/arizonas-leaders-certify-midterm-results-counties-dont-claim-fraud",
+    "https://www.amishforarizona.com/issues",
+    "https://en.wikipedia.org/wiki/Amish_Shah",
+    "https://www.kjzz.org/elections/2026-11-05/democrat-amish-shah-wins-arizona-congressional-district-1-seat-over-jay-feely-elex",
+    "https://www.azfamily.com/2026/11/05/arizona-cd1-goes-blue-amish-shah-defeats-jay-feely/"
+   ],
+   "notes": "Vote counts from the Wikipedia district page (stored copy retrieved 2026-12-14), which does not cite the official canvass for its tables. Arizona's state canvass was certified Nov 23, 2026 (KJZZ). Percentages match KTAR's AP-based final tally (as of Nov 9, 11:15 a.m. MST, page updated Nov 11) to within 0.1 point. The official Arizona canvass PDF could not be fetched, so these are marked unofficial. Open seat: Schweikert ran for governor and lost the GOP primary to Andy Biggs (Wikipedia governor page). Shah, an emergency physician and former state representative (2019-2024), won the July 21 Democratic primary with 39.4% over DCCC-backed Marlene Galán-Woods (34.4%) (Wikipedia). No victory speech or statement was found in the sources retrieved; his campaign issues page carried no post-election statement. Searches ran out before a dedicated search could be made. Dec 21 pass: Quote from his election-night watch party remarks (Nov 3) as quoted by KJZZ; KJZZ also quotes a Nov 4 campaign statement ('Now it's time to get to work'). Iran-war proposal from a Nov 6 Good Morning Arizona interview reported by AZFamily. The fourth earlier proposal (codify Roe, dark money, gerrymandering) is still backed by amishforarizona.com/issues and can be kept; it was swapped out here only to stay within four. Campaign home page carried no post-election message. Official-results pass (Dec 22): Arizona's official statewide canvass for the Nov. 3, 2026 general (azsos.gov, signed Nov. 23, 2026: apps.azsos.gov/election/2026/canvass/2026-GE-Canvass-Signed.pdf) is a scanned PDF with no readable text, so no figures could be read; the input's 'unofficial' status is out of date since the canvass is signed. No official figures recorded.",
+   "searched": true
+  },
+  {
+   "id": "house-az-02",
+   "office": "house",
+   "state": "AZ",
+   "district": "2",
+   "winner": "Eli Crane",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Eli Crane (R)",
+   "runner_up": "Jonathan Nez (D)",
+   "result": {
+    "winner_pct": 49.58,
+    "runner_up_pct": 48.53,
+    "winner_votes": 163530,
+    "runner_up_votes": 160084,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Arizona"
+   },
+   "special_circumstances": "Last Arizona House race called: AP called it Monday morning, Nov 9 (KTAR).",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Sponsored the North Rim Restoration Act (H.R. 5729), which would speed rebuilding of the Grand Canyon's North Rim by streamlining federal contracting; the Senate passed it on Dec. 17, 2026, sending it to the President.",
+     "source": "https://crane.house.gov/2026/12/17/rep-cranes-north-rim-restoration-act-passes-senate-heads-to-presidents-desk/"
+    },
+    {
+     "text": "Introduced the American Made Voting Act of 2026, which would amend the Help America Vote Act to require that voting machines used in federal elections be made in the United States.",
+     "source": "https://crane.house.gov/2026/12/15/rep-crane-introduces-bill-to-require-american-made-american-owned-voting-machines/"
+    },
+    {
+     "text": "Sponsored the USCP Empowerment Act of 2026 (H.R. 3334), which would let the Capitol Police detect and disable drones that threaten the Capitol; the House passed it unanimously.",
+     "source": "https://crane.house.gov/2026/12/16/rep-cranes-bill-empowering-capitol-police-to-counter-drone-threats-unanimously-passes-house/"
+    }
+   ],
+   "themes": [
+    "process"
+   ],
+   "fit": "A Republican incumbent held a rural northern Arizona seat by about one point against the national swing.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Arizona",
+    "https://ktar.com/arizona-politics-news/election/arizona-elections-2026-congressional-results",
+    "https://kjzz.org/elections/2026-11-23/arizonas-leaders-certify-midterm-results-counties-dont-claim-fraud",
+    "https://crane.house.gov/"
+   ],
+   "notes": "Vote counts from the Wikipedia district page (stored copy retrieved 2026-12-14), which does not cite the official canvass for its tables. Arizona's state canvass was certified Nov 23, 2026 (KJZZ). Percentages match KTAR's AP-based final tally (as of Nov 9, 11:15 a.m. MST, page updated Nov 11) to within 0.1 point. The official Arizona canvass PDF could not be fetched, so these are marked unofficial. Margin about 3,446 votes (1.05 points). No recount reported in sources retrieved. Runner-up Jonathan Nez (D) is a former Navajo Nation president (background not checked this pass). Dec 21 pass: No victory statement found: his House site shows no November 2026 releases or re-election statement. Proposals read from his House site's December 2026 release list (summaries on the home page, individual releases not opened). He also backed the House-passed Stop Insider Trading Act (H.R. 11235); sponsorship not stated. Official-results pass (Dec 22): Arizona's official statewide canvass for the Nov. 3, 2026 general (azsos.gov, signed Nov. 23, 2026: apps.azsos.gov/election/2026/canvass/2026-GE-Canvass-Signed.pdf) is a scanned PDF with no readable text, so no figures could be read; the input's 'unofficial' status is out of date since the canvass is signed. No official figures recorded.",
+   "searched": true
+  },
+  {
+   "id": "house-az-03",
+   "office": "house",
+   "state": "AZ",
+   "district": "3",
+   "winner": "Yassamin Ansari",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Yassamin Ansari (D)",
+   "runner_up": "Alan Aversa (No Labels)",
+   "result": {
+    "winner_pct": 86.64,
+    "runner_up_pct": 6.01,
+    "winner_votes": 130716,
+    "runner_up_votes": 9068,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Arizona"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Introduced the bipartisan IRAN Act (Internet Reach and Access Now Act) with Rep. Claudia Tenney in October 2026, which would expand U.S. help for Iranians to reach the open internet and get around censorship and shutdowns.",
+     "source": "https://ansari.house.gov/media/press-releases"
+    },
+    {
+     "text": "Sponsored the bipartisan Billion Dollar Boondoggle Act, which requires reporting on taxpayer-funded federal projects that run far over budget or behind schedule; her office says it became law in October 2026.",
+     "source": "https://ansari.house.gov/media/press-releases"
+    },
+    {
+     "text": "With Rep. Ro Khanna, demanded that the government funding bill include a ban on offensive military operations in Iran (November 2026).",
+     "source": "https://ansari.house.gov/media/press-releases"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "tech"
+   ],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Arizona",
+    "https://ktar.com/arizona-politics-news/election/arizona-elections-2026-congressional-results",
+    "https://kjzz.org/elections/2026-11-23/arizonas-leaders-certify-midterm-results-counties-dont-claim-fraud",
+    "https://ansari.house.gov/media/press-releases"
+   ],
+   "notes": "Vote counts from the Wikipedia district page (stored copy retrieved 2026-12-14), which does not cite the official canvass for its tables. Arizona's state canvass was certified Nov 23, 2026 (KJZZ). Percentages match KTAR's AP-based final tally (as of Nov 9, 11:15 a.m. MST, page updated Nov 11) to within 0.1 point. The official Arizona canvass PDF could not be fetched, so these are marked unofficial. No Republican on the general-election ballot; KTAR lists David Redkey (Green) at 5.2%. Dec 21 pass: Pass 3: proposals from the first page of her House press releases (Oct-Dec 2026). No release about her re-election and no victory statement found; no search spent on this race, which had no Republican on the ballot. Official-results pass (Dec 22): Arizona's official statewide canvass for the Nov. 3, 2026 general (azsos.gov, signed Nov. 23, 2026: apps.azsos.gov/election/2026/canvass/2026-GE-Canvass-Signed.pdf) is a scanned PDF with no readable text, so no figures could be read; the input's 'unofficial' status is out of date since the canvass is signed. No official figures recorded.",
+   "searched": true
+  },
+  {
+   "id": "house-az-04",
+   "office": "house",
+   "state": "AZ",
+   "district": "4",
+   "winner": "Greg Stanton",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Greg Stanton (D)",
+   "runner_up": "Zuhdi Jasser (R)",
+   "result": {
+    "winner_pct": 62.3,
+    "runner_up_pct": 35.14,
+    "winner_votes": 159251,
+    "runner_up_votes": 89811,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Arizona"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Arizona",
+    "https://ktar.com/arizona-politics-news/election/arizona-elections-2026-congressional-results",
+    "https://kjzz.org/elections/2026-11-23/arizonas-leaders-certify-midterm-results-counties-dont-claim-fraud"
+   ],
+   "notes": "Vote counts from the Wikipedia district page (stored copy retrieved 2026-12-14), which does not cite the official canvass for its tables. Arizona's state canvass was certified Nov 23, 2026 (KJZZ). Percentages match KTAR's AP-based final tally (as of Nov 9, 11:15 a.m. MST, page updated Nov 11) to within 0.1 point. The official Arizona canvass PDF could not be fetched, so these are marked unofficial. Stanton beat Kai Newkirk 62.3% to 37.7% in the Democratic primary (Wikipedia). KTAR gives 62.2% / 35.2%. Dec 21 pass: Official House site read (stored copy Dec. 4): only a count of bills, a statement on the permitting bill BAAJA (not shown as sponsor) and Dec. 1 releases; no victory statement. Official-results pass (Dec 22): Arizona's official statewide canvass for the Nov. 3, 2026 general (azsos.gov, signed Nov. 23, 2026: apps.azsos.gov/election/2026/canvass/2026-GE-Canvass-Signed.pdf) is a scanned PDF with no readable text, so no figures could be read; the input's 'unofficial' status is out of date since the canvass is signed. No official figures recorded.",
+   "searched": true
+  },
+  {
+   "id": "house-az-05",
+   "office": "house",
+   "state": "AZ",
+   "district": "5",
+   "winner": "Mark Lamb",
+   "party": "R",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Andy Biggs (R)",
+   "runner_up": "Elizabeth Lee (D)",
+   "result": {
+    "winner_pct": 51.59,
+    "runner_up_pct": 48.23,
+    "winner_votes": 167969,
+    "runner_up_votes": 157036,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Arizona"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "An open Republican seat in the East Valley held by a new Republican member by about three points.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Arizona",
+    "https://ktar.com/arizona-politics-news/election/arizona-elections-2026-congressional-results",
+    "https://kjzz.org/elections/2026-11-23/arizonas-leaders-certify-midterm-results-counties-dont-claim-fraud",
+    "https://en.wikipedia.org/wiki/Mark_Lamb_(sheriff)",
+    "https://www.kjzz.org/elections/2026-11-06/lamb-survives-the-blue-wave-with-a-victory-in-arizonas-cd5-elex"
+   ],
+   "notes": "Vote counts from the Wikipedia district page (stored copy retrieved 2026-12-14), which does not cite the official canvass for its tables. Arizona's state canvass was certified Nov 23, 2026 (KJZZ). Percentages match KTAR's AP-based final tally (as of Nov 9, 11:15 a.m. MST, page updated Nov 11) to within 0.1 point. The official Arizona canvass PDF could not be fetched, so these are marked unofficial. Open seat: Biggs ran for governor. Lamb won the GOP primary 58.7% to 41.3% over Daniel Keenan (Wikipedia). Lamb is a former Pinal County sheriff (2017-2024) who finished second to Kari Lake in the 2024 GOP Senate primary; endorsed by Donald Trump and Turning Point USA (Wikipedia, citing Politico). Wikipedia gives his primary share as 58.5% (Politico text) or 58.4% (table), versus 58.7% on the district page. It also reports June 2026 allegations of sexually explicit messages, which his campaign called baseless; the Pinal County Attorney's Office found no evidence of criminal conduct. Wikipedia summarises his platform as faith, family, freedom and gun rights; no specific proposals or victory remarks were found (the Arizona Republic article was blocked). Dec 21 pass: Searched, none found. KJZZ (Nov. 6, 2026; AP called the race shortly after 9 a.m. that Friday) has no post-victory statement and says his campaign centred on family values. Fox News (July primary story) quotes only an undated campaign video. No specific proposals found. Official-results pass (Dec 22): Arizona's official statewide canvass for the Nov. 3, 2026 general (azsos.gov, signed Nov. 23, 2026: apps.azsos.gov/election/2026/canvass/2026-GE-Canvass-Signed.pdf) is a scanned PDF with no readable text, so no figures could be read; the input's 'unofficial' status is out of date since the canvass is signed. No official figures recorded.",
+   "searched": true
+  },
+  {
+   "id": "house-az-06",
+   "office": "house",
+   "state": "AZ",
+   "district": "6",
+   "winner": "JoAnna Mendoza",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Juan Ciscomani (R)",
+   "runner_up": "Juan Ciscomani (R)",
+   "result": {
+    "winner_pct": 52.91,
+    "runner_up_pct": 44.81,
+    "winner_votes": 190058,
+    "runner_up_votes": 160972,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Arizona"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.kjzz.org/elections/2026-11-05/mendoza-ousts-ciscomani-in-arizonas-cd6-expanding-the-democratic-majority-in-congress-elex",
+    "date": "2026-11-03",
+    "quote": "I don't take that responsibility lightly.",
+    "quote_source": "https://www.kjzz.org/elections/2026-11-05/mendoza-ousts-ciscomani-in-arizonas-cd6-expanding-the-democratic-majority-in-congress-elex"
+   },
+   "proposals": [
+    {
+     "text": "Work to restore SNAP food assistance and Medicaid services that were cut, as reported by KJZZ after her win.",
+     "source": "https://www.kjzz.org/elections/2026-11-05/mendoza-ousts-ciscomani-in-arizonas-cd6-expanding-the-democratic-majority-in-congress-elex"
+    }
+   ],
+   "themes": [
+    "cost",
+    "health"
+   ],
+   "fit": "A Democratic challenger unseated a Republican incumbent in the Tucson-area swing district, one of two Arizona flips.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Arizona",
+    "https://ktar.com/arizona-politics-news/election/arizona-elections-2026-congressional-results",
+    "https://kjzz.org/elections/2026-11-23/arizonas-leaders-certify-midterm-results-counties-dont-claim-fraud",
+    "https://www.joannamendoza.com/",
+    "https://www.joannamendoza.com/issues/mendoza-lower-costs-and-protecting-seniors/",
+    "https://www.kjzz.org/elections/2026-11-05/mendoza-ousts-ciscomani-in-arizonas-cd6-expanding-the-democratic-majority-in-congress-elex"
+   ],
+   "notes": "Vote counts from the Wikipedia district page (stored copy retrieved 2026-12-14), which does not cite the official canvass for its tables. Arizona's state canvass was certified Nov 23, 2026 (KJZZ). Percentages match KTAR's AP-based final tally (as of Nov 9, 11:15 a.m. MST, page updated Nov 11) to within 0.1 point. The official Arizona canvass PDF could not be fetched, so these are marked unofficial. Defeated the Republican incumbent. KTAR gives 52.9% / 44.9%. Mendoza was unopposed in the Democratic primary and had raised $7.35 million by July 1 (Wikipedia district page); she is a former veterans services representative for Rep. Tom O'Halleran. She declared victory on election night before any projection (FOX 10, updated Nov 4, 8:40 a.m.), but no text or video of her remarks was found. No campaign-site proposals were found: no Wikipedia biography exists and the search budget ran out before her campaign site could be located. Second pass (Dec 21): Proposals from her campaign's cost-of-living issue page (stored copy Dec 19, 2026). The homepage pledges to work with anyone, Democrat, Republican or independent, and to tackle the cost of food, gas, housing and child care. Other issue pages (health care, jobs, border and immigration, water and energy, oversight and corruption, veterans, national security) were not read; the oversight page was refused by the fetch budget. Ballotpedia has no 2026 campaign themes for her. Victory remarks text still not found. Dec 21 pass: Pass 3: KJZZ (Nov 5, 'Mendoza ousts Ciscomani in Arizona's CD6') quotes her election-night thanks to voters for 'the opportunity to serve again. I don't take that responsibility lightly.' The SNAP and Medicaid pledge is KJZZ's paraphrase, not a direct quote; it is added to the four existing campaign-site proposals. Official-results pass (Dec 22): Arizona's official statewide canvass for the Nov. 3, 2026 general (azsos.gov, signed Nov. 23, 2026: apps.azsos.gov/election/2026/canvass/2026-GE-Canvass-Signed.pdf) is a scanned PDF with no readable text, so no figures could be read; the input's 'unofficial' status is out of date since the canvass is signed. No official figures recorded.",
+   "searched": true
+  },
+  {
+   "id": "house-az-07",
+   "office": "house",
+   "state": "AZ",
+   "district": "7",
+   "winner": "Adelita Grijalva",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Adelita Grijalva (D)",
+   "runner_up": "Daniel Butierez (R)",
+   "result": {
+    "winner_pct": 71.84,
+    "runner_up_pct": 27.98,
+    "winner_votes": 148177,
+    "runner_up_votes": 57712,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Arizona"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.abc15.com/news/community-inspired-journalism/south-tucson/rep-adelita-grijalva-wins-reelection-to-arizonas-7th-congressional-district",
+    "date": "2026-11-04",
+    "quote": "Democrats are not only competitive, but are winning,",
+    "quote_source": "https://www.abc15.com/news/community-inspired-journalism/south-tucson/rep-adelita-grijalva-wins-reelection-to-arizonas-7th-congressional-district"
+   },
+   "proposals": [
+    {
+     "text": "Named restoring SNAP food assistance and Medicaid for Arizona residents who lost them as a top priority for the new term.",
+     "source": "https://www.abc15.com/news/community-inspired-journalism/south-tucson/rep-adelita-grijalva-wins-reelection-to-arizonas-7th-congressional-district"
+    },
+    {
+     "text": "Introduced America's College Promise Act with Rep. Bobby Scott, which would expand access to tuition-free community college.",
+     "source": "https://grijalva.house.gov/media/press-releases/rep-grijalva-introduces-america-s-college-promise-act-to-expand-access-to-tuition-free-community-college"
+    },
+    {
+     "text": "Introduced the Direct CARE Opportunity Act with Reps. Scott and Lee, which would help meet demand for direct care workers and improve their working conditions.",
+     "source": "https://grijalva.house.gov/media/press-releases/grijalva-scott-lee-introduce-bill-to-invest-in-direct-care-workers"
+    }
+   ],
+   "themes": [
+    "cost",
+    "health"
+   ],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Arizona",
+    "https://ktar.com/arizona-politics-news/election/arizona-elections-2026-congressional-results",
+    "https://kjzz.org/elections/2026-11-23/arizonas-leaders-certify-midterm-results-counties-dont-claim-fraud",
+    "https://www.abc15.com/news/community-inspired-journalism/south-tucson/rep-adelita-grijalva-wins-reelection-to-arizonas-7th-congressional-district",
+    "https://grijalva.house.gov/taxonomy/term/4"
+   ],
+   "notes": "Vote counts from the Wikipedia district page (stored copy retrieved 2026-12-14), which does not cite the official canvass for its tables. Arizona's state canvass was certified Nov 23, 2026 (KJZZ). Percentages match KTAR's AP-based final tally (as of Nov 9, 11:15 a.m. MST, page updated Nov 11) to within 0.1 point. The official Arizona canvass PDF could not be fetched, so these are marked unofficial. Dec 21 pass: KGUN 9/ABC15 (Nov 4, 2026) quotes her election-night remarks on SNAP and Medicaid cuts and Democratic gains. Bills taken from her House press releases (first page, Sept 29 to Oct 22, 2026). Bill details are from release titles and summaries only; the full release texts were not opened. Official-results pass (Dec 22): Arizona's official statewide canvass for the Nov. 3, 2026 general (azsos.gov, signed Nov. 23, 2026: apps.azsos.gov/election/2026/canvass/2026-GE-Canvass-Signed.pdf) is a scanned PDF with no readable text, so no figures could be read; the input's 'unofficial' status is out of date since the canvass is signed. No official figures recorded.",
+   "searched": true
+  },
+  {
+   "id": "house-az-08",
+   "office": "house",
+   "state": "AZ",
+   "district": "8",
+   "winner": "Abraham Hamadeh",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Abraham Hamadeh (R)",
+   "runner_up": "Bernadette Greene-Placentia (D)",
+   "result": {
+    "winner_pct": 51.08,
+    "runner_up_pct": 48.71,
+    "winner_votes": 147023,
+    "runner_up_votes": 140203,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Arizona"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Sponsored Kayleigh's Law, which would give victims of sexual and violent crimes lasting protection from their convicted abusers; the Senate passed it in December 2026.",
+     "source": "https://hamadeh.house.gov/media/press-releases"
+    },
+    {
+     "text": "Introduced the Protecting Vulnerable Patients, Seniors, and Families Act, which would bar federal funds from hospitals and medical providers that facilitate euthanasia.",
+     "source": "https://hamadeh.house.gov/media/press-releases"
+    },
+    {
+     "text": "Sponsored the Improving Emerging Tech Opportunities for Veterans Act (H.R. 7103), aimed at high-tech career opportunities for veterans; it was folded into a veterans package sent to the President in December 2026.",
+     "source": "https://hamadeh.house.gov/media/press-releases"
+    }
+   ],
+   "themes": [],
+   "fit": "A Republican incumbent held a West Valley seat by about two points.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Arizona",
+    "https://ktar.com/arizona-politics-news/election/arizona-elections-2026-congressional-results",
+    "https://kjzz.org/elections/2026-11-23/arizonas-leaders-certify-midterm-results-counties-dont-claim-fraud",
+    "https://www.kold.com/2026/11/06/republican-incumbent-abe-hamadeh-wins-reelection-bid-us-house-seat/",
+    "https://hamadeh.house.gov/media/press-releases"
+   ],
+   "notes": "Vote counts from the Wikipedia district page (stored copy retrieved 2026-12-14), which does not cite the official canvass for its tables. Arizona's state canvass was certified Nov 23, 2026 (KJZZ). Percentages match KTAR's AP-based final tally (as of Nov 9, 11:15 a.m. MST, page updated Nov 11) to within 0.1 point. The official Arizona canvass PDF could not be fetched, so these are marked unofficial. Close: margin about 6,820 votes (2.4 points). Dec 21 pass: Searched for a victory statement: KOLD/AZFamily (Nov 6, 2026) report the 51.3% win but carry no quote from him. Proposals from the hamadeh.house.gov press-release list. Official-results pass (Dec 22): Arizona's official statewide canvass for the Nov. 3, 2026 general (azsos.gov, signed Nov. 23, 2026: apps.azsos.gov/election/2026/canvass/2026-GE-Canvass-Signed.pdf) is a scanned PDF with no readable text, so no figures could be read; the input's 'unofficial' status is out of date since the canvass is signed. No official figures recorded.",
+   "searched": true
+  },
+  {
+   "id": "house-az-09",
+   "office": "house",
+   "state": "AZ",
+   "district": "9",
+   "winner": "Paul Gosar",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Paul Gosar (R)",
+   "runner_up": "Danielle Sterbinsky (D)",
+   "result": {
+    "winner_pct": 57.41,
+    "runner_up_pct": 42.46,
+    "winner_votes": 166469,
+    "runner_up_votes": 123129,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Arizona"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Sponsored the VA Hiring Integrity Act (H.R. 10556), which would bar the VA from hiring or keeping people who knowingly committed fraud.",
+     "source": "https://gosar.house.gov/news/"
+    },
+    {
+     "text": "Sponsored the Yuma Defense Readiness Act (H.R. 8686), which would reserve about 22,000 acres of federal land for the Army's Yuma Proving Ground; it cleared the Natural Resources Committee in June 2026.",
+     "source": "https://gosar.house.gov/news/"
+    },
+    {
+     "text": "Reintroduced, with Rep. Eli Crane, H.R. 6374 to place a 10-year moratorium on all immigration into the United States.",
+     "source": "https://gosar.house.gov/news/"
+    }
+   ],
+   "themes": [
+    "immigration"
+   ],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Arizona",
+    "https://ktar.com/arizona-politics-news/election/arizona-elections-2026-congressional-results",
+    "https://kjzz.org/elections/2026-11-23/arizonas-leaders-certify-midterm-results-counties-dont-claim-fraud",
+    "https://gosar.house.gov/news/"
+   ],
+   "notes": "Vote counts from the Wikipedia district page (stored copy retrieved 2026-12-14), which does not cite the official canvass for its tables. Arizona's state canvass was certified Nov 23, 2026 (KJZZ). Percentages match KTAR's AP-based final tally (as of Nov 9, 11:15 a.m. MST, page updated Nov 11) to within 0.1 point. The official Arizona canvass PDF could not be fetched, so these are marked unofficial. Dec 21 pass: Pass 3: Official news page read; newest item is Oct 29, 2026 and there is no re-election statement. Victory statement: searched, none found. Official-results pass (Dec 22): Arizona's official statewide canvass for the Nov. 3, 2026 general (azsos.gov, signed Nov. 23, 2026: apps.azsos.gov/election/2026/canvass/2026-GE-Canvass-Signed.pdf) is a scanned PDF with no readable text, so no figures could be read; the input's 'unofficial' status is out of date since the canvass is signed. No official figures recorded.",
+   "searched": true
+  },
+  {
+   "id": "governor-co",
+   "office": "governor",
+   "state": "CO",
+   "district": null,
+   "winner": "Phil Weiser",
+   "party": "D",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Jared Polis (D)",
+   "runner_up": "Victor Marx (R)",
+   "result": {
+    "winner_pct": 60.94,
+    "runner_up_pct": 33.65,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-11-04",
+    "source": "https://www.bhfs.com/wp-content/uploads/2026/11/Updated-Colorado-2026-Election-Results-and-Analysis_FINAL.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.kunc.org/news/2026-11-04/democrat-phil-weiser-easily-beats-republican-victor-marx-to-become-colorados-next-governor",
+    "date": "2026-11-03",
+    "quote": "Colorado: Are you ready to get to work?",
+    "quote_source": "https://www.kunc.org/news/2026-11-04/democrat-phil-weiser-easily-beats-republican-victor-marx-to-become-colorados-next-governor"
+   },
+   "proposals": [
+    {
+     "text": "Make data-center regulation his first legislative priority, protecting communities from data centers imposed on them, especially near senior homes or health facilities.",
+     "source": "https://www.kunc.org/news/2026-11-04/democrat-phil-weiser-easily-beats-republican-victor-marx-to-become-colorados-next-governor"
+    },
+    {
+     "text": "Require data centers to pay for their own electricity and not undercut the state's climate goals.",
+     "source": "https://www.kunc.org/news/2026-11-04/democrat-phil-weiser-easily-beats-republican-victor-marx-to-become-colorados-next-governor"
+    },
+    {
+     "text": "Shield Colorado from the effects of Trump administration policies.",
+     "source": "https://www.kunc.org/news/2026-11-04/democrat-phil-weiser-easily-beats-republican-victor-marx-to-become-colorados-next-governor"
+    }
+   ],
+   "themes": [
+    "tech",
+    "cost",
+    "federalism"
+   ],
+   "fit": "An open Democratic-held governorship kept by a wide margin; KUNC reports the margin could rank among the largest governor's wins in the state's history. Weiser had beaten Sen. Michael Bennet in the June Democratic primary.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.bhfs.com/wp-content/uploads/2026/11/Updated-Colorado-2026-Election-Results-and-Analysis_FINAL.pdf",
+    "https://www.kunc.org/news/2026-11-04/democrat-phil-weiser-easily-beats-republican-victor-marx-to-become-colorados-next-governor",
+    "https://www.bhfs.com/insight/colorado-2026-midterm-election-results-and-analysis/",
+    "https://www.multistate.us/elections/results/colorado-2026",
+    "https://www.kunc.org/news/2026-11-30/colorado-certifies-november-election-results-nearly-2-74-million-ballots-cast",
+    "https://www.coloradopolitics.com/2026/06/30/phil-weiser-defeats-michael-bennet-in-colorados-democratic-gubernatorial-primary/"
+   ],
+   "notes": "Colorado certified its Nov 3 results on Nov 27, 2026 (KUNC), but the official certified tables could not be fetched in this pass; figures are preliminary percentages from the Brownstein Hyatt Farber Schreck client alert dated Nov 4, 2026 (no vote counts given). KUNC had Weiser 61% to 33% at 11 p.m. election night; AP called it at 7 p.m. MST. MultiState lists Greg Lopez (I) also on the ballot. Gov. Jared Polis was term-limited (open seat). KUNC says Weiser opposed Amendment 87 (graduated income tax) and gave few specifics on taxes, unions and Medicaid. The primary-defeat-of-Bennet fact is from a Colorado Politics headline seen in search results; the article itself was not fetched. Official-results pass (Dec 22): Colorado's Secretary of State certified the 2026 general election on Nov. 27, 2026 (sos.state.co.us release), but the statewide Abstract of Votes Cast PDF it links (sos.state.co.us/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf) has no readable text, and the state's Clarity results site (results.enr.clarityelections.com/CO/127407) failed to load. No official figures recorded; the input's 'unofficial' status is out of date."
+  },
+  {
+   "id": "senate-co",
+   "office": "senate",
+   "state": "CO",
+   "district": null,
+   "winner": "John Hickenlooper",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "John Hickenlooper (D)",
+   "runner_up": "Mark Baisley (R)",
+   "result": {
+    "winner_pct": 60.24,
+    "runner_up_pct": 35.56,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-11-04",
+    "source": "https://www.bhfs.com/wp-content/uploads/2026/11/Updated-Colorado-2026-Election-Results-and-Analysis_FINAL.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "written statement",
+    "url": "https://www.kunc.org/news/2026-11-03/john-hickenlooper-trounces-republican-mark-baisley-to-secure-6-more-years-in-u-s-senate",
+    "date": "2026-11-03",
+    "quote": "We the people chose change!",
+    "quote_source": "https://www.kunc.org/news/2026-11-03/john-hickenlooper-trounces-republican-mark-baisley-to-secure-6-more-years-in-u-s-senate"
+   },
+   "proposals": [
+    {
+     "text": "Act as a forceful check on the Trump administration.",
+     "source": "https://www.kunc.org/news/2026-11-03/john-hickenlooper-trounces-republican-mark-baisley-to-secure-6-more-years-in-u-s-senate"
+    },
+    {
+     "text": "Co-sponsor a bill to speed up wildfire-prevention projects so they do not take five to eight years.",
+     "source": "https://www.kunc.org/news/2026-11-03/john-hickenlooper-trounces-republican-mark-baisley-to-secure-6-more-years-in-u-s-senate"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "cost",
+    "left"
+   ],
+   "fit": "A Democratic incumbent re-elected easily after a close June primary against progressive state Sen. Julie Gonzales (52.8% to 47.2%); he has said this will be his last term.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.bhfs.com/wp-content/uploads/2026/11/Updated-Colorado-2026-Election-Results-and-Analysis_FINAL.pdf",
+    "https://www.kunc.org/news/2026-11-03/john-hickenlooper-trounces-republican-mark-baisley-to-secure-6-more-years-in-u-s-senate",
+    "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Colorado",
+    "https://www.kunc.org/news/2026-11-30/colorado-certifies-november-election-results-nearly-2-74-million-ballots-cast"
+   ],
+   "notes": "Colorado certified its Nov 3 results on Nov 27, 2026 (KUNC), but the official certified tables could not be fetched in this pass; figures are preliminary percentages from the Brownstein Hyatt Farber Schreck client alert dated Nov 4, 2026 (no vote counts given). KUNC: 61% to 35% at 11 p.m.; AP call at 7 p.m.; Forward Party candidate Bob Chew 2.5%. The quote is from his written statement as quoted by KUNC; KUNC also quotes his victory speech ('we're going to get to rebuild what he took apart'). No video located. Primary figures from Wikipedia. KUNC reports he will retire after this term, at 80. Official-results pass (Dec 22): Colorado's Secretary of State certified the 2026 general election on Nov. 27, 2026 (sos.state.co.us release), but the statewide Abstract of Votes Cast PDF it links (sos.state.co.us/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf) has no readable text, and the state's Clarity results site (results.enr.clarityelections.com/CO/127407) failed to load. No official figures recorded; the input's 'unofficial' status is out of date."
+  },
+  {
+   "id": "house-co-01",
+   "office": "house",
+   "state": "CO",
+   "district": "1",
+   "winner": "Melat Kiros",
+   "party": "D",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Diana DeGette (D)",
+   "runner_up": "Christy Peterson (R)",
+   "result": {
+    "winner_pct": 78.28,
+    "runner_up_pct": 13.9,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-11-04",
+    "source": "https://www.bhfs.com/wp-content/uploads/2026/11/Updated-Colorado-2026-Election-Results-and-Analysis_FINAL.pdf"
+   },
+   "special_circumstances": "Beat incumbent Diana DeGette in the June 30 Democratic primary (53.2% to 39.8%, Wikipedia).",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [
+    "left"
+   ],
+   "fit": "A democratic-socialist primary challenger who unseated a long-serving Democrat, then held the safe Denver seat.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": true,
+   "verification": "reported",
+   "sources": [
+    "https://www.bhfs.com/wp-content/uploads/2026/11/Updated-Colorado-2026-Election-Results-and-Analysis_FINAL.pdf",
+    "https://www.kunc.org/news/2026-11-30/colorado-certifies-november-election-results-nearly-2-74-million-ballots-cast",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Colorado"
+   ],
+   "notes": "Colorado certified its Nov 3 results on Nov 27, 2026 (KUNC), but the official certified tables could not be fetched in this pass; figures are preliminary percentages from the Brownstein Hyatt Farber Schreck client alert dated Nov 4, 2026 (no vote counts given). Profiled on site already; speech/proposals not re-researched. Melat Kiros vs. DeGette primary figures from Wikipedia. Official-results pass (Dec 22): Colorado's Secretary of State certified the 2026 general election on Nov. 27, 2026 (sos.state.co.us release), but the statewide Abstract of Votes Cast PDF it links (sos.state.co.us/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf) has no readable text, and the state's Clarity results site (results.enr.clarityelections.com/CO/127407) failed to load. No official figures recorded; the input's 'unofficial' status is out of date."
+  },
+  {
+   "id": "house-co-02",
+   "office": "house",
+   "state": "CO",
+   "district": "2",
+   "winner": "Joe Neguse",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Joe Neguse (D)",
+   "runner_up": "Kelley Dennison (R)",
+   "result": {
+    "winner_pct": 74.92,
+    "runner_up_pct": 23.45,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-11-04",
+    "source": "https://www.bhfs.com/wp-content/uploads/2026/11/Updated-Colorado-2026-Election-Results-and-Analysis_FINAL.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.newsfromthestates.com/article/colorados-joe-neguse-elected-assistant-speaker-us-house",
+    "date": "2026-11-18",
+    "quote": "I'm deeply grateful to my colleagues for electing me to serve in this role",
+    "quote_source": "https://www.newsfromthestates.com/article/colorados-joe-neguse-elected-assistant-speaker-us-house"
+   },
+   "proposals": [
+    {
+     "text": "Introduced the MediKids Act (November 2026), which would automatically enroll every child and young adult under 26 in Medicaid's full preventive-care benefit regardless of income or immigration status.",
+     "source": "https://neguse.house.gov/media/press-releases/rep-neguse-introduces-medikids-bill-guaranteeing-healthcare-every-child"
+    },
+    {
+     "text": "Announced a plan to eliminate the Interior Deputy Secretary's salary after the Bureau of Land Management sold oil and gas leases on Colorado's Roan Plateau.",
+     "source": "https://neguse.house.gov/media/press-releases/rep-neguse-announces-plan-eliminate-interior-deputy-secretarys-salary-after"
+    },
+    {
+     "text": "Pushed four Colorado-led bills into the final bipartisan Farm Bill, including reauthorizations of the Joint Chiefs forest partnership and the Collaborative Forest Landscape Restoration Program.",
+     "source": "https://neguse.house.gov/media/press-releases/rep-neguse-secures-final-passage-four-colorado-led-bills-bipartisan-farm-bill"
+    },
+    {
+     "text": "Was named chair of House Democrats' Task Force on Corruption, Accountability, and Litigation.",
+     "source": "https://neguse.house.gov/media/press-releases/assistant-speaker-elect-neguse-chair-house-democrats-task-force-corruption"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "health"
+   ],
+   "fit": null,
+   "firsts": [
+    {
+     "text": "Will be the youngest member of Congress to ever hold the role of assistant speaker (as reported by Colorado Newsline).",
+     "source": "https://www.newsfromthestates.com/article/colorados-joe-neguse-elected-assistant-speaker-us-house"
+    },
+    {
+     "text": "Described as Colorado's highest-ranking lawmaker in modern history (as reported by theGrio).",
+     "source": "https://thegrio.com/2026/11/19/joe-neguse-assistant-speaker-house/"
+    }
+   ],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.bhfs.com/wp-content/uploads/2026/11/Updated-Colorado-2026-Election-Results-and-Analysis_FINAL.pdf",
+    "https://www.kunc.org/news/2026-11-30/colorado-certifies-november-election-results-nearly-2-74-million-ballots-cast",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Colorado",
+    "https://neguse.house.gov/media",
+    "https://neguse.house.gov/media/press-releases/joe-neguse-elected-assistant-speaker-us-house-representatives",
+    "https://thegrio.com/2026/11/19/joe-neguse-assistant-speaker-house/"
+   ],
+   "notes": "Colorado certified its Nov 3 results on Nov 27, 2026 (KUNC), but the official certified tables could not be fetched in this pass; figures are preliminary percentages from the Brownstein Hyatt Farber Schreck client alert dated Nov 4, 2026 (no vote counts given). Dec 21 pass: No election-night statement on his own House race found (official media page from Nov 18 on, one search). House Democrats unanimously elected him assistant speaker on Nov 18, 2026, the No. 4 post in the incoming Democratic majority (Colorado Newsline); the quote is from that day, not a victory statement on the Nov 3 race. Official-results pass (Dec 22): Colorado's Secretary of State certified the 2026 general election on Nov. 27, 2026 (sos.state.co.us release), but the statewide Abstract of Votes Cast PDF it links (sos.state.co.us/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf) has no readable text, and the state's Clarity results site (results.enr.clarityelections.com/CO/127407) failed to load. No official figures recorded; the input's 'unofficial' status is out of date.",
+   "searched": true
+  },
+  {
+   "id": "house-co-03",
+   "office": "house",
+   "state": "CO",
+   "district": "3",
+   "winner": "Jeff Hurd",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Jeff Hurd (R)",
+   "runner_up": "Dwayne Romero (D)",
+   "result": {
+    "winner_pct": 49.29,
+    "runner_up_pct": 47.44,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-11-06",
+    "source": "https://www.coloradopolitics.com/2026/11/06/jeff-hurd-widens-narrow-lead-over-dwayne-romero-in-colorados-3rd-cd/"
+   },
+   "special_circumstances": "Called late: AP declared Hurd the winner at 9:30 a.m. Friday Nov 6, with a 6,132-vote (1.85-point) margin, outside Colorado's automatic-recount range (Colorado Politics).",
+   "speech": {
+    "kind": "written statement",
+    "url": "https://www.coloradopolitics.com/2026/11/06/jeff-hurd-widens-narrow-lead-over-dwayne-romero-in-colorados-3rd-cd/",
+    "date": "2026-11-06",
+    "quote": "The election is over, but the work continues,",
+    "quote_source": "https://www.coloradopolitics.com/2026/11/06/jeff-hurd-widens-narrow-lead-over-dwayne-romero-in-colorados-3rd-cd/"
+   },
+   "proposals": [
+    {
+     "text": "Near-term focus on helping district communities recover from recent flooding.",
+     "source": "https://www.coloradopolitics.com/2026/11/06/jeff-hurd-widens-narrow-lead-over-dwayne-romero-in-colorados-3rd-cd/"
+    }
+   ],
+   "themes": [],
+   "fit": "A first-term Republican held the Western Slope seat by under two points against the national swing; by the results compiled here it is Colorado's only Republican-held House seat, leaving the delegation 7-1 Democratic.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.coloradopolitics.com/2026/11/06/jeff-hurd-widens-narrow-lead-over-dwayne-romero-in-colorados-3rd-cd/",
+    "https://www.kunc.org/politics/2026-11-06/hurd-wins-reelection-for-colorados-3rd-congressional-district",
+    "https://www.bhfs.com/wp-content/uploads/2026/11/Updated-Colorado-2026-Election-Results-and-Analysis_FINAL.pdf",
+    "https://www.kunc.org/news/2026-11-30/colorado-certifies-november-election-results-nearly-2-74-million-ballots-cast",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Colorado"
+   ],
+   "notes": "Colorado certified its Nov 3 results on Nov 27, 2026 (KUNC), but the official certified tables could not be fetched in this pass; figures are preliminary percentages from the Brownstein Hyatt Farber Schreck client alert dated Nov 4, 2026 (no vote counts given). Figures are Colorado Politics' unofficial count at about 95% reported (article updated Nov 6, 11:18 a.m.); Libertarian Cory Robertson and unaffiliated Clifton Brown each just over 1.5%. Early Nov 4 BHFS figures (48.63% to 48.23%) had called it too close to call with a likely automatic recount; the final margin was outside the recount range and no recount was reported. A CBS 'CO-3 recount' story found in search is about 2022. Hurd survived a June primary against Ron Hanks (66.4%) after Trump briefly withdrew and then restored his endorsement (Wikipedia). Certified totals not retrieved. Official-results pass (Dec 22): Colorado's Secretary of State certified the 2026 general election on Nov. 27, 2026 (sos.state.co.us release), but the statewide Abstract of Votes Cast PDF it links (sos.state.co.us/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf) has no readable text, and the state's Clarity results site (results.enr.clarityelections.com/CO/127407) failed to load. No official figures recorded; the input's 'unofficial' status is out of date."
+  },
+  {
+   "id": "house-co-04",
+   "office": "house",
+   "state": "CO",
+   "district": "4",
+   "winner": "Eileen Laubacher",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Lauren Boebert (R)",
+   "runner_up": "Lauren Boebert (R)",
+   "result": {
+    "winner_pct": 48.8,
+    "runner_up_pct": 47.9,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-11-13",
+    "source": "https://www.staradvertiser.com/2026/11/13/breaking-news/democrat-eileen-laubacher-defeats-lauren-boebert-in-colorado/"
+   },
+   "special_circumstances": "Late call: AP called it at 12:53 p.m. Nov 13, ten days after the election (AP via Star-Advertiser). Boebert's lawyer said the campaign expected a recount; no recount was reported in sources retrieved.",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "A retired Navy admiral unseated Lauren Boebert in a Republican-held eastern plains seat, one of three Colorado flips to Democrats.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": true,
+   "verification": "reported",
+   "sources": [
+    "https://www.staradvertiser.com/2026/11/13/breaking-news/democrat-eileen-laubacher-defeats-lauren-boebert-in-colorado/",
+    "https://www.bhfs.com/insight/colorado-2026-midterm-election-results-and-analysis/",
+    "https://www.bhfs.com/wp-content/uploads/2026/11/Updated-Colorado-2026-Election-Results-and-Analysis_FINAL.pdf",
+    "https://www.coloradopolitics.com/2026/11/09/lauren-boebert-eileen-laubacher-claims-victory-election-results/",
+    "https://www.democracydocket.com/?p=81834",
+    "https://www.kunc.org/news/2026-11-30/colorado-certifies-november-election-results-nearly-2-74-million-ballots-cast"
+   ],
+   "notes": "Colorado certified its Nov 3 results on Nov 27, 2026 (KUNC), but the official certified tables could not be fetched in this pass; figures are preliminary percentages from the Brownstein Hyatt Farber Schreck client alert dated Nov 4, 2026 (no vote counts given). Profiled on site already; speech/proposals not re-researched. Source conflict on call date: BHFS's Nov 10 update says the race was 'called' Nov 9 (the day Colorado Politics reports Laubacher claimed victory); AP's call was Nov 13. The Boebert campaign alleged 'unusual voting patterns' while trailing (Colorado Politics headline, Nov 6) but, per Democracy Docket (Nov 13), offered no evidence and had not contacted the Secretary of State; no lawsuit was reported. The margin was outside Colorado's automatic-recount range; the campaign could request and pay for one, but none was reported in sources retrieved through Nov 30 (certification). Whether Boebert formally conceded was not found. Results shown are AP's at the call (about 99% counted), not certified. Official-results pass (Dec 22): Colorado's Secretary of State certified the 2026 general election on Nov. 27, 2026 (sos.state.co.us release), but the statewide Abstract of Votes Cast PDF it links (sos.state.co.us/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf) has no readable text, and the state's Clarity results site (results.enr.clarityelections.com/CO/127407) failed to load. No official figures recorded; the input's 'unofficial' status is out of date."
+  },
+  {
+   "id": "house-co-05",
+   "office": "house",
+   "state": "CO",
+   "district": "5",
+   "winner": "Jessica Killin",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Jeff Crank (R)",
+   "runner_up": "Jeff Crank (R)",
+   "result": {
+    "winner_pct": 50.56,
+    "runner_up_pct": 45.98,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-11-05",
+    "source": "https://www.denver7.com/news/national-politics/america-votes/jessica-killin-flips-colorados-5th-congressional-district-for-democrats"
+   },
+   "special_circumstances": "AP called the race at 12:39 p.m. Thursday, Nov 5 (Axios).",
+   "speech": {
+    "kind": "written statement",
+    "url": "https://www.denver7.com/news/national-politics/america-votes/jessica-killin-flips-colorados-5th-congressional-district-for-democrats",
+    "date": "2026-11-05",
+    "quote": "I am honored and immensely grateful that El Paso County voters have entrusted me",
+    "quote_source": "https://www.denver7.com/news/national-politics/america-votes/jessica-killin-flips-colorados-5th-congressional-district-for-democrats"
+   },
+   "proposals": [
+    {
+     "text": "Oppose the Medicaid cuts in the Trump tax law (campaign position, not a specific bill).",
+     "source": "https://axios.com/local/colorado-springs/2026/11/05/jeff-crank-jessica-killin-5th-district-congress-results"
+    },
+    {
+     "text": "Oppose the war in Iran, which she called reckless (campaign position).",
+     "source": "https://axios.com/local/colorado-springs/2026/11/05/jeff-crank-jessica-killin-5th-district-congress-results"
+    }
+   ],
+   "themes": [
+    "health",
+    "cost"
+   ],
+   "fit": "A Democrat unseated a first-term Republican in the Colorado Springs seat, a district created in 1973 that had never elected a Democrat.",
+   "firsts": [
+    {
+     "text": "First Democrat to represent Colorado's 5th Congressional District (as reported)",
+     "source": "https://www.kunc.org/news/2026-11-05/jessica-killin-flips-colorados-5th-congressional-district-becomes-first-democrat-to-win"
+    }
+   ],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.kunc.org/news/2026-11-05/jessica-killin-flips-colorados-5th-congressional-district-becomes-first-democrat-to-win",
+    "https://www.denver7.com/news/national-politics/america-votes/jessica-killin-flips-colorados-5th-congressional-district-for-democrats",
+    "https://axios.com/local/colorado-springs/2026/11/05/jeff-crank-jessica-killin-5th-district-congress-results",
+    "https://www.bhfs.com/wp-content/uploads/2026/11/Updated-Colorado-2026-Election-Results-and-Analysis_FINAL.pdf",
+    "https://www.bhfs.com/insight/colorado-2026-midterm-election-results-and-analysis/",
+    "https://www.kunc.org/news/2026-11-30/colorado-certifies-november-election-results-nearly-2-74-million-ballots-cast",
+    "https://news.ballotpedia.org/2026/11/09/jessica-killin-d-defeated-incumbent-jeff-crank-r-and-three-other-candidates-in-the-general-election-for-colorados-5th-congressional-district/"
+   ],
+   "notes": "Colorado certified its Nov 3 results on Nov 27, 2026 (KUNC), but the official certified tables could not be fetched in this pass; figures are preliminary percentages from the Brownstein Hyatt Farber Schreck client alert dated Nov 4, 2026 (no vote counts given). Army veteran (captain), former chief of staff to Second Gentleman Doug Emhoff; beat Joe Reagan in the June primary (KUNC). Figures are Denver7's as of 12:38 p.m. Nov 5 with 94% counted; BHFS's Nov 4 figures were 51.6% to 45.32%. Her statement was a Nov 5 social-media post quoted by Denver7. Ran on a platform she called 'Team Normal'. Axios lists her positions (opposing the Iran war and the tax law's Medicaid cuts, criticising Crank over the Epstein files, rising costs) but no specific legislative proposals; her campaign issues page was not located before the search budget ran out. Axios: she raised about $5 million, roughly twice Crank; Republicans outnumber Democrats in El Paso County by about 55,000 registered voters. Official-results pass (Dec 22): Colorado's Secretary of State certified the 2026 general election on Nov. 27, 2026 (sos.state.co.us release), but the statewide Abstract of Votes Cast PDF it links (sos.state.co.us/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf) has no readable text, and the state's Clarity results site (results.enr.clarityelections.com/CO/127407) failed to load. No official figures recorded; the input's 'unofficial' status is out of date."
+  },
+  {
+   "id": "house-co-06",
+   "office": "house",
+   "state": "CO",
+   "district": "6",
+   "winner": "Jason Crow",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Jason Crow (D)",
+   "runner_up": "Jason Clark (R)",
+   "result": {
+    "winner_pct": 65.99,
+    "runner_up_pct": 31.45,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-11-04",
+    "source": "https://www.bhfs.com/wp-content/uploads/2026/11/Updated-Colorado-2026-Election-Results-and-Analysis_FINAL.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Led an amendment to the defense authorization bill to cut off funding for war with Iran.",
+     "source": "https://crow.house.gov/"
+    }
+   ],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.bhfs.com/wp-content/uploads/2026/11/Updated-Colorado-2026-Election-Results-and-Analysis_FINAL.pdf",
+    "https://www.kunc.org/news/2026-11-30/colorado-certifies-november-election-results-nearly-2-74-million-ballots-cast",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Colorado",
+    "https://crow.house.gov/"
+   ],
+   "notes": "Colorado certified its Nov 3 results on Nov 27, 2026 (KUNC), but the official certified tables could not be fetched in this pass; figures are preliminary percentages from the Brownstein Hyatt Farber Schreck client alert dated Nov 4, 2026 (no vote counts given). Dec 21 pass: Official House site read (stored copy Dec. 10): no bills listed and no victory statement. No news search spent on this seat. Official-results pass (Dec 22): Colorado's Secretary of State certified the 2026 general election on Nov. 27, 2026 (sos.state.co.us release), but the statewide Abstract of Votes Cast PDF it links (sos.state.co.us/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf) has no readable text, and the state's Clarity results site (results.enr.clarityelections.com/CO/127407) failed to load. No official figures recorded; the input's 'unofficial' status is out of date.",
+   "searched": true
+  },
+  {
+   "id": "house-co-07",
+   "office": "house",
+   "state": "CO",
+   "district": "7",
+   "winner": "Brittany Pettersen",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Brittany Pettersen (D)",
+   "runner_up": "Timothy Bennett (R)",
+   "result": {
+    "winner_pct": 60.79,
+    "runner_up_pct": 36.39,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-11-04",
+    "source": "https://www.bhfs.com/wp-content/uploads/2026/11/Updated-Colorado-2026-Election-Results-and-Analysis_FINAL.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Reintroduced a bipartisan bill to bring faster internet to Colorado's mountain towns.",
+     "source": "https://pettersen.house.gov/news/documentsingle.aspx?DocumentID=2037"
+    },
+    {
+     "text": "Introduced a bill to give local lenders tools to protect customers from scams and cyberattacks.",
+     "source": "https://pettersen.house.gov/news/documentsingle.aspx?DocumentID=2030"
+    }
+   ],
+   "themes": [
+    "tech"
+   ],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.bhfs.com/wp-content/uploads/2026/11/Updated-Colorado-2026-Election-Results-and-Analysis_FINAL.pdf",
+    "https://www.kunc.org/news/2026-11-30/colorado-certifies-november-election-results-nearly-2-74-million-ballots-cast",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Colorado",
+    "https://pettersen.house.gov/"
+   ],
+   "notes": "Colorado certified its Nov 3 results on Nov 27, 2026 (KUNC), but the official certified tables could not be fetched in this pass; figures are preliminary percentages from the Brownstein Hyatt Farber Schreck client alert dated Nov 4, 2026 (no vote counts given). Dec 21 pass: No victory statement found: one targeted search returned only 2024 stories (Denver7's piece is from 2024 and has no Pettersen quote); her House home page (read now) shows no election statement. Proposals are from House release titles dated Dec 9 and Dec 16, 2026 (the page shows no year, retrieved Dec 16, 2026); no bill numbers or details given. Her press releases listing page failed to load. Official-results pass (Dec 22): Colorado's Secretary of State certified the 2026 general election on Nov. 27, 2026 (sos.state.co.us release), but the statewide Abstract of Votes Cast PDF it links (sos.state.co.us/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf) has no readable text, and the state's Clarity results site (results.enr.clarityelections.com/CO/127407) failed to load. No official figures recorded; the input's 'unofficial' status is out of date.",
+   "searched": true
+  },
+  {
+   "id": "house-co-08",
+   "office": "house",
+   "state": "CO",
+   "district": "8",
+   "winner": "Manny Rutinel",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Gabe Evans (R)",
+   "runner_up": "Gabe Evans (R)",
+   "result": {
+    "winner_pct": 55,
+    "runner_up_pct": 42,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-11-05",
+    "source": "https://www.coloradopolitics.com/2026/11/03/gabe-evans-manny-rutinel-colorado-cd8-election-results/"
+   },
+   "special_circumstances": "AP called it late election night, Nov 3 (Colorado Politics).",
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.coloradopolitics.com/2026/11/03/gabe-evans-manny-rutinel-colorado-cd8-election-results/",
+    "date": "2026-11-03",
+    "quote": "the son of a single mom who relied on Medicaid and food stamps",
+    "quote_source": "https://www.coloradopolitics.com/2026/11/03/gabe-evans-manny-rutinel-colorado-cd8-election-results/"
+   },
+   "proposals": [
+    {
+     "text": "Ban stock trading by members of Congress and bar former members from lobbying.",
+     "source": "https://en.wikipedia.org/wiki/Manny_Rutinel"
+    },
+    {
+     "text": "Remove the taxable-income cap on Social Security contributions to protect Social Security and Medicare.",
+     "source": "https://en.wikipedia.org/wiki/Manny_Rutinel"
+    },
+    {
+     "text": "Pass AI rules including whistleblower protections and transparency requirements for AI models.",
+     "source": "https://en.wikipedia.org/wiki/Manny_Rutinel"
+    },
+    {
+     "text": "Create tax credits for working parents and raise taxes on billionaires.",
+     "source": "https://en.wikipedia.org/wiki/Manny_Rutinel"
+    }
+   ],
+   "themes": [
+    "cost",
+    "health",
+    "oligarchy",
+    "corruption",
+    "tech",
+    "immigration"
+   ],
+   "fit": "A Democrat unseated a first-term Republican in Colorado's most competitive House seat since the 2020 redistricting; one of three Colorado flips.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.coloradopolitics.com/2026/11/03/gabe-evans-manny-rutinel-colorado-cd8-election-results/",
+    "https://en.wikipedia.org/wiki/Manny_Rutinel",
+    "https://www.bhfs.com/wp-content/uploads/2026/11/Updated-Colorado-2026-Election-Results-and-Analysis_FINAL.pdf",
+    "https://www.kunc.org/news/2026-11-30/colorado-certifies-november-election-results-nearly-2-74-million-ballots-cast",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Colorado"
+   ],
+   "notes": "Colorado certified its Nov 3 results on Nov 27, 2026 (KUNC), but the official certified tables could not be fetched in this pass; figures are preliminary percentages from the Brownstein Hyatt Farber Schreck client alert dated Nov 4, 2026 (no vote counts given). Colorado Politics figures as of 1:30 p.m. Nov 5, rounded: Rutinel 55%, Evans 42%, Libertarian Dave Wood just under 4%. BHFS's Nov 4 figures were 55.47% to 40.82%. In his remarks he said voters rejected the idea that 'neither a trillionaire nor the President' could buy the election (the trillionaire is not named in the source). He won a June primary over Shannon Bird (62.8%, Wikipedia). Wikipedia's biography (stored copy Dec 14) gives his general-election share as 55.42%. Proposals are Wikipedia's summary of his positions, which cites Colorado Sun and CPR voter guides (e.g. https://coloradosun.com/2026/10/21/manny-rutinel-gabe-evans-voter-guide-colorado-district-8/ and https://www.cpr.org/2026/09/25/vg-2026-manny-rutinel-voter-guide/); those guides were not fetched directly. Wikipedia also lists a path to citizenship for former DACA recipients, opposition to current immigration-enforcement methods, a public health option, and a war powers resolution on the war in Iran. Former state representative and Earthjustice attorney; resigned his state House seat Sept 4, 2026. Official-results pass (Dec 22): Colorado's Secretary of State certified the 2026 general election on Nov. 27, 2026 (sos.state.co.us release), but the statewide Abstract of Votes Cast PDF it links (sos.state.co.us/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf) has no readable text, and the state's Clarity results site (results.enr.clarityelections.com/CO/127407) failed to load. No official figures recorded; the input's 'unofficial' status is out of date."
+  },
+  {
+   "id": "governor-nv",
+   "office": "governor",
+   "state": "NV",
+   "district": null,
+   "winner": "Aaron Ford",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Joe Lombardo (R)",
+   "runner_up": "Joe Lombardo (R)",
+   "result": {
+    "winner_pct": 51.61,
+    "runner_up_pct": 44.02,
+    "winner_votes": 562130,
+    "runner_up_votes": 479474,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://thenevadaindependent.com/elections/2026/general/results/statewide"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "The state attorney general unseated a first-term Republican governor, flipping the governorship.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": true,
+   "verification": "reported",
+   "sources": [
+    "https://thenevadaindependent.com/elections/2026/general/results/statewide",
+    "https://www.bhfs.com/wp-content/uploads/2026/11/SG-FINAL-Nevada-2026-Election-Results-and-Analysis.pdf"
+   ],
+   "notes": "Vote counts from The Nevada Independent's results pages, which label the data as Nevada Secretary of State results but give no as-of time and do not say whether they are certified; percentages computed here from those counts over all listed candidates (including 'None of These Candidates' where shown). Early figures in the Brownstein Hyatt Farber Schreck alert of Nov 4 differ somewhat. Certified statewide canvass not fetched in this pass. Also on the ballot: Danielle Ford (No Political Party) 31,639; None of These Candidates 16,009. BHFS (Nov 4) had Ford at 51.5%. Profiled on site already; speech/proposals not re-researched. Official-results pass (Dec 22): Nevada's official results could not be read: the Secretary of State's 2026 statewide general election summary page (nvsos.gov/SOSelectionPages/results/2026StateWideGeneral/ElectionSummary.aspx) returned a bot-protection page instead of results. Recorded figures left as they are."
+  },
+  {
+   "id": "house-nv-02",
+   "office": "house",
+   "state": "NV",
+   "district": "2",
+   "winner": "Teresa Benitez-Thompson",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Mark Amodei (R)",
+   "runner_up": "David Flippo (R)",
+   "result": {
+    "winner_pct": 50.21,
+    "runner_up_pct": 44.32,
+    "winner_votes": 161066,
+    "runner_up_votes": 142170,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://thenevadaindependent.com/elections/2026/general/results/statewide"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "The first Democratic win in the northern Nevada district, an open seat after Mark Amodei retired.",
+   "firsts": [
+    {
+     "text": "First Democrat to win Nevada's 2nd District (as reported)",
+     "source": "https://www.bhfs.com/wp-content/uploads/2026/11/SG-FINAL-Nevada-2026-Election-Results-and-Analysis.pdf"
+    }
+   ],
+   "tier": 1,
+   "profiled_on_site": true,
+   "verification": "reported",
+   "sources": [
+    "https://thenevadaindependent.com/elections/2026/general/results/statewide",
+    "https://www.bhfs.com/wp-content/uploads/2026/11/SG-FINAL-Nevada-2026-Election-Results-and-Analysis.pdf",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Nevada"
+   ],
+   "notes": "Vote counts from The Nevada Independent's results pages, which label the data as Nevada Secretary of State results but give no as-of time and do not say whether they are certified; percentages computed here from those counts over all listed candidates (including 'None of These Candidates' where shown). Early figures in the Brownstein Hyatt Farber Schreck alert of Nov 4 differ somewhat. Certified statewide canvass not fetched in this pass. Lynn Chapman (Independent American) 17,546. BHFS (Nov 4) had 50.7% to 44.1%. Open seat: Amodei retiring (Wikipedia). Profiled on site already; speech/proposals not re-researched. Official-results pass (Dec 22): Nevada's official results could not be read: the Secretary of State's 2026 statewide general election summary page (nvsos.gov/SOSelectionPages/results/2026StateWideGeneral/ElectionSummary.aspx) returned a bot-protection page instead of results. Recorded figures left as they are."
+  },
+  {
+   "id": "house-nv-01",
+   "office": "house",
+   "state": "NV",
+   "district": "1",
+   "winner": "Dina Titus",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Dina Titus (D)",
+   "runner_up": "Carrie Buck (R)",
+   "result": {
+    "winner_pct": 59.2,
+    "runner_up_pct": 37.7,
+    "winner_votes": 140847,
+    "runner_up_votes": 89698,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://thenevadaindependent.com/elections/2026/general/results/key-races"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Introduced a resolution (Dec. 11, 2026) to overturn the CFTC's new rule permitting sports-event contracts on prediction markets.",
+     "source": "https://titus.house.gov/news/documentsingle.aspx?DocumentID=5944"
+    },
+    {
+     "text": "Sponsored the End Tax Penalties on American Hostages Act, signed into law in December 2026, which keeps Americans held hostage or wrongfully detained abroad from owing late-payment tax penalties for that time.",
+     "source": "https://titus.house.gov/news/documentsingle.aspx?DocumentID=5946"
+    },
+    {
+     "text": "Introduced a bill (Oct. 15, 2026) requiring the Transportation Department to study tougher fuel-efficiency rules and reinstate penalties on automakers that miss them.",
+     "source": "https://titus.house.gov/news/documentsingle.aspx?DocumentID=5939"
+    },
+    {
+     "text": "Sponsors the FAIR BET Act, which would restore the full deduction for gambling losses, and asked House leaders on Nov. 5, 2026 to fast-track it.",
+     "source": "https://titus.house.gov/news/documentsingle.aspx?DocumentID=5940"
+    }
+   ],
+   "themes": [
+    "cost"
+   ],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://thenevadaindependent.com/elections/2026/general/results/key-races",
+    "https://www.bhfs.com/wp-content/uploads/2026/11/SG-FINAL-Nevada-2026-Election-Results-and-Analysis.pdf",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Nevada",
+    "https://news.ballotpedia.org/2026/11/06/rep-dina-titus-defeated-carrie-buck-and-two-other-candidates-in-the-general-election-for-nevadas-1st-congressional-district/",
+    "https://titus.house.gov/news/documentquery.aspx?DocumentTypeID=27"
+   ],
+   "notes": "Vote counts from The Nevada Independent's results pages, which label the data as Nevada Secretary of State results but give no as-of time and do not say whether they are certified; percentages computed here from those counts over all listed candidates (including 'None of These Candidates' where shown). Early figures in the Brownstein Hyatt Farber Schreck alert of Nov 4 differ somewhat. Certified statewide canvass not fetched in this pass. Two minor candidates (No Political Party): Steven St John 4,112; Afzal Khan 3,261. Dec 21 pass: No victory statement found: Ballotpedia News (Nov. 6, 2026) quotes only pre-election words from her, and her House press releases (Oct. 1 to Dec. 11, 2026) carry no re-election statement. Proposals from that list and its summaries. Official-results pass (Dec 22): Nevada's official results could not be read: the Secretary of State's 2026 statewide general election summary page (nvsos.gov/SOSelectionPages/results/2026StateWideGeneral/ElectionSummary.aspx) returned a bot-protection page instead of results. Recorded figures left as they are.",
+   "searched": true
+  },
+  {
+   "id": "house-nv-03",
+   "office": "house",
+   "state": "NV",
+   "district": "3",
+   "winner": "Susie Lee",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Susie Lee (D)",
+   "runner_up": "Marty O'Donnell (R)",
+   "result": {
+    "winner_pct": 59.57,
+    "runner_up_pct": 38.09,
+    "winner_votes": 161340,
+    "runner_up_votes": 103158,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://thenevadaindependent.com/elections/2026/general/results/key-races"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "written statement",
+    "url": "https://susielee.house.gov/media/press-releases/house-democrats-pass-lees-amendment-enact-committee-chair-term-limits-first",
+    "date": "2026-12-09",
+    "quote": "the status quo is not working",
+    "quote_source": "https://susielee.house.gov/media/press-releases/house-democrats-pass-lees-amendment-enact-committee-chair-term-limits-first"
+   },
+   "proposals": [
+    {
+     "text": "Won adoption on Dec. 9, 2026 of her House Democratic Caucus rule limiting committee chairs and ranking members to four terms (eight years), with a 60% caucus vote needed for a waiver.",
+     "source": "https://susielee.house.gov/media/press-releases/house-democrats-pass-lees-amendment-enact-committee-chair-term-limits-first"
+    }
+   ],
+   "themes": [
+    "process"
+   ],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://thenevadaindependent.com/elections/2026/general/results/key-races",
+    "https://www.bhfs.com/wp-content/uploads/2026/11/SG-FINAL-Nevada-2026-Election-Results-and-Analysis.pdf",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Nevada",
+    "https://susielee.house.gov/media/press-releases/house-democrats-pass-lees-amendment-enact-committee-chair-term-limits-first"
+   ],
+   "notes": "Vote counts from The Nevada Independent's results pages, which label the data as Nevada Secretary of State results but give no as-of time and do not say whether they are certified; percentages computed here from those counts over all listed candidates (including 'None of These Candidates' where shown). Early figures in the Brownstein Hyatt Farber Schreck alert of Nov 4 differ somewhat. Certified statewide canvass not fetched in this pass. Jon Kamerath (Independent American) 6,344. Dec 21 pass: Not an election-night statement: the quote is from her Dec. 9, 2026 House release, where she says voters 'sent a clear message' after the election; full sentence is 15 words, so a fragment is used. No election-night remarks found on her House site. The release calls this the first change to committee leader term limits since 2007; it is a caucus rule, not a bill. Official-results pass (Dec 22): Nevada's official results could not be read: the Secretary of State's 2026 statewide general election summary page (nvsos.gov/SOSelectionPages/results/2026StateWideGeneral/ElectionSummary.aspx) returned a bot-protection page instead of results. Recorded figures left as they are.",
+   "searched": true
+  },
+  {
+   "id": "house-nv-04",
+   "office": "house",
+   "state": "NV",
+   "district": "4",
+   "winner": "Steven Horsford",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Steven Horsford (D)",
+   "runner_up": "Cody Whipple (R)",
+   "result": {
+    "winner_pct": 60.42,
+    "runner_up_pct": 37.68,
+    "winner_votes": 151904,
+    "runner_up_votes": 94716,
+    "status": "unofficial",
+    "as_of": null,
+    "source": "https://thenevadaindependent.com/elections/2026/general/results/statewide"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Introduced a Congressional Review Act resolution in December 2026 to overturn a CFTC rule that lets prediction-market platforms offer sports bets nationwide.",
+     "source": "https://horsford.house.gov/"
+    },
+    {
+     "text": "Sponsors the TIPS Act, his bill aimed at protecting tipped workers, some of whom still earn a $2.13 hourly base wage.",
+     "source": "https://horsford.house.gov/"
+    }
+   ],
+   "themes": [
+    "cost"
+   ],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://thenevadaindependent.com/elections/2026/general/results/statewide",
+    "https://www.bhfs.com/wp-content/uploads/2026/11/SG-FINAL-Nevada-2026-Election-Results-and-Analysis.pdf",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Nevada",
+    "https://www.ktnv.com/news/political/elections-local/democratic-incumbents-dina-titus-susie-lee-steven-horsford-hold-on-to-us-house-seats",
+    "https://horsford.house.gov/"
+   ],
+   "notes": "Vote counts from The Nevada Independent's results pages, which label the data as Nevada Secretary of State results but give no as-of time and do not say whether they are certified; percentages computed here from those counts over all listed candidates (including 'None of These Candidates' where shown). Early figures in the Brownstein Hyatt Farber Schreck alert of Nov 4 differ somewhat. Certified statewide canvass not fetched in this pass. Russell Best (Independent American) 2,515; William Johnson (No Political Party) 2,267. Dec 21 pass: One Nevada search. KTNV (Nov 4, 2026) reports his win over Republican Cody Whipple with no quote from him. A Nevada Independent story found by search was from 2022 and was not used. His House home page (stored copy Dec 18, 2026) has no re-election statement; the TIPS Act's provisions are not described there. A Nevada Democratic Party chair statement on the District 4 result exists (nvdems.com) but is not his own words and was not opened. Victory statement: searched, none found. Official-results pass (Dec 22): Nevada's official results could not be read: the Secretary of State's 2026 statewide general election summary page (nvsos.gov/SOSelectionPages/results/2026StateWideGeneral/ElectionSummary.aspx) returned a bot-protection page instead of results. Recorded figures left as they are.",
+   "searched": true
+  },
+  {
+   "id": "senate-nm",
+   "office": "senate",
+   "state": "NM",
+   "district": null,
+   "winner": "Ben Ray Luján",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Ben Ray Luján (D)",
+   "runner_up": "Larry Marker (R)",
+   "result": {
+    "winner_pct": 63.27,
+    "runner_up_pct": 36.73,
+    "winner_votes": 459052,
+    "runner_up_votes": 266524,
+    "status": "certified",
+    "as_of": "2026-11-24",
+    "source": "https://electionresults.sos.nm.gov/resultsSW.aspx?type=FED&map=CTY&eid=2917"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "written statement",
+    "url": "https://www.abqjournal.com/news/lujan-wins-second-term-in-us-senate/3154396",
+    "date": "2026-11-03",
+    "quote": "Thank you, New Mexico",
+    "quote_source": "https://www.abqjournal.com/news/lujan-wins-second-term-in-us-senate/3154396"
+   },
+   "proposals": [
+    {
+     "text": "Oppose broad tariffs, while allowing that targeted tariffs could be useful.",
+     "source": "https://www.abqjournal.com/news/lujan-wins-second-term-in-us-senate/3154396"
+    },
+    {
+     "text": "Protect public lands from widespread sales.",
+     "source": "https://www.abqjournal.com/news/lujan-wins-second-term-in-us-senate/3154396"
+    },
+    {
+     "text": "Support safeguards on AI, including against misinformation and threats to children.",
+     "source": "https://www.abqjournal.com/news/lujan-wins-second-term-in-us-senate/3154396"
+    },
+    {
+     "text": "Use New Mexico's national labs, military bases, research universities and space industry to drive economic development.",
+     "source": "https://www.abqjournal.com/news/lujan-wins-second-term-in-us-senate/3154396"
+    }
+   ],
+   "themes": [
+    "cost",
+    "tech",
+    "health"
+   ],
+   "fit": "A Democratic incumbent re-elected comfortably over a Republican who reached the ballot as a write-in primary nominee.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://www.abqjournal.com/news/lujan-wins-second-term-in-us-senate/3154396",
+    "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Mexico",
+    "https://sourcenm.com/2026/11/25/new-mexico-certifies-nov-3-election-results/",
+    "https://electionresults.sos.nm.gov/resultsSW.aspx?type=FED&map=CTY&eid=2917"
+   ],
+   "notes": "New Mexico's State Canvassing Board certified the Nov 3 results on Nov 24, 2026, with no races qualifying for automatic recounts (Source NM). Certified tables at electionresults.sos.nm.gov were not fetched in this pass; figures shown are unofficial newspaper counts. Albuquerque Journal figures as of 9:30 a.m. Nov 4 with 98% of precincts reporting. Statement was a social-media post Tuesday night, quoted by the Journal; no video located. Proposals come from his candidate questionnaire and campaign positions as summarised by the Journal. Marker won the GOP primary as a write-in (Wikipedia). Luján beat Matt Dodson 84.2% to 15.8% in the June 2 primary. Official-results pass (Dec 22): Read the New Mexico Secretary of State results site, labeled 'Official Results' (last updated 11/20/2026 4:02 PM MT); the State Canvassing Board certified the 2026 general on Nov. 24, 2026 (sos.nm.gov release). The page prints no percentages; these are computed from votes over the contest total of 725,576. Winner matches the recorded winner. The recorded result had no vote counts (recorded pct 63.2/36.8); official figures fill them in."
+  },
+  {
+   "id": "house-nm-01",
+   "office": "house",
+   "state": "NM",
+   "district": "1",
+   "winner": "Melanie Stansbury",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Melanie Stansbury (D)",
+   "runner_up": "Didi Okpareke (R)",
+   "result": {
+    "winner_pct": 63.64,
+    "runner_up_pct": 36.36,
+    "winner_votes": 179880,
+    "runner_up_votes": 102788,
+    "status": "certified",
+    "as_of": "2026-11-24",
+    "source": "https://electionresults.sos.nm.gov/resultsSW.aspx?type=FED&map=CTY&eid=2917"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.abqjournal.com/news/stansbury-wins-reelection-in-us-house-race-1/3154737",
+    "date": "2026-11-03",
+    "quote": "our work has just begun.",
+    "quote_source": "https://www.abqjournal.com/news/stansbury-wins-reelection-in-us-house-race-1/3154737"
+   },
+   "proposals": [
+    {
+     "text": "Stated priorities (general): protecting lands and waters, health care and housing, veterans, oversight, and defending democracy.",
+     "source": "https://www.abqjournal.com/news/stansbury-wins-reelection-in-us-house-race-1/3154737"
+    }
+   ],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://www.abqjournal.com/news/stansbury-wins-reelection-in-us-house-race-1/3154737",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_Mexico",
+    "https://sourcenm.com/2026/11/25/new-mexico-certifies-nov-3-election-results/",
+    "https://electionresults.sos.nm.gov/resultsSW.aspx?type=FED&map=CTY&eid=2917"
+   ],
+   "notes": "New Mexico's State Canvassing Board certified the Nov 3 results on Nov 24, 2026, with no races qualifying for automatic recounts (Source NM). Certified tables at electionresults.sos.nm.gov were not fetched in this pass; figures shown are unofficial newspaper counts. Percentages are the Journal's rounded unofficial figures (article modified Nov 4, 1:14 p.m.). Wikipedia spells the opponent both 'Okpareke' and 'Okapareke'. Official-results pass (Dec 22): Read the New Mexico Secretary of State results site, labeled 'Official Results' (last updated 11/20/2026 4:02 PM MT); the State Canvassing Board certified the 2026 general on Nov. 24, 2026 (sos.nm.gov release). The page prints no percentages; these are computed from votes over the contest total of 282,668. Winner matches the recorded winner. The recorded result had no vote counts (recorded pct 64/36); official figures fill them in. Recorded percentages 64/36 differ from the official 63.64/36.36. The official page lists the Republican as Ndidiamaka Ekwua Charlene Okpareke (recorded as Didi Okpareke)."
+  },
+  {
+   "id": "house-nm-02",
+   "office": "house",
+   "state": "NM",
+   "district": "2",
+   "winner": "Gabe Vasquez",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Gabe Vasquez (D)",
+   "runner_up": "Greg Cunningham (R)",
+   "result": {
+    "winner_pct": 58.76,
+    "runner_up_pct": 41.24,
+    "winner_votes": 123757,
+    "runner_up_votes": 86875,
+    "status": "certified",
+    "as_of": "2026-11-24",
+    "source": "https://electionresults.sos.nm.gov/resultsSW.aspx?type=FED&map=CTY&eid=2917"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.abqjournal.com/news/vasquez-wins-third-term-in-new-mexicos-2nd-congressional-district/3154771",
+    "date": "2026-11-03",
+    "quote": "The time for real accountability and reform is finally here.",
+    "quote_source": "https://www.abqjournal.com/news/vasquez-wins-third-term-in-new-mexicos-2nd-congressional-district/3154771"
+   },
+   "proposals": [
+    {
+     "text": "Work on water and flood infrastructure and on protecting public lands.",
+     "source": "https://www.abqjournal.com/news/vasquez-wins-third-term-in-new-mexicos-2nd-congressional-district/3154771"
+    }
+   ],
+   "themes": [],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://www.abqjournal.com/news/vasquez-wins-third-term-in-new-mexicos-2nd-congressional-district/3154771",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_Mexico",
+    "https://sourcenm.com/2026/11/25/new-mexico-certifies-nov-3-election-results/",
+    "https://electionresults.sos.nm.gov/resultsSW.aspx?type=FED&map=CTY&eid=2917"
+   ],
+   "notes": "New Mexico's State Canvassing Board certified the Nov 3 results on Nov 24, 2026, with no races qualifying for automatic recounts (Source NM). Certified tables at electionresults.sos.nm.gov were not fetched in this pass; figures shown are unofficial newspaper counts. Unofficial count as of 9:45 a.m. Nov 4 (Albuquerque Journal); percentages rounded. Vasquez won a third term. Official-results pass (Dec 22): Read the New Mexico Secretary of State results site, labeled 'Official Results' (last updated 11/20/2026 4:02 PM MT); the State Canvassing Board certified the 2026 general on Nov. 24, 2026 (sos.nm.gov release). The page prints no percentages; these are computed from votes over the contest total of 210,632. Winner matches the recorded winner. The recorded votes (123,113 to 86,650) differ from the official figures. Recorded percentages 59/41 differ from the official 58.76/41.24. The official page lists the candidates as Gabriel Vasquez and Gregory G Cunningham."
+  },
+  {
+   "id": "house-nm-03",
+   "office": "house",
+   "state": "NM",
+   "district": "3",
+   "winner": "Teresa Leger Fernández",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Teresa Leger Fernández (D)",
+   "runner_up": "Martin Zamora (R)",
+   "result": {
+    "winner_pct": 61.67,
+    "runner_up_pct": 38.33,
+    "winner_votes": 141512,
+    "runner_up_votes": 87969,
+    "status": "certified",
+    "as_of": "2026-11-24",
+    "source": "https://electionresults.sos.nm.gov/resultsSW.aspx?type=FED&map=CTY&eid=2917"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.abqjournal.com/news/leger-fernandez-wins-fourth-term-in-congressional-district-3/3154775",
+    "date": "2026-11-03",
+    "quote": "Enough of corruption, enough of billionaires getting richer while working families struggle",
+    "quote_source": "https://www.abqjournal.com/news/leger-fernandez-wins-fourth-term-in-congressional-district-3/3154775"
+   },
+   "proposals": [
+    {
+     "text": "Seek federal compensation for victims of the Hermits Peak/Calf Canyon Fire.",
+     "source": "https://www.abqjournal.com/news/leger-fernandez-wins-fourth-term-in-congressional-district-3/3154775"
+    },
+    {
+     "text": "Secure federal investment in rural communities and expand access to health care.",
+     "source": "https://www.abqjournal.com/news/leger-fernandez-wins-fourth-term-in-congressional-district-3/3154775"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "oligarchy",
+    "cost",
+    "health"
+   ],
+   "fit": null,
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://www.abqjournal.com/news/leger-fernandez-wins-fourth-term-in-congressional-district-3/3154775",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_Mexico",
+    "https://sourcenm.com/2026/11/25/new-mexico-certifies-nov-3-election-results/",
+    "https://electionresults.sos.nm.gov/resultsSW.aspx?type=FED&map=CTY&eid=2917"
+   ],
+   "notes": "New Mexico's State Canvassing Board certified the Nov 3 results on Nov 24, 2026, with no races qualifying for automatic recounts (Source NM). Certified tables at electionresults.sos.nm.gov were not fetched in this pass; figures shown are unofficial newspaper counts. The Journal gives no figures, only that she led 'by a wide margin' in unofficial results; she declared victory just before 10 p.m. election night and won a fourth term. Certified figures not retrieved. Official-results pass (Dec 22): Read the New Mexico Secretary of State results site, labeled 'Official Results' (last updated 11/20/2026 4:02 PM MT); the State Canvassing Board certified the 2026 general on Nov. 24, 2026 (sos.nm.gov release). The page prints no percentages; these are computed from votes over the contest total of 229,481. Winner matches the recorded winner. The recorded result had no vote counts (recorded pct None/None); official figures fill them in."
+  },
+  {
+   "id": "governor-nm",
+   "office": "governor",
+   "state": "NM",
+   "district": null,
+   "winner": "Deb Haaland",
+   "party": "D",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Michelle Lujan Grisham (D)",
+   "runner_up": "Gregg Hull (R)",
+   "result": {
+    "winner_pct": 57.36,
+    "runner_up_pct": 42.64,
+    "winner_votes": 416455,
+    "runner_up_votes": 309547,
+    "status": "certified",
+    "as_of": "2026-11-24",
+    "source": "https://electionresults.sos.nm.gov/resultsSW.aspx?type=SW&map=CTY&eid=2917"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "An open Democratic-held governorship kept by the former Interior Secretary.",
+   "firsts": [
+    {
+     "text": "First Native American woman in the nation elected governor (as reported)",
+     "source": "https://dailymontanan.com/?p=39978"
+    }
+   ],
+   "tier": 1,
+   "profiled_on_site": true,
+   "verification": "confirmed",
+   "sources": [
+    "https://dailymontanan.com/?p=39978",
+    "https://www.abqjournal.com/news/vasquez-wins-third-term-in-new-mexicos-2nd-congressional-district/3154771",
+    "https://www.abqjournal.com/news/leger-fernandez-wins-fourth-term-in-congressional-district-3/3154775",
+    "https://sourcenm.com/2026/11/25/new-mexico-certifies-nov-3-election-results/",
+    "https://electionresults.sos.nm.gov/resultsSW.aspx?type=SW&map=CTY&eid=2917"
+   ],
+   "notes": "New Mexico's State Canvassing Board certified the Nov 3 results on Nov 24, 2026, with no races qualifying for automatic recounts (Source NM). Certified tables at electionresults.sos.nm.gov were not fetched in this pass; figures shown are unofficial newspaper counts. Haaland's 57% is from unofficial Secretary of State results at 8:49 p.m. Nov 3, as reported by Source NM (republished by Daily Montanan); Hull's share not given. Gov. Michelle Lujan Grisham was term-limited. Profiled on site already; speech/proposals not re-researched. Certified figures not retrieved. Recheck (Dec 21): AP shares as given on the site’s Haaland profile; New Mexico’s canvassing board certified on Nov. 24 with no recounts; the certified canvass was not read. Official-results pass (Dec 22): Read the New Mexico Secretary of State results site, labeled 'Official Results' (last updated 11/20/2026 4:02 PM MT); the State Canvassing Board certified the 2026 general on Nov. 24, 2026 (sos.nm.gov release). The page prints no percentages; these are computed from votes over the contest total of 726,002. Winner matches the recorded winner. The recorded result had no vote counts (recorded pct 57.3/42.7); official figures fill them in."
+  }
+ ],
+ "gaps": [
+  "No record is 'confirmed'. All four states certified (AZ Nov 23, NM Nov 24, CO Nov 27, NV county canvasses reported), but the official certified tables could not be read: the Arizona canvass PDF and AP results embeds returned errors, Colorado's results site was not reachable through a fetchable URL, and the New Mexico results page found was for a March municipal election. Figures are newspaper/AP, Nevada Independent (labelled as Secretary of State data, undated), Wikipedia, or a law firm's Nov 4 client alert.",
+  "Colorado House and statewide percentages for CO-2, CO-6, CO-7, governor and Senate are early Nov 4 figures (Brownstein Hyatt Farber Schreck alert) with no vote counts; certified Colorado totals are needed.",
+  "NM-3 (Leger Fernandez) has no vote figures at all; NM-1 and NM-2 are rounded unofficial Nov 4 figures; Haaland has only an election-night 57%.",
+  "Arizona House vote counts come from Wikipedia (stored copy Dec 14), which does not cite the canvass; they match AP percentages but are marked unofficial.",
+  "The shared WebSearch budget for this turn ran out partway through, and the shared WebFetch budget was repeatedly exhausted. As a result, the Tier 2 'one search for a victory statement and one for priorities' was not done for AZ-2, AZ-3, AZ-4, AZ-7, AZ-8, AZ-9, CO-2, CO-6, CO-7, NV-1, NV-3 and NV-4; those are marked 'none found' only because they were not searched.",
+  "Tier 1 gaps: no victory speech or statement found for Amish Shah (AZ-1) or Mark Lamb (AZ-5); no quote or video for JoAnna Mendoza (AZ-6), only a report that she declared victory; no specific proposals found for Mendoza, Lamb, or Katie Hobbs's second term; Killin's entries are campaign positions, not specific proposals. No YouTube videos were located for any Tier 1 winner in this group (Hickenlooper, Weiser, Lujan, Hobbs, Killin, Rutinel, Shah, Mendoza, Lamb).",
+  "Rutinel's proposals are from Wikipedia's summary; the Colorado Sun and CPR voter guides it cites were not fetched directly.",
+  "All 24 House seats in the four states have a record (AZ 9, NV 4, NM 3, CO 8), plus 4 governors and 2 Senate races (CO, NM). No special elections or non-voting delegates in this group."
+ ]
+}

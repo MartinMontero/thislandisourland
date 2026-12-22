@@ -1,0 +1,51 @@
+[
+ {
+  "id": "senate-nj",
+  "speech": {"kind": "reported remarks", "url": "https://abc7ny.com/post/democrat-cory-booker-wins-reelection-us-senate-new-jersey/20014807/", "date": "2026-11-03", "quote": "I will do everything in office to fight him", "quote_source": "https://abc7ny.com/post/democrat-cory-booker-wins-reelection-us-senate-new-jersey/20014807/"},
+  "add_sources": ["https://abc7ny.com/post/democrat-cory-booker-wins-reelection-us-senate-new-jersey/20014807/"],
+  "note": "ABC7 (published Nov 4, 2026) quotes his election-night remarks. The quote is the start of a sentence about President Trump that continues 'to check and balance him, to hold him accountable'. He also predicted the night would be 'one of the greatest rebukes of a sitting president' and called the distance between Americans and the American dream the country's biggest crisis. ABC7 names no specific proposals, only criticisms (immigration enforcement, costs, health care changes, tariffs, corruption), so proposals stay empty."
+ },
+ {
+  "id": "senate-il",
+  "proposals": [
+   {"text": "Pass Medicare for All.", "source": "https://news.wttw.com/2026/04/06/lt-gov-juliana-stratton-her-us-senate-campaign-health-care-funding-and-raising-minimum"},
+   {"text": "Raise the federal minimum wage from $7.25 to $25 an hour.", "source": "https://news.wttw.com/2026/04/06/lt-gov-juliana-stratton-her-us-senate-campaign-health-care-funding-and-raising-minimum"},
+   {"text": "Back the Protecting Sensitive Locations Act, which would keep immigration agents out of schools, churches and hospitals and bar non-medical face coverings for agents.", "source": "https://en.wikipedia.org/wiki/Juliana_Stratton"},
+   {"text": "End the Senate filibuster, or push for major changes to it if ending it is not possible.", "source": "https://en.wikipedia.org/wiki/Juliana_Stratton"}
+  ],
+  "themes": ["health", "cost", "immigration", "process"],
+  "add_sources": ["https://news.wttw.com/2026/04/06/lt-gov-juliana-stratton-her-us-senate-campaign-health-care-funding-and-raising-minimum", "https://en.wikipedia.org/wiki/Juliana_Stratton"],
+  "note": "Proposals from WTTW (April 6, 2026 interview) and her Wikipedia article (stored copy Dec 14, 2026), which cites WTTW and The Hill. Wikipedia also lists support for abolishing ICE, Supreme Court term limits or expansion, opposition to the Iran war, and a pledge not to back Chuck Schumer for another term as Democratic leader (citing The Hill). No victory speech found: the Wikipedia article records her win but no election-night remarks, and her Ballotpedia page has an empty 2026 campaign-themes section and no campaign website. Web search was unavailable this session."
+ },
+ {
+  "id": "senate-ne",
+  "proposals": [
+   {"text": "Support building AI data centers, which he describes as a national security matter.", "source": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Nebraska"}
+  ],
+  "themes": ["tech"],
+  "note": "The Wikipedia race article (stored copy Dec 7, 2026) cites The American Prospect (Oct 15, 2026) and News Channel Nebraska for his support of AI data centers and of developing artificial general intelligence; those two source pages were not read (fetch budget). No victory remarks found in the article. Wikipedia also says Republicans have not lost a Nebraska Senate race since 2006 and that Ricketts' share fell 12.74 points from his previous result."
+ },
+ {
+  "id": "house-nj-02",
+  "add_sources": ["https://newjerseymonitor.com/2026/11/03/democrat-zack-mullock-ousts-rep-jeff-van-drew-in-shocker/", "https://whyy.org/articles/election-2026-new-jersey-2nd-district-van-drew-mullock/"],
+  "note": "Both leads read. New Jersey Monitor (Nov 3, 2026) has no Mullock quote; it quotes Van Drew's concession ('He is and will be our new congressman for the next two years') and notes the seat returns to Democrats after Van Drew, elected as a Democrat in 2018, switched parties. WHYY (Nov 3, updated Nov 4) quotes Mullock from the campaign, not identified as victory remarks: 'I'm going to work with everybody, every Republican, independent or Democrat', and criticises Van Drew's votes on Medicaid, Medicare and SNAP. Neither page lists specific proposals, so speech and proposals stay empty."
+ },
+ {
+  "id": "house-nc-06",
+  "speech": {"kind": "written statement", "url": "https://www.cyrilforcongress.com/", "date": null, "quote": "This Victory Was Never About One Person.", "quote_source": "https://www.cyrilforcongress.com/"},
+  "add_sources": ["https://www.cyrilforcongress.com/"],
+  "note": "His campaign homepage carries a victory message headed 'A Historic Victory. A Brighter Future for NC-06.'; no date shown. The site lists six priority areas (affordability and cost of living; health care and hunger relief; education and workforce development; public safety; economic development and infrastructure; national security and immigration) but the homepage names no specific bills or pledges. The issues page (https://www.cyrilforcongress.com/issues) could not be read (fetch budget). Ballotpedia has no 2026 campaign themes for him."
+ },
+ {
+  "id": "house-az-06",
+  "proposals": [
+   {"text": "Crack down on price gouging and stop unfair price gaps in rural communities.", "source": "https://www.joannamendoza.com/issues/mendoza-lower-costs-and-protecting-seniors/"},
+   {"text": "Modernize the Child Tax Credit.", "source": "https://www.joannamendoza.com/issues/mendoza-lower-costs-and-protecting-seniors/"},
+   {"text": "Oppose any cuts to Social Security benefits and look at ways to increase them.", "source": "https://www.joannamendoza.com/issues/mendoza-lower-costs-and-protecting-seniors/"},
+   {"text": "Oppose tariffs she calls reckless.", "source": "https://www.joannamendoza.com/issues/mendoza-lower-costs-and-protecting-seniors/"}
+  ],
+  "themes": ["cost"],
+  "add_sources": ["https://www.joannamendoza.com/", "https://www.joannamendoza.com/issues/mendoza-lower-costs-and-protecting-seniors/"],
+  "note": "Proposals from her campaign's cost-of-living issue page (stored copy Dec 19, 2026). The homepage pledges to work with anyone, Democrat, Republican or independent, and to tackle the cost of food, gas, housing and child care. Other issue pages (health care, jobs, border and immigration, water and energy, oversight and corruption, veterans, national security) were not read; the oversight page was refused by the fetch budget. Ballotpedia has no 2026 campaign themes for her. Victory remarks text still not found."
+ }
+]

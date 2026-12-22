@@ -1,0 +1,653 @@
+[
+ {
+  "id": "governor-az",
+  "searched": true,
+  "add_sources": [
+   "https://www.azfamily.com/2026/11/04/katie-hobbs-defeats-andy-biggs-win-second-term-arizona-governor/"
+  ],
+  "note": "Pass 3: azfamily (Nov 4) read: quotes her X post of Nov 4 morning ('Arizona, thank you for trusting me to serve you for four more years.') and says she would discuss what comes next at a celebration; no second-term plans or pledges named. Existing KOLD quote kept. Proposals: searched, none specific found."
+ },
+ {
+  "id": "governor-id",
+  "searched": true,
+  "note": "Pass 3: Idaho Capital Sun election-night story re-read for proposals: only general remarks ('Idahoans want to keep moving forward'); no bills, policies or pledges named. Proposals: searched, none found."
+ },
+ {
+  "id": "senate-ne",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://www.newsfromthestates.com/node/436723",
+   "date": "2026-11-04",
+   "quote": "we showed them that Nebraskans will not be fooled by the socialists.",
+   "quote_source": "https://www.newsfromthestates.com/node/436723"
+  },
+  "add_sources": [
+   "https://www.newsfromthestates.com/node/436723",
+   "https://www.wowt.com/2026/11/04/republican-pete-ricketts-wins-reelection-us-senate-over-independent-challenger-nebraska/?outputType=amp"
+  ],
+  "note": "Pass 3: Nebraska Examiner (via News From The States, Nov 4, 2:51 a.m. ET, 'Pete Ricketts defeats Dan Osborn in bitter Nebraska Senate race') quotes his election-night watch-party remarks, which attacked Osborn and 'the Democrat Social America'; AP called the race 2:27 a.m. Wednesday, 50.3% to 43.9%. Neither that story nor the AP story (WOWT) lists next-term plans. No new proposals."
+ },
+ {
+  "id": "senate-ri",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://www.newsfromthestates.com/article/rhode-islands-congressional-delegation-prepares-more-influence-washington",
+   "date": "2026-11-04",
+   "quote": "Our health care system in Rhode Island is dysfunctional at the moment",
+   "quote_source": "https://www.newsfromthestates.com/article/rhode-islands-congressional-delegation-prepares-more-influence-washington"
+  },
+  "proposals": [
+   {
+    "text": "As expected Armed Services chair, lead a broad committee review of the administration's military operations in Iran and their wider consequences.",
+    "source": "https://www.newsfromthestates.com/article/rhode-islands-congressional-delegation-prepares-more-influence-washington"
+   },
+   {
+    "text": "Examine the administration's actions in the Caribbean, including attacks on civilian vessels.",
+    "source": "https://www.newsfromthestates.com/article/rhode-islands-congressional-delegation-prepares-more-influence-washington"
+   },
+   {
+    "text": "Scrutinize officials' financial ties to private industry, including their stock purchases.",
+    "source": "https://www.newsfromthestates.com/article/rhode-islands-congressional-delegation-prepares-more-influence-washington"
+   },
+   {
+    "text": "Move quickly to restore enhanced Affordable Care Act tax credits and replace federal Medicaid cuts.",
+    "source": "https://www.newsfromthestates.com/article/rhode-islands-congressional-delegation-prepares-more-influence-washington"
+   }
+  ],
+  "themes": [
+   "health",
+   "corruption"
+  ],
+  "add_sources": [
+   "https://www.newsfromthestates.com/article/rhode-islands-congressional-delegation-prepares-more-influence-washington",
+   "https://www.newsfromthestates.com/node/436298"
+  ],
+  "note": "Pass 3: Rhode Island Current (via News From The States, Nov 4) phone interview after the election: Reed expects to chair Armed Services again 'pending a formal vote' and listed oversight and health-care priorities. The Nov 3 win story (node/436298) has no direct quote. A reed.senate.gov 'Reed Statement on Election Results' appeared in search but was not read (may be an older year)."
+ },
+ {
+  "id": "house-az-06",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://www.kjzz.org/elections/2026-11-05/mendoza-ousts-ciscomani-in-arizonas-cd6-expanding-the-democratic-majority-in-congress-elex",
+   "date": "2026-11-03",
+   "quote": "I don't take that responsibility lightly.",
+   "quote_source": "https://www.kjzz.org/elections/2026-11-05/mendoza-ousts-ciscomani-in-arizonas-cd6-expanding-the-democratic-majority-in-congress-elex"
+  },
+  "proposals": [
+   {
+    "text": "Work to restore SNAP food assistance and Medicaid services that were cut, as reported by KJZZ after her win.",
+    "source": "https://www.kjzz.org/elections/2026-11-05/mendoza-ousts-ciscomani-in-arizonas-cd6-expanding-the-democratic-majority-in-congress-elex"
+   }
+  ],
+  "themes": [
+   "health"
+  ],
+  "add_sources": [
+   "https://www.kjzz.org/elections/2026-11-05/mendoza-ousts-ciscomani-in-arizonas-cd6-expanding-the-democratic-majority-in-congress-elex"
+  ],
+  "note": "Pass 3: KJZZ (Nov 5, 'Mendoza ousts Ciscomani in Arizona's CD6') quotes her election-night thanks to voters for 'the opportunity to serve again. I don't take that responsibility lightly.' The SNAP and Medicaid pledge is KJZZ's paraphrase, not a direct quote; it is added to the four existing campaign-site proposals."
+ },
+ {
+  "id": "house-ia-01",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://www.newsfromthestates.com/node/436598",
+   "date": "2026-11-03",
+   "quote": "This has been a long journey for me,",
+   "quote_source": "https://www.newsfromthestates.com/node/436598"
+  },
+  "add_sources": [
+   "https://www.newsfromthestates.com/node/436598"
+  ],
+  "note": "Pass 3: Iowa Capital Dispatch (via News From The States, Nov 4, 12:24 a.m. ET, 'Christina Bohannan flips Iowa 1st District seat') quotes her election-night remarks; her only stated next step was to talk with as many Iowans as she can 'to see what they need from me so I am ready.' No new proposals in that story; existing proposals kept."
+ },
+ {
+  "id": "house-mi-10",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Back a change to House rules that would forbid members from trading stocks, a proposal she has signed on to.",
+    "source": "https://www.michiganpublic.org/section/stateside/2026-11-17/christina-hines-discusses-her-priorities-for-michigans-10th-district"
+   },
+   {
+    "text": "Support more border security together with bipartisan immigration reform that includes an earned pathway to citizenship.",
+    "source": "https://www.michiganpublic.org/section/stateside/2026-11-17/christina-hines-discusses-her-priorities-for-michigans-10th-district"
+   },
+   {
+    "text": "Make the criminal legal system more victim-centered and fully fund law enforcement and victim services.",
+    "source": "https://www.michiganpublic.org/section/stateside/2026-11-17/christina-hines-discusses-her-priorities-for-michigans-10th-district"
+   },
+   {
+    "text": "Write rules for big tech and AI to protect children, citing social media's harm to their mental health.",
+    "source": "https://michiganadvance.com/2026/11/04/as-voters-task-dems-with-delivering-affordability-hines-keeps-her-family-close-to-heart/"
+   }
+  ],
+  "themes": [
+   "corruption",
+   "health",
+   "tech",
+   "immigration"
+  ],
+  "add_sources": [
+   "https://www.michiganpublic.org/section/stateside/2026-11-17/christina-hines-discusses-her-priorities-for-michigans-10th-district",
+   "https://michiganadvance.com/2026/11/04/as-voters-task-dems-with-delivering-affordability-hines-keeps-her-family-close-to-heart/"
+  ],
+  "note": "Pass 3: Michigan Public Stateside interview (Nov 17) and Michigan Advance profile (Nov 4) read. She names health care as the central issue of her first term but cites no specific health bill and does not endorse Medicare for All. No named bills beyond the stock-trading rules change. Existing election-night statement and quote kept."
+ },
+ {
+  "id": "house-nj-02",
+  "searched": true,
+  "speech": {
+   "kind": "written statement",
+   "url": "https://breakingac.com/elections/mullock-shocks-van-drew-in-south-jersey-congressional-race/",
+   "date": "2026-11-03",
+   "quote": "I will represent all of South Jersey.",
+   "quote_source": "https://breakingac.com/elections/mullock-shocks-van-drew-in-south-jersey-congressional-race/"
+  },
+  "proposals": [
+   {
+    "text": "Work to end the war in Iran, a pledge in his election-night statement.",
+    "source": "https://breakingac.com/elections/mullock-shocks-van-drew-in-south-jersey-congressional-race/"
+   },
+   {
+    "text": "Work to end the tariffs he says are driving up costs.",
+    "source": "https://breakingac.com/elections/mullock-shocks-van-drew-in-south-jersey-congressional-race/"
+   },
+   {
+    "text": "Push for affordable health care for all.",
+    "source": "https://breakingac.com/elections/mullock-shocks-van-drew-in-south-jersey-congressional-race/"
+   }
+  ],
+  "themes": [
+   "cost",
+   "health"
+  ],
+  "add_sources": [
+   "https://breakingac.com/elections/mullock-shocks-van-drew-in-south-jersey-congressional-race/",
+   "https://www.inquirer.com/politics/election/a/zack-mullock-cape-may-jeff-van-drew-election-20261108.html"
+  ],
+  "note": "Pass 3: Breaking AC (Nov 4, 'Mullock shocks Van Drew in South Jersey congressional race') quotes his election-night statement, including 'We will fight to end the war in Iran' and 'We will fight to end the tariffs that are driving up costs.' The Inquirer (Nov 8) profile quotes him the day after: Van Drew called him about 10 p.m. to concede, and he said he would govern with the bipartisan approach he used as Cape May's youngest mayor; it lists no further specific plans."
+ },
+ {
+  "id": "house-tx-23",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://www.tpr.org/government-politics/2026-11-04/democrat-katy-padilla-stout-claims-victory-over-brandon-herrera-in-texas-23rd-congressional-district",
+   "date": "2026-11-03",
+   "quote": "We did it and we did it together,",
+   "quote_source": "https://www.tpr.org/government-politics/2026-11-04/democrat-katy-padilla-stout-claims-victory-over-brandon-herrera-in-texas-23rd-congressional-district"
+  },
+  "proposals": [
+   {
+    "text": "Seek seats on committees covering education, labor and family issues, including children's access to health care.",
+    "source": "https://www.tpr.org/government-politics/2026-11-04/democrat-katy-padilla-stout-claims-victory-over-brandon-herrera-in-texas-23rd-congressional-district"
+   }
+  ],
+  "themes": [
+   "schools",
+   "health"
+  ],
+  "add_sources": [
+   "https://www.tpr.org/government-politics/2026-11-04/democrat-katy-padilla-stout-claims-victory-over-brandon-herrera-in-texas-23rd-congressional-district",
+   "https://www.ksat.com/news/texas/2026/11/04/katy-padilla-stout-democratic-newcomer-flips-west-texas-congressional-seat/"
+  ],
+  "note": "Pass 3: Texas Public Radio (Nov 4, 12:38 a.m. CST, 'Democrat Katy Padilla Stout claims victory over Brandon Herrera') quotes her election-night speech; she said 'We went from inadequate representation to zero representation' and named restoring trust and communication with constituents as an early priority. Texas Tribune via KSAT (Nov 4) quotes her written statement: 'I am honored to serve all the people of this district, regardless of party, regardless of how they voted.' Both confirm she won the Nov 3 general against Brandon Herrera. Neither mentions Johnny Garcia or a special election; both say Tony Gonzales resigned the seat (TPR says April, KSAT/Texas Tribune says March; conflict unresolved). The 'Rep.-elect Johnny Garcia' item flagged in pass 2 was not resolved; it may concern a special election for the remainder of the current term."
+ },
+ {
+  "id": "house-ca-26",
+  "searched": true,
+  "add_sources": [
+   "https://api.sos.ca.gov/returns/us-rep/district/26",
+   "https://jacquiirwin.com/"
+  ],
+  "note": "Pass 3: Runner-up check resolved: the Secretary of State's district results page (as of Dec 3, 2026, 100% of precincts) lists Jacqui Irwin (D) 178,908 (63.5%) and Sam Gallucci (R) 102,880 (36.5%). So the record's runner-up, Sam Gallucci, is right, and the 'Ted Nordblum' name in Wikipedia's table is wrong (same vote count). Speech: one search for an election-night statement found none; her campaign site (jacquiirwin.com) is still the pre-election page with no victory message and no issues page, only general aims (public safety, affordability, opposing the Trump administration). Searched, no victory statement or specific proposals found."
+ },
+ {
+  "id": "house-fl-11",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Back term limits for members of Congress, which Florida Voice reports he campaigned on.",
+    "source": "https://flvoicenews.com/?p=147163"
+   },
+   {
+    "text": "Expand support for trade schools and job training programs.",
+    "source": "https://flvoicenews.com/?p=147163"
+   }
+  ],
+  "add_sources": [
+   "https://flvoicenews.com/?p=147163"
+  ],
+  "note": "Pass 3: Florida Voice (Nov 3, 7:37 p.m. ET, 'Joe Strada wins open Central Florida congressional seat in Florida's 11th District') read: no post-result quote from Strada; it reports he campaigned on trade schools and job training, spending restraint, congressional term limits and alignment with the Trump administration's agenda. No victory statement found."
+ },
+ {
+  "id": "house-ga-11",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Require proof of citizenship to vote.",
+    "source": "https://cowanforcongress.com/issues.html"
+   },
+   {
+    "text": "Ban stock trading by members of Congress.",
+    "source": "https://cowanforcongress.com/issues.html"
+   },
+   {
+    "text": "Push for congressional term limits; the page names no specific amendment or bill.",
+    "source": "https://cowanforcongress.com/issues.html"
+   }
+  ],
+  "themes": [
+   "corruption",
+   "process"
+  ],
+  "add_sources": [
+   "https://cowanforcongress.com/issues.html",
+   "https://www.atlantanewsfirst.com/2026/11/04/cartersville-physician-john-cowan-defeats-chris-harden-succeed-us-rep-barry-loudermilk/",
+   "https://www.wabe.org/meet-georgias-4-new-members-of-congress/"
+  ],
+  "note": "Pass 3: Campaign issues page (stored copy Dec 15) read for proposals; its health care, tax and ethics items are general and were left out. Atlanta News First (Nov 3, 10:54 p.m. EST) paraphrases Cowan but has no direct quote and says only that Barry Loudermilk 'chose not to run for reelection this year'; WABE's 'Meet Georgia's 4 new members of Congress' (Nov 4) also gives no reason and no post-election quotes. Campaign home page has no victory message. Victory statement: searched, none with his own words found."
+ },
+ {
+  "id": "house-il-08",
+  "searched": true,
+  "add_sources": [
+   "https://www.dailyherald.com/?p=1345654",
+   "https://rollcall.com/2026/03/18/illinois-house-election-democrats-melissa-bean/"
+  ],
+  "note": "Pass 3: One search for an election-night statement returned only March primary coverage. Daily Herald primary story quotes her primary-night statement (not a victory statement for Nov 3). Roll Call (Mar 18) notes only her past ACA vote and a campaign ad saying she wants to return as Republicans 'rip away health care'; no specific pledges. Campaign site not located within budget. Searched, no victory statement or specific proposals found."
+ },
+ {
+  "id": "house-mi-13",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Says he would like to abolish U.S. Immigration and Customs Enforcement (Wikipedia, citing BridgeDetroit).",
+    "source": "https://en.wikipedia.org/wiki/Donavan_McKinney"
+   },
+   {
+    "text": "In the Michigan House, co-sponsored a bipartisan package to ban political contributions from utilities such as DTE Energy and Consumers Energy and from major state contractors.",
+    "source": "https://en.wikipedia.org/wiki/Donavan_McKinney"
+   }
+  ],
+  "themes": [
+   "immigration",
+   "corruption"
+  ],
+  "add_sources": [
+   "https://en.wikipedia.org/wiki/Donavan_McKinney",
+   "https://jacobin.com/2026/11/mckinney-detroit-democratic-socialism-congress"
+  ],
+  "note": "Pass 3: Wikipedia biography (stored copy Dec 7) read for positions; it says his campaign focused on lowering costs, especially car insurance and child care. The utility-contribution item is his state legislative record, not a congressional bill. Jacobin (Nov 3) interview was written before the result and its full text is paywalled; CBS Detroit's story is about his August primary win. No post-election quote found; spelling 'Donavan' matches Wikipedia."
+ },
+ {
+  "id": "house-ok-01",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://www.news9.com/national-politics-oklahoma/the-newest-member-of-oklahomas-congressional-delegation-prepares-for-new-challenge",
+   "date": "2026-11-12",
+   "quote": "I think they've spoken, and we need to listen to them",
+   "quote_source": "https://www.news9.com/national-politics-oklahoma/the-newest-member-of-oklahomas-congressional-delegation-prepares-for-new-challenge"
+  },
+  "proposals": [
+   {
+    "text": "Ask for seats on the Energy and Commerce Committee and the Transportation and Infrastructure Committee.",
+    "source": "https://www.news9.com/national-politics-oklahoma/the-newest-member-of-oklahomas-congressional-delegation-prepares-for-new-challenge"
+   },
+   {
+    "text": "Review the Democratic majority's agenda for bills he can support, deciding 'regardless of who's offering the bill'.",
+    "source": "https://www.news9.com/national-politics-oklahoma/the-newest-member-of-oklahomas-congressional-delegation-prepares-for-new-challenge"
+   }
+  ],
+  "add_sources": [
+   "https://www.news9.com/national-politics-oklahoma/the-newest-member-of-oklahomas-congressional-delegation-prepares-for-new-challenge"
+  ],
+  "note": "Pass 3: News 9 interview (Nov 12, 'The newest member of Oklahoma's congressional delegation prepares for new challenge') quotes him after the win; he said voters' frustration over cost of living should guide decisions and that he expected to be sworn in Nov 30, the same day Kevin Hern joins the Senate (a target date, not confirmed in the article)."
+ },
+ {
+  "id": "house-tx-08",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Finish the border wall and end catch-and-release.",
+    "source": "https://ballotpedia.org/Jessica_Steinmann"
+   },
+   {
+    "text": "Pass a balanced budget and strengthen oversight against fraud, waste and abuse.",
+    "source": "https://ivoterguide.com/candidate/89513/race/32290/election/1471"
+   },
+   {
+    "text": "Eliminate what she calls redundant programs, such as the Department of Education.",
+    "source": "https://ivoterguide.com/candidate/89513/race/32290/election/1471"
+   }
+  ],
+  "themes": [
+   "immigration",
+   "schools"
+  ],
+  "add_sources": [
+   "https://ballotpedia.org/Jessica_Steinmann",
+   "https://ivoterguide.com/candidate/89513/race/32290/election/1471",
+   "https://www.jessicasteinmann.com/"
+  ],
+  "note": "Pass 3: Ballotpedia (campaign-site text dated Nov 20, 2025; no survey) and her iVoterGuide questionnaire read for positions. Campaign site (jessicasteinmann.com, stored copy Dec 21) has no post-election message. One search found no election-night story quoting her. Victory statement: searched, none found."
+ },
+ {
+  "id": "house-tx-30",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Abolish U.S. Immigration and Customs Enforcement.",
+    "source": "https://www.texastribune.org/2026/01/15/frederick-haynes-congress-dallas-pastor-jasmine-crockett-2026/"
+   },
+   {
+    "text": "Use congressional oversight to investigate alleged ethics violations by the Trump administration, including ICE conduct and the president's family business dealings.",
+    "source": "https://www.texastribune.org/2026/01/15/frederick-haynes-congress-dallas-pastor-jasmine-crockett-2026/"
+   },
+   {
+    "text": "Push for quality, affordable health care for all.",
+    "source": "https://www.texastribune.org/2026/01/15/frederick-haynes-congress-dallas-pastor-jasmine-crockett-2026/"
+   }
+  ],
+  "themes": [
+   "immigration",
+   "corruption",
+   "health",
+   "left"
+  ],
+  "add_sources": [
+   "https://www.texastribune.org/2026/01/15/frederick-haynes-congress-dallas-pastor-jasmine-crockett-2026/",
+   "https://en.wikipedia.org/wiki/Frederick_Haynes_III",
+   "https://www.keranews.org/elections-2026/2026-03-04/congress-frederick-haynes-jasmine-crockett-texas-dallas"
+  ],
+  "note": "Pass 3: Positions from the Texas Tribune launch story (Jan 15, 2026); KERA (Mar 4) confirms his kickoff priorities of 'health care for all', 'economic equality' and 'abolishing ICE'. He is endorsed by Justice Democrats (Wikipedia). Victory statement: Wikipedia cites a Hill story on his general-election win (thehill.com/homenews/campaign/6134961-haynes-wins-texas-house-election/), but it failed to load; no post-election quote found."
+ },
+ {
+  "id": "house-wy-al",
+  "searched": true,
+  "add_sources": [
+   "https://www.newsfromthestates.com/node/436556"
+  ],
+  "note": "Pass 3: WyoFile via News From The States (Nov 3, 11:48 p.m. ET, 'Voters send Chuck Gray to represent Wyoming in the US House') read: no direct quote from Gray and no plans for Congress. A second WyoFile story found was about the August primary (his primary-night statement only urged Republicans to 'come together' behind President Trump). One targeted search found no post-election statement. Searched, none found; existing proposals kept."
+ },
+ {
+  "id": "house-al-06",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Sponsored the ZOMBIE Act (H.R. 8467), which would limit improper payments by federal agencies; it passed the House on June 10, 2026.",
+    "source": "https://palmer.house.gov/media-center/press-releases"
+   },
+   {
+    "text": "Sponsored, with Rep. Terri Sewell, H.R. 1628 to award the 761st Tank Battalion a Congressional Gold Medal; it passed the House on December 2, 2026.",
+    "source": "https://palmer.house.gov/media-center/press-releases"
+   },
+   {
+    "text": "Sponsored, with Rep. Paul Tonko, the CHARM Act (H.R. 9617) on recovering critical minerals; it passed the House in September 2026.",
+    "source": "https://palmer.house.gov/media-center/press-releases"
+   }
+  ],
+  "add_sources": [
+   "https://palmer.house.gov/media-center/press-releases"
+  ],
+  "note": "Pass 3: Official press-release list (stored copy Dec 16) read; it shows no re-election statement. His Wikipedia article lists no sponsored bills; congress.gov refused automated access. Victory statement: searched, none found."
+ },
+ {
+  "id": "delegate-as",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Pushed to keep American Samoa Government's expiring ARPA dollars available through the year-end funding bill (Nov 9, 2026).",
+    "source": "https://radewagen.house.gov/media/press-releases"
+   }
+  ],
+  "add_sources": [
+   "https://radewagen.house.gov/media/press-releases"
+  ],
+  "note": "Pass 3: Official press-release list (stored copy Nov 26) read: releases from Nov 6 to Nov 24, 2026 include no re-election statement and name no bills she introduced; it also lists a Nov 24 statement on an urgent Medicare fix for territorial residents (details not read). Victory statement: searched, none found."
+ },
+ {
+  "id": "house-az-09",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Sponsored the VA Hiring Integrity Act (H.R. 10556), which would bar the VA from hiring or keeping people who knowingly committed fraud.",
+    "source": "https://gosar.house.gov/news/"
+   },
+   {
+    "text": "Sponsored the Yuma Defense Readiness Act (H.R. 8686), which would reserve about 22,000 acres of federal land for the Army's Yuma Proving Ground; it cleared the Natural Resources Committee in June 2026.",
+    "source": "https://gosar.house.gov/news/"
+   },
+   {
+    "text": "Reintroduced, with Rep. Eli Crane, H.R. 6374 to place a 10-year moratorium on all immigration into the United States.",
+    "source": "https://gosar.house.gov/news/"
+   }
+  ],
+  "themes": [
+   "immigration"
+  ],
+  "add_sources": [
+   "https://gosar.house.gov/news/"
+  ],
+  "note": "Pass 3: Official news page read; newest item is Oct 29, 2026 and there is no re-election statement. Victory statement: searched, none found."
+ },
+ {
+  "id": "house-ca-09",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced a bill to expand local food-is-medicine partnerships that tackle chronic disease through nutrition (Sept 3, 2026).",
+    "source": "https://harder.house.gov/media/press-releases"
+   },
+   {
+    "text": "Introduced a bill to expand local job training programs and build a national job training strategy modeled on Central Valley programs (Aug 26, 2026).",
+    "source": "https://harder.house.gov/media/press-releases"
+   },
+   {
+    "text": "Introduced a bill to raise penalties for mail theft and add investigators to judicial districts (Aug 21, 2026).",
+    "source": "https://harder.house.gov/media/press-releases"
+   },
+   {
+    "text": "Called for a ban on utilities such as PG&E using ratepayer money for political advocacy (Aug 19, 2026).",
+    "source": "https://harder.house.gov/media/press-releases"
+   }
+  ],
+  "themes": [
+   "health",
+   "cost"
+  ],
+  "add_sources": [
+   "https://harder.house.gov/media/press-releases"
+  ],
+  "note": "Pass 3: Official press-release list (stored copy Dec 3) read; bill names are not given in the list, only descriptions. Its newest item (Nov 10) is about an ICE detention, not the election; no re-election statement. Victory statement: searched, none found."
+ },
+ {
+  "id": "house-ca-16",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Sponsored the Data Center Community Empowerment Act of 2026, aimed at giving communities a say over data center development; his office says it became law in December 2026 as part of the BAAJA permitting package.",
+    "source": "https://liccardo.house.gov/media/press-releases"
+   },
+   {
+    "text": "Introduced, with a bipartisan group, the International AI Safety Act, which would set up U.S.-China coordination on frontier AI safety (Dec 14, 2026).",
+    "source": "https://liccardo.house.gov/media/press-releases"
+   },
+   {
+    "text": "Filed, with Rep. Jason Crow, a discharge petition to force a House vote on the Afghanistan TPS Act of 2026, restoring protected status for more than 9,000 Afghans.",
+    "source": "https://liccardo.house.gov/media/press-releases"
+   }
+  ],
+  "themes": [
+   "tech",
+   "immigration"
+  ],
+  "add_sources": [
+   "https://liccardo.house.gov/media/press-releases"
+  ],
+  "note": "Pass 3: Official press-release list (stored copy Dec 14) read; no re-election statement. It also lists a Dec 4 call to investigate World Liberty Financial's token 'crash'. The list's first name for the Afghan-allies co-lead is 'Crow'; the first name Jason was not on the page and should be checked. Victory statement: searched, none found."
+ },
+ {
+  "id": "house-ca-23",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Sponsored the bipartisan CREATE AI Act (H.R. 2385), on giving researchers access to AI resources; it passed the House on December 15, 2026.",
+    "source": "https://obernolte.house.gov/media/press-releases"
+   },
+   {
+    "text": "Sponsored the bipartisan Chip EQUIP Act, which passed the House on December 15, 2026 (provisions not described in the list).",
+    "source": "https://obernolte.house.gov/media/press-releases"
+   },
+   {
+    "text": "Co-sponsored H.R. 1254, the House version of the Rural Obstetrics Readiness Act, to improve emergency maternal care in rural areas.",
+    "source": "https://obernolte.house.gov/media/press-releases"
+   }
+  ],
+  "themes": [
+   "tech",
+   "health"
+  ],
+  "add_sources": [
+   "https://obernolte.house.gov/media/press-releases"
+  ],
+  "note": "Pass 3: Official press-release list (stored copy Dec 21) read; no re-election statement. Search results also showed releases on a bill responding to a California loophole that paid millions to deceased people, the ReCement Act, and a bill with Rep. Sara Jacobs on preparing workers for AI; those were not all read. Victory statement: searched, none found in a race he won 50.7% to 49.3%."
+ },
+ {
+  "id": "house-ca-30",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Pushes to enact a federal film tax incentive through the bipartisan Motion Picture, Television, and Entertainment Revitalization Act; her office's list does not say whether she is its lead sponsor.",
+    "source": "https://friedman.house.gov/media/press-releases"
+   },
+   {
+    "text": "Called with Rep. Don Beyer for congressional action on aviation safety, ahead of a House-Senate aviation safety deal announced in December 2026.",
+    "source": "https://friedman.house.gov/media/press-releases"
+   }
+  ],
+  "add_sources": [
+   "https://friedman.house.gov/media/press-releases"
+  ],
+  "note": "Pass 3: Official press-release list (stored copy Dec 17) read: releases from Nov 14 to Dec 15, 2026, none a re-election statement. The co-signer's first name (Don Beyer) was not on the page and should be checked. Victory statement: searched, none found."
+ },
+ {
+  "id": "house-ca-37",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Reintroduced, with Rep. Maria Elvira Salazar, the Strengthening the Rule of Law in the Brazilian Amazon Act, aimed at organized crime, drug trafficking and deforestation in the Amazon (Dec 4, 2026).",
+    "source": "https://kamlager-dove.house.gov/media/press-releases"
+   },
+   {
+    "text": "Leads a bipartisan push for $1.5 billion in federal funding for the 2028 Los Angeles Olympics (Dec 4, 2026).",
+    "source": "https://kamlager-dove.house.gov/media/press-releases"
+   },
+   {
+    "text": "Led 82 Democrats in pressing for winter humanitarian aid for Gaza (Dec 17, 2026).",
+    "source": "https://kamlager-dove.house.gov/media/press-releases"
+   }
+  ],
+  "add_sources": [
+   "https://kamlager-dove.house.gov/media/press-releases"
+  ],
+  "note": "Pass 3: Official press-release list (stored copy Dec 21) read; no re-election statement. After the election she was elected Congressional Black Caucus secretary (Dec 2) and co-chair of House Democrats' Policy and Communications Committee (Nov 19), per her office. Victory statement: searched, none found."
+ },
+ {
+  "id": "house-ca-44",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the bipartisan CARE for Blood Cancer Act to improve awareness, research and access to treatment for blood cancers (Oct 23, 2026).",
+    "source": "https://barragan.house.gov/"
+   },
+   {
+    "text": "Reintroduced the National Patient Safety Board Act, aimed at preventing medical errors (Oct 20, 2026).",
+    "source": "https://barragan.house.gov/"
+   }
+  ],
+  "themes": [
+   "health"
+  ],
+  "add_sources": [
+   "https://barragan.house.gov/"
+  ],
+  "note": "Pass 3: Official home page (stored copy Dec 1) read; its press-release page refused the fetch. Bill details are from release titles only. No re-election statement shown. Victory statement: searched, none found."
+ },
+ {
+  "id": "house-ca-51",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "With Reps. Celeste Maloy and Don Beyer, released discussion-draft text of the SAFE AI Act, which would set federal safety requirements for frontier AI, including safety frameworks, incident reporting and lab transparency (Dec 2, 2026).",
+    "source": "https://sarajacobs.house.gov/news/press-releases"
+   },
+   {
+    "text": "Introduced the AI Tax and Work Protection Act, which would tax large AI companies to fund a Work Protection Administration creating jobs to offset AI-driven layoffs (Aug 2026).",
+    "source": "https://sarajacobs.house.gov/news/press-releases"
+   },
+   {
+    "text": "Reintroduced with Sen. Chris Van Hollen the Upholding Human Rights Abroad Act, which would bar U.S. support for units or people who committed gross human rights violations and close Leahy Law loopholes (Dec 18, 2026).",
+    "source": "https://sarajacobs.house.gov/news/press-releases"
+   },
+   {
+    "text": "Introduced with Rep. Jay Obernolte the Economy of the Future Commission Act of 2026, creating a bipartisan commission to recommend policy on how AI is changing the economy.",
+    "source": "https://obernolte.house.gov/media/press-releases/rep-obernolte-rep-jacobs-introduce-bipartisan-bill-prepare-american-workers-ai"
+   }
+  ],
+  "themes": [
+   "tech"
+  ],
+  "add_sources": [
+   "https://sarajacobs.house.gov/news/press-releases",
+   "https://obernolte.house.gov/media/press-releases/rep-obernolte-rep-jacobs-introduce-bipartisan-bill-prepare-american-workers-ai"
+  ],
+  "note": "Pass 3: Official press-release list (stored copy Dec 21, page 1 of 27) read; no re-election statement. Other items there: a bill to stop a data center at NAVWAR without local approval, the Stop the Settlements Act, Pentagon press-access and Pentagon AI-weakness bills, and the ATOMIC Act on AI nuclear risks. Victory statement: searched, none found."
+ },
+ {
+  "id": "house-ct-04",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Sponsored the TRAPS Act, which would set up a task force to recognize and stop payment scams; the Financial Services Committee advanced it 49-0 in September 2026.",
+    "source": "https://himes.house.gov/press-releases"
+   },
+   {
+    "text": "Introduced, with Reps. Josh Gottheimer and Chris Pappas, the Multi-State Worker Tax Fairness Act to prevent double taxation of remote workers (Aug 24, 2026).",
+    "source": "https://himes.house.gov/press-releases"
+   },
+   {
+    "text": "Led Financial Services Democrats in introducing a bill to bar social media companies from selling advance access to government information (Aug 20, 2026).",
+    "source": "https://himes.house.gov/press-releases"
+   }
+  ],
+  "add_sources": [
+   "https://himes.house.gov/press-releases"
+  ],
+  "note": "Pass 3: Official press-release list read; no re-election statement (releases include Nov 5 and Nov 18 statements on other subjects). Existing election-night quote kept. The first name of co-sponsor Pappas (Chris) was not on the page."
+ },
+ {
+  "id": "house-fl-05",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Sponsored the Officer Leslie Coffelt U.S. Secret Service Police Act of 2026, renaming the Secret Service Uniformed Division the U.S. Secret Service Police; the House passed it by voice vote in December 2026.",
+    "source": "https://rutherford.house.gov/media/press-releases"
+   },
+   {
+    "text": "Introduced, with Rep. Henry Cuellar, the FAST Act, which would give federal law enforcement officers free TSA PreCheck (May 21, 2026).",
+    "source": "https://rutherford.house.gov/media/press-releases"
+   }
+  ],
+  "add_sources": [
+   "https://rutherford.house.gov/media/press-releases"
+  ],
+  "note": "Pass 3: Official press-release list (stored copy Dec 19) read; no re-election statement. Cuellar's first name was not on the page. Victory statement: searched, none found."
+ }
+]

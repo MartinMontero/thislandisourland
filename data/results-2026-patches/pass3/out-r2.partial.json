@@ -1,0 +1,829 @@
+[
+ {
+  "id": "house-al-04",
+  "searched": true,
+  "speech": {
+   "kind": "written statement",
+   "url": "https://www.alreporter.com/2026/11/04/incumbent-representatives-command-victories-in-u-s-house-races",
+   "date": "2026-11-04",
+   "quote": "It's truly the honor of my life!",
+   "quote_source": "https://www.alreporter.com/2026/11/04/incumbent-representatives-command-victories-in-u-s-house-races"
+  },
+  "add_sources": [
+   "https://www.alreporter.com/2026/11/04/incumbent-representatives-command-victories-in-u-s-house-races",
+   "https://aderholt.house.gov/media-center/press-releases"
+  ],
+  "note": "Alabama Political Reporter (Nov 4, 2026) quotes his thank-you message to the Fourth District; it names no pledges. His House press releases page (read now) shows only a Nov 12, 2026 resolution recognizing National Adoption Month as something he introduced, which is commemorative and not recorded as a proposal. congress.gov could not be read (robots). No specific proposals found."
+ },
+ {
+  "id": "house-ar-03",
+  "searched": true,
+  "speech": {
+   "kind": "written statement",
+   "url": "https://talkbusiness.net/2026/11/hill-holds-narrow-lead-over-jones-other-arkansas-congressional-incumbents-win-reelection/",
+   "date": "2026-11-03",
+   "quote": "Representing the people of the 3rd District of Arkansas in Congress is the greatest honor",
+   "quote_source": "https://talkbusiness.net/2026/11/hill-holds-narrow-lead-over-jones-other-arkansas-congressional-incumbents-win-reelection/"
+  },
+  "proposals": [
+   {
+    "text": "Cosponsored a bill to ban Chinese-made vehicles from American roads, which passed the House in December 2026.",
+    "source": "https://womack.house.gov/news/documentquery.aspx?DocumentTypeID=2067"
+   },
+   {
+    "text": "Cosponsored a bill to improve Medicare transparency and accountability for seniors, which passed the House in December 2026.",
+    "source": "https://womack.house.gov/news/documentquery.aspx?DocumentTypeID=2067"
+   }
+  ],
+  "add_sources": [
+   "https://talkbusiness.net/2026/11/hill-holds-narrow-lead-over-jones-other-arkansas-congressional-incumbents-win-reelection/",
+   "https://katv.com/news/local/steve-womack-wins-arkansas-3rd-congressional-district-race",
+   "https://womack.house.gov/news/documentquery.aspx?DocumentTypeID=2067"
+  ],
+  "note": "Talk Business & Politics (Nov 4, 2026) quotes his election-night statement; he said he would keep working on federal investments, constituent services and economic policy (paraphrase). KATV's race story has no quote. His House press releases (first page, read now) list no bills he sponsored, only two he cosponsored; those are recorded as cosponsorships, not his own bills."
+ },
+ {
+  "id": "house-az-07",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://www.abc15.com/news/community-inspired-journalism/south-tucson/rep-adelita-grijalva-wins-reelection-to-arizonas-7th-congressional-district",
+   "date": "2026-11-04",
+   "quote": "Democrats are not only competitive, but are winning,",
+   "quote_source": "https://www.abc15.com/news/community-inspired-journalism/south-tucson/rep-adelita-grijalva-wins-reelection-to-arizonas-7th-congressional-district"
+  },
+  "proposals": [
+   {
+    "text": "Named restoring SNAP food assistance and Medicaid for Arizona residents who lost them as a top priority for the new term.",
+    "source": "https://www.abc15.com/news/community-inspired-journalism/south-tucson/rep-adelita-grijalva-wins-reelection-to-arizonas-7th-congressional-district"
+   },
+   {
+    "text": "Introduced America's College Promise Act with Rep. Bobby Scott, which would expand access to tuition-free community college.",
+    "source": "https://grijalva.house.gov/media/press-releases/rep-grijalva-introduces-america-s-college-promise-act-to-expand-access-to-tuition-free-community-college"
+   },
+   {
+    "text": "Introduced the Direct CARE Opportunity Act with Reps. Scott and Lee, which would help meet demand for direct care workers and improve their working conditions.",
+    "source": "https://grijalva.house.gov/media/press-releases/grijalva-scott-lee-introduce-bill-to-invest-in-direct-care-workers"
+   }
+  ],
+  "themes": [
+   "cost",
+   "health"
+  ],
+  "add_sources": [
+   "https://www.abc15.com/news/community-inspired-journalism/south-tucson/rep-adelita-grijalva-wins-reelection-to-arizonas-7th-congressional-district",
+   "https://grijalva.house.gov/taxonomy/term/4"
+  ],
+  "note": "KGUN 9/ABC15 (Nov 4, 2026) quotes her election-night remarks on SNAP and Medicaid cuts and Democratic gains. Bills taken from her House press releases (first page, Sept 29 to Oct 22, 2026). Bill details are from release titles and summaries only; the full release texts were not opened."
+ },
+ {
+  "id": "house-ca-07",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the Water Cyber Shield Act, which would require drinking water and wastewater utilities to strengthen cybersecurity and give them tools and funding to do it.",
+    "source": "https://matsui.house.gov/media/press-releases/matsui-costa-walkinshaw-introduce-bill-protect-drinking-water-wastewater"
+   },
+   {
+    "text": "Introduced the bipartisan ON-DEMAND Act, which would support wider use of virtual power plants to help lower electric bills.",
+    "source": "https://matsui.house.gov/media/press-releases/matsui-castor-obernolte-introduce-bipartisan-bill-lower-electric-bills-and"
+   },
+   {
+    "text": "Introduced the PROTECT 340B Act, which would stop pharmacy benefit managers and insurers from exploiting the 340B drug discount program at the expense of patients and safety-net providers.",
+    "source": "https://matsui.house.gov/media/press-releases/matsui-introduces-bipartisan-legislation-protect-patient-access-affordable"
+   }
+  ],
+  "themes": [
+   "cost",
+   "health"
+  ],
+  "add_sources": [
+   "https://matsui.house.gov/media/press-releases",
+   "https://news.ballotpedia.org/2026/11/11/incumbent-doris-matsui-d-defeated-mai-vang-d-in-the-general-election-for-californias-7th-congressional-district/"
+  ],
+  "note": "No post-result statement found: one combined California web search, her House press releases (Oct 15 to Dec 4, 2026, no election statement) and Ballotpedia News's Nov 11 race note (quotes only pre-election campaign-site copy) were read. Proposals are from her House press releases, Oct to Dec 2026."
+ },
+ {
+  "id": "house-ca-14",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://www.kqed.org/news/12106988/wahab-well-ahead-of-hernandez-in-east-bay-congressional-race",
+   "date": "2026-11-03",
+   "quote": "We need to get things done for the American people.",
+   "quote_source": "https://www.kqed.org/news/12106988/wahab-well-ahead-of-hernandez-in-east-bay-congressional-race"
+  },
+  "themes": [
+   "corruption",
+   "cost"
+  ],
+  "add_sources": [
+   "https://www.kqed.org/news/12106988/wahab-well-ahead-of-hernandez-in-east-bay-congressional-race",
+   "https://www.ktvu.com/news/incumbent-aisha-wahab-wins-californias-district-14-defeating-melissa-hernandez"
+  ],
+  "note": "KQED (Nov 3, updated Nov 4, 2026) quotes her election-night interview: she named combating corruption, the cost of living and care for aging seniors as priorities and said she looked forward to introducing bills of her own, but named none. KTVU (Nov 6) describes her platform only in general terms. Her House site (read now) shows only two Sept 2, 2026 swearing-in releases and no bills. No specific proposals found."
+ },
+ {
+  "id": "house-ca-20",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the BRIDGE AI Act (H.R. 11055) with Rep. Gottheimer, which would let CISA work with private-sector AI professionals to protect critical infrastructure.",
+    "source": "https://fong.house.gov/media/press-releases/fong-gottheimer-introduce-bipartisan-bill-strengthen-us-cybersecurity"
+   },
+   {
+    "text": "Introduced the PHD Talent Act of 2026, which would create faster routes from a bachelor's degree to a Ph.D. in critical and emerging technology fields.",
+    "source": "https://fong.house.gov/media/press-releases/fong-introduces-bill-strengthen-workforce-pipelines-american-scientists-and"
+   },
+   {
+    "text": "Led the Clergy Act (H.R. 227) supporting faith leaders, which was signed into law in October 2026.",
+    "source": "https://fong.house.gov/media/press-releases/fongs-clergy-act-support-faith-leaders-signed-law"
+   }
+  ],
+  "themes": [
+   "tech"
+  ],
+  "add_sources": [
+   "https://fong.house.gov/media/press-releases"
+  ],
+  "note": "No victory statement found: his House press releases (Oct 20 to Dec 1, 2026) carry none, and one combined California search turned up nothing for him. Proposals are from those releases."
+ },
+ {
+  "id": "house-ca-28",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the Patients Before Algorithms Act with Reps. Menendez and Landsman, which would bar private insurers from using automated AI systems to deny care that doctors prescribe.",
+    "source": "https://chu.house.gov/media-center/press-releases/reps-chu-menendez-landsman-introduce-legislation-require-human-review"
+   },
+   {
+    "text": "Reintroduced the Promoting a Strong Child Welfare Workforce Act, which would raise federal funding to states for recruiting and keeping child welfare caseworkers.",
+    "source": "https://chu.house.gov/media-center/press-releases/rep-chu-reintroduces-legislation-strengthen-child-welfare-workforce"
+   },
+   {
+    "text": "Co-led H.R. 7463 with Rep. Nathaniel Moran to raise foster youth college vouchers to $12,000, folded into a package that passed the Senate in December 2026.",
+    "source": "https://chu.house.gov/media-center/press-releases/rep-chu-celebrates-senate-passage-fostering-future-act-including-her"
+   },
+   {
+    "text": "Reintroduced the PROGRESS Act with Sen. Wyden, which would expand access to capital for small businesses owned by women and people of color.",
+    "source": "https://chu.house.gov/media-center/press-releases/rep-chu-sen-wyden-reintroduce-progress-act-increase-capital-women-and"
+   }
+  ],
+  "themes": [
+   "health",
+   "tech"
+  ],
+  "add_sources": [
+   "https://chu.house.gov/media-center/press-releases"
+  ],
+  "note": "No victory statement found: her House press releases (Nov 19 to Dec 15, 2026) carry none, and one combined California search turned up nothing for her. Proposals are from those releases."
+ },
+ {
+  "id": "house-ca-35",
+  "searched": true,
+  "speech": {
+   "kind": "written statement",
+   "url": "https://torres.house.gov/media-center/press-releases",
+   "date": "2026-11-03",
+   "quote": "I am deeply grateful to the people of the Inland Empire",
+   "quote_source": "https://torres.house.gov/media-center/press-releases"
+  },
+  "proposals": [
+   {
+    "text": "Introduced the Child Citizen Protection Act, which would let immigration judges allow a parent to stay when deportation would clearly harm a U.S.-citizen child.",
+    "source": "https://torres.house.gov/media-center/press-releases/rep-norma-torres-introduces-bill-to-give-us-citizen-children-a-voice-when-a-parent-faces-deportation"
+   },
+   {
+    "text": "Introduced the Streamlining Affordable Housing Act, which would give states grants to merge housing finance programs into one-stop shops with a single application.",
+    "source": "https://torres.house.gov/media-center/press-releases/congresswoman-torres-introduces-the-streamlining-affordable-housing-act-to-lower-costs-and-build-homes-faster"
+   },
+   {
+    "text": "Introduced the Student Civic Participation Act with Rep. Garamendi and Sen. Padilla, which would let Federal Work-Study funds pay students for nonpartisan voter registration and election work.",
+    "source": "https://torres.house.gov/media-center/press-releases/torresgaramendi-padilla-introduce-bill-allowing-work-study-students-support-nonpartisan-election-activities"
+   },
+   {
+    "text": "Introduced the Improving Access to WIC Act, which would make it easier to enroll in and stay on the WIC nutrition program.",
+    "source": "https://torres.house.gov/media-center/press-releases/rep-torres-introduces-the-improving-access-to-wic-act-to-ease-access-to-nutrition-support-for-moms-and-children"
+   }
+  ],
+  "themes": [
+   "immigration",
+   "cost",
+   "process"
+  ],
+  "add_sources": [
+   "https://torres.house.gov/media-center/press-releases"
+  ],
+  "note": "Her House press releases list a Nov 3, 2026 release titled 'Representative Norma Torres Wins Reelection to 120th Congress'; the quote was read from the listing page's excerpt, as the release's own URL was not shown. Proposals are from releases dated Oct 8 to Dec 15, 2026."
+ },
+ {
+  "id": "house-ca-42",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Co-led the Common Cents Act with Rep. Lisa McClain to end production of the penny; it became law in November 2026.",
+    "source": "https://robertgarcia.house.gov/media/press-releases/congressman-robert-garcia-and-congresswoman-lisa-mcclains-common-cents-act-end"
+   },
+   {
+    "text": "Introduced the Piers Reinvestment Act to upgrade aging piers and invest in coastal communities; it passed committee in May 2026 as part of the BUILD America 250 bill.",
+    "source": "https://robertgarcia.house.gov/media/press-releases/congressman-robert-garcias-piers-reinvestment-act-passes-through-committee"
+   }
+  ],
+  "add_sources": [
+   "https://robertgarcia.house.gov/media/press-releases"
+  ],
+  "note": "No victory statement found: his House press releases (Dec 2025 to Nov 20, 2026) carry none; a Nov 5, 2026 release announces his run for chair of the House Oversight Committee (body not read). One combined California search turned up nothing for him."
+ },
+ {
+  "id": "house-ca-49",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Reintroduced a bill that would require the Nuclear Regulatory Commission to set a 100-year minimum safety standard, up from 40, for new spent nuclear fuel storage canisters.",
+    "source": "https://levin.house.gov/media/press-releases/rep-levin-reintroduces-bill-to-improve-safe-storage-of-spent-nuclear-fuel"
+   },
+   {
+    "text": "Introduced legislation with Rep. Jason Crow to add oversight and conflict-of-interest safeguards to the presidential pardon process.",
+    "source": "https://levin.house.gov/media/press-releases/reps-levin-and-crow-introduce-new-legislation-to-crack-down-on-presidential-abuse-of-the-pardon-power"
+   }
+  ],
+  "themes": [
+   "corruption"
+  ],
+  "add_sources": [
+   "https://levin.house.gov/media/press-releases",
+   "https://www.mikelevin.org/2026/12/03/rep-mike-levin-named-chief-deputy-whip-for-120th-congress/"
+  ],
+  "note": "No victory statement found: a targeted search found only 2024 stories; his campaign site (mikelevin.org) shows only a Dec 3, 2026 post on being named Chief Deputy Whip for the 120th Congress; his House releases (Jul 30 to Dec 16, 2026) carry none. A Dec 9 House release on stock trading bills says voters 'made clear' in November what they expect, which is not a victory statement. Proposals are from his House releases."
+ },
+ {
+  "id": "house-co-07",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Reintroduced a bipartisan bill to bring faster internet to Colorado's mountain towns.",
+    "source": "https://pettersen.house.gov/news/documentsingle.aspx?DocumentID=2037"
+   },
+   {
+    "text": "Introduced a bill to give local lenders tools to protect customers from scams and cyberattacks.",
+    "source": "https://pettersen.house.gov/news/documentsingle.aspx?DocumentID=2030"
+   }
+  ],
+  "themes": [
+   "tech"
+  ],
+  "add_sources": [
+   "https://pettersen.house.gov/"
+  ],
+  "note": "No victory statement found: one targeted search returned only 2024 stories (Denver7's piece is from 2024 and has no Pettersen quote); her House home page (read now) shows no election statement. Proposals are from House release titles dated Dec 9 and Dec 16, 2026 (the page shows no year, retrieved Dec 16, 2026); no bill numbers or details given. Her press releases listing page failed to load."
+ },
+ {
+  "id": "house-fl-03",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://flvoicenews.com/?p=147166",
+   "date": "2026-11-03",
+   "quote": "Americans everywhere are frustrated, and they have every right to be.",
+   "quote_source": "https://flvoicenews.com/?p=147166"
+  },
+  "proposals": [
+   {
+    "text": "Introduced, with Reps. Luna, Burchett and Fitzpatrick, a bill to bar stock trading by members of Congress, the President, the Vice President, federal judges and senior officials.",
+    "source": "https://cammack.house.gov/media/press-releases/cammack-luna-burchett-fitzpatrick-introduce-historic-stock-ban-legislation"
+   },
+   {
+    "text": "Sponsored the Registration Review of Glyphosate Act of 2026 (H.R. 11333), which would require the EPA to finish its glyphosate review by Dec 31, 2027; the House passed it in December 2026.",
+    "source": "https://cammack.house.gov/media/press-releases/house-passes-cammacks-bill-set-firm-deadline-epas-glyphosate-review"
+   },
+   {
+    "text": "Led the Charlotte Woodward Organ Transplant Discrimination Prevention Act, which Congress passed in December 2026 inside a funding bill.",
+    "source": "https://cammack.house.gov/media/press-releases/congress-passes-representative-cammacks-charlotte-woodward-act-major-win"
+   }
+  ],
+  "themes": [
+   "corruption",
+   "health"
+  ],
+  "add_sources": [
+   "https://flvoicenews.com/?p=147166",
+   "https://cammack.house.gov/media/press-releases"
+  ],
+  "note": "Florida Voice (Nov 3, 2026) quotes her victory remarks; she said she would keep working for district residents (no bill named). Proposals are from her House releases, Nov 19 to Dec 15, 2026."
+ },
+ {
+  "id": "house-fl-10",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the Home By 30 Act with Sen. Adam Schiff, which would give young buyers down payment help and fund affordable housing construction.",
+    "source": "https://frost.house.gov/media/press-releases/frost-schiff-introduce-home-by-30-act-to-help-young-americans-achieve-homeownership"
+   },
+   {
+    "text": "Co-led the Post-Disaster Protection Act (H.R. 8409), which would extend the deadline to appeal a FEMA aid denial from 60 to 90 days; the House passed it in December 2026.",
+    "source": "https://frost.house.gov/media/press-releases/breaking-frost-bill-to-protect-disaster-survivors-passes-us-house"
+   },
+   {
+    "text": "Introduced the No Kids as Bait Act, which would bar ICE from taking children into custody to arrest their parents or caregivers.",
+    "source": "https://frost.house.gov/media/press-releases/congressman-maxwell-frost-introduces-no-kids-as-bait-act-to-stop-ice-from-using-children-to-target-their-families"
+   },
+   {
+    "text": "Introduced the Right to Record Act with Sen. Richard Blumenthal, which would let people sue federal officials who violate their rights while they lawfully record them.",
+    "source": "https://frost.house.gov/media/press-releases/congressman-maxwell-frost-and-senator-richard-blumenthal-introduce-the-right-to-record-act"
+   }
+  ],
+  "themes": [
+   "cost",
+   "immigration"
+  ],
+  "add_sources": [
+   "https://frost.house.gov/media/press-releases"
+  ],
+  "note": "No victory statement found: his House releases (May 11 to Dec 10, 2026) carry none, and a combined Florida search found nothing for him (WLRN's South Florida roundup does not cover his district). Proposals are from his House releases."
+ },
+ {
+  "id": "house-fl-18",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the Establishing Gold Standard Science Act, which would tighten conflict-of-interest and disclosure rules for the EPA's Science Advisory Board and bar registered lobbyists from serving on it.",
+    "source": "https://franklin.house.gov/news/documentsingle.aspx?DocumentID=1936"
+   }
+  ],
+  "add_sources": [
+   "https://franklin.house.gov/",
+   "https://franklin.house.gov/news/documentsingle.aspx?DocumentID=1936"
+  ],
+  "note": "No victory statement found: his House home page (latest releases Sept to Dec 2026) carries none and a combined Florida search found nothing for him. His House site lists a Dec 10, 2026 release naming him chair of the Republican Study Committee's National Security Task Force for the 120th Congress (title only). Only one bill he introduced was found on the first page of releases."
+ },
+ {
+  "id": "house-fl-27",
+  "searched": true,
+  "speech": {
+   "kind": "written statement",
+   "url": "https://www.wlrn.org/light/government-politics/2026-11-10/associated-press-republican-rep-maria-elvira-salazar-wins-fl-27-congressional-race",
+   "date": "2026-11-10",
+   "quote": "This victory sends a message beyond Miami: We prevailed because we LISTENED,",
+   "quote_source": "https://www.wlrn.org/light/government-politics/2026-11-10/associated-press-republican-rep-maria-elvira-salazar-wins-fl-27-congressional-race"
+  },
+  "proposals": [
+   {
+    "text": "Promotes her Dignity Act (H.R. 4393) to overhaul the immigration system; her office reported 56 House supporters in November 2026, and WLRN says the latest version is stalled in the House.",
+    "source": "https://salazar.house.gov/media/press-releases/dignity-act-surpasses-50-co-sponsors-expanding-bipartisan-support-congress"
+   },
+   {
+    "text": "Co-led the Pray Safe Act (H.R. 5645) with Rep. Grace Meng to strengthen security for houses of worship and nonprofits; the House passed it in December 2026.",
+    "source": "https://salazar.house.gov/media/press-releases/house-passes-salazar-and-mengs-bipartisan-pray-safe-act-protect-houses-worship"
+   },
+   {
+    "text": "Introduced the Tropical Forest and Coral Reef Conservation Reauthorization Act of 2026 (H.R. 10505) with Reps. Bera and Gimenez to renew a U.S. program protecting tropical forests and reefs.",
+    "source": "https://salazar.house.gov/media/press-releases/salazar-bera-gimenez-introduce-bipartisan-bill-protect-tropical-forests-and"
+   }
+  ],
+  "themes": [
+   "immigration",
+   "cost"
+  ],
+  "add_sources": [
+   "https://www.wlrn.org/light/government-politics/2026-11-10/associated-press-republican-rep-maria-elvira-salazar-wins-fl-27-congressional-race",
+   "https://salazar.house.gov/media/press-releases"
+  ],
+  "note": "WLRN (Nov 10, 2026) reports AP called the race for her at 5:47 p.m. that day after a mandatory recount; she led by 1,116 votes after Election Night. Quote is from her post on X as quoted by WLRN. She also said families told her they want secure borders, safe communities and relief from rising costs."
+ },
+ {
+  "id": "house-ga-06",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Sponsored a bipartisan bill to combat human trafficking that the House passed in March 2026.",
+    "source": "https://mcbath.house.gov/press-releases"
+   }
+  ],
+  "add_sources": [
+   "https://www.atlantanewsfirst.com/2026/11/04/gun-control-advocate-lucy-mcbath-keeps-metro-atlanta-congressional-seat/",
+   "https://mcbath.house.gov/press-releases"
+  ],
+  "note": "No victory statement found: Atlanta News First's Nov 3, 2026 race story has no McBath quote; WSB-TV's similar story is from 2024. Her House press releases page served only Feb to Mar 2026 items: a House-passed bipartisan anti-trafficking bill (no name or details) and a Feb 12 gun safety legislation announcement (no details), so only the first is recorded and both need checking."
+ },
+ {
+  "id": "house-hi-01",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://www.staradvertiser.com/2026/11/04/hawaii-news/u-s-reps-ed-case-and-jill-tokuda-easily-win-reelection/",
+   "date": "2026-11-03",
+   "quote": "The president requested a referendum on the president's performance,",
+   "quote_source": "https://www.staradvertiser.com/2026/11/04/hawaii-news/u-s-reps-ed-case-and-jill-tokuda-easily-win-reelection/"
+  },
+  "proposals": [
+   {
+    "text": "Introduced, with Rep. Moylan of Guam, the bipartisan National Wildlife Refuge System Invasive Species Strike Team Act; his House site reports the House approved his invasive-species bill.",
+    "source": "https://case.house.gov/news/documentsingle.aspx?DocumentID=4977"
+   }
+  ],
+  "themes": [
+   "cost",
+   "corruption",
+   "health"
+  ],
+  "add_sources": [
+   "https://www.staradvertiser.com/2026/11/04/hawaii-news/u-s-reps-ed-case-and-jill-tokuda-easily-win-reelection/",
+   "https://www.civilbeat.org/2026/11/case-tokuda-win-easily-as-democrats-take-house-senate/",
+   "https://case.house.gov/"
+  ],
+  "note": "Star-Advertiser (Nov 4, 2026) quotes his election-night remarks: he said the election was run on the cost of living and named a check on the president, corruption, Social Security, Medicare and health care as priorities, with no named bills. Civil Beat (Nov 3) says he calls bringing federal money home a top priority and expected congressional inquiries into the administration; its quote from him was given before the result, so it is not used. His House press releases page failed to load; the home page showed one bill."
+ },
+ {
+  "id": "house-il-05",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://www.newstribune.com/news/2026/nov/10/illinois-congressional-democrats-vow-to-balance/",
+   "date": "2026-11-10",
+   "quote": "Nobody gets what they want right away,",
+   "quote_source": "https://www.newstribune.com/news/2026/nov/10/illinois-congressional-democrats-vow-to-balance/"
+  },
+  "proposals": [
+   {
+    "text": "Led the bill reauthorizing the 2021 ACT for ALS research programs, which was signed into law on Nov 3, 2026.",
+    "source": "https://quigley.house.gov/media-center/press-releases/quigleys-bill-reauthorizing-als-research-funding-signed-law"
+   },
+   {
+    "text": "Introduced the COUNT Act with Rep. Olszewski, which would update federal higher-education data so community colleges' results are measured and funded properly.",
+    "source": "https://quigley.house.gov/media-center/press-releases/quigley-olszewski-introduce-count-act-better-measure-community-college"
+   },
+   {
+    "text": "Introduced a bipartisan bill with Rep. Costa to strengthen U.S. defense innovation through partnership with Ukraine.",
+    "source": "https://quigley.house.gov/media-center/press-releases/quigley-costa-introduce-bipartisan-bill-strengthen-us-defense"
+   }
+  ],
+  "themes": [
+   "health"
+  ],
+  "add_sources": [
+   "https://www.newstribune.com/news/2026/nov/10/illinois-congressional-democrats-vow-to-balance/",
+   "https://quigley.house.gov/media-center/press-releases"
+  ],
+  "note": "News Tribune (Nov 10, 2026; Capitol News Illinois-style roundup of Illinois Democrats) quotes him after winning a 10th term; he said he aims to help Reps. Budzinski and Jackson win Appropriations and Ways and Means seats. Proposals are from his House releases (Sept 16 to Nov 24, 2026); the Ukraine bill is described from its title only."
+ },
+ {
+  "id": "house-il-14",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the DHS Funding Accountability Act, which would repeal $200 billion in ICE and CBP funding from the 2025 budget law.",
+    "source": "https://underwood.house.gov/media/press-releases/underwood-introduces-legislation-rescind-billions-ice-and-cbp-funding"
+   },
+   {
+    "text": "Introduced the bipartisan Educating Future Nurses Act with Reps. Kiggans and Bonamici, which would expand clinical training for advanced practice registered nurses.",
+    "source": "https://underwood.house.gov/media/press-releases/underwood-introduces-bipartisan-legislation-train-more-nurses"
+   },
+   {
+    "text": "Introduced a bill with Rep. Mike Levin to extend lethal-means safety training to all VA staff who work with veterans, plus community care providers and family caregivers, to prevent veteran suicides.",
+    "source": "https://underwood.house.gov/media/press-releases/underwood-introduces-legislation-prevent-veteran-suicides"
+   }
+  ],
+  "themes": [
+   "immigration",
+   "health"
+  ],
+  "add_sources": [
+   "https://underwood.house.gov/media/press-releases",
+   "https://www.newstribune.com/news/2026/nov/10/illinois-congressional-democrats-vow-to-balance/"
+  ],
+  "note": "No victory statement found: one Illinois search; the Nov 10 News Tribune roundup of Illinois Democrats does not mention her; her House releases (Aug 27 to Dec 10, 2026) have none. A Nov 18, 2026 House release says she was elected Vice Chair of the House Democratic Caucus for the 120th Congress. Proposals are from her House releases."
+ },
+ {
+  "id": "house-in-03",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced legislation that would bar the federal government from building a vehicle 'fingerprinting' database from Flock license-plate camera data.",
+    "source": "https://stutzman.house.gov/media/press-releases/rep-stutzman-introduces-legislation-prohibiting-federal-governments-creation"
+   },
+   {
+    "text": "Introduced the No Leniency for Fentanyl Dealers Act, the House companion to Sen. John Kennedy's Fairness in Fentanyl Sentencing Act.",
+    "source": "https://stutzman.house.gov/media/press-releases/rep-stutzman-introduces-no-leniency-fentanyl-dealers-act"
+   }
+  ],
+  "themes": [
+   "tech"
+  ],
+  "add_sources": [
+   "https://indianacapitalchronicle.com/2026/11/04/indiana-democrats-gained-congressional-seat-gop-incumbents-lead-elsewhere/",
+   "https://stutzman.house.gov/media/press-releases"
+  ],
+  "note": "No victory statement found: Indiana Capital Chronicle's Nov 4, 2026 roundup quotes no post-result words from him and only paraphrases his platform (cutting federal spending, border security, gun rights, less federal role in education, another try at redrawing Indiana's map). His House releases (June 3 to Dec 14, 2026) carry no election statement. The Flock bill is described from its title only."
+ },
+ {
+  "id": "house-ks-01",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the Modern Skies Act, which would invest in updating air traffic control, rebuilding aging aviation infrastructure and improving airports.",
+    "source": "https://mann.house.gov/media/press-releases/rep-mann-introduces-modern-skies-act-update-americas-aviation-system"
+   }
+  ],
+  "add_sources": [
+   "https://www.newsfromthestates.com/node/436371",
+   "https://mann.house.gov/media/press-releases"
+  ],
+  "note": "No victory statement found: Kansas Reflector (via News From The States, Nov 3, 2026) quotes the other three Kansas winners but has only a pre-election rally quote from Mann; one targeted search found mostly 2024 items. His House releases (May 20 to Dec 8, 2026) show one bill he introduced and none on the election."
+ },
+ {
+  "id": "house-ky-03",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://www.newsfromthestates.com/article/incumbents-rogers-mcgarvey-cruise-easy-victories-congressional-races",
+   "date": "2026-11-03",
+   "quote": "This is about decency over division. This is about compassion over cruelty.",
+   "quote_source": "https://www.newsfromthestates.com/article/incumbents-rogers-mcgarvey-cruise-easy-victories-congressional-races"
+  },
+  "proposals": [
+   {
+    "text": "Co-led the Stand By NICU Babies and Families Act with Rep. Pettersen, which would give parents of NICU newborns up to 12 more weeks of FMLA leave.",
+    "source": "https://mcgarvey.house.gov/media/press-releases/reps-mcgarvey-and-pettersen-introduce-bill-to-extend-fmla-for-nicu-parents"
+   },
+   {
+    "text": "Introduced the INNOVATE Act with Rep. Luttrell, which would strengthen the VA's innovation offices and cut red tape that delays new treatments for veterans.",
+    "source": "https://mcgarvey.house.gov/media/press-releases/mcgarvey-luttrell-introduce-bill-to-speed-up-healthcare-innovation-for-veterans"
+   },
+   {
+    "text": "Introduced the Child Safety and Well-Being Act, which would create an independent commission to speak for children in federal policymaking.",
+    "source": "https://mcgarvey.house.gov/media/press-releases/congressman-mcgarvey-introduces-legislation-to-protect-the-well-being-of-children-in-federal-policymaking-for-national-childrens-week"
+   }
+  ],
+  "themes": [
+   "corruption",
+   "cost",
+   "health"
+  ],
+  "add_sources": [
+   "https://www.newsfromthestates.com/article/incumbents-rogers-mcgarvey-cruise-easy-victories-congressional-races",
+   "https://mcgarvey.house.gov/media/press-releases"
+  ],
+  "note": "Kentucky Lantern (via News From The States) quotes his election-night remarks on corruption and Kentucky fuel prices (gas over $4, diesel over $6.50) and the war with Iran; he named no bills. Proposals are from his House releases (June 11 to Dec 3, 2026)."
+ },
+ {
+  "id": "house-ma-01",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://www.wamc.org/news/2026-11-05/fresh-off-re-election-win-mass-congressman-neal-weighs-in-on-early-priorities-for-upcoming-term",
+   "date": "2026-11-05",
+   "quote": "The breadth of this victory was most extraordinary",
+   "quote_source": "https://www.wamc.org/news/2026-11-05/fresh-off-re-election-win-mass-congressman-neal-weighs-in-on-early-priorities-for-upcoming-term"
+  },
+  "proposals": [
+   {
+    "text": "Said he wants to extend the Affordable Care Act premium tax credits.",
+    "source": "https://www.wamc.org/news/2026-11-05/fresh-off-re-election-win-mass-congressman-neal-weighs-in-on-early-priorities-for-upcoming-term"
+   },
+   {
+    "text": "Said he wants to reverse the president's cuts to hospitals.",
+    "source": "https://www.wamc.org/news/2026-11-05/fresh-off-re-election-win-mass-congressman-neal-weighs-in-on-early-priorities-for-upcoming-term"
+   },
+   {
+    "text": "Said he wants to make sure Social Security stays solvent and pensions are secure.",
+    "source": "https://www.wamc.org/news/2026-11-05/fresh-off-re-election-win-mass-congressman-neal-weighs-in-on-early-priorities-for-upcoming-term"
+   },
+   {
+    "text": "Said that, through the Ways and Means Committee, he wants to examine what DOGE did.",
+    "source": "https://www.wamc.org/news/2026-11-05/fresh-off-re-election-win-mass-congressman-neal-weighs-in-on-early-priorities-for-upcoming-term"
+   }
+  ],
+  "themes": [
+   "health",
+   "cost",
+   "corruption"
+  ],
+  "add_sources": [
+   "https://www.wamc.org/news/2026-11-05/fresh-off-re-election-win-mass-congressman-neal-weighs-in-on-early-priorities-for-upcoming-term",
+   "https://www.wamc.org/news/2026-11-03/election-2026-massachusetts-richard-neal-wins-reelection-congress",
+   "https://www.wbur.org/news/2026/11/04/richard-neal-wins-reelection-western-massachusetts"
+  ],
+  "note": "WAMC interview published Nov 5, 2026. It says Neal is primed to retake the Ways and Means Committee gavel in the Democratic majority. He named no bill numbers. The WAMC Nov 3 and WBUR Nov 4 stories were found in search but not read."
+ },
+ {
+  "id": "house-ma-08",
+  "searched": true,
+  "add_sources": [
+   "https://lynch.house.gov/press-releases"
+  ],
+  "note": "Searched, none found. One combined Massachusetts search returned Neal stories and primary coverage only. His House press releases page served only Sept 2023 to May 2024 items (118th Congress), so no 119th Congress bills could be confirmed there."
+ },
+ {
+  "id": "house-md-06",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the Federal Data Stewardship Act, which would give Americans a way to hold the federal government accountable for protecting their personal data.",
+    "source": "https://mcclaindelaney.house.gov/media/press-releases/representative-april-mcclain-delaney-introduces-bill-strengthen-privacy"
+   },
+   {
+    "text": "Introduced the bipartisan AGRI-FLOOD Resilience and Infrastructure Act with Rep. Carol Miller, which would help rural communities prepare for floods, protect farmland and cut recovery costs.",
+    "source": "https://mcclaindelaney.house.gov/media/press-releases/representatives-april-mcclain-delaney-carol-miller-introduce-bipartisan-bill"
+   }
+  ],
+  "themes": [
+   "tech"
+  ],
+  "add_sources": [
+   "https://thedailyrecord.com/2026/11/03/april-mcclain-delaney-maryland-congress-robin-ficker/",
+   "https://wjla.com/news/elections/april-mcclain-delaney-maryland-6th-district-congressional-incumbent-second-term-legislator-politics",
+   "https://mcclaindelaney.house.gov/media/press-releases"
+  ],
+  "note": "No victory statement found: The Daily Record and WJLA (both Nov 3, 2026) have no quotes from her; The Daily Record notes she called for the president's impeachment during her first term. Her House releases (Oct 13 to Dec 17, 2026) carry no election statement. Proposals are from those releases."
+ },
+ {
+  "id": "house-mi-03",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Introduced the Right-of-Way Infrastructure Development Act, which would open unused interstate rights-of-way to electric transmission and broadband lines.",
+    "source": "https://scholten.house.gov/media/press-releases/congresswoman-scholten-introduces-right-way-infrastructure-development-act-cut"
+   },
+   {
+    "text": "Introduced four bills to improve health care and child care for servicemembers and address shortages of military aviation maintenance workers.",
+    "source": "https://scholten.house.gov/media/press-releases/congresswoman-scholten-introduces-four-bills-improve-health-care-child-care"
+   }
+  ],
+  "themes": [
+   "tech",
+   "health"
+  ],
+  "add_sources": [
+   "https://scholten.house.gov/media/press-releases"
+  ],
+  "note": "No victory statement found: Michigan Advance's Nov 4, 2026 roundup reports her third-term win (57.3% to 41.2%, unofficial) with no quote; her House releases (Nov 13 to Dec 4, 2026) carry none. A Nov 16 small-business bill was found but its contents were not shown, so it is not recorded."
+ },
+ {
+  "id": "house-mn-03",
+  "searched": true,
+  "add_sources": [
+   "https://mprnews.org/story/2026/11/03/minnesotas-1st-and-2nd-districts-headline-us-house-races",
+   "https://morrison.house.gov/media/press-releases"
+  ],
+  "note": "Searched, none found. One targeted search returned results pages and 2024 coverage; MPR News's Nov 3, 2026 House roundup reports her win with no quote or pledge. Her House press releases page served only Nov to Dec 2025 items (health care press events and a letter to HHS led with the Democratic Doctors Caucus), with no bills she introduced."
+ },
+ {
+  "id": "house-mo-01",
+  "searched": true,
+  "speech": {
+   "kind": "written statement",
+   "url": "https://stlpr.org/government-politics-issues/2026-11-03/missouri-congressional-races",
+   "date": "2026-11-03",
+   "quote": "Over the last two years, we've delivered better, more accountable representation,",
+   "quote_source": "https://stlpr.org/government-politics-issues/2026-11-03/missouri-congressional-races"
+  },
+  "proposals": [
+   {
+    "text": "Led the Gateway Partnership Act, signed into law in December 2026, which gives the Arch Park Foundation a formal role in private events at Gateway Arch park to raise revenue for it.",
+    "source": "https://bell.house.gov/media/press-releases/congressman-bell-delivers-gateway-partnership-act-signed-law-unlocking-new"
+   },
+   {
+    "text": "Introduced a bill with Rep. Josh Riley to fund labs and greenhouses by pairing nonprofit research institutes with land-grant universities.",
+    "source": "https://bell.house.gov/media/press-releases/representatives-bell-and-riley-introduce-legislation-strengthen-agricultural"
+   },
+   {
+    "text": "Introduced a bill with Reps. Keating and McBride requiring quarterly reports on covert Russian attacks on NATO allies.",
+    "source": "https://bell.house.gov/media/press-releases/representatives-bell-keating-mcbride-introduce-bill-track-covert-russian"
+   }
+  ],
+  "themes": [
+   "health",
+   "corruption"
+  ],
+  "add_sources": [
+   "https://stlpr.org/government-politics-issues/2026-11-03/missouri-congressional-races",
+   "https://bell.house.gov/media/press-releases"
+  ],
+  "note": "St. Louis Public Radio (Nov 3, 2026) quotes his election-night statement, which also accuses the administration of attacking health care and voting rights and enriching itself; no pledges named. Proposals are from his House releases (Nov 13 to Dec 15, 2026)."
+ },
+ {
+  "id": "delegate-mp",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Sponsored the Veterans TRAVEL Act of 2025 (H.R. 3400), which would let the VA send traveling doctors, with a travel bonus, to remote areas such as the Northern Mariana Islands for up to a year.",
+    "source": "https://king-hinds.house.gov/media/press-releases/congresswoman-king-hinds-introduces-veterans-travel-act"
+   },
+   {
+    "text": "Co-led the Post-Disaster Protection Act (H.R. 8409) with Reps. Frost and Ezell, which would extend the deadline to appeal a FEMA aid denial from 60 to 90 days; the House passed it in December 2026.",
+    "source": "https://frost.house.gov/media/press-releases/breaking-frost-bill-to-protect-disaster-survivors-passes-us-house"
+   }
+  ],
+  "themes": [
+   "health"
+  ],
+  "add_sources": [
+   "https://king-hinds.house.gov",
+   "https://king-hinds.house.gov/media/press-releases/congresswoman-king-hinds-introduces-veterans-travel-act"
+  ],
+  "note": "No victory statement found: one targeted search returned 2024 coverage; the Wikipedia article on the 2026 race (stored copy, Dec 7) still had a blank results table and cites no post-election news; her House home page (retrieved Dec 3) has no election statement, only Nov 30, 2026 newsletters on FEMA grants and other topics."
+ },
+ {
+  "id": "house-nc-01",
+  "searched": true,
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://ncnewsline.com/2026/11/04/us-rep-don-davis-defeats-republican-laurie-buckhout-in-rematch-for-ncs-1st-congressional-district/",
+   "date": "2026-11-03",
+   "quote": "Thank you with all of my heart.",
+   "quote_source": "https://ncnewsline.com/2026/11/04/us-rep-don-davis-defeats-republican-laurie-buckhout-in-rematch-for-ncs-1st-congressional-district/"
+  },
+  "add_sources": [
+   "https://ncnewsline.com/2026/11/04/us-rep-don-davis-defeats-republican-laurie-buckhout-in-rematch-for-ncs-1st-congressional-district/",
+   "https://dondavis.house.gov/media/press-releases"
+  ],
+  "note": "NC Newsline (Nov 4, 2026) quotes his election-night victory speech; it says he stressed federal funding for eastern North Carolina, health care access and the cost of living, without naming bills. Buckhout conceded (WLOS, Carolina Journal, per search titles; not read). His House releases (Nov 2 to Dec 17, 2026) show no bill he introduced, only a farm bill vote and a Dec 3 letter seeking answers on an ICE facility at Rivers Correctional. No new specific proposals found."
+ },
+ {
+  "id": "house-nc-12",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Sponsored a bill to invest $250 million in Centers of Excellence at the 1890 land-grant universities; it was folded into the Farm, Food, and National Security Act of 2026, which passed the House 376 to 43.",
+    "source": "https://adams.house.gov/media-center/press-releases/rep-adams-bill-invest-250-million-1890-universities-centers-excellence"
+   },
+   {
+    "text": "Introduced the Quality Educator Partnership Act with Rep. Bonamici and Sens. Reed, Van Hollen and Wyden, aimed at the national teacher shortage.",
+    "source": "https://adams.house.gov/media-center/press-releases/adams-bonamici-hayes-sykes-reed-van-hollen-and-wyden-introduce-quality"
+   }
+  ],
+  "themes": [
+   "schools"
+  ],
+  "add_sources": [
+   "https://adams.house.gov/media-center/press-releases",
+   "https://ncnewsline.com/2026/11/10/meet-north-carolinas-us-house-members-for-the-120th-congress/"
+  ],
+  "note": "No victory statement found: NC Newsline's Nov 10, 2026 profile of the delegation has no quote from her, and her House releases (Sept 24 to Dec 17, 2026) carry none. Proposals are from those releases."
+ },
+ {
+  "id": "house-nj-03",
+  "searched": true,
+  "speech": {
+   "kind": "written statement",
+   "url": "https://conaway.house.gov/media/press-releases/congressman-conaway-statement-election-results",
+   "date": "2026-11-04",
+   "quote": "the opportunity to continue serving our home in Central and South Jersey.",
+   "quote_source": "https://conaway.house.gov/media/press-releases/congressman-conaway-statement-election-results"
+  },
+  "proposals": [
+   {
+    "text": "Introduced a bill with Rep. Murphy to set safeguards on the use of AI in Medicare Advantage prior-authorization decisions.",
+    "source": "https://conaway.house.gov/media/press-releases/conaway-and-murphy-introduce-bill-protect-patients-ai-assisted-insurance"
+   },
+   {
+    "text": "Introduced a bill to ensure service members separated solely for pseudofolliculitis barbae (a shaving-related skin condition) get honorable discharges and veterans benefits.",
+    "source": "https://conaway.house.gov/media/press-releases/congressman-conaway-introduces-bill-protect-access-veterans-benefits"
+   },
+   {
+    "text": "Introduced a bipartisan, bicameral bill with Rep. Luttrell to provide mental health services to incarcerated veterans.",
+    "source": "https://conaway.house.gov/media/press-releases/conaway-luttrell-introduce-bipartisan-bicameral-bill-provide-mental-health"
+   },
+   {
+    "text": "Introduced bicameral legislation with Rep. Van Drew and Sens. Kim and Booker directing a study of the Mullica River for wild and scenic river designation.",
+    "source": "https://conaway.house.gov/media/press-releases/conaway-van-drew-kim-booker-introduce-bicameral-legislation-conserve-new"
+   }
+  ],
+  "themes": [
+   "health",
+   "tech"
+  ],
+  "add_sources": [
+   "https://conaway.house.gov/media/press-releases/congressman-conaway-statement-election-results",
+   "https://conaway.house.gov/media/press-releases",
+   "https://newjerseymonitor.com/2026/11/03/rep-herb-conaway-wins-second-term-in-congress/"
+  ],
+  "note": "His House office posted a Nov 4, 2026 statement on the election results thanking 3rd District voters; the quote is a short exact excerpt from it. New Jersey Monitor (Nov 3 and Nov 6) has no post-result quote; it reports he won 63% to 36%. Proposals are from his House releases (Mar 24 to Dec 1, 2026)."
+ },
+ {
+  "id": "house-nj-10",
+  "searched": true,
+  "proposals": [
+   {
+    "text": "Sponsored a bill requiring the SBA's veteran business office to set up procedures for required reporting on veteran-owned small businesses; the House passed it on Veterans Day 2026.",
+    "source": "https://mciver.house.gov/media/press-releases/mcivers-bill-on-veterans-small-businesses-passes-house-on-veterans-day"
+   },
+   {
+    "text": "Introduced a bill to reauthorize the Small Business Development Center Program through fiscal 2029 and widen access to free business help.",
+    "source": "https://mciver.house.gov/media/press-releases/mciver-introduces-bill-to-strengthen-small-business-development-centers"
+   },
+   {
+    "text": "Introduced a bill to remove barriers that keep schools and community groups from serving free summer meals to children and families.",
+    "source": "https://mciver.house.gov/media/press-releases/mciver-introduces-bill-to-expand-access-to-summer-meals-for-families"
+   }
+  ],
+  "themes": [
+   "cost"
+  ],
+  "add_sources": [
+   "https://mciver.house.gov/media/press-releases",
+   "https://newjerseymonitor.com/2026/11/06/nj-democrats-election-day-2026/"
+  ],
+  "note": "No victory statement found: one New Jersey search; New Jersey Monitor's Nov 6, 2026 roundup gives only her result (85%); her House releases (July 2 to Dec 15, 2026) carry none. Proposals are from those releases."
+ }
+]

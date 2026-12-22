@@ -1,0 +1,2211 @@
+{
+ "group": "g10-newengland-la-ms-dc",
+ "retrieved": "2026-12-21",
+ "states": [
+  "MA",
+  "RI",
+  "ME",
+  "NH",
+  "VT",
+  "DC",
+  "LA",
+  "MS"
+ ],
+ "records": [
+  {
+   "id": "house-ma-01",
+   "office": "house",
+   "state": "MA",
+   "district": "1",
+   "winner": "Richard Neal",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Richard Neal (D)",
+   "runner_up": "Nadia Milleron (I)",
+   "result": {
+    "winner_pct": 65.0,
+    "runner_up_pct": 34.2,
+    "winner_votes": 180528,
+    "runner_up_votes": 94868,
+    "status": "certified",
+    "as_of": "2026-12-22",
+    "source": "https://electionstats.state.ma.us/elections/view/173553/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.wamc.org/news/2026-11-05/fresh-off-re-election-win-mass-congressman-neal-weighs-in-on-early-priorities-for-upcoming-term",
+    "date": "2026-11-05",
+    "quote": "The breadth of this victory was most extraordinary",
+    "quote_source": "https://www.wamc.org/news/2026-11-05/fresh-off-re-election-win-mass-congressman-neal-weighs-in-on-early-priorities-for-upcoming-term"
+   },
+   "proposals": [
+    {
+     "text": "Said he wants to extend the Affordable Care Act premium tax credits.",
+     "source": "https://www.wamc.org/news/2026-11-05/fresh-off-re-election-win-mass-congressman-neal-weighs-in-on-early-priorities-for-upcoming-term"
+    },
+    {
+     "text": "Said he wants to reverse the president's cuts to hospitals.",
+     "source": "https://www.wamc.org/news/2026-11-05/fresh-off-re-election-win-mass-congressman-neal-weighs-in-on-early-priorities-for-upcoming-term"
+    },
+    {
+     "text": "Said he wants to make sure Social Security stays solvent and pensions are secure.",
+     "source": "https://www.wamc.org/news/2026-11-05/fresh-off-re-election-win-mass-congressman-neal-weighs-in-on-early-priorities-for-upcoming-term"
+    },
+    {
+     "text": "Said that, through the Ways and Means Committee, he wants to examine what DOGE did.",
+     "source": "https://www.wamc.org/news/2026-11-05/fresh-off-re-election-win-mass-congressman-neal-weighs-in-on-early-priorities-for-upcoming-term"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "cost",
+    "health"
+   ],
+   "fit": "Safe Democratic seat held by the incumbent; all nine Massachusetts seats stayed Democratic.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Massachusetts",
+    "https://www.foxnews.com/elections/2026/midterm-results/state/massachusetts",
+    "https://www.wamc.org/news/2026-11-05/fresh-off-re-election-win-mass-congressman-neal-weighs-in-on-early-priorities-for-upcoming-term",
+    "https://www.wamc.org/news/2026-11-03/election-2026-massachusetts-richard-neal-wins-reelection-congress",
+    "https://www.wbur.org/news/2026/11/04/richard-neal-wins-reelection-western-massachusetts",
+    "https://electionstats.state.ma.us/elections/view/173553/"
+   ],
+   "notes": "Figures from the Wikipedia results table (stored copy retrieved 2026-12-14); the page does not say whether they are certified. The AP call for this seat is confirmed on the Fox News/AP results page. Official Massachusetts results (electionstats.state.ma.us) could not be read in this session. Neal beat Jeromie Whalen in the Sept. 1 Democratic primary, 54.0% to 45.9%. The page's 'total votes' cell (219,664) does not match the candidate counts; percentages match the candidate counts. Dec 21 pass: WAMC interview published Nov 5, 2026. It says Neal is primed to retake the Ways and Means Committee gavel in the Democratic majority. He named no bill numbers. The WAMC Nov 3 and WBUR Nov 4 stories were found in search but not read. Official-results pass (Dec 22): Read the Massachusetts Secretary of the Commonwealth's election statistics database (electionstats.state.ma.us). Percentages are as printed there, to one decimal, of votes for candidates excluding blanks. The page does not state a certification date or say 'certified'; date given is the day read.",
+   "searched": true
+  },
+  {
+   "id": "house-ma-02",
+   "office": "house",
+   "state": "MA",
+   "district": "2",
+   "winner": "Jim McGovern",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Jim McGovern (D)",
+   "runner_up": null,
+   "result": {
+    "winner_pct": 97.7,
+    "runner_up_pct": null,
+    "winner_votes": 234345,
+    "runner_up_votes": null,
+    "status": "certified",
+    "as_of": "2026-12-22",
+    "source": "https://electionstats.state.ma.us/elections/view/173571/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "written statement",
+    "url": "https://mcgovern.house.gov/news/documentsingle.aspx?DocumentID=400475",
+    "date": "2026-12-09",
+    "quote": "We will send big, bold bills to the House Floor.",
+    "quote_source": "https://mcgovern.house.gov/news/documentsingle.aspx?DocumentID=400475"
+   },
+   "proposals": [
+    {
+     "text": "Co-leads, with Rep. Nicole Malliotakis, the Medically Tailored Home-Delivered Meals Program Pilot Act (H.R. 5439), a six-year Medicare pilot at 40 hospitals delivering nutritionist-designed meals to patients with diet-related disease after discharge; it cleared Ways and Means in Sep 2026.",
+     "source": "https://mcgovern.house.gov/news/documentsingle.aspx?DocumentID=400458"
+    },
+    {
+     "text": "As incoming Rules Committee chairman (elected by House Democrats Dec 9, 2026), pledged to allow open debate and bring bills to the floor on lowering health care and living costs and ending tariffs.",
+     "source": "https://mcgovern.house.gov/news/documentsingle.aspx?DocumentID=400475"
+    }
+   ],
+   "themes": [
+    "cost",
+    "health",
+    "process"
+   ],
+   "fit": "Safe Democratic seat held by the incumbent; all nine Massachusetts seats stayed Democratic.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Massachusetts",
+    "https://www.foxnews.com/elections/2026/midterm-results/state/massachusetts",
+    "https://mcgovern.house.gov/news/documentquery.aspx?DocumentTypeID=2472",
+    "https://mcgovern.house.gov/news/documentsingle.aspx?DocumentID=400475",
+    "https://mcgovern.house.gov/news/documentsingle.aspx?DocumentID=400458",
+    "https://electionstats.state.ma.us/elections/view/173571/"
+   ],
+   "notes": "Figures from the Wikipedia results table (stored copy retrieved 2026-12-14); the page does not say whether they are certified. The AP call for this seat is confirmed on the Fox News/AP results page. Official Massachusetts results (electionstats.state.ma.us) could not be read in this session. No major-party opponent; the only other entry was write-ins (5,409, 2.26%). The Wikipedia results table mislabels the winner as 'Richard Neal (incumbent)'; the district text names McGovern as the incumbent and nominee. Treat the vote count as unverified. Dec 21 pass: No election-night statement found on his House site. The statement used is his Dec 9, 2026 release after House Democrats elected him chairman of the Rules Committee for the 120th Congress; it does not mention the November election. Its stated aims are general (no named bills). Official-results pass (Dec 22): Read the Massachusetts Secretary of the Commonwealth's election statistics database (electionstats.state.ma.us). Percentages are as printed there, to one decimal, of votes for candidates excluding blanks. The page does not state a certification date or say 'certified'; date given is the day read. Unopposed on the ballot (5,409 write-ins). Official count is 234,345; the recorded figure 234,435 transposes two digits.",
+   "searched": true
+  },
+  {
+   "id": "house-ma-03",
+   "office": "house",
+   "state": "MA",
+   "district": "3",
+   "winner": "Lori Trahan",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Lori Trahan (D)",
+   "runner_up": "Gary Grossi (R)",
+   "result": {
+    "winner_pct": 67.3,
+    "runner_up_pct": 30.1,
+    "winner_votes": 180235,
+    "runner_up_votes": 80639,
+    "status": "certified",
+    "as_of": "2026-12-22",
+    "source": "https://electionstats.state.ma.us/elections/view/173537/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Introduced the CLAIM Act with Rep. Balint and Sens. Blumenthal and Schiff, which would hold AI developers liable for harm caused by their autonomous AI agents.",
+     "source": "https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3878"
+    },
+    {
+     "text": "Released a discussion draft of FRONTIER Act 2.0, building on a bill that would require leading AI labs to open their systems to independent evaluators and report critical safety incidents to the Commerce Department.",
+     "source": "https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3886"
+    },
+    {
+     "text": "Introduced, with Rep. Neal Dunn, a reauthorization of the Pandemic and All-Hazards Preparedness Act to strengthen biodefense and disaster readiness.",
+     "source": "https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3872"
+    },
+    {
+     "text": "Her Youth Poisoning Protection Act, which would ban consumer sales of high-concentration sodium nitrite, passed the House on December 9, 2026 and went to the President.",
+     "source": "https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3879"
+    }
+   ],
+   "themes": [
+    "health",
+    "tech"
+   ],
+   "fit": "Safe Democratic seat held by the incumbent; all nine Massachusetts seats stayed Democratic.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Massachusetts",
+    "https://www.foxnews.com/elections/2026/midterm-results/state/massachusetts",
+    "https://trahan.house.gov/news",
+    "https://electionstats.state.ma.us/elections/view/173537/"
+   ],
+   "notes": "Figures from the Wikipedia results table (stored copy retrieved 2026-12-14); the page does not say whether they are certified. The AP call for this seat is confirmed on the Fox News/AP results page. Official Massachusetts results (electionstats.state.ma.us) could not be read in this session. Independent Dennis R. Conlon 6,727 (2.51%). The page's 'total votes' cell (219,664) does not match the candidate counts. Dec 21 pass: Searched for a 2026 victory statement; none found in results (the Yahoo 'rejected extremism' story appears to be from 2022 and was not used). Her House news page has no election-night statement. Proposals from her House news page summaries (Nov-Dec 2026); individual releases not opened. Official-results pass (Dec 22): Read the Massachusetts Secretary of the Commonwealth's election statistics database (electionstats.state.ma.us). Percentages are as printed there, to one decimal, of votes for candidates excluding blanks. The page does not state a certification date or say 'certified'; date given is the day read.",
+   "searched": true
+  },
+  {
+   "id": "house-ma-04",
+   "office": "house",
+   "state": "MA",
+   "district": "4",
+   "winner": "Jake Auchincloss",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Jake Auchincloss (D)",
+   "runner_up": "Tom Stalcup (R)",
+   "result": {
+    "winner_pct": 66.5,
+    "runner_up_pct": 33.1,
+    "winner_votes": 201643,
+    "runner_up_votes": 100330,
+    "status": "certified",
+    "as_of": "2026-12-22",
+    "source": "https://electionstats.state.ma.us/elections/view/173600/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Introduced, with Rep. Jay Obernolte, the Doctors Decide Act (Dec. 11, 2026), which would require Medicare Part D, Medicaid and CHIP insurers to rule on drug prior-authorization requests within 72 hours (24 if urgent), have doctors make those calls and make approvals last at least a year.",
+     "source": "https://auchincloss.house.gov/media/press-releases/rep-auchincloss-obernolte-introduce-doctors-decide-act"
+    },
+    {
+     "text": "Introduced the BIOSIM Act (Dec. 2, 2026), which would bar insurer and drugmaker rebate deals that keep lower-cost biosimilar drugs off formularies.",
+     "source": "https://auchincloss.house.gov/media/press-releases/auchincloss-bipartisan-prescription-drug-bills"
+    },
+    {
+     "text": "Introduced the Making Chronic Care Medications Affordable Act, which would let high-deductible plans paired with Health Savings Accounts cover drugs for conditions like asthma and diabetes before the deductible is met.",
+     "source": "https://auchincloss.house.gov/media/press-releases/auchincloss-bipartisan-prescription-drug-bills"
+    },
+    {
+     "text": "Introduced the Supporting American Generic Drug Manufacturing Act, which would let eligible domestic generic drug makers file FDA applications 30 days before foreign competitors.",
+     "source": "https://auchincloss.house.gov/media/press-releases/auchincloss-bipartisan-prescription-drug-bills"
+    }
+   ],
+   "themes": [
+    "cost",
+    "health"
+   ],
+   "fit": "Safe Democratic seat held by the incumbent; all nine Massachusetts seats stayed Democratic.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Massachusetts",
+    "https://www.foxnews.com/elections/2026/midterm-results/state/massachusetts",
+    "https://auchincloss.house.gov/media/press-releases/rep-auchincloss-obernolte-introduce-doctors-decide-act",
+    "https://auchincloss.house.gov/media/press-releases/auchincloss-bipartisan-prescription-drug-bills",
+    "https://electionstats.state.ma.us/elections/view/173600/"
+   ],
+   "notes": "Figures from the Wikipedia results table (stored copy retrieved 2026-12-14); the page does not say whether they are certified. The AP call for this seat is confirmed on the Fox News/AP results page. Official Massachusetts results (electionstats.state.ma.us) could not be read in this session. Auchincloss beat Jason Poulos in the Democratic primary, 73.1% to 26.8%. Dec 21 pass: No victory statement found: his House home page (December 2026) has no re-election statement. The Dec. 2 bills were introduced with bipartisan colleagues; lead sponsorship of each was not stated. He held a town hall where union members backed the BAAJA permitting bill (Dec. 7, 2026). Official-results pass (Dec 22): Read the Massachusetts Secretary of the Commonwealth's election statistics database (electionstats.state.ma.us). Percentages are as printed there, to one decimal, of votes for candidates excluding blanks. The page does not state a certification date or say 'certified'; date given is the day read.",
+   "searched": true
+  },
+  {
+   "id": "house-ma-05",
+   "office": "house",
+   "state": "MA",
+   "district": "5",
+   "winner": "Katherine Clark",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Katherine Clark (D)",
+   "runner_up": null,
+   "result": {
+    "winner_pct": 97.8,
+    "runner_up_pct": null,
+    "winner_votes": 233768,
+    "runner_up_votes": null,
+    "status": "certified",
+    "as_of": "2026-12-22",
+    "source": "https://electionstats.state.ma.us/elections/view/173582/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.wbur.org/news/2026/11/04/katherine-clark-congress-democrat-election",
+    "date": "2026-11-04",
+    "quote": "I'm so grateful that my district has sent me back to Congress",
+    "quote_source": "https://www.wbur.org/news/2026/11/04/katherine-clark-congress-democrat-election"
+   },
+   "proposals": [
+    {
+     "text": "Said the first goal of the new Democratic majority is to restore Republican cuts to Medicaid, Medicare, veterans' benefits and food programs.",
+     "source": "https://www.wbur.org/news/2026/11/04/katherine-clark-congress-democrat-election"
+    },
+    {
+     "text": "Said House Democrats will examine whether the president, his family and administration officials have profited personally at taxpayers' expense.",
+     "source": "https://www.wbur.org/news/2026/11/04/katherine-clark-congress-democrat-election"
+    },
+    {
+     "text": "Joined Democratic Leader Hakeem Jeffries in offering an amendment to the Republican budget bill to extend Affordable Care Act tax credits for three years and prevent premium increases.",
+     "source": "https://katherineclark.house.gov/"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "cost",
+    "health"
+   ],
+   "fit": "Safe Democratic seat held by the incumbent; all nine Massachusetts seats stayed Democratic.",
+   "firsts": [
+    {
+     "text": "Set to become the first woman to serve as House majority leader (as reported by WBUR and in a Tufts Daily headline listed on her House site).",
+     "source": "https://www.wbur.org/news/2026/11/04/katherine-clark-congress-democrat-election"
+    }
+   ],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Massachusetts",
+    "https://www.foxnews.com/elections/2026/midterm-results/state/massachusetts",
+    "https://www.wbur.org/news/2026/11/04/katherine-clark-congress-democrat-election",
+    "https://www.opb.org/article/2026/11/19/katherine-clark-stresses-unity-among-house-democrats/",
+    "https://katherineclark.house.gov/",
+    "https://electionstats.state.ma.us/elections/view/173582/"
+   ],
+   "notes": "Figures from the Wikipedia results table (stored copy retrieved 2026-12-14); the page does not say whether they are certified. The AP call for this seat is confirmed on the Fox News/AP results page. Official Massachusetts results (electionstats.state.ma.us) could not be read in this session. No opponent on the ballot; write-ins took 5,309 votes (2.22%). The page did not give Clark's own vote count in what was read. Clark won the Democratic primary with 73.6% over Jonathan Paz (19.7%) and Tarik Samman (6.6%). Dec 21 pass: Post-election remarks from her WBUR Morning Edition interview on Nov 4, 2026 (stored copy Dec 10); quote is an exact excerpt of a longer sentence. She also called impeachment 'a tool on the table' but made no commitment. NPR/OPB (Nov 19) piece on caucus unity names no specific bills. Her House home page shows no November 2026 election release; the ACA amendment item there is undated. Official-results pass (Dec 22): Read the Massachusetts Secretary of the Commonwealth's election statistics database (electionstats.state.ma.us). Percentages are as printed there, to one decimal, of votes for candidates excluding blanks. The page does not state a certification date or say 'certified'; date given is the day read. Unopposed on the ballot (5,309 write-ins); recorded entry had no figures.",
+   "searched": true
+  },
+  {
+   "id": "house-ma-07",
+   "office": "house",
+   "state": "MA",
+   "district": "7",
+   "winner": "Ayanna Pressley",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Ayanna Pressley (D)",
+   "runner_up": null,
+   "result": {
+    "winner_pct": 97.3,
+    "runner_up_pct": null,
+    "winner_votes": 185849,
+    "runner_up_votes": null,
+    "status": "certified",
+    "as_of": "2026-12-22",
+    "source": "https://electionstats.state.ma.us/elections/view/173639/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Safe Democratic seat held by the incumbent; all nine Massachusetts seats stayed Democratic.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Massachusetts",
+    "https://www.foxnews.com/elections/2026/midterm-results/state/massachusetts",
+    "https://electionstats.state.ma.us/elections/view/173639/"
+   ],
+   "notes": "Figures from the Wikipedia results table (stored copy retrieved 2026-12-14); the page does not say whether they are certified. The AP call for this seat is confirmed on the Fox News/AP results page. Official Massachusetts results (electionstats.state.ma.us) could not be read in this session. No opponent on the ballot; write-ins took 5,245 votes (2.74%). Pressley's own vote count was not given in what was read. Dec 21 pass: Official House site read (stored copy Dec. 18): no bills listed by name; a Dec. 17 post mentions 'our Epstein files bill' without a name or number, so no proposal recorded. No victory statement found. Official-results pass (Dec 22): Read the Massachusetts Secretary of the Commonwealth's election statistics database (electionstats.state.ma.us). Percentages are as printed there, to one decimal, of votes for candidates excluding blanks. The page does not state a certification date or say 'certified'; date given is the day read. Unopposed on the ballot (5,245 write-ins); recorded entry had no figures.",
+   "searched": true
+  },
+  {
+   "id": "house-ma-08",
+   "office": "house",
+   "state": "MA",
+   "district": "8",
+   "winner": "Stephen Lynch",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Stephen Lynch (D)",
+   "runner_up": "Robert Burke (R)",
+   "result": {
+    "winner_pct": 69.7,
+    "runner_up_pct": 26.3,
+    "winner_votes": 204532,
+    "runner_up_votes": 77158,
+    "status": "certified",
+    "as_of": "2026-12-22",
+    "source": "https://electionstats.state.ma.us/elections/view/173528/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Safe Democratic seat held by the incumbent; all nine Massachusetts seats stayed Democratic.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Massachusetts",
+    "https://www.foxnews.com/elections/2026/midterm-results/state/massachusetts",
+    "https://lynch.house.gov/press-releases",
+    "https://electionstats.state.ma.us/elections/view/173528/"
+   ],
+   "notes": "Figures from the Wikipedia results table (stored copy retrieved 2026-12-14); the page does not say whether they are certified. The AP call for this seat is confirmed on the Fox News/AP results page. Official Massachusetts results (electionstats.state.ma.us) could not be read in this session. Independent Rasheed Nicholas Walters 11,030 (3.76%). Lynch beat Patrick Roath in the Democratic primary, 55.6% to 44.2%, the closest House primary in the state. Dec 21 pass: Searched, none found. One combined Massachusetts search returned Neal stories and primary coverage only. His House press releases page served only Sept 2023 to May 2024 items (118th Congress), so no 119th Congress bills could be confirmed there. Official-results pass (Dec 22): Read the Massachusetts Secretary of the Commonwealth's election statistics database (electionstats.state.ma.us). Percentages are as printed there, to one decimal, of votes for candidates excluding blanks. The page does not state a certification date or say 'certified'; date given is the day read.",
+   "searched": true
+  },
+  {
+   "id": "house-ma-09",
+   "office": "house",
+   "state": "MA",
+   "district": "9",
+   "winner": "Bill Keating",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Bill Keating (D)",
+   "runner_up": "Tyler MacAllister (R)",
+   "result": {
+    "winner_pct": 60.9,
+    "runner_up_pct": 39.0,
+    "winner_votes": 218204,
+    "runner_up_votes": 139667,
+    "status": "certified",
+    "as_of": "2026-12-22",
+    "source": "https://electionstats.state.ma.us/elections/view/173546/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Introduced, with Rep. Brian Fitzpatrick, the Designating the Russian Federation as a State Sponsor of Terrorism Act (Oct 2025), which would require the Secretary of State to designate Russia a state sponsor of terrorism unless abducted Ukrainian children are returned.",
+     "source": "https://keating.house.gov/media/press-releases"
+    },
+    {
+     "text": "Reintroduced the Ukraine War Risk Insurance Act of 2025 with Reps. McGovern and Quigley, which would provide war-risk insurance to commercial ships trading with Ukraine.",
+     "source": "https://keating.house.gov/media/press-releases"
+    },
+    {
+     "text": "Joined Rep. Jim Costa in leading a Dec 2, 2026 letter, signed by 38 members, calling for special envoy Steve Witkoff's removal from Ukraine peace talks.",
+     "source": "https://costa.house.gov/media/press-releases"
+    }
+   ],
+   "themes": [],
+   "fit": "Safe Democratic seat held by the incumbent; all nine Massachusetts seats stayed Democratic.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Massachusetts",
+    "https://www.foxnews.com/elections/2026/midterm-results/state/massachusetts",
+    "https://keating.house.gov/media/press-releases",
+    "https://electionstats.state.ma.us/elections/view/173546/"
+   ],
+   "notes": "Figures from the Wikipedia results table (stored copy retrieved 2026-12-14); the page does not say whether they are certified. The AP call for this seat is confirmed on the Fox News/AP results page. Official Massachusetts results (electionstats.state.ma.us) could not be read in this session. Keating beat Craig Swallow in the Democratic primary, 77.5% to 22.4%. Dec 21 pass: Searched for a victory statement (House press list, latest item Sep 15, 2026): none found; no Massachusetts news search was spent. His House site posts few releases; the most recent bills found are from 2025 (119th Congress). Official-results pass (Dec 22): Read the Massachusetts Secretary of the Commonwealth's election statistics database (electionstats.state.ma.us). Percentages are as printed there, to one decimal, of votes for candidates excluding blanks. The page does not state a certification date or say 'certified'; date given is the day read.",
+   "searched": true
+  },
+  {
+   "id": "house-ma-06",
+   "office": "house",
+   "state": "MA",
+   "district": "6",
+   "winner": "Dan Koh",
+   "party": "D",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Seth Moulton (D)",
+   "runner_up": "Micah Jones (R)",
+   "result": {
+    "winner_pct": 63.4,
+    "runner_up_pct": 36.5,
+    "winner_votes": 211483,
+    "runner_up_votes": 121683,
+    "status": "certified",
+    "as_of": "2026-12-22",
+    "source": "https://electionstats.state.ma.us/elections/view/173565/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.wbur.org/news/2026/11/03/dan-koh-elected-congress-massachusetts",
+    "date": "2026-11-03",
+    "quote": "It's time to help people as much as Donald Trump has hurt people.",
+    "quote_source": "https://www.wbur.org/news/2026/11/03/dan-koh-elected-congress-massachusetts"
+   },
+   "proposals": [
+    {
+     "text": "Support a version of Medicare for All.",
+     "source": "https://www.bostonglobe.com/2026/11/03/metro/koh-wins-sixth-district-house-asian-american/"
+    },
+    {
+     "text": "Abolish U.S. Immigration and Customs Enforcement.",
+     "source": "https://www.bostonglobe.com/2026/11/03/metro/koh-wins-sixth-district-house-asian-american/"
+    },
+    {
+     "text": "Ban stock trading by members of Congress.",
+     "source": "https://www.bostonglobe.com/2026/11/03/metro/koh-wins-sixth-district-house-asian-american/"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "health",
+    "immigration"
+   ],
+   "fit": "Open Democratic seat: Seth Moulton left it to challenge Sen. Ed Markey in the Democratic primary (Markey won). Koh won a multi-candidate primary with 40.9% over Tram Nguyen (29.4%).",
+   "firsts": [
+    {
+     "text": "First Asian American elected to Congress from Massachusetts (as reported by Wikipedia, citing an MSN article that could not be opened)",
+     "source": "https://en.wikipedia.org/wiki/Dan_Koh"
+    },
+    {
+     "text": "First Asian American elected to represent Massachusetts in Congress (as reported in the AP projection quoted by the Boston Globe)",
+     "source": "https://www.bostonglobe.com/2026/11/03/metro/koh-wins-sixth-district-house-asian-american/"
+    }
+   ],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Massachusetts",
+    "https://www.foxnews.com/elections/2026/midterm-results/state/massachusetts",
+    "https://en.wikipedia.org/wiki/Dan_Koh",
+    "https://www.wbur.org/news/2026/11/03/dan-koh-elected-congress-massachusetts",
+    "https://www.bostonglobe.com/2026/11/03/metro/koh-wins-sixth-district-house-asian-american/",
+    "https://www.koreatimes.co.kr/world/20261104/koh-becomes-7th-korean-american-elected-to-us-congress-strickland-secures-4th-term",
+    "https://electionstats.state.ma.us/elections/view/173565/"
+   ],
+   "notes": "Figures from the Wikipedia results table (stored copy retrieved 2026-12-14); the page does not say whether they are certified. The AP call for this seat is confirmed on the Fox News/AP results page. Official Massachusetts results (electionstats.state.ma.us) could not be read in this session. Koh is a former chief of staff to Boston Mayor and later Labor Secretary Marty Walsh and a former Biden White House official; he lost the 2018 MA-3 primary to Lori Trahan by 145 votes (Wikipedia). Victory statement and campaign proposals not found in what was read; the session's search budget ran out before his campaign site could be found. The 'first' claim rests on Wikipedia and should be checked against the original article before publishing. Dec 21 pass: Election-night victory speech at Olio in Peabody (Boston Globe; WBUR, Nov. 3, 2026). He also said: 'It's time we rig the system for working people.' Proposals are campaign positions the Globe lists, not pledges made in the speech. The 'first' rests on the AP projection wording in the Globe; Korea Times headline (not opened) says he is the 7th Korean American elected to Congress. Official-results pass (Dec 22): Read the Massachusetts Secretary of the Commonwealth's election statistics database (electionstats.state.ma.us). Percentages are as printed there, to one decimal, of votes for candidates excluding blanks. The page does not state a certification date or say 'certified'; date given is the day read.",
+   "searched": true
+  },
+  {
+   "id": "senate-ma",
+   "office": "senate",
+   "state": "MA",
+   "district": null,
+   "winner": "Ed Markey",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Ed Markey (D)",
+   "runner_up": "John Deaton (R)",
+   "result": {
+    "winner_pct": 63.7,
+    "runner_up_pct": 31.7,
+    "winner_votes": 1718276,
+    "runner_up_votes": 855969,
+    "status": "certified",
+    "as_of": "2026-12-22",
+    "source": "https://electionstats.state.ma.us/elections/view/173531/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.wgbh.org/news/politics/2026-11-03/markey-wins-3rd-senate-term-as-deaton-struggles-to-break-through-in-deep-blue-mass",
+    "date": "2026-11-03",
+    "quote": "A new day is rising in America",
+    "quote_source": "https://www.wgbh.org/news/politics/2026-11-03/markey-wins-3rd-senate-term-as-deaton-struggles-to-break-through-in-deep-blue-mass"
+   },
+   "proposals": [
+    {
+     "text": "Pass Medicare for All.",
+     "source": "https://www.wgbh.org/news/politics/2026-11-03/markey-wins-3rd-senate-term-as-deaton-struggles-to-break-through-in-deep-blue-mass"
+    },
+    {
+     "text": "Pass the Green New Deal to address climate change.",
+     "source": "https://www.wgbh.org/news/politics/2026-11-03/markey-wins-3rd-senate-term-as-deaton-struggles-to-break-through-in-deep-blue-mass"
+    },
+    {
+     "text": "Pass the Trans Bill of Rights, which he reintroduced in February 2026.",
+     "source": "https://www.wgbh.org/news/politics/2026-11-03/markey-wins-3rd-senate-term-as-deaton-struggles-to-break-through-in-deep-blue-mass"
+    }
+   ],
+   "themes": [
+    "cost",
+    "health",
+    "left"
+   ],
+   "fit": "Incumbent Democrat held the seat after beating Rep. Seth Moulton in the Sept. 1 primary (64.7% to 35.0%, per NBC results cited by Wikipedia); Deaton was also the 2024 Republican nominee.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://www.foxnews.com/elections/2026/midterm-results/state/massachusetts",
+    "https://www.wgbh.org/news/politics/2026-11-03/markey-wins-3rd-senate-term-as-deaton-struggles-to-break-through-in-deep-blue-mass",
+    "https://axios.com/local/boston/2026/11/04/healey-markey-win-reelection-massachusetts-election-results-governor-senate-minogue-deaton",
+    "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Massachusetts",
+    "https://electionstats.state.ma.us/elections/view/173531/"
+   ],
+   "notes": "AP figures at 100% reporting on the Fox News results page; not certified. Independent Shiva Ayyadurai 61,085 (2.26%); Joe Tache 59,097 (2.19%). Primary: Markey 580,628 (64.7%), Moulton 314,198 (35.0%), per NBC results cited by Wikipedia; Wikipedia text gives 64.9%. Victory speech at the Fairmont Copley Plaza, Back Bay (GBH). Markey said this third term will be his last; Moulton's primary challenge centered on his age. Official-results pass (Dec 22): Read the Massachusetts Secretary of the Commonwealth's election statistics database (electionstats.state.ma.us). Percentages are as printed there, to one decimal, of votes for candidates excluding blanks. The page does not state a certification date or say 'certified'; date given is the day read."
+  },
+  {
+   "id": "governor-ma",
+   "office": "governor",
+   "state": "MA",
+   "district": null,
+   "winner": "Maura Healey",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Maura Healey (D)",
+   "runner_up": "Mike Minogue (R)",
+   "result": {
+    "winner_pct": 62.3,
+    "runner_up_pct": 34.3,
+    "winner_votes": 1691156,
+    "runner_up_votes": 930508,
+    "status": "certified",
+    "as_of": "2026-12-22",
+    "source": "https://electionstats.state.ma.us/elections/view/173526/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://axios.com/local/boston/2026/11/04/healey-markey-win-reelection-massachusetts-election-results-governor-senate-minogue-deaton",
+    "date": "2026-11-03",
+    "quote": "We need to create more jobs and grow our economy",
+    "quote_source": "https://axios.com/local/boston/2026/11/04/healey-markey-win-reelection-massachusetts-election-results-governor-senate-minogue-deaton"
+   },
+   "proposals": [
+    {
+     "text": "Keep building more housing to lower costs.",
+     "source": "https://axios.com/local/boston/2026/11/04/healey-markey-win-reelection-massachusetts-election-results-governor-senate-minogue-deaton"
+    }
+   ],
+   "themes": [
+    "cost"
+   ],
+   "fit": "Incumbent Democrat re-elected in a race dominated by affordability, in a state where Democrats also held the Senate seat and all nine House seats; AP projected the win shortly after 8 p.m.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://www.foxnews.com/elections/2026/midterm-results/state/massachusetts",
+    "https://en.wikipedia.org/wiki/2026_Massachusetts_gubernatorial_election",
+    "https://axios.com/local/boston/2026/11/04/healey-markey-win-reelection-massachusetts-election-results-governor-senate-minogue-deaton",
+    "https://www.nytimes.com/interactive/2026/11/03/us/elections/results-massachusetts-governor.html",
+    "https://electionstats.state.ma.us/elections/view/173526/"
+   ],
+   "notes": "AP figures at 100% reporting on the Fox News results page; not certified. Independent Andrea James 89,951 (3.31%). Source conflict: Wikipedia (stored copy 2026-12-07) gives lower totals in two versions (table: Healey 1,623,656, 62.18%; infobox: 1,515,963, 62.2%), likely earlier counts. Minogue's running mate Shawn Oliver withdrew after an Oct. 17 drunk-driving arrest and stayed on the ballot. Axios lists no specific second-term bills; only one concrete proposal (housing) was found, so the proposals list is short. Official-results pass (Dec 22): Read the Massachusetts Secretary of the Commonwealth's election statistics database (electionstats.state.ma.us). Percentages are as printed there, to one decimal, of votes for candidates excluding blanks. The page does not state a certification date or say 'certified'; date given is the day read. Figures are for the Healey-Driscoll and Minogue-Oliver tickets."
+  },
+  {
+   "id": "senate-ri",
+   "office": "senate",
+   "state": "RI",
+   "district": null,
+   "winner": "Jack Reed",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Jack Reed (D)",
+   "runner_up": "Raymond T. McKay (R)",
+   "result": {
+    "winner_pct": 66.78,
+    "runner_up_pct": 29.26,
+    "winner_votes": 240707,
+    "runner_up_votes": 105459,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.foxnews.com/elections/2026/midterm-results/state/rhode-island"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.newsfromthestates.com/article/rhode-islands-congressional-delegation-prepares-more-influence-washington",
+    "date": "2026-11-04",
+    "quote": "Our health care system in Rhode Island is dysfunctional at the moment",
+    "quote_source": "https://www.newsfromthestates.com/article/rhode-islands-congressional-delegation-prepares-more-influence-washington"
+   },
+   "proposals": [
+    {
+     "text": "As expected Armed Services chair, lead a broad committee review of the administration's military operations in Iran and their wider consequences.",
+     "source": "https://www.newsfromthestates.com/article/rhode-islands-congressional-delegation-prepares-more-influence-washington"
+    },
+    {
+     "text": "Examine the administration's actions in the Caribbean, including attacks on civilian vessels.",
+     "source": "https://www.newsfromthestates.com/article/rhode-islands-congressional-delegation-prepares-more-influence-washington"
+    },
+    {
+     "text": "Scrutinize officials' financial ties to private industry, including their stock purchases.",
+     "source": "https://www.newsfromthestates.com/article/rhode-islands-congressional-delegation-prepares-more-influence-washington"
+    },
+    {
+     "text": "Move quickly to restore enhanced Affordable Care Act tax credits and replace federal Medicaid cuts.",
+     "source": "https://www.newsfromthestates.com/article/rhode-islands-congressional-delegation-prepares-more-influence-washington"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "health"
+   ],
+   "fit": "Incumbent Democrat won a sixth term; with Democrats taking the Senate, the Boston Globe reports he is expected to chair the Senate Armed Services Committee again.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.foxnews.com/elections/2026/midterm-results/state/rhode-island",
+    "https://bostonglobe.com/2026/11/03/metro/ri-election-representatives-amo-magaziner-senator-reed-whitehouse",
+    "https://www.bostonglobe.com/2026/11/04/metro/jack-reed-sheldon-whitehouse-secure-power-congress-ri/",
+    "https://www.newsfromthestates.com/article/rhode-islands-congressional-delegation-prepares-more-influence-washington",
+    "https://www.newsfromthestates.com/node/436298"
+   ],
+   "notes": "AP figures at 100% reporting on the Fox News results page; not certified. Independent Michael Bahry 13,563 (3.76%). Reed spoke at a post-election gathering in Providence on Nov. 3 (Globe photo caption), but neither Globe article quotes him. No specific next-term proposals found. Dec 21 pass: Pass 3: Rhode Island Current (via News From The States, Nov 4) phone interview after the election: Reed expects to chair Armed Services again 'pending a formal vote' and listed oversight and health-care priorities. The Nov 3 win story (node/436298) has no direct quote. A reed.senate.gov 'Reed Statement on Election Results' appeared in search but was not read (may be an older year). Official-results pass (Dec 22): Rhode Island's official statewide totals could not be read: the Board of Elections' Precinct Summary Results Report (marked 'OFFICIAL RESULTS', footer 11/30/2026, elections.ri.gov) is precinct-by-precinct across 3,451 pages with no statewide total in the part readable, and the Gen26 CSV export is precinct-level and too long to read to the data rows. Recorded figures left as they are.",
+   "searched": true
+  },
+  {
+   "id": "house-ri-01",
+   "office": "house",
+   "state": "RI",
+   "district": "1",
+   "winner": "Gabe Amo",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Gabe Amo (D)",
+   "runner_up": "Kellie Keenan (R)",
+   "result": {
+    "winner_pct": 68.59,
+    "runner_up_pct": 27.47,
+    "winner_votes": 112112,
+    "runner_up_votes": 44902,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.foxnews.com/elections/2026/midterm-results/state/rhode-island"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Co-sponsored the LIFT AI Act with Rep. Tom Kean Jr., which passed the House and would help teachers build lessons on the safe and responsible use of AI.",
+     "source": "https://amo.house.gov/press-release/amo-kean-secure-house-passage-of-bipartisan-bill-to-empower-teachers-and-students-to-safely-engage-with-ai-in-the-classroom"
+    }
+   ],
+   "themes": [
+    "schools",
+    "tech"
+   ],
+   "fit": "Safe Democratic seat held by the incumbent.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.foxnews.com/elections/2026/midterm-results/state/rhode-island",
+    "https://bostonglobe.com/2026/11/03/metro/ri-election-representatives-amo-magaziner-senator-reed-whitehouse",
+    "https://amo.house.gov/"
+   ],
+   "notes": "AP figures at 100% reporting on the Fox News results page; not certified. Independent Pedro DeSouza 6,212 (3.80%). Victory statement and priorities not found in what was read. Dec 21 pass: Boston Globe election-night story read: no Amo quotes or plans. Official House site also read (stored copy Dec. 15): the AI literacy bill; no victory statement. Official-results pass (Dec 22): Rhode Island's official statewide totals could not be read: the Board of Elections' Precinct Summary Results Report (marked 'OFFICIAL RESULTS', footer 11/30/2026, elections.ri.gov) is precinct-by-precinct across 3,451 pages with no statewide total in the part readable, and the Gen26 CSV export is precinct-level and too long to read to the data rows. Recorded figures left as they are.",
+   "searched": true
+  },
+  {
+   "id": "house-ri-02",
+   "office": "house",
+   "state": "RI",
+   "district": "2",
+   "winner": "Seth Magaziner",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Seth Magaziner (D)",
+   "runner_up": "Victor Mellor (R)",
+   "result": {
+    "winner_pct": null,
+    "runner_up_pct": null,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-11-04",
+    "source": "https://bostonglobe.com/2026/11/03/metro/ri-election-representatives-amo-magaziner-senator-reed-whitehouse"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://bostonglobe.com/2026/11/03/metro/ri-election-representatives-amo-magaziner-senator-reed-whitehouse",
+    "date": "2026-11-03",
+    "quote": "we will fight to root out the corruption in Washington",
+    "quote_source": "https://bostonglobe.com/2026/11/03/metro/ri-election-representatives-amo-magaziner-senator-reed-whitehouse"
+   },
+   "proposals": [
+    {
+     "text": "Sponsors a bipartisan bill to ban members of Congress from trading stocks, and in December 2026 pointed to polling that this is Americans' top priority for Congress.",
+     "source": "https://magaziner.house.gov/"
+    },
+    {
+     "text": "Co-led with Rep. Jen Kiggans the American Battlefield Protection Program Amendments Act, which passed the Senate in December 2026 and went to the President.",
+     "source": "https://magaziner.house.gov/"
+    },
+    {
+     "text": "Reintroduced a bill to crack down on wage theft.",
+     "source": "https://magaziner.house.gov/"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "cost"
+   ],
+   "fit": "Democratic incumbent held a seat Republicans contested.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://bostonglobe.com/2026/11/03/metro/ri-election-representatives-amo-magaziner-senator-reed-whitehouse",
+    "https://www.foxnews.com/elections/2026/midterm-results/state/rhode-island",
+    "https://magaziner.house.gov/"
+   ],
+   "notes": "AP called the race at 8:36 p.m. (Fox News results page), which showed no vote totals for this seat; totals not obtained. Boston Globe says Magaziner 'beat back a challenge'. He also said Democrats would lower costs and restore health care access (paraphrase). Dec 21 pass: Existing Boston Globe quote kept. Proposals from his House home page (stored copy Dec 17, 2026); the stock-ban bill was introduced in September 2025 per an NPR item linked there, and the wage-theft item is undated. He also issued a Dec 11 statement on ICE failing to track misconduct complaints. Official-results pass (Dec 22): Rhode Island's official statewide totals could not be read: the Board of Elections' Precinct Summary Results Report (marked 'OFFICIAL RESULTS', footer 11/30/2026, elections.ri.gov) is precinct-by-precinct across 3,451 pages with no statewide total in the part readable, and the Gen26 CSV export is precinct-level and too long to read to the data rows. Recorded figures left as they are.",
+   "searched": true
+  },
+  {
+   "id": "governor-ri",
+   "office": "governor",
+   "state": "RI",
+   "district": null,
+   "winner": "Helena Foulkes",
+   "party": "D",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Dan McKee (D)",
+   "runner_up": "Ken Block (I)",
+   "result": {
+    "winner_pct": 57.71,
+    "runner_up_pct": 27.75,
+    "winner_votes": 207600,
+    "runner_up_votes": 99835,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.foxnews.com/elections/2026/midterm-results/state/rhode-island"
+   },
+   "special_circumstances": "Beat sitting Gov. Dan McKee in the September Democratic primary by 24 points",
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.wbur.org/news/2026/11/04/rhode-island-governor-helena-foulkes-wins",
+    "date": "2026-11-03",
+    "quote": "Tonight, Rhode Island didn't just pick a governor",
+    "quote_source": "https://www.wbur.org/news/2026/11/04/rhode-island-governor-helena-foulkes-wins"
+   },
+   "proposals": [
+    {
+     "text": "Build 20,000 housing units over two terms.",
+     "source": "https://www.wbur.org/news/2026/11/04/rhode-island-governor-helena-foulkes-wins"
+    },
+    {
+     "text": "Spend her first 100 days in office on housing and health care.",
+     "source": "https://www.wbur.org/news/2026/11/04/rhode-island-governor-helena-foulkes-wins"
+    },
+    {
+     "text": "Open a new Washington Bridge in 2028.",
+     "source": "https://www.wbur.org/news/2026/11/04/rhode-island-governor-helena-foulkes-wins"
+    }
+   ],
+   "themes": [
+    "cost",
+    "health"
+   ],
+   "fit": "A primary upset carried through: Foulkes, a former CVS Pharmacy president, unseated a sitting Democratic governor in the primary after the Washington Bridge crisis, then beat an independent and a Republican in November.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.foxnews.com/elections/2026/midterm-results/state/rhode-island",
+    "https://www.wbur.org/news/2026/11/04/rhode-island-governor-helena-foulkes-wins"
+   ],
+   "notes": "AP figures at 100% reporting on the Fox News results page; not certified. Republican Aaron Guckian 47,402 (13.18%). WBUR describes her as the second woman to serve as Rhode Island governor, after Gina Raimondo (not a first). McKee was described as the first governor in 8 years to lose a primary. Certified totals not obtained (budget). Official-results pass (Dec 22): Rhode Island's official statewide totals could not be read: the Board of Elections' Precinct Summary Results Report (marked 'OFFICIAL RESULTS', footer 11/30/2026, elections.ri.gov) is precinct-by-precinct across 3,451 pages with no statewide total in the part readable, and the Gen26 CSV export is precinct-level and too long to read to the data rows. Recorded figures left as they are."
+  },
+  {
+   "id": "senate-me",
+   "office": "senate",
+   "state": "ME",
+   "district": null,
+   "winner": "Troy Jackson",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Susan Collins (R)",
+   "runner_up": "Susan Collins (R)",
+   "result": {
+    "winner_pct": 52.86,
+    "runner_up_pct": 47.14,
+    "winner_votes": 379629,
+    "runner_up_votes": 338596,
+    "status": "certified",
+    "as_of": "2026-11-23",
+    "source": "https://www.newsfromthestates.com/node/439653"
+   },
+   "special_circumstances": "Ranked-choice ballot; Jackson won a first-choice majority, so no ranked-choice count was needed. Jackson replaced Graham Platner as nominee at a July 25 convention after Platner withdrew July 10.",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [
+    "process"
+   ],
+   "fit": "Flip of a five-term Republican seat in a state Harris won in 2024; Ballotpedia notes Collins is the first senator since William Roth in 2000 to lose a bid for a sixth term.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": true,
+   "verification": "reported",
+   "sources": [
+    "https://www.newsfromthestates.com/node/439653",
+    "https://fairvote.org/initial-results-from-maines-november-2026-rcv-elections/",
+    "https://news.ballotpedia.org/2026/11/09/troy-jackson-defeated-incumbent-sen-susan-collins-and-six-other-candidates-in-the-general-election-for-the-u-s-senate-in-maine/"
+   ],
+   "notes": "Totals are the certified figures as reported by Maine Morning Star (republished by News From The States, Nov. 23, 2026). The Secretary of State's result files could not be opened in this session. Percentages computed here from the reported candidate totals. Percentages are of the two-candidate total; six write-in candidates also ran. FairVote's preliminary first-round figures (Nov. 4): Jackson 53.3%, Collins 46.7%. Official-results pass (Dec 22): Maine's Secretary of State lists final November 3, 2026 results files (www1.maine.gov/sos/elections-voting/election-results-data: 'US Senate - FINAL.xlsx', 'Governor - FINAL.xlsx', 'Rep to Congress District 1 - FINAL.xlsx', CD2 first-choice xlsx and RCV summary CSV), but none of the files could be fetched, and the 'Official results of November 2026 General Election' release failed to load. No official figures recorded."
+  },
+  {
+   "id": "governor-me",
+   "office": "governor",
+   "state": "ME",
+   "district": null,
+   "winner": "Hannah Pingree",
+   "party": "D",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Janet Mills (D)",
+   "runner_up": "Bobby Charles (R)",
+   "result": {
+    "winner_pct": 54.18,
+    "runner_up_pct": 37.75,
+    "winner_votes": 391364,
+    "runner_up_votes": 272710,
+    "status": "certified",
+    "as_of": "2026-11-23",
+    "source": "https://www.newsfromthestates.com/node/439653"
+   },
+   "special_circumstances": "Won the June 9 Democratic primary in round 4 of a ranked-choice count (56.2% to Nirav Shah's 43.8%); the general election for governor is plurality, not ranked choice.",
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.wbur.org/news/2026/11/04/maine-governor-hannah-pingree-wins-charles-bennett",
+    "date": "2026-11-03",
+    "quote": "We've all earned it. And then we're gonna get to work.",
+    "quote_source": "https://www.wbur.org/news/2026/11/04/maine-governor-hannah-pingree-wins-charles-bennett"
+   },
+   "proposals": [
+    {
+     "text": "Create a state-backed public option for health insurance.",
+     "source": "https://www.wbur.org/news/2026/11/04/maine-governor-hannah-pingree-wins-charles-bennett"
+    },
+    {
+     "text": "Reduce property taxes.",
+     "source": "https://www.wbur.org/news/2026/11/04/maine-governor-hannah-pingree-wins-charles-bennett"
+    },
+    {
+     "text": "Expand affordable housing, continuing housing and climate programs she led as Gov. Mills's chief adviser.",
+     "source": "https://www.wbur.org/news/2026/11/04/maine-governor-hannah-pingree-wins-charles-bennett"
+    }
+   ],
+   "themes": [
+    "cost",
+    "health",
+    "process"
+   ],
+   "fit": "Open seat (Gov. Janet Mills term-limited); Democrats kept the governorship in a three-way race with independent Rick Bennett (58,241 votes) as Maine Democrats also expanded legislative majorities.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.newsfromthestates.com/node/439653",
+    "https://www.wbur.org/news/2026/11/04/maine-governor-hannah-pingree-wins-charles-bennett",
+    "https://en.wikipedia.org/wiki/2026_Maine_gubernatorial_election"
+   ],
+   "notes": "Totals are the certified figures as reported by Maine Morning Star (republished by News From The States, Nov. 23, 2026). The Secretary of State's result files could not be opened in this session. Percentages computed here from the reported candidate totals. Percentages are of the three named candidates. Victory speech delivered in Portland on election night (WBUR). WBUR: she became, at 31, the youngest woman in the country serving as a House speaker at the time; her mother, Rep. Chellie Pingree, won a 10th term the same night. She campaigned against tariffs and federal health-care cuts. Official-results pass (Dec 22): Maine's Secretary of State lists final November 3, 2026 results files (www1.maine.gov/sos/elections-voting/election-results-data: 'US Senate - FINAL.xlsx', 'Governor - FINAL.xlsx', 'Rep to Congress District 1 - FINAL.xlsx', CD2 first-choice xlsx and RCV summary CSV), but none of the files could be fetched, and the 'Official results of November 2026 General Election' release failed to load. No official figures recorded."
+  },
+  {
+   "id": "house-me-01",
+   "office": "house",
+   "state": "ME",
+   "district": "1",
+   "winner": "Chellie Pingree",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Chellie Pingree (D)",
+   "runner_up": "Ron Russell (R)",
+   "result": {
+    "winner_pct": 65.96,
+    "runner_up_pct": 34.04,
+    "winner_votes": 252194,
+    "runner_up_votes": 130155,
+    "status": "certified",
+    "as_of": "2026-11-23",
+    "source": "https://www.newsfromthestates.com/node/439653"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.newsfromthestates.com/article/pingree-sails-victory-maines-1st-district",
+    "date": "2026-11-03",
+    "quote": "to end the war, to get rid of the tariffs",
+    "quote_source": "https://www.newsfromthestates.com/article/pingree-sails-victory-maines-1st-district"
+   },
+   "proposals": [
+    {
+     "text": "Said on election night that, with Democrats in the House majority, her priorities are to end the war with Iran, remove the tariffs and cut funding for ICE.",
+     "source": "https://www.newsfromthestates.com/article/pingree-sails-victory-maines-1st-district"
+    },
+    {
+     "text": "Sponsored the Asylum Seeker Work Authorization Act (2023 version), which would let asylum seekers get a work permit 30 days after applying and end two-year permit renewals.",
+     "source": "https://pingree.house.gov/legislation/asylum-seeker-work-authorization-act.htm"
+    }
+   ],
+   "themes": [
+    "cost",
+    "immigration"
+   ],
+   "fit": "Safe Democratic seat held by the incumbent.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.newsfromthestates.com/node/439653",
+    "https://www.newsfromthestates.com/article/pingree-sails-victory-maines-1st-district",
+    "https://www.nhpr.org/2026-11-03/chellie-pingree-wins-10th-term-in-maines-1st-congressional-district"
+   ],
+   "notes": "Totals are the certified figures as reported by Maine Morning Star (republished by News From The States, Nov. 23, 2026). The Secretary of State's result files could not be opened in this session. Percentages computed here from the reported candidate totals. Dec 21 pass: Election-night remarks in Portland quoted by Maine Morning Star (via News From The States, Nov. 3, 2026) and Maine Public (Nicole Ogrysko, via NHPR). She won a 10th term. Her House site's asylum bill page refers to the 2023 bill; a 119th Congress version was not confirmed. Her daughter Hannah Pingree won the governor's race the same night (WBUR). Official-results pass (Dec 22): Maine's Secretary of State lists final November 3, 2026 results files (www1.maine.gov/sos/elections-voting/election-results-data: 'US Senate - FINAL.xlsx', 'Governor - FINAL.xlsx', 'Rep to Congress District 1 - FINAL.xlsx', CD2 first-choice xlsx and RCV summary CSV), but none of the files could be fetched, and the 'Official results of November 2026 General Election' release failed to load. No official figures recorded.",
+   "searched": true
+  },
+  {
+   "id": "house-me-02",
+   "office": "house",
+   "state": "ME",
+   "district": "2",
+   "winner": "Paul LePage",
+   "party": "R",
+   "incumbent": false,
+   "change": "flip-to-R",
+   "new_member": true,
+   "previous_holder": "Jared Golden (D)",
+   "runner_up": "Matthew Dunlap (D)",
+   "result": {
+    "winner_pct": 50.81,
+    "runner_up_pct": 49.19,
+    "winner_votes": 170890,
+    "runner_up_votes": 165432,
+    "status": "certified",
+    "as_of": "2026-11-23",
+    "source": "https://www.newsfromthestates.com/node/439653"
+   },
+   "special_circumstances": "Ranked choice: no candidate passed 50% of all ballots in round 1 (LePage 49.9%), so the state ran a ranked-choice count (summary report dated Nov. 12); LePage won the final round. Dunlap conceded Nov. 5.",
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://foxnews.com/politics/former-gop-governor-heads-capitol-hill-before-election-count-complete-already-work",
+    "date": "2026-11-04",
+    "quote": "People know me and people trust me and know what I'll say, I'll do",
+    "quote_source": "https://foxnews.com/politics/former-gop-governor-heads-capitol-hill-before-election-count-complete-already-work"
+   },
+   "proposals": [
+    {
+     "text": "Finish the border wall and end illegal immigration.",
+     "source": "https://lepageforcongress.com/"
+    },
+    {
+     "text": "Cut federal spending he calls wasteful and lower taxes.",
+     "source": "https://lepageforcongress.com/"
+    },
+    {
+     "text": "Protect Social Security, Medicare and veterans' health care and benefits.",
+     "source": "https://lepageforcongress.com/"
+    },
+    {
+     "text": "Oppose government restrictions on buying, trading and investing in cryptocurrency.",
+     "source": "https://lepageforcongress.com/"
+    }
+   ],
+   "themes": [
+    "cost",
+    "health",
+    "immigration",
+    "process",
+    "tech"
+   ],
+   "fit": "Republican pickup of an open Trump-won seat (Trump 53.5% in 2024) after Democrat Jared Golden retired; NHPR reported it as Republicans' lone congressional seat in New England.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.newsfromthestates.com/node/439653",
+    "https://fairvote.org/initial-results-from-maines-november-2026-rcv-elections/",
+    "https://news.ballotpedia.org/2026/11/15/paul-lepage-r-defeats-matthew-dunlap-d-flipping-maines-2nd-congressional-district/",
+    "https://www.nhpr.org/2026-11-12/paul-lepage-officially-secures-republicans-lone-congressional-seat-in-new-england",
+    "https://www.bangordailynews.com/2026/11/05/news/maine-election-2026-matt-dunlap-concedes-2nd-district-race/",
+    "https://lepageforcongress.com/",
+    "https://foxnews.com/politics/former-gop-governor-heads-capitol-hill-before-election-count-complete-already-work"
+   ],
+   "notes": "Totals are the certified figures as reported by Maine Morning Star (republished by News From The States, Nov. 23, 2026). The Secretary of State's result files could not be opened in this session. Percentages computed here from the reported candidate totals. First-round (FairVote, from Secretary of State data Nov. 5): LePage 170,263 (49.9% of ballots, 50.8% of ballots with a first choice), Dunlap 164,845 (48.3%), 6,017 blank first choices. LePage is a former two-term governor (2011-2019). He declared victory on the afternoon of Nov. 4 at the Sea Dog in Bangor (Bangor Daily News; NHPR calls it a press conference), before the race was called; neither outlet quotes his remarks. His adviser Brent Littlefield said he 'looks forward to working for all of the people of Maine's 2nd District' (adviser's words, not LePage's). He secured the seat after the ranked-choice count in Augusta; no exact quote found. He will be the only Republican member of Congress from New England. Proposals not found in what was read. Second pass (Dec 21): Proposals from his campaign site's issues section (no bills named). The site carries no post-election statement. Bangor Daily News (Nov. 5) and Maine Morning Star via News From The States (Nov. 23) were read and quote no words of LePage's own; BDN confirms he declared victory at the Sea Dog in Bangor on Nov. 4. Ballotpedia's page (stored copy) has no 2026 campaign themes. Dec 21 pass: Fox News (published Nov. 9) quotes his Nov. 4 interview in Bangor after he declared victory: he hopes to work with Democrats who have 'commonsense' and said Republicans and non-DSA Democrats must work together. No new specific proposals. Official-results pass (Dec 22): Maine's Secretary of State lists final November 3, 2026 results files (www1.maine.gov/sos/elections-voting/election-results-data: 'US Senate - FINAL.xlsx', 'Governor - FINAL.xlsx', 'Rep to Congress District 1 - FINAL.xlsx', CD2 first-choice xlsx and RCV summary CSV), but none of the files could be fetched, and the 'Official results of November 2026 General Election' release failed to load. No official figures recorded.",
+   "searched": true
+  },
+  {
+   "id": "senate-nh",
+   "office": "senate",
+   "state": "NH",
+   "district": null,
+   "winner": "Chris Pappas",
+   "party": "D",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Jeanne Shaheen (D)",
+   "runner_up": "John E. Sununu (R)",
+   "result": {
+    "winner_pct": 55.87,
+    "runner_up_pct": 42.11,
+    "winner_votes": 356425,
+    "runner_up_votes": 268682,
+    "status": "unofficial",
+    "as_of": "2026-12-14",
+    "source": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Open Democratic seat (Shaheen retired) held against a former Republican senator; AP called it at 8:22 p.m.",
+   "firsts": [
+    {
+     "text": "First openly gay man elected to the U.S. Senate (as reported)",
+     "source": "https://www.bostonglobe.com/2026/11/03/metro/new-hampshire-election-pappas-shaheen-goodlander-ayotte/"
+    }
+   ],
+   "tier": 1,
+   "profiled_on_site": true,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire",
+    "https://www.foxnews.com/elections/2026/midterm-results/state/new-hampshire",
+    "https://www.bostonglobe.com/2026/11/03/metro/new-hampshire-election-pappas-shaheen-goodlander-ayotte/",
+    "https://www.vermontpublic.org/2026-11-03/pappas-wins-u-s-senate-race-defeating-sununu-in-marquee-matchup"
+   ],
+   "notes": "Totals from Wikipedia (stored copy 2026-12-14), which cites NPR live results; not confirmed against the NH Secretary of State. Constitution Party candidate Edmond J. LaPlante Jr. had 12,081 (1.89%). The Fox News/AP page (99% reporting) shows Sununu at 268,712 (42.17%) and Pappas at 55.93%, a 30-vote difference from Wikipedia. Official-results pass (Dec 22): New Hampshire's official results could not be read: the Secretary of State's '2026 General Election Results' and '2026 Election Details' pages on sos.nh.gov both failed to load. Recorded figures left as they are."
+  },
+  {
+   "id": "governor-nh",
+   "office": "governor",
+   "state": "NH",
+   "district": null,
+   "winner": "Kelly Ayotte",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Kelly Ayotte (R)",
+   "runner_up": "Cinde Warmington (D)",
+   "result": {
+    "winner_pct": 51.37,
+    "runner_up_pct": 47.11,
+    "winner_votes": 324734,
+    "runner_up_votes": 297834,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.foxnews.com/elections/2026/midterm-results/state/new-hampshire"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.newsfromthestates.com/article/ayotte-survives-democratic-surge-defeat-warmington-race-nh-governor",
+    "date": "2026-11-03",
+    "quote": "It has been a privilege to serve the people of New Hampshire",
+    "quote_source": "https://www.newsfromthestates.com/article/ayotte-survives-democratic-surge-defeat-warmington-race-nh-governor"
+   },
+   "proposals": [
+    {
+     "text": "Further changes to local zoning rules to lower housing costs, building on the zoning law she signed.",
+     "source": "https://www.newsfromthestates.com/article/ayotte-survives-democratic-surge-defeat-warmington-race-nh-governor"
+    },
+    {
+     "text": "Keep New Hampshire free of a statewide sales or income tax.",
+     "source": "https://www.newsfromthestates.com/article/ayotte-survives-democratic-surge-defeat-warmington-race-nh-governor"
+    }
+   ],
+   "themes": [
+    "cost"
+   ],
+   "fit": "A Republican hold against the national swing: Ayotte won while Democrats won both NH House seats and the Senate seat and were expected to take the legislature; the Boston Globe noted the ticket-splitting.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.foxnews.com/elections/2026/midterm-results/state/new-hampshire",
+    "https://www.nhpr.org/live-updates/election-day-live-blog-newhampshire-voting-2026",
+    "https://www.bostonglobe.com/2026/11/03/metro/new-hampshire-election-pappas-shaheen-goodlander-ayotte/",
+    "https://www.newsfromthestates.com/article/ayotte-survives-democratic-surge-defeat-warmington-race-nh-governor"
+   ],
+   "notes": "AP figures at 98.98% reporting on the Fox News results page; not certified. Libertarian Stephen Villee 9,630 (1.52%). AP called the race at 12:42 a.m. Nov. 4. Ayotte spoke around 11:30 p.m., before the call; the quoted line is from those remarks. Official-results pass (Dec 22): New Hampshire's official results could not be read: the Secretary of State's '2026 General Election Results' and '2026 Election Details' pages on sos.nh.gov both failed to load. Recorded figures left as they are."
+  },
+  {
+   "id": "house-nh-01",
+   "office": "house",
+   "state": "NH",
+   "district": "1",
+   "winner": "Stefany Shaheen",
+   "party": "D",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Chris Pappas (D)",
+   "runner_up": "Anthony DiLorenzo (R)",
+   "result": {
+    "winner_pct": 57.04,
+    "runner_up_pct": 42.96,
+    "winner_votes": 180763,
+    "runner_up_votes": 136115,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.foxnews.com/elections/2026/midterm-results/state/new-hampshire"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.nhpr.org/nh-news/2026-11-05/congresswoman-elect-stefany-shaheen-cd1-democrat-priorities-first-term-in-congress",
+    "date": "2026-11-05",
+    "quote": "bring down the price of gas and home heating oil",
+    "quote_source": "https://www.nhpr.org/nh-news/2026-11-05/congresswoman-elect-stefany-shaheen-cd1-democrat-priorities-first-term-in-congress"
+   },
+   "proposals": [
+    {
+     "text": "Set stiff criminal penalties for a president who personally profits from the office.",
+     "source": "https://www.nhpr.org/nh-news/2026-11-05/congresswoman-elect-stefany-shaheen-cd1-democrat-priorities-first-term-in-congress"
+    },
+    {
+     "text": "Ban stock trading by members of Congress as part of an ethics package.",
+     "source": "https://www.nhpr.org/nh-news/2026-11-05/congresswoman-elect-stefany-shaheen-cd1-democrat-priorities-first-term-in-congress"
+    },
+    {
+     "text": "Expand Affordable Care Act tax credits and roll back the Medicaid cuts.",
+     "source": "https://www.nhpr.org/nh-news/2026-11-05/congresswoman-elect-stefany-shaheen-cd1-democrat-priorities-first-term-in-congress"
+    },
+    {
+     "text": "Use Congress's power over war funding to cut off money for the Iran war from day one.",
+     "source": "https://www.nhpr.org/nh-news/2026-11-05/congresswoman-elect-stefany-shaheen-cd1-democrat-priorities-first-term-in-congress"
+    }
+   ],
+   "themes": [
+    "corruption",
+    "cost",
+    "health",
+    "oligarchy"
+   ],
+   "fit": "Open Democratic seat held in a district Harris won by 2 points; the NRCC targeted it. Shaheen won a close September primary after a late endorsement of Medicare for All.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.foxnews.com/elections/2026/midterm-results/state/new-hampshire",
+    "https://bostonglobe.com/2026/11/03/metro/nh-house-election-stefany-shaheen-anthony-dilorenzo-cd1/",
+    "https://news.ballotpedia.org/2026/11/05/stefany-shaheen-defeated-anthony-dilorenzo-in-the-general-election-for-new-hampshires-1st-congressional-district/",
+    "https://www.bostonglobe.com/2026/11/03/metro/new-hampshire-election-pappas-shaheen-goodlander-ayotte/",
+    "https://www.nhpr.org/nh-news/2026-11-05/congresswoman-elect-stefany-shaheen-cd1-democrat-priorities-first-term-in-congress"
+   ],
+   "notes": "AP figures at 99% reporting on the Fox News results page; not certified. AP called the race 9:20 p.m. Nov. 3. Victory remarks at the Puritan Backroom, Manchester, are paraphrased in the Boston Globe (help end the Iran war, rein in tariffs, address costs, protect reproductive health care); no exact quote found. She is the daughter of retiring Sen. Jeanne Shaheen. Primary: Shaheen 36.9%, Maura Sullivan 34.7%, Carleigh Beriont 22.5% (Wikipedia). Dec 21 pass: NHPR (Nov. 5) interview with the congresswoman-elect on first-term priorities; she also said she will push for Medicare for All and work to reverse tariffs. The quote is a fragment of her sentence on ending the Iran war. The Boston Globe election-night paraphrase is already on record; these proposals add to the three there. Official-results pass (Dec 22): New Hampshire's official results could not be read: the Secretary of State's '2026 General Election Results' and '2026 Election Details' pages on sos.nh.gov both failed to load. Recorded figures left as they are.",
+   "searched": true
+  },
+  {
+   "id": "house-nh-02",
+   "office": "house",
+   "state": "NH",
+   "district": "2",
+   "winner": "Maggie Goodlander",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Maggie Goodlander (D)",
+   "runner_up": "Lily Tang Williams (R)",
+   "result": {
+    "winner_pct": null,
+    "runner_up_pct": null,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-11-04",
+    "source": "https://www.bostonglobe.com/2026/11/03/metro/nh-2026-election-goodlander-tang-williams-cd2/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.nhpr.org/live-updates/election-day-live-blog-newhampshire-voting-2026",
+    "date": "2026-11-03",
+    "quote": "Government is a trust, and I know whose trust it is.",
+    "quote_source": "https://www.nhpr.org/live-updates/election-day-live-blog-newhampshire-voting-2026"
+   },
+   "proposals": [
+    {
+     "text": "Introduced a bipartisan bill in October 2026 to cut the federal delays that raise the cost of building a home, and continued the push with Rep. Mike Flood in November.",
+     "source": "https://goodlander.house.gov/media/press-releases"
+    },
+    {
+     "text": "Introduced a bill with Sen. Kirsten Gillibrand in November 2026 to expand research on how burn pit exposure affects women and men differently.",
+     "source": "https://goodlander.house.gov/media/press-releases"
+    },
+    {
+     "text": "Won House passage in December 2026 of health care measures she backed on price transparency, less insurance paperwork and support for rural care.",
+     "source": "https://goodlander.house.gov/media/press-releases"
+    }
+   ],
+   "themes": [
+    "cost",
+    "health"
+   ],
+   "fit": "Democratic incumbent won a 2024 rematch; AP called it at 11:05 p.m.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.bostonglobe.com/2026/11/03/metro/nh-2026-election-goodlander-tang-williams-cd2/",
+    "https://www.nhpr.org/live-updates/election-day-live-blog-newhampshire-voting-2026",
+    "https://goodlander.house.gov/media/press-releases"
+   ],
+   "notes": "Vote totals not obtained; the Fox News/AP results page showed only the 11:05 p.m. call. Independent Robbie Mahrou also ran. Stated priorities not found in what was read. Dec 21 pass: Existing NHPR quote kept (election-night gathering in Concord, Nov 3, 2026, 11:17 p.m. post); NHPR also quotes 'whether you voted for me or not, I will work for you.' No specific plans were named that night. Proposals are from her House press-release list (page 1 of 25, Oct 9 to Dec 16, 2026); only titles are shown, so bill names and details were not read. Official-results pass (Dec 22): New Hampshire's official results could not be read: the Secretary of State's '2026 General Election Results' and '2026 Election Details' pages on sos.nh.gov both failed to load. Recorded figures left as they are.",
+   "searched": true
+  },
+  {
+   "id": "governor-vt",
+   "office": "governor",
+   "state": "VT",
+   "district": null,
+   "winner": "Phil Scott",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Phil Scott (R)",
+   "runner_up": "Amanda Janoo (D/Progressive)",
+   "result": {
+    "winner_pct": 52.02,
+    "runner_up_pct": 45.47,
+    "winner_votes": 162048,
+    "runner_up_votes": 141631,
+    "status": "certified",
+    "as_of": "2026-11-09",
+    "source": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_official_report_canvassing_committee_vermont_statewide_public_questions.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.vermontpublic.org/local-news/2026-11-03/phil-scott-wins-historic-sixth-term-as-vermont-governor",
+    "date": "2026-11-03",
+    "quote": "My commitment to you has not changed.",
+    "quote_source": "https://www.vermontpublic.org/local-news/2026-11-03/phil-scott-wins-historic-sixth-term-as-vermont-governor"
+   },
+   "proposals": [
+    {
+     "text": "Cut taxes and limit state spending, acting as a check on new tax-and-spend proposals.",
+     "source": "https://www.vermontpublic.org/local-news/2026-11-03/phil-scott-wins-historic-sixth-term-as-vermont-governor"
+    },
+    {
+     "text": "Give the state (Montpelier) control of school budgets.",
+     "source": "https://www.vermontpublic.org/local-news/2026-11-03/phil-scott-wins-historic-sixth-term-as-vermont-governor"
+    }
+   ],
+   "themes": [
+    "cost",
+    "schools"
+   ],
+   "fit": "A Republican hold against the national swing: Scott won a sixth consecutive two-year term by about 7 points while Vermont voters restored veto-proof Democratic and Progressive supermajorities in both legislative chambers.",
+   "firsts": [
+    {
+     "text": "First Vermont governor to win a sixth consecutive term (Vermont Public calls it 'unprecedented'; it does not name an earlier comparison)",
+     "source": "https://www.vermontpublic.org/local-news/2026-11-03/phil-scott-wins-historic-sixth-term-as-vermont-governor"
+    }
+   ],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://www.foxnews.com/elections/2026/midterm-results/state/vermont",
+    "https://www.vermontpublic.org/local-news/2026-11-03/phil-scott-wins-historic-sixth-term-as-vermont-governor",
+    "https://www.wamc.org/news/2026-11-04/vermont-voters-reelect-gop-governor-while-giving-legislative-democrats-a-supermajority",
+    "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_official_report_canvassing_committee_vermont_statewide_public_questions.pdf"
+   ],
+   "notes": "AP figures at 100% reporting on the Fox News results page; not certified. Fox lists Janoo as D. Janoo was a first-time statewide candidate (Vermont Public). Three minor candidates took under 1% each. Official-results pass (Dec 22): Read the Vermont Secretary of State's 'Official Report of the Canvassing Committee' PDF for the 2026 general election (outside.vermont.gov, page footers dated 11/09/2026). Votes match the recorded figures. Percentages are as printed, which are shares of all votes counted including blanks and overvotes (311,510); the recorded percentages were shares of candidate votes. No certification date was found in the text read."
+  },
+  {
+   "id": "house-vt-al",
+   "office": "house",
+   "state": "VT",
+   "district": "AL",
+   "winner": "Becca Balint",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Becca Balint (D)",
+   "runner_up": "Gerald Malloy (R)",
+   "result": {
+    "winner_pct": 63.8,
+    "runner_up_pct": 30.2,
+    "winner_votes": 198758,
+    "runner_up_votes": 94078,
+    "status": "certified",
+    "as_of": "2026-11-09",
+    "source": "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_official_report_canvassing_committee_vermont_statewide_public_questions.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.vermontpublic.org/local-news/2026-11-03/u-s-rep-becca-balint-wins-reelection",
+    "date": "2026-11-03",
+    "quote": "I'm going to continue to do what you have sent me there to do",
+    "quote_source": "https://www.vermontpublic.org/local-news/2026-11-03/u-s-rep-becca-balint-wins-reelection"
+   },
+   "proposals": [
+    {
+     "text": "Reintroduced the Stop Comstock Act, which would repeal an old federal law that she says could be used to impose a national abortion ban.",
+     "source": "https://balint.house.gov/news/documentsingle.aspx?DocumentID=471"
+    },
+    {
+     "text": "Introduced the Combating Loneliness Act with Rep. Paul Tonko to address social isolation.",
+     "source": "https://balint.house.gov/news/documentsingle.aspx?DocumentID=901"
+    }
+   ],
+   "themes": [],
+   "fit": "Safe Democratic at-large seat held by the incumbent; AP called it at 7:41 p.m.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://www.foxnews.com/elections/2026/midterm-results/state/vermont",
+    "https://www.vermontpublic.org/local-news/2026-11-03/u-s-rep-becca-balint-wins-reelection",
+    "https://balint.house.gov/",
+    "https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_official_report_canvassing_committee_vermont_statewide_public_questions.pdf"
+   ],
+   "notes": "AP figures at 100% reporting on the Fox News results page; not certified. Four independents took 1.43% or less each. Victory statement and stated priorities: not searched (budget). Dec 21 pass: Vermont Public (Nov. 3) quotes her at the Vermont Democrats watch party in Burlington: she will keep holding powerful people accountable and work for economic equality. The article names no bills or pledges. Official House site also read (stored copy Dec. 18): bills from it. Official-results pass (Dec 22): Read the Vermont Secretary of State's 'Official Report of the Canvassing Committee' PDF for the 2026 general election (outside.vermont.gov, page footers dated 11/09/2026). Votes match the recorded figures. Percentages are as printed, which are shares of all votes counted including blanks and overvotes (311,510); the recorded percentages were shares of candidate votes. No certification date was found in the text read.",
+   "searched": true
+  },
+  {
+   "id": "house-la-01",
+   "office": "house",
+   "state": "LA",
+   "district": "1",
+   "winner": "Steve Scalise",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Steve Scalise (R)",
+   "runner_up": "Lauren Jewett (D)",
+   "result": {
+    "winner_pct": 60.71,
+    "runner_up_pct": 33.96,
+    "winner_votes": 159896,
+    "runner_up_votes": 89440,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.foxnews.com/elections/2026/midterm-results/state/louisiana"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "written statement",
+    "url": "https://www.wafb.com/2026/11/04/scalise-seek-gops-house-leadership-position-help-ward-off-socialists/?outputType=amp",
+    "date": "2026-11-04",
+    "quote": "ready to lead on day one and chart our path back to the majority",
+    "quote_source": "https://www.wafb.com/2026/11/04/scalise-seek-gops-house-leadership-position-help-ward-off-socialists/?outputType=amp"
+   },
+   "proposals": [
+    {
+     "text": "Announced on November 4 that he would run for Republican Leader in the new Congress with the goal of winning back the House majority.",
+     "source": "https://www.wafb.com/2026/11/04/scalise-seek-gops-house-leadership-position-help-ward-off-socialists/?outputType=amp"
+    },
+    {
+     "text": "Urged Congress in December 2026 to pass permitting reform that he says would cut approval times for housing, power lines and energy projects from about five years to three or four.",
+     "source": "https://scalise.house.gov/press-releases/scalise-permitting-reform-will-lower-costs-for-families"
+    }
+   ],
+   "themes": [
+    "cost",
+    "process"
+   ],
+   "fit": "Safe Republican seat held by the House Majority Leader under the map redrawn in May 2026; won outright in the Nov. 3 open primary.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.foxnews.com/elections/2026/midterm-results/state/louisiana",
+    "https://lailluminator.com/2026/12/12/firment-miguez/",
+    "https://www.wafb.com/2026/11/04/scalise-seek-gops-house-leadership-position-help-ward-off-socialists/?outputType=amp",
+    "https://www.wwno.org/politics/2026-11-03/rep-steve-scalise-reelected-to-u-s-house-for-10th-full-term",
+    "https://scalise.house.gov/press-releases/scalise-permitting-reform-will-lower-costs-for-families"
+   ],
+   "notes": "AP figures at 100% reporting on the Fox News results page; not certified. Republican Randall Arrington 9,776 (3.71%) and E. Liddy Glass 4,279 (1.62%) also ran on the single open-primary ballot. Victory statement and priorities: not searched (budget). Dec 21 pass: Statement of Nov 4 (WAFB) called the election 'far worse than any of us expected' and announced his run for Republican Leader; WWNO (Nov 3) reports election-night remarks and a 10th full term. Rep. LaHood's House site has a Nov 10, 2026 statement on the election of Jim Jordan as Republican Leader, which suggests Scalise did not win that post; not confirmed directly. No bill he introduced found on the first page of his press releases. Official-results pass (Dec 22): Louisiana's official results site (voterportal.sos.la.gov/graphical) loads by script and returned only empty templates; no official results document for the Nov. 3 or Dec. 12, 2026 elections was found on sos.la.gov. No official figures recorded.",
+   "searched": true
+  },
+  {
+   "id": "house-la-03",
+   "office": "house",
+   "state": "LA",
+   "district": "3",
+   "winner": "Clay Higgins",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Clay Higgins (R)",
+   "runner_up": null,
+   "result": {
+    "winner_pct": null,
+    "runner_up_pct": null,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.foxnews.com/elections/2026/midterm-results/state/louisiana"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Asked Speaker Mike Johnson and Senate Leader John Thune in a Dec. 7, 2026 letter to let House members offer amendments to the Senate's Protect College Sports Act instead of passing it under a closed rule.",
+     "source": "https://clayhiggins.house.gov/2026/12/07/higgins-calls-on-speaker-johnson-and-leader-thune-to-preserve-house-input-on-protect-college-sports-act/"
+    }
+   ],
+   "themes": [
+    "process"
+   ],
+   "fit": "Safe Republican seat held by the incumbent under the map redrawn in May 2026.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.foxnews.com/elections/2026/midterm-results/state/louisiana",
+    "https://lailluminator.com/2026/12/12/firment-miguez/",
+    "https://clayhiggins.house.gov/2026/12/07/higgins-calls-on-speaker-johnson-and-leader-thune-to-preserve-house-input-on-protect-college-sports-act/"
+   ],
+   "notes": "Louisiana held open ('jungle') House primaries on Nov. 3 after Gov. Jeff Landry postponed the spring party primaries following Louisiana v. Callais; a majority wins outright. The Louisiana Illuminator reports the incumbent 'easily retained' the seat on Nov. 3; vote totals not obtained before the fetch budget ran out. AP called the seat for the incumbent (Fox News results page), but vote totals were not shown there. Dec 21 pass: No victory statement found: his House home page (December 2026 releases) has none and names no bill he sponsored. The one item is a letter, not a bill. The stored page's metadata date (Sept. 2025) conflicts with its December 2026 releases. Official-results pass (Dec 22): Louisiana's official results site (voterportal.sos.la.gov/graphical) loads by script and returned only empty templates; no official results document for the Nov. 3 or Dec. 12, 2026 elections was found on sos.la.gov. No official figures recorded.",
+   "searched": true
+  },
+  {
+   "id": "house-la-04",
+   "office": "house",
+   "state": "LA",
+   "district": "4",
+   "winner": "Mike Johnson",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Mike Johnson (R)",
+   "runner_up": null,
+   "result": {
+    "winner_pct": null,
+    "runner_up_pct": null,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.foxnews.com/elections/2026/midterm-results/state/louisiana"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.euronews.com/2026/11/04/we-will-take-back-the-house-in-2028-us-house-speaker-johnson-promises-republican-comeback",
+    "date": "2026-11-04",
+    "quote": "come 2028, we will take back the House and we will finish this job",
+    "quote_source": "https://www.euronews.com/2026/11/04/we-will-take-back-the-house-in-2028-us-house-speaker-johnson-promises-republican-comeback"
+   },
+   "proposals": [
+    {
+     "text": "As outgoing Speaker, brought the Bipartisan American Affordability and Jobs Act of 2026, a permitting overhaul for energy, transmission and infrastructure projects, to passage in the House on December 1, 2026.",
+     "source": "https://mikejohnson.house.gov/news/documentsingle.aspx?DocumentID=2957"
+    },
+    {
+     "text": "Said on December 9, 2026 that the House would keep the government open and avoid a shutdown while finishing the 119th Congress's remaining business.",
+     "source": "https://mikejohnson.house.gov/news/documentsingle.aspx?DocumentID=2959"
+    }
+   ],
+   "themes": [
+    "cost",
+    "process"
+   ],
+   "fit": "Safe Republican seat held by the incumbent under the map redrawn in May 2026.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.foxnews.com/elections/2026/midterm-results/state/louisiana",
+    "https://lailluminator.com/2026/12/12/firment-miguez/",
+    "https://www.gpb.org/news/2026/11/04/mike-johnson-will-step-aside-top-house-republican-next-congress",
+    "https://www.euronews.com/2026/11/04/we-will-take-back-the-house-in-2028-us-house-speaker-johnson-promises-republican-comeback",
+    "https://mikejohnson.house.gov/media/videos"
+   ],
+   "notes": "Louisiana held open ('jungle') House primaries on Nov. 3 after Gov. Jeff Landry postponed the spring party primaries following Louisiana v. Callais; a majority wins outright. The Louisiana Illuminator reports the incumbent 'easily retained' the seat on Nov. 3; vote totals not obtained before the fetch budget ran out. AP called the seat for the incumbent (Fox News results page), but vote totals were not shown there. Dec 21 pass: Election-night remarks to supporters in Shreveport (Euronews, Nov 4, 2026), given as Republicans lost the House; he also said 'it looks like history will be kept tonight' (GPB/NPR, Nov 4). GPB reports he would not seek to stay on as House Republican leader in the new Congress. Neither story covers his own LA-4 result in detail. His official news list (Oct 29 to Dec 16, 2026) includes a Dec 15 farewell address as Speaker; no bills he introduced are listed. Official-results pass (Dec 22): Louisiana's official results site (voterportal.sos.la.gov/graphical) loads by script and returned only empty templates; no official results document for the Nov. 3 or Dec. 12, 2026 elections was found on sos.la.gov. No official figures recorded.",
+   "searched": true
+  },
+  {
+   "id": "house-la-02",
+   "office": "house",
+   "state": "LA",
+   "district": "2",
+   "winner": "Troy Carter",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Troy Carter (D)",
+   "runner_up": null,
+   "result": {
+    "winner_pct": null,
+    "runner_up_pct": null,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-12-12",
+    "source": "https://lailluminator.com/2026/12/12/firment-miguez/"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Introduced the Working Families Living Wage Act with Reps. Clyburn and Thompson (Dec. 9, 2026), which would raise the federal minimum wage to $25 an hour within two years and raise the tipped wage to $7.34.",
+     "source": "https://troycarter.house.gov/media/press-releases/congressmen-carter-clyburn-thompson-introduce-working-families-living-wage-act"
+    }
+   ],
+   "themes": [
+    "cost"
+   ],
+   "fit": "Held by the Democratic incumbent; after the 2026 redraw it is Louisiana's lone Black-majority district (Louisiana Illuminator).",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.foxnews.com/elections/2026/midterm-results/state/louisiana",
+    "https://lailluminator.com/2026/12/12/firment-miguez/",
+    "https://troycarter.house.gov/"
+   ],
+   "notes": "Louisiana held open ('jungle') House primaries on Nov. 3 after Gov. Jeff Landry postponed the spring party primaries following Louisiana v. Callais; a majority wins outright. The Louisiana Illuminator reports the incumbent 'easily retained' the seat on Nov. 3; vote totals not obtained before the fetch budget ran out. AP called the seat for Carter (Fox News results page), but vote totals were not shown there. Dec 21 pass: Official House site read (stored copy Dec. 11). No victory statement found; no news search spent on this seat. Official-results pass (Dec 22): Louisiana's official results site (voterportal.sos.la.gov/graphical) loads by script and returned only empty templates; no official results document for the Nov. 3 or Dec. 12, 2026 elections was found on sos.la.gov. No official figures recorded.",
+   "searched": true
+  },
+  {
+   "id": "house-la-05",
+   "office": "house",
+   "state": "LA",
+   "district": "5",
+   "winner": "Gabe Firment",
+   "party": "R",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Julia Letlow (R)",
+   "runner_up": "Pat Moore (D)",
+   "result": {
+    "winner_pct": 58,
+    "runner_up_pct": 42,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-12-12",
+    "source": "https://rollcall.com/2026/12/12/louisiana-republicans-runoff-elections-miguez-firment"
+   },
+   "special_circumstances": "Runoff Dec 12 (Moore led the Nov. 3 open primary; Firment finished second)",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Expand U.S. energy production to create jobs and lower costs.",
+     "source": "https://www.firmentforcongress.com"
+    },
+    {
+     "text": "Support the timber industry and rural jobs.",
+     "source": "https://www.firmentforcongress.com"
+    },
+    {
+     "text": "Keep Social Security and Medicare strong.",
+     "source": "https://www.firmentforcongress.com"
+    }
+   ],
+   "themes": [
+    "cost"
+   ],
+   "fit": "Open Republican seat (Letlow won the U.S. Senate race); one of the last two House races of the 2026 cycle, in a district Trump would have carried by more than 30 points.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://rollcall.com/2026/12/12/louisiana-republicans-runoff-elections-miguez-firment",
+    "https://lailluminator.com/2026/12/12/firment-miguez/",
+    "https://political.org/2026/12/12/republican-gabe-firment-wins-louisiana-5th-district-runoff-for-julia-letlows-house-seat/",
+    "https://www.firmentforcongress.com",
+    "https://www.wbrz.com/news/firment-wins-congressional-seat-in-contest-against-fellow-state-representative/",
+    "https://en.wikipedia.org/wiki/Gabe_Firment"
+   ],
+   "notes": "Percentages are AP figures with more than 95% counted (Roll Call); certified totals not obtained. Nov. 3 open primary (nine candidates, per political.org): Moore 40,796 (17.9%), Firment 39,131 (17.2%); Republicans combined about 63%. Firment is a state representative from Pollock; Moore a state representative from Monroe. Moore outraised Firment from Oct. 15 to Nov. 22 (about $2.5M vs $455K). No victory quote or platform found in the articles read. Second pass (Dec 21): Proposals are general pledges from his campaign site (no bills named); the site has no post-runoff statement. WBRZ (Dec. 12, Monroe dateline) reports his runoff win over Democrat Pat Moore with no quotes from him; it says Trump endorsed both Republicans in that night's two Louisiana runoffs and that Moore raised $1 million after the primary. Wikipedia (citing AP) gives Firment 58% in the Dec. 12 runoff; he entered the race July 1, 2026 after Julia Letlow ran for Senate. Dec 21 pass: Searched again for a post-runoff statement. WWNO (Dec. 12) reports the result, his background and fundraising but no quotes or plans. Earlier passes read Roll Call, Louisiana Illuminator, political.org, WBRZ and his campaign site with the same result. Official-results pass (Dec 22): Louisiana's official results site (voterportal.sos.la.gov/graphical) loads by script and returned only empty templates; no official results document for the Nov. 3 or Dec. 12, 2026 elections was found on sos.la.gov. No official figures recorded.",
+   "searched": true
+  },
+  {
+   "id": "house-la-06",
+   "office": "house",
+   "state": "LA",
+   "district": "6",
+   "winner": "Blake Miguez",
+   "party": "R",
+   "incumbent": false,
+   "change": "flip-to-R",
+   "new_member": true,
+   "previous_holder": "Cleo Fields (D)",
+   "runner_up": "Chauna Banks (D)",
+   "result": {
+    "winner_pct": 56,
+    "runner_up_pct": 44,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-12-12",
+    "source": "https://rollcall.com/2026/12/12/louisiana-republicans-runoff-elections-miguez-firment"
+   },
+   "special_circumstances": "Runoff Dec 12; seat redrawn after Louisiana v. Callais (Supreme Court, April 2026). Miguez edged fellow Republican Rick Edmonds by under 1,000 votes for the second runoff spot on Nov. 3.",
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [
+    "process"
+   ],
+   "fit": "A Republican pickup created by mid-decade redistricting: after the Supreme Court struck down the 2024 map, the Legislature redrew the 6th to favor a Republican (now 65% white), and Democrat Cleo Fields did not run. It was the last House race of 2026.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://rollcall.com/2026/12/12/louisiana-republicans-runoff-elections-miguez-firment",
+    "https://lailluminator.com/2026/12/12/firment-miguez/",
+    "https://political.org/2026/12/12/republican-blake-miguez-wins-louisianas-6th-district-runoff-over-democrat-chauna-banks-closing-out-the-2026-house-races/",
+    "https://www.wafb.com/2026/12/13/blake-miguez-wins-louisianas-6th-congressional-district-runoff/",
+    "https://www.wwno.org/2026-12-12/state-sen-blake-miguez-wins-6th-congressional-district-runoff"
+   ],
+   "notes": "Percentages are AP figures with more than 95% counted (Roll Call); certified totals not obtained. Source conflict: political.org reports unofficial final counts of Miguez 63,660 (57.02%) to Banks 47,987 (42.98%). On Nov. 3 Banks led Miguez by 628 votes of more than 262,000; Republicans combined took 57%. Political.org says Trump carried the redrawn district by 32 points and that the new map eliminated one of Louisiana's two majority-Black districts. Miguez is a state senator and Louisiana Freedom Caucus member backed by the Club for Growth; the Club's president said he ran on affordability, ending corruption and banning insider trading, but no statement in Miguez's own words was found, so no proposals are listed. Dec 21 pass: Pass 3: read WAFB, WWNO and Fox News runoff-night stories (12 Dec 2026); none quotes Miguez or reports a statement or specific congressional proposals. Fox notes he filed 18 firearm-related bills in the state Legislature (past record, not a federal proposal). Searched, none found. Official-results pass (Dec 22): Louisiana's official results site (voterportal.sos.la.gov/graphical) loads by script and returned only empty templates; no official results document for the Nov. 3 or Dec. 12, 2026 elections was found on sos.la.gov. No official figures recorded.",
+   "searched": true
+  },
+  {
+   "id": "senate-la",
+   "office": "senate",
+   "state": "LA",
+   "district": null,
+   "winner": "Julia Letlow",
+   "party": "R",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Bill Cassidy (R)",
+   "runner_up": "Jamie Davis (D)",
+   "result": {
+    "winner_pct": 50.88,
+    "runner_up_pct": 49.12,
+    "winner_votes": 746466,
+    "runner_up_votes": 720516,
+    "status": "unofficial",
+    "as_of": "2026-12-21",
+    "source": "https://www.foxnews.com/elections/2026/midterm-results/state/louisiana"
+   },
+   "special_circumstances": "Closed party primaries: Sen. Bill Cassidy lost the May Republican primary; Letlow beat state Treasurer John Fleming in the June 27 runoff. AP did not call the general until 99% of votes were counted.",
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://lailluminator.com/2026/11/03/letlow-senate-5/",
+    "date": "2026-11-03",
+    "quote": "Don't believe the negativity. There is so much opportunity.",
+    "quote_source": "https://lailluminator.com/2026/11/03/letlow-senate-5/"
+   },
+   "proposals": [
+    {
+     "text": "Cut federal waste, fraud and abuse, which she says drives up inflation.",
+     "source": "https://news.ballotpedia.org/2026/06/16/letlow-and-fleming-face-off-in-republican-primary-runoff-for-u-s-senate-in-louisiana-after-incumbent-bill-cassidy-finished-third-in-primary/"
+    },
+    {
+     "text": "Secure the border and support law enforcement.",
+     "source": "https://news.ballotpedia.org/2026/06/16/letlow-and-fleming-face-off-in-republican-primary-runoff-for-u-s-senate-in-louisiana-after-incumbent-bill-cassidy-finished-third-in-primary/"
+    },
+    {
+     "text": "Change an education system she says focuses on 'woke ideology' instead of teaching.",
+     "source": "https://news.ballotpedia.org/2026/06/16/letlow-and-fleming-face-off-in-republican-primary-runoff-for-u-s-senate-in-louisiana-after-incumbent-bill-cassidy-finished-third-in-primary/"
+    }
+   ],
+   "themes": [
+    "cost",
+    "immigration",
+    "schools"
+   ],
+   "fit": "A narrow Republican hold (about 26,000 votes) in a deep-red state: the Trump-endorsed Letlow unseated Cassidy, who had voted to convict Trump at impeachment, in the primary, then won by under 2 points in November.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://www.foxnews.com/elections/2026/midterm-results/state/louisiana",
+    "https://lailluminator.com/2026/11/03/letlow-senate-5/",
+    "https://news.ballotpedia.org/2026/06/16/letlow-and-fleming-face-off-in-republican-primary-runoff-for-u-s-senate-in-louisiana-after-incumbent-bill-cassidy-finished-third-in-primary/",
+    "https://news.ballotpedia.org/2026/05/19/incumbent-bill-cassidy-loses-u-s-senate-re-election-in-louisiana-as-republican-primary-heads-to-runoff/"
+   ],
+   "notes": "Totals are AP figures at 100% reporting on the Fox News results page (read 2026-12-21), not certified. The Louisiana Illuminator's election-night figures were slightly lower (Davis 720,106; margin 25,857). Unofficial turnout 49.3%. Certified totals not obtained. Primary shares (Ballotpedia): Letlow 45%, Fleming 28%, Cassidy 24%. Proposals are from her primary-campaign statements and ads as reported by Ballotpedia; they are general aims rather than detailed bills. Official-results pass (Dec 22): Louisiana's official results site (voterportal.sos.la.gov/graphical) loads by script and returned only empty templates; no official results document for the Nov. 3 or Dec. 12, 2026 elections was found on sos.la.gov. No official figures recorded."
+  },
+  {
+   "id": "senate-ms",
+   "office": "senate",
+   "state": "MS",
+   "district": null,
+   "winner": "Scott Colom",
+   "party": "D",
+   "incumbent": false,
+   "change": "flip-to-D",
+   "new_member": true,
+   "previous_holder": "Cindy Hyde-Smith (R)",
+   "runner_up": "Cindy Hyde-Smith (R)",
+   "result": {
+    "winner_pct": 49.36,
+    "runner_up_pct": 48.54,
+    "winner_votes": 480153,
+    "runner_up_votes": 472122,
+    "status": "certified",
+    "as_of": "2026-12-21",
+    "source": "https://www.sos.ms.gov/Content/documents/Elections/results/Statewide%20Recapitulation%20Report2026.pdf"
+   },
+   "special_circumstances": "Late call: AP called the race Nov. 11, eight days after the election, with 99% of precincts reporting; Colom led by 4,645 votes.",
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://mississippitoday.org/2026/11/11/scott-colom-wins-senate-mississippi-hyde-smith/",
+    "date": "2026-11-11",
+    "quote": "I'm going to treat your children like I want my children to be treated",
+    "quote_source": "https://mississippitoday.org/2026/11/11/scott-colom-wins-senate-mississippi-hyde-smith/"
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Democratic flip of a Republican seat in a state Trump carried; per Mississippi Today, Colom would be the 55th Democratic senator in the new chamber.",
+   "firsts": [
+    {
+     "text": "First Black person elected to the U.S. Senate from Mississippi since Reconstruction (Hiram Revels, 1870; Blanche Bruce, 1875), as reported",
+     "source": "https://mississippitoday.org/2026/11/11/scott-colom-wins-senate-mississippi-hyde-smith/"
+    },
+    {
+     "text": "First Black person elected to any Mississippi statewide office since Reconstruction, as reported",
+     "source": "https://mississippitoday.org/2026/11/11/scott-colom-wins-senate-mississippi-hyde-smith/"
+    },
+    {
+     "text": "First Democrat elected to the U.S. Senate from Mississippi since John Stennis in 1982, as reported",
+     "source": "https://mississippitoday.org/2026/11/11/scott-colom-wins-senate-mississippi-hyde-smith/"
+    }
+   ],
+   "tier": 1,
+   "profiled_on_site": true,
+   "verification": "confirmed",
+   "sources": [
+    "https://mississippitoday.org/2026/11/11/scott-colom-wins-senate-mississippi-hyde-smith/",
+    "https://www.fox7austin.com/news/scott-colom-wins-senate-mississippi",
+    "https://www.wlox.com/2026/11/14/ms-secretary-state-releases-final-election-numbers/",
+    "https://www.sos.ms.gov/Content/documents/Elections/results/Statewide%20Recapitulation%20Report2026.pdf"
+   ],
+   "notes": "Percentages are uncertified figures at the time of the AP call (Mississippi Today); raw totals and certified results not obtained. Independent Ty Pinkins also ran; his share was not given. The article also says Mississippi had not ousted a sitting senator in a long time (the fetched text was garbled on the decade), so that claim is left out. Recheck (Dec 21): Final returns from all 82 counties announced by the Secretary of State on Nov. 13 (WLOX): lead of 7,587 votes; independent Ty Pinkins 20,439 (2.1%). The statewide certification date was not found. Official-results pass (Dec 22): Read the Mississippi Secretary of State's Statewide Recapitulation Report, headed 'Official Results, Date of Election: 11/3/2026, Total Votes Reported by Counties for Federal and Judicial Election' (PDF, sos.ms.gov). No report or certification date is printed; date given is when the stored copy was taken. No percentages are printed; computed as shares of all candidate votes (972,744). The official totals differ from the recorded ones (recorded 479,404 to 471,817); the winner, Scott Colom, is the same."
+  },
+  {
+   "id": "house-ms-01",
+   "office": "house",
+   "state": "MS",
+   "district": "1",
+   "winner": "Trent Kelly",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Trent Kelly (R)",
+   "runner_up": "Cliff Johnson (D)",
+   "result": {
+    "winner_pct": 57.97,
+    "runner_up_pct": 40.64,
+    "winner_votes": 141401,
+    "runner_up_votes": 99147,
+    "status": "certified",
+    "as_of": "2026-12-21",
+    "source": "https://www.sos.ms.gov/Content/documents/Elections/results/Statewide%20Recapitulation%20Report2026.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Republican incumbent held the seat, by a narrower margin than his 69.8% in 2024 (2024 figure per Wikipedia).",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://www.foxnews.com/elections/2026/midterm-results/state/mississippi",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Mississippi",
+    "https://trentkelly.house.gov/news/documentsingle.aspx?DocumentID=9494",
+    "https://www.sos.ms.gov/Content/documents/Elections/results/Statewide%20Recapitulation%20Report2026.pdf"
+   ],
+   "notes": "AP figures at 100% reporting on the Fox News results page; not certified. Johnny Baucom (other) 3,390 (1.39%). Victory statement and priorities: not searched (budget). Dec 21 pass: No victory statement or specific proposals found. Checked his House home page, press-release list (2026 items through Aug. 4, plus a Dec. 8 release) and Sponsored Legislation page (shows only 117th Congress bills). The Dec. 8, 2026 release says House Republicans chose him as Ranking Member of the House Armed Services Committee for the 120th Congress; it names priorities only in general terms (national defense, resources for servicemembers) and does not mention the election. Official-results pass (Dec 22): Read the Mississippi Secretary of State's Statewide Recapitulation Report, headed 'Official Results, Date of Election: 11/3/2026, Total Votes Reported by Counties for Federal and Judicial Election' (PDF, sos.ms.gov). No report or certification date is printed; date given is when the stored copy was taken. No percentages are printed; computed as shares of all candidate votes (243,938).",
+   "searched": true
+  },
+  {
+   "id": "house-ms-02",
+   "office": "house",
+   "state": "MS",
+   "district": "2",
+   "winner": "Bennie Thompson",
+   "party": "D",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Bennie Thompson (D)",
+   "runner_up": "Ron Eller (R)",
+   "result": {
+    "winner_pct": 67.89,
+    "runner_up_pct": 29.7,
+    "winner_votes": 169048,
+    "runner_up_votes": 73941,
+    "status": "certified",
+    "as_of": "2026-12-21",
+    "source": "https://www.sos.ms.gov/Content/documents/Elections/results/Statewide%20Recapitulation%20Report2026.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Introduced with Reps. Clyburn and Carter the Working Families Living Wage Act, which would raise the federal minimum wage to $25 an hour within two years, with the tipped minimum at $7.34 and the youth minimum at $14.66.",
+     "source": "https://benniethompson.house.gov/media/press-releases/congressmen-thompson-clyburn-carter-introduce-working-families-living-wage-act"
+    },
+    {
+     "text": "Elected chairman of the House Homeland Security Committee for the new Congress (December 9, 2026).",
+     "source": "https://benniethompson.house.gov/media/press-releases/ranking-member-thompson-statement-being-elected-homeland-security-committee"
+    }
+   ],
+   "themes": [
+    "cost",
+    "left"
+   ],
+   "fit": "Seat held by the incumbent's party.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://www.foxnews.com/elections/2026/midterm-results/state/mississippi",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Mississippi",
+    "https://www.wlox.com/2026/11/04/incumbent-bennie-thompson-wins-2nd-congressional-district-race/",
+    "https://mississippitoday.org/2026/11/03/mississippi-us-house-incumbents-all-reelected/",
+    "https://benniethompson.house.gov/media/press-releases/congressmen-thompson-clyburn-carter-introduce-working-families-living-wage-act",
+    "https://www.sos.ms.gov/Content/documents/Elections/results/Statewide%20Recapitulation%20Report2026.pdf"
+   ],
+   "notes": "Winner's name inferred from two fetched sources, not read directly: the Fox News/AP results page's seat breakdown lists this seat as a D win, and Wikipedia (stored copy 2026-12-07) lists Bennie Thompson as the only D nominee. Vote totals were not shown on the Fox page and were not obtained. Check before publishing. Runner-up is the other major-party nominee per Wikipedia; not confirmed as second place. Dec 21 pass: Winner confirmed by WLOX (Nov 4, 2026) and Mississippi Today (Nov 3, 2026): Thompson defeated Republican Ron Eller and independent Bennie Foster. Neither article quotes him or gives vote figures. His House site shows no post-election statement. Official-results pass (Dec 22): Read the Mississippi Secretary of State's Statewide Recapitulation Report, headed 'Official Results, Date of Election: 11/3/2026, Total Votes Reported by Counties for Federal and Judicial Election' (PDF, sos.ms.gov). No report or certification date is printed; date given is when the stored copy was taken. No percentages are printed; computed as shares of all candidate votes (248,993). Recorded entry had no figures.",
+   "searched": true
+  },
+  {
+   "id": "house-ms-03",
+   "office": "house",
+   "state": "MS",
+   "district": "3",
+   "winner": "Michael Guest",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Michael Guest (R)",
+   "runner_up": "Michael Chiaradio (D)",
+   "result": {
+    "winner_pct": 57.28,
+    "runner_up_pct": 41.47,
+    "winner_votes": 147295,
+    "runner_up_votes": 106650,
+    "status": "certified",
+    "as_of": "2026-12-21",
+    "source": "https://www.sos.ms.gov/Content/documents/Elections/results/Statewide%20Recapitulation%20Report2026.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [
+    {
+     "text": "Introduced a resolution honoring veterans on Veterans Day 2026 (Nov. 10, 2026; no other details given).",
+     "source": "https://guest.house.gov/media/press-releases/press-release-congressman-michael-guest-introduces-resolution-honor-veterans"
+    }
+   ],
+   "themes": [],
+   "fit": "Seat held by the incumbent's party.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://www.foxnews.com/elections/2026/midterm-results/state/mississippi",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Mississippi",
+    "https://guest.house.gov/",
+    "https://www.sos.ms.gov/Content/documents/Elections/results/Statewide%20Recapitulation%20Report2026.pdf"
+   ],
+   "notes": "Winner's name inferred from two fetched sources, not read directly: the Fox News/AP results page's seat breakdown lists this seat as a R win, and Wikipedia (stored copy 2026-12-07) lists Michael Guest as the only R nominee. Vote totals were not shown on the Fox page and were not obtained. Check before publishing. Runner-up is the other major-party nominee per Wikipedia; not confirmed as second place. Dec 21 pass: No victory statement found and no substantive bill found: his House home page lists only a Nov. 10, 2026 Veterans Day resolution and an Oct. 30 rail-bridge grant release. The home page confirms he is the sitting member; the earlier note's caution about his name being inferred still applies to the race result. Official-results pass (Dec 22): Read the Mississippi Secretary of State's Statewide Recapitulation Report, headed 'Official Results, Date of Election: 11/3/2026, Total Votes Reported by Counties for Federal and Judicial Election' (PDF, sos.ms.gov). No report or certification date is printed; date given is when the stored copy was taken. No percentages are printed; computed as shares of all candidate votes (257,170). Recorded entry had no figures.",
+   "searched": true
+  },
+  {
+   "id": "house-ms-04",
+   "office": "house",
+   "state": "MS",
+   "district": "4",
+   "winner": "Mike Ezell",
+   "party": "R",
+   "incumbent": true,
+   "change": "hold",
+   "new_member": false,
+   "previous_holder": "Mike Ezell (R)",
+   "runner_up": "Jeffrey Hulum III (D)",
+   "result": {
+    "winner_pct": 60.81,
+    "runner_up_pct": 36.12,
+    "winner_votes": 133614,
+    "runner_up_votes": 79367,
+    "status": "certified",
+    "as_of": "2026-12-21",
+    "source": "https://www.sos.ms.gov/Content/documents/Elections/results/Statewide%20Recapitulation%20Report2026.pdf"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "reported remarks",
+    "url": "https://www.wlox.com/2026/11/08/rep-mike-ezell-says-he-will-seek-common-ground-republicans-move-house-minority/?outputType=amp",
+    "date": "2026-11-08",
+    "quote": "I'll show up, I'll be there, first one in my chair, going to work.",
+    "quote_source": "https://www.wlox.com/2026/11/08/rep-mike-ezell-says-he-will-seek-common-ground-republicans-move-house-minority/?outputType=amp"
+   },
+   "proposals": [
+    {
+     "text": "Said he will keep seeking federal money for drawbridges on hurricane evacuation routes in South Mississippi.",
+     "source": "https://www.wlox.com/2026/11/08/rep-mike-ezell-says-he-will-seek-common-ground-republicans-move-house-minority/?outputType=amp"
+    },
+    {
+     "text": "Co-led a bill with Reps. Maxwell Frost and Kimberlyn King-Hinds to give disaster survivors more time to appeal FEMA denials.",
+     "source": "https://ezell.house.gov/"
+    },
+    {
+     "text": "Introduced a bill to modernize the Marine Mammal Protection Act.",
+     "source": "https://ezell.house.gov/"
+    }
+   ],
+   "themes": [],
+   "fit": "Seat held by the incumbent's party.",
+   "firsts": [],
+   "tier": 2,
+   "profiled_on_site": false,
+   "verification": "confirmed",
+   "sources": [
+    "https://www.foxnews.com/elections/2026/midterm-results/state/mississippi",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Mississippi",
+    "https://www.wlox.com/2026/11/08/rep-mike-ezell-says-he-will-seek-common-ground-republicans-move-house-minority/?outputType=amp",
+    "https://mississippitoday.org/2026/11/03/mississippi-us-house-incumbents-all-reelected/",
+    "https://ezell.house.gov/",
+    "https://www.sos.ms.gov/Content/documents/Elections/results/Statewide%20Recapitulation%20Report2026.pdf"
+   ],
+   "notes": "Winner's name inferred from two fetched sources, not read directly: the Fox News/AP results page's seat breakdown lists this seat as a R win, and Wikipedia (stored copy 2026-12-07) lists Mike Ezell as the only R nominee. Vote totals were not shown on the Fox page and were not obtained. Check before publishing. Runner-up is the other major-party nominee per Wikipedia; not confirmed as second place. Dec 21 pass: WLOX (Nov 8, 2026) interview after the election: he thanked voters, said Republicans will look for common ground on roads, bridges and schools as the House minority. Mississippi Today (Nov 3, 2026) directly confirms Ezell won a third term over Democrat Jeffrey Hulum and independent Carl Boyanton (no vote totals given), which settles the earlier inferred winner name. House-site items are headlines only and undated, so the FEMA and Marine Mammal bills may date from earlier in the 119th Congress. Official-results pass (Dec 22): Read the Mississippi Secretary of State's Statewide Recapitulation Report, headed 'Official Results, Date of Election: 11/3/2026, Total Votes Reported by Counties for Federal and Judicial Election' (PDF, sos.ms.gov). No report or certification date is printed; date given is when the stored copy was taken. No percentages are printed; computed as shares of all candidate votes (219,707). Recorded entry had no figures.",
+   "searched": true
+  },
+  {
+   "id": "delegate-dc",
+   "office": "delegate",
+   "state": "DC",
+   "district": "AL",
+   "winner": "Robert White",
+   "party": "D",
+   "incumbent": false,
+   "change": "hold",
+   "new_member": true,
+   "previous_holder": "Eleanor Holmes Norton (D)",
+   "runner_up": null,
+   "result": {
+    "winner_pct": null,
+    "runner_up_pct": null,
+    "winner_votes": null,
+    "runner_up_votes": null,
+    "status": "unofficial",
+    "as_of": "2026-11-30",
+    "source": "https://en.wikipedia.org/wiki/District_of_Columbia%27s_at-large_congressional_district"
+   },
+   "special_circumstances": null,
+   "speech": {
+    "kind": "none found",
+    "url": null,
+    "date": null,
+    "quote": null,
+    "quote_source": null
+   },
+   "proposals": [],
+   "themes": [],
+   "fit": "Open seat: Del. Eleanor Holmes Norton ended her re-election campaign on Jan. 25, 2026. White, a D.C. Council member, won the June 16 Democratic primary with 63.61% over Council member Brooke Pinto (20.91%), which decided the seat in a heavily Democratic city.",
+   "firsts": [],
+   "tier": 1,
+   "profiled_on_site": false,
+   "verification": "reported",
+   "sources": [
+    "https://en.wikipedia.org/wiki/District_of_Columbia%27s_at-large_congressional_district",
+    "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_election_in_the_District_of_Columbia",
+    "https://www.fox5dc.com/news/2026-midterm-elections-washington-dc-us-delegate-race-live-results",
+    "https://wamu.org/story/26/06/18/dc-robert-white-delegate-to-congress/"
+   ],
+   "notes": "Winner rests on Wikipedia only (stored copy 2026-11-30 lists White as 'Elected in 2026', taking office Jan. 3, 2027); no vote totals found. The D.C. Board of Elections results page needs JavaScript and could not be read, and the FOX 5 DC live-results page showed no figures. General-election opponents: Denise Rosado (R) and Kymone Freeman (D.C. Statehood Green); which one finished second is unknown, so runner_up is null. Victory statement and proposals not found; a WAMU interview (June 18, 2026) on his plans for the office could not be read in full. Norton's withdrawal followed an October 2025 fraud incident (Wikipedia). Dec 21 pass: Searched for his general-election statement. WJLA (Nov. 3) reports the AP call for White but carries no quotes, plans, runner-up or vote share. Other results were June primary stories. WAMU's June 18 interview page was read again; only its headline quote ('We have to build national momentum') was available, from before the general election, so not used. Official-results pass (Dec 22): The DC Board of Elections results page for the 2026 General Election (electionresults.dcboe.org/election_results/2026-General-Election) loads by script and gave no figures. The Board's Executive Director report for its December 2026 meeting (dated Dec. 2, 2026, dcboe.org) puts certification of the Nov. 3 results to a vote and names Robert White as the Delegate winner, matching the recorded winner, but gives no vote counts. No official figures recorded.",
+   "searched": true
+  }
+ ],
+ "gaps": [
+  "No official state results page was read for any race. Maine's Secretary of State result files and the D.C. Board of Elections page could not be opened (blocked host or JavaScript-only), and Massachusetts, New Hampshire, Rhode Island, Vermont, Louisiana and Mississippi official pages were not reached. Every record is therefore 'reported', none 'confirmed'.",
+  "Most totals are unofficial AP figures from Fox News state results pages, read 2026-12-21. Only Maine has certified totals, and those come from a Maine Morning Star report of the certification (Nov. 23).",
+  "Vote totals are missing for MA-5, MA-7 (no opponents on the ballot), RI-2, NH-2, LA-2, LA-3, LA-4, MS-2, MS-3, MS-4 and the D.C. delegate race.",
+  "MS-2, MS-3 and MS-4 winners are inferred: the Fox/AP seat breakdown gives the winning party, and a pre-election Wikipedia copy names that party's only nominee (the incumbent). Check before publishing.",
+  "D.C. delegate: the winner (Robert White, D) rests on Wikipedia alone; no vote totals, victory statement or proposals were found.",
+  "Tier 1 records without proposals: MA-6 Dan Koh, RI Senate Jack Reed, ME-2 Paul LePage, LA-5 Gabe Firment, LA-6 Blake Miguez, D.C. Robert White. No victory quote was found for Koh, Reed, LePage, Firment, Miguez, Stefany Shaheen (NH-1) or White.",
+  "Tier 2 re-elected incumbents mostly got no search for a victory statement or priorities: the session's shared web-search budget (200 per turn) ran out partway through, and the shared fetch budget (400 per hour) was exhausted repeatedly.",
+  "Profiled-on-site Senate winners (Troy Jackson ME, Chris Pappas NH, Scott Colom MS) have result records only, as instructed.",
+  "MA-2 vote count (234,435) comes from a Wikipedia table that mislabels the winner as Richard Neal; McGovern's win itself is confirmed by the AP call on the Fox News page.",
+  "Seat count check: MA 9 of 9, RI 2 of 2, ME 2 of 2, NH 2 of 2, VT 1 of 1, LA 6 of 6, MS 4 of 4, plus the D.C. delegate. No House seat is missing a record."
+ ]
+}

@@ -1,0 +1,405 @@
+[
+ {
+  "id": "house-nj-07",
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://newjerseymonitor.com/2026/11/03/a-victorious-rebecca-bennett-says-voters-can-now-turn-the-page-on-the-trump-era/",
+   "date": "2026-11-03",
+   "quote": "This is the moment we begin to turn the page on the Trump era!",
+   "quote_source": "https://newjerseymonitor.com/2026/11/03/a-victorious-rebecca-bennett-says-voters-can-now-turn-the-page-on-the-trump-era/"
+  },
+  "proposals": [
+   {
+    "text": "Push for a ban on members of Congress trading stocks.",
+    "source": "https://whyy.org/articles/democrat-rebecca-bennett-7th-congressional-district/"
+   },
+   {
+    "text": "Work to get anonymous (dark) money out of politics.",
+    "source": "https://whyy.org/articles/democrat-rebecca-bennett-7th-congressional-district/"
+   },
+   {
+    "text": "Restore the full state and local tax (SALT) deduction for New Jersey taxpayers.",
+    "source": "https://whyy.org/articles/democrat-rebecca-bennett-7th-congressional-district/"
+   },
+   {
+    "text": "Cut bureaucracy to speed up construction of affordable housing.",
+    "source": "https://whyy.org/articles/democrat-rebecca-bennett-7th-congressional-district/"
+   }
+  ],
+  "themes": [
+   "corruption",
+   "cost"
+  ],
+  "add_sources": [
+   "https://newjerseymonitor.com/2026/11/03/a-victorious-rebecca-bennett-says-voters-can-now-turn-the-page-on-the-trump-era/",
+   "https://whyy.org/articles/democrat-rebecca-bennett-7th-congressional-district/"
+  ],
+  "note": "Victory speech on election night, Nov. 3, at Bridgewater Manor in Bridgewater, N.J. (New Jersey Monitor). She said Kean called to congratulate her. The stock-trading ban and dark-money pledges were made in the speech itself (WHYY and New Jersey Monitor); SALT and housing were campaign pledges (WHYY). WHYY also reports she called in a September debate for Congress to rein in tariffs and for an end to the war in Iran. Neither outlet describes her as a first for the seat; both note it was her first run for office."
+ },
+ {
+  "id": "house-pa-07",
+  "proposals": [
+   {
+    "text": "Ban stock trading by members of Congress; his campaign says neither he nor his wife will own individual stocks once he is in office.",
+    "source": "https://www.spotlightpa.org/news/2026/02/bob-brooks-stock-trading-pennsylvania-congress-democrat-federal-government/"
+   },
+   {
+    "text": "Work to end the war in Iran.",
+    "source": "https://penncapital-star.com/campaigns-elections/democrat-brooks-ousts-incumbent-mackenzie-in-lehigh-valleys-7th-congressional-district/"
+   },
+   {
+    "text": "Raise the minimum wage and strengthen unions (as summarized by Spotlight PA).",
+    "source": "https://www.spotlightpa.org/news/2026/02/bob-brooks-stock-trading-pennsylvania-congress-democrat-federal-government/"
+   }
+  ],
+  "themes": [
+   "corruption",
+   "cost"
+  ],
+  "add_sources": [
+   "https://penncapital-star.com/campaigns-elections/democrat-brooks-ousts-incumbent-mackenzie-in-lehigh-valleys-7th-congressional-district/",
+   "https://www.spotlightpa.org/news/2026/02/bob-brooks-stock-trading-pennsylvania-congress-democrat-federal-government/"
+  ],
+  "note": "Penn Capital-Star (election night) quotes a statement from Brooks: 'Only in the Lehigh Valley and the Poconos, and only in America'; it gives no location. It says he will work to end the Iran war, hold corporations accountable for high prices and fight corruption. Stock-trading pledge is from Spotlight PA (Feb. 9, 2026), quoting his campaign website and campaign manager; Spotlight PA notes the campaign did not say whether the couple would sell current holdings first. Existing Inquirer quote kept."
+ },
+ {
+  "id": "house-pa-03",
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://whyy.org/articles/chris-rabb-elections-to-us-house-of-representatives/",
+   "date": "2026-11-03",
+   "quote": "People were not talking about socialism, they were looking for change,",
+   "quote_source": "https://whyy.org/articles/chris-rabb-elections-to-us-house-of-representatives/"
+  },
+  "proposals": [
+   {
+    "text": "Campaigned for Medicare for All.",
+    "source": "https://whyy.org/articles/chris-rabb-elections-to-us-house-of-representatives/"
+   },
+   {
+    "text": "Campaigned for a universal basic income and a living wage.",
+    "source": "https://whyy.org/articles/chris-rabb-elections-to-us-house-of-representatives/"
+   },
+   {
+    "text": "Campaigned for more affordable housing.",
+    "source": "https://whyy.org/articles/chris-rabb-elections-to-us-house-of-representatives/"
+   }
+  ],
+  "themes": [
+   "left",
+   "health",
+   "cost"
+  ],
+  "add_sources": [
+   "https://whyy.org/articles/chris-rabb-elections-to-us-house-of-representatives/"
+  ],
+  "note": "WHYY (Nov. 3) quotes Rabb on election day; the quote used was said Tuesday afternoon, before the AP call at 8:28 p.m., so it is election-day remarks, not a victory speech. A photo caption places him outside South Jazz Kitchen in Philadelphia that night. WHYY lists his platform (affordable housing, Medicare for All, universal basic income, living wage) but says he has not committed to specific bills; he said his first priority is building relationships with Democratic caucus leaders. PhillyVoice (Oct. 28) was read and had no quotes or pledges from Rabb."
+ },
+ {
+  "id": "governor-hi",
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://www.civilbeat.org/2026/11/green-and-kawakami-swamp-opponents-to-win-governor-lt-gov/",
+   "date": "2026-11-03",
+   "quote": "People are going through tough times",
+   "quote_source": "https://www.civilbeat.org/2026/11/green-and-kawakami-swamp-opponents-to-win-governor-lt-gov/"
+  },
+  "add_sources": [
+   "https://www.civilbeat.org/2026/11/green-and-kawakami-swamp-opponents-to-win-governor-lt-gov/"
+  ],
+  "note": "Civil Beat (Nov. 4): Green spoke to Hawaii News Now from the Democratic Party watch party at Aloha Tower, Honolulu, on Nov. 3; the quote is from that interview, not a formal speech. Civil Beat reports about 72% and a margin of nearly 46 points, the largest in a general-election governor's race since statehood (as reported); he declined to debate Cordery. No specific second-term proposals were reported; Civil Beat cites his 2024 income tax cut as a past accomplishment. Wikipedia's Josh Green article was read and has no speech or pledges."
+ },
+ {
+  "id": "house-ca-48",
+  "proposals": [
+   {
+    "text": "Stop the proposed Golden Pacific Powerlink project.",
+    "source": "https://marnivonwilpert.com/"
+   },
+   {
+    "text": "Repeal the Trump administration's tariffs.",
+    "source": "https://marnivonwilpert.com/"
+   },
+   {
+    "text": "Lower the cost of food, fuel and housing, and protect Social Security and affordable health care.",
+    "source": "https://marnivonwilpert.com/"
+   }
+  ],
+  "themes": [
+   "cost",
+   "health",
+   "corruption"
+  ],
+  "add_sources": [
+   "https://marnivonwilpert.com/",
+   "https://www.marnivonwilpert.com/issues"
+  ],
+  "note": "Proposals are the priority list on her campaign home page (latest dated items there are Sept-Oct 2026 press releases); the page names no bills and the issues page (www.marnivonwilpert.com/issues) was not opened. No victory statement on the campaign site. Wikipedia and Ballotpedia stored copies predate the election (Ballotpedia: no Candidate Connection survey). Wikipedia lists an LGBTQ+ Victory Fund endorsement in the primary; no 'first' was stated in any page read, so none is claimed."
+ },
+ {
+  "id": "house-nc-09",
+  "proposals": [
+   {
+    "text": "Expand Medicaid and protect the Affordable Care Act.",
+    "source": "https://en.wikipedia.org/wiki/Richard_Ojeda"
+   },
+   {
+    "text": "Expand veterans' benefits, especially mental health care, and oppose cuts to VA services.",
+    "source": "https://en.wikipedia.org/wiki/Richard_Ojeda"
+   },
+   {
+    "text": "Change federal immigration policy, which he called his top priority, and end ICE raids of the kind he criticized.",
+    "source": "https://en.wikipedia.org/wiki/Richard_Ojeda"
+   }
+  ],
+  "themes": [
+   "health",
+   "immigration"
+  ],
+  "add_sources": [
+   "https://en.wikipedia.org/wiki/Richard_Ojeda"
+  ],
+  "note": "Proposals read on Wikipedia's Ojeda article (stored copy Dec 14), which cites the News & Observer (newsobserver.com article314548430) and Enlace Latino NC; those articles were not fetched directly. Wikipedia says his campaign gathered 90,000 signatures opposing VA service cuts made under DOGE. No specific bills named. Existing WRAL quote kept."
+ },
+ {
+  "id": "governor-al",
+  "speech": {
+   "kind": "written statement",
+   "url": "https://www.coachforgovernor.com/post/governor-elect-tuberville-names-jordan-doufexis-as-chief-of-staff",
+   "date": "2026-11-05",
+   "quote": "We're going to work for the people of Alabama.",
+   "quote_source": "https://www.coachforgovernor.com/post/governor-elect-tuberville-names-jordan-doufexis-as-chief-of-staff"
+  },
+  "add_sources": [
+   "https://www.coachforgovernor.com/press-releases",
+   "https://www.coachforgovernor.com/post/governor-elect-tuberville-names-jordan-doufexis-as-chief-of-staff"
+  ],
+  "note": "No election-night speech found. The quote is from his first post-election release (Nov. 5, 2026), naming Jordan Doufexis chief of staff, in which he also said his team would bring 'common sense and accountability back to state government'. Later November releases are staff appointments and inaugural plans; the Nov. 25 release says he will be sworn in as Alabama's 55th governor on Jan. 18, 2027. No new policy proposals in these releases."
+ },
+ {
+  "id": "house-me-02",
+  "proposals": [
+   {
+    "text": "Finish the border wall and end illegal immigration.",
+    "source": "https://lepageforcongress.com/"
+   },
+   {
+    "text": "Cut federal spending he calls wasteful and lower taxes.",
+    "source": "https://lepageforcongress.com/"
+   },
+   {
+    "text": "Protect Social Security, Medicare and veterans' health care and benefits.",
+    "source": "https://lepageforcongress.com/"
+   },
+   {
+    "text": "Oppose government restrictions on buying, trading and investing in cryptocurrency.",
+    "source": "https://lepageforcongress.com/"
+   }
+  ],
+  "themes": [
+   "immigration",
+   "cost",
+   "health",
+   "tech"
+  ],
+  "add_sources": [
+   "https://lepageforcongress.com/"
+  ],
+  "note": "Proposals from his campaign site's issues section (no bills named). The site carries no post-election statement. Bangor Daily News (Nov. 5) and Maine Morning Star via News From The States (Nov. 23) were read and quote no words of LePage's own; BDN confirms he declared victory at the Sea Dog in Bangor on Nov. 4. Ballotpedia's page (stored copy) has no 2026 campaign themes."
+ },
+ {
+  "id": "house-ia-03",
+  "speech": {
+   "kind": "reported remarks",
+   "url": "https://iowacapitaldispatch.com/2026/11/03/democrat-sarah-trone-garriott-defeats-incumbent-zach-nunn-in-iowas-3rd-district/",
+   "date": "2026-11-03",
+   "quote": "To restore healthcare, to lower costs, to stop these tariffs, to end this war.",
+   "quote_source": "https://iowacapitaldispatch.com/2026/11/03/democrat-sarah-trone-garriott-defeats-incumbent-zach-nunn-in-iowas-3rd-district/"
+  },
+  "proposals": [
+   {
+    "text": "Reverse the Medicaid cuts in the 2025 Republican tax and spending law.",
+    "source": "https://iowacapitaldispatch.com/2026/07/07/trone-garriott-calls-for-public-option-restoring-medicaid-funding-at-cancer-event/"
+   },
+   {
+    "text": "Create a public health insurance option while letting people keep private coverage.",
+    "source": "https://iowacapitaldispatch.com/2026/07/07/trone-garriott-calls-for-public-option-restoring-medicaid-funding-at-cancer-event/"
+   },
+   {
+    "text": "Restore the expired Affordable Care Act premium tax subsidies.",
+    "source": "https://iowacapitaldispatch.com/2026/11/03/democrat-sarah-trone-garriott-defeats-incumbent-zach-nunn-in-iowas-3rd-district/"
+   },
+   {
+    "text": "Protect federal cancer research funding from cuts.",
+    "source": "https://iowacapitaldispatch.com/2026/07/07/trone-garriott-calls-for-public-option-restoring-medicaid-funding-at-cancer-event/"
+   }
+  ],
+  "themes": [
+   "health",
+   "cost",
+   "corruption"
+  ],
+  "add_sources": [
+   "https://iowacapitaldispatch.com/2026/11/03/democrat-sarah-trone-garriott-defeats-incumbent-zach-nunn-in-iowas-3rd-district/",
+   "https://iowacapitaldispatch.com/2026/07/07/trone-garriott-calls-for-public-option-restoring-medicaid-funding-at-cancer-event/"
+  ],
+  "note": "Victory speech at the Iowa Democrats watch party in Des Moines on Nov. 3 (Iowa Capital Dispatch). In it she also said she would take on corruption and make Washington accountable. Dispatch reports 54% to 46% on unofficial results; she won Polk and Dallas counties while Nunn did better in rural counties; the seat returns to Democrats after Nunn beat Cindy Axne in 2022. The July 7 Dispatch article was now fetched directly and confirms the earlier proposals."
+ },
+ {
+  "id": "delegate-vi",
+  "proposals": [
+   {
+    "text": "Seek an end to the federal limits on Medicaid funding for the Virgin Islands.",
+    "source": "https://viconsortium.com/vi-election/virgin-islands-janelle-sarauw-elected-delegate-to-congress-in-landslide--succeeding-stacey-plaskett"
+   },
+   {
+    "text": "Seek changes to the federal rum cover-over formula, which she says could help fund the government retirement system.",
+    "source": "https://viconsortium.com/vi-election/virgin-islands-janelle-sarauw-elected-delegate-to-congress-in-landslide--succeeding-stacey-plaskett"
+   },
+   {
+    "text": "Push for disaster-equity legislation and ask the Government Accountability Office to review FEMA's approval processes.",
+    "source": "https://viconsortium.com/vi-election/virgin-islands-janelle-sarauw-elected-delegate-to-congress-in-landslide--succeeding-stacey-plaskett"
+   },
+   {
+    "text": "Organize Virgin Islanders living on the mainland to lobby the voting members of Congress from their states.",
+    "source": "https://viconsortium.com/vi-election/virgin-islands-janelle-sarauw-elected-delegate-to-congress-in-landslide--succeeding-stacey-plaskett"
+   }
+  ],
+  "themes": [
+   "health",
+   "federalism"
+  ],
+  "add_sources": [
+   "https://viconsortium.com/vi-election/virgin-islands-janelle-sarauw-elected-delegate-to-congress-in-landslide--succeeding-stacey-plaskett",
+   "https://newsfeed.wtjx.org/2026-03-07/janelle-sarauw-critic-of-the-democratic-party-changes-registration-to-democrat-to-run-for-congress"
+  ],
+  "note": "Proposals are from her campaign platform as summarized by The Virgin Islands Consortium (Nov. 3, 2026); that article has no quotes from her and no election-night remarks, so no speech was found. It reports Sarauw 13,029 (76.93%) to Shelley Moorhead 3,586 (21.17%), unofficial, and that Plaskett won the governorship with Milton Potter. The Consortium says she is the first new delegate since Plaskett took office in January 2015 (a first for the seat's tenure, not a historic first). It also notes a delegate can introduce bills but not cast a final floor vote. Whether she is the first openly LGBTQ territorial delegate was not answered by any page read; Wikipedia only says she was the first LGBTQ member of the territorial legislature. WTJX (Mar. 7) gives no specific pledges."
+ },
+ {
+  "id": "house-ca-26",
+  "add_sources": [
+   "https://en.wikipedia.org/wiki/Jacqui_Irwin",
+   "https://keyt.com/news/ventura-county/2026/01/08/assemblymember-jacqui-irwin-announces-congressional-campaign-thursday/"
+  ],
+  "note": "No victory statement or specific proposals found. KEYT's launch story (Jan. 2026) gives only general aims: public safety, affordability, Ventura County needs, and opposing the Trump administration. CHECK THE RUNNER-UP: Wikipedia's Jacqui Irwin article says she faced Republican Sam Gallucci in November, but its general-election table lists Ted Nordblum (R) with 102,880 votes (36.51%) to Irwin's 178,908 (63.49%). Confirm against the Secretary of State's Statement of Vote before publishing."
+ },
+ {
+  "id": "senate-de",
+  "proposals": [
+   {
+    "text": "Create an oversight body to monitor abuses by Immigration and Customs Enforcement and keep agents out of schools and hospitals; his site says he has introduced this.",
+    "source": "https://chriscoons.com/priorities/"
+   },
+   {
+    "text": "Reform federal rental assistance, expand incentives for homeowners and simplify federal housing programs.",
+    "source": "https://chriscoons.com/priorities/"
+   },
+   {
+    "text": "Legislate ethics rules for federal judges.",
+    "source": "https://chriscoons.com/priorities/"
+   },
+   {
+    "text": "Oppose the Trump administration's tariffs that raise home-building costs.",
+    "source": "https://chriscoons.com/priorities/"
+   }
+  ],
+  "themes": [
+   "cost",
+   "immigration",
+   "corruption"
+  ],
+  "add_sources": [
+   "https://fox29.com/news/chris-coons-wins-reelection-delaware-senate-race-ap-projects",
+   "https://chriscoons.com/",
+   "https://chriscoons.com/priorities/"
+  ],
+  "note": "Proposals are from the priorities page of his campaign site (stored copy Nov. 20, 2026; home page last modified Aug. 19, 2026); no bill numbers given. The site has no post-election statement. FOX 29 (Nov. 3) reports the AP call just after 8 p.m. and carries no remarks from Coons. Ballotpedia's Coons page (stored copy) has no 2026 campaign themes. Victory speech still not found."
+ },
+ {
+  "id": "governor-wy",
+  "speech": {
+   "kind": "written statement",
+   "url": "https://governor-elect.wyo.gov/",
+   "date": null,
+   "quote": "my commitment is to serve you.",
+   "quote_source": "https://governor-elect.wyo.gov/"
+  },
+  "proposals": [
+   {
+    "text": "Keep the state budget within its means through cash-based budgeting.",
+    "source": "https://www.barlowforwyo.com/positions"
+   },
+   {
+    "text": "Expand telehealth and stabilize rural hospitals.",
+    "source": "https://www.barlowforwyo.com/positions"
+   },
+   {
+    "text": "Keep Wyoming's public lands in public hands rather than selling them.",
+    "source": "https://www.barlowforwyo.com/positions"
+   },
+   {
+    "text": "Protect and expand coal, oil, gas and uranium production and streamline permitting.",
+    "source": "https://www.barlowforwyo.com/positions"
+   }
+  ],
+  "themes": [
+   "federalism",
+   "health",
+   "cost"
+  ],
+  "add_sources": [
+   "https://governor-elect.wyo.gov/",
+   "https://barlowforwyo.com/",
+   "https://www.barlowforwyo.com/positions"
+  ],
+  "note": "The statement is posted, undated, on his governor-elect transition site, which says he was elected Nov. 3, 2026; it thanks voters on behalf of him and running mate Kelly and pledges to serve everyone 'no matter where you live, your background, or who you voted for'. No election-night speech found. New proposals come from the Positions page of his campaign site; they replace the earlier list taken from his Aug. 2025 announcement, which also covered property rights, keeping federal government out of state business, gun rights and opposing abortion (the Positions page repeats those). The campaign site also lists housing partnerships and keeping military assets in Wyoming."
+ },
+ {
+  "id": "house-tx-21",
+  "add_sources": [
+   "https://en.wikipedia.org/wiki/Mark_Teixeira",
+   "https://thehill.com/homenews/campaign/5766199-mark-teixeira-wins-texas-gop/amp/"
+  ],
+  "note": "Identity confirmed: Wikipedia's Mark Teixeira article (stored copy Dec. 14, 2026) says the former Major League Baseball player announced a run for TX-21 on Aug. 28, 2025, won the March 3 Republican primary against 11 others, and won the November election over Kristin Hook; Trump endorsed him in February 2026. No victory statement or proposals of his own found: The Hill (primary) quotes only Trump's endorsement list, the ESPN announcement page returned no text, and the Houston Chronicle blocks this browser."
+ },
+ {
+  "id": "house-la-05",
+  "proposals": [
+   {
+    "text": "Expand U.S. energy production to create jobs and lower costs.",
+    "source": "https://www.firmentforcongress.com"
+   },
+   {
+    "text": "Support the timber industry and rural jobs.",
+    "source": "https://www.firmentforcongress.com"
+   },
+   {
+    "text": "Keep Social Security and Medicare strong.",
+    "source": "https://www.firmentforcongress.com"
+   }
+  ],
+  "themes": [
+   "cost"
+  ],
+  "add_sources": [
+   "https://www.firmentforcongress.com",
+   "https://www.wbrz.com/news/firment-wins-congressional-seat-in-contest-against-fellow-state-representative/",
+   "https://en.wikipedia.org/wiki/Gabe_Firment"
+  ],
+  "note": "Proposals are general pledges from his campaign site (no bills named); the site has no post-runoff statement. WBRZ (Dec. 12, Monroe dateline) reports his runoff win over Democrat Pat Moore with no quotes from him; it says Trump endorsed both Republicans in that night's two Louisiana runoffs and that Moore raised $1 million after the primary. Wikipedia (citing AP) gives Firment 58% in the Dec. 12 runoff; he entered the race July 1, 2026 after Julia Letlow ran for Senate."
+ },
+ {
+  "id": "house-sc-01",
+  "add_sources": [
+   "https://www.live5news.com/2026/11/04/lacore-claims-sc-01-victory-says-costa-honeycutt-conceded-race/"
+  ],
+  "note": "Live 5 News (Nov. 4) carries her morning-after statement, including: 'I am grateful and humbled by the Lowcountry's trust in me,' and that she will work with anyone serious about 'cleaning up Congress'. It reports no specific bills or policies; proposals still not found. Existing SC Daily Gazette quote kept."
+ },
+ {
+  "id": "house-ga-11",
+  "add_sources": [
+   "https://cowanforcongress.com/"
+  ],
+  "note": "Campaign site (cowanforcongress.com) read: slogans only, no specific pledges and no post-election statement on the home page; its Issues page was not opened. Ballotpedia stored copy: no Candidate Connection survey. Speech and proposals still not found."
+ }
+]

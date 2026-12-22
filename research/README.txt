@@ -13,6 +13,12 @@ Research notes (Markdown, plain text)
   citizens-united-mvp-epstein.md        Efforts to overturn Citizens United, Movement Voter Project's money counts, and four Epstein-records links, with verdicts.
   source-readings-nov19.md              Second-pass readings of the sources behind the Money, Build power and Insights pages: what was read in full, what was blocked, and what changed.
   context-2DjpTrafsXc.md                Notes and summary of a third-party commentary video on Texas.
+  final-results-2026-12-21.md           The December 21 update: what was rechecked, the "Every winner" index, coverage and open items.
+  results-brief-2026-12-21.md           The brief every research record for the "Every winner" index was written to.
+  national-picture-2026-12-21.md        Final seat totals, flips, the Minnesota 1st recount, turnout, voter shifts, leadership votes and corrections, with verdicts.
+  profile-recheck-2026-12-21.md,
+  profile-recheck-2-2026-12-21.md       Rechecks of the 29 profiles and the claim checks against final and certified counts.
+  The records themselves are in the repository folder data/results-2026/ (one JSON file per group of states); the site reads the same data from /js/data-results.js.
 
 transcripts/
   Transcripts of the YouTube videos linked in the site's Speeches section.
