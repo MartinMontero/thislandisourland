@@ -361,12 +361,13 @@
         { scope: 'milestone', text: 'First Democrat elected to the Senate from Mississippi since John Stennis in 1982' }
       ],
       platform: ['Higher minimum wage, lower costs and protections for rural hospitals (Axios)', 'Attacked Hyde-Smith’s vote for the 2025 budget law with Medicaid cuts (AP)', 'Cost of living as the centerpiece, under the line “Cindy High-Prices” (NPR)'],
-      result: 'Beat Republican Sen. Cindy Hyde-Smith, 49.3% to 48.6%, 479,404 votes to 471,817, a lead of 7,587 votes in the final returns from all 82 counties released by the Secretary of State on November 13; independent Ty Pinkins took 2.1%. AP called the race on November 11, and Hyde-Smith conceded.',
+      result: 'Beat Republican Sen. Cindy Hyde-Smith, 49.4% to 48.5%, 480,153 votes to 472,122, a lead of 8,031 votes in the Secretary of State’s official statewide recapitulation; independent Ty Pinkins took about 2%. AP called the race on November 11, and Hyde-Smith conceded.',
       themes: ['health', 'cost'],
-      lens: 'Most forecasters had rated the race safely Republican (Mississippi Today). The margin is under one point, about 7,600 votes. Hyde-Smith’s campaign called Colom a stooge of Chuck Schumer and George Soros; Colom had said he did not request the Soros-linked PAC money.',
+      lens: 'Most forecasters had rated the race safely Republican (Mississippi Today). The margin is under one point, about 8,000 votes. Hyde-Smith’s campaign called Colom a stooge of Chuck Schumer and George Soros; Colom had said he did not request the Soros-linked PAC money.',
       speech: null,
       keywords: ['Mississippi', 'Medicaid', 'district attorney', 'cost of living', 'Hyde-Smith'],
       sources: [
+        { label: 'Mississippi Secretary of State: statewide recapitulation, official results', url: 'https://www.sos.ms.gov/Content/documents/Elections/results/Statewide%20Recapitulation%20Report2026.pdf' },
         { label: 'WLOX: Secretary of State releases final numbers', url: 'https://www.wlox.com/2026/11/14/ms-secretary-state-releases-final-election-numbers/' },
         { label: 'Mississippi Today: Colom wins', url: 'https://mississippitoday.org/2026/11/11/scott-colom-wins-senate-mississippi-hyde-smith/' },
         { label: 'NPR: Colom wins Mississippi Senate race', url: 'https://www.npr.org/2026/11/11/g-s1-151688/mississippi-senate-race-scott-colom' },

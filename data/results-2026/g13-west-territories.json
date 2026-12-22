@@ -87,7 +87,7 @@
     "https://www.kuer.org/politics-government/2026-11-03/election-2026-utah-results-us-house-races-congress",
     "https://www.sltrib.com/news/politics/2026/11/06/tribune-exclusive-an-interview/"
    ],
-   "notes": "Utah's map was redrawn by court order before 2026 (Judge Dianna Gibson adopted a map drawn by civil groups on Nov 10, 2025, per Wikipedia). Incumbents were renumbered: Moore moved from the old 1st to the new 2nd, Maloy stayed in the 3rd (formerly 2nd per Wikipedia), Kennedy moved from the old 3rd to the new 4th; Burgess Owens (R) did not run. The Green Papers lists the state results as certified 7 December 2026; KPCW and Utah News Dispatch report the State Board of Canvassers certified on 23 November 2026. McAdams previously represented the old 4th district (2019-2021) and was Salt Lake County mayor. Other candidates: Jesse West (L) 2.33%, Elias Montgomery (U) 1.45%. Axios election-night figure was 71.9% (unofficial). Proposals come from his post-election Salt Lake Tribune interview (Nov 6); he also called for humanitarian aid to Gaza and pressure on Israel's government. KUTV reports affordability (housing, groceries, health care) was the focus of his campaign. Counted as new_member because he is not a sitting member, though he served one earlier term."
+   "notes": "Utah's map was redrawn by court order before 2026 (Judge Dianna Gibson adopted a map drawn by civil groups on Nov 10, 2025, per Wikipedia). Incumbents were renumbered: Moore moved from the old 1st to the new 2nd, Maloy stayed in the 3rd (formerly 2nd per Wikipedia), Kennedy moved from the old 3rd to the new 4th; Burgess Owens (R) did not run. The Green Papers lists the state results as certified 7 December 2026; KPCW and Utah News Dispatch report the State Board of Canvassers certified on 23 November 2026. McAdams previously represented the old 4th district (2019-2021) and was Salt Lake County mayor. Other candidates: Jesse West (L) 2.33%, Elias Montgomery (U) 1.45%. Axios election-night figure was 71.9% (unofficial). Proposals come from his post-election Salt Lake Tribune interview (Nov 6); he also called for humanitarian aid to Gaza and pressure on Israel's government. KUTV reports affordability (housing, groceries, health care) was the focus of his campaign. Counted as new_member because he is not a sitting member, though he served one earlier term. Official-results pass (Dec 22): The Utah State Board of Canvassers certification PDF (vote.utah.gov, Nov. 23, 2026) lists U.S. House District 1 only under 'Single-County Races' with the winner Ben McAdams (Democratic), saying those results were certified at the county level, and prints no vote counts. Winner matches the recorded winner; figures not confirmed officially."
   },
   {
    "id": "house-ut-02",
@@ -108,7 +108,7 @@
     "runner_up_votes": 109840,
     "status": "certified",
     "as_of": "2026-11-23",
-    "source": "https://www.thegreenpapers.com/G26/UT"
+    "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf"
    },
    "special_circumstances": "AP called the race Nov 5 at about 10 a.m., two days after Election Day.",
    "speech": {
@@ -137,16 +137,17 @@
    "firsts": [],
    "tier": 2,
    "profiled_on_site": false,
-   "verification": "reported",
+   "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/UT",
     "https://www.kpcw.org/state-regional/2026-11-24/election-results-certified-for-utah-blue-wave",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Utah",
     "https://kutv.com/news/politics/rep-blake-moore-wins-reelection-in-utahs-2nd-congressional-district-race",
     "https://www.kuer.org/politics-government/2026-11-05/election-2026-utah-results-2nd-district-blake-moore-peter-crosby",
-    "https://blakemoore.house.gov/"
+    "https://blakemoore.house.gov/",
+    "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf"
    ],
-   "notes": "Utah's map was redrawn by court order before 2026 (Judge Dianna Gibson adopted a map drawn by civil groups on Nov 10, 2025, per Wikipedia). Incumbents were renumbered: Moore moved from the old 1st to the new 2nd, Maloy stayed in the 3rd (formerly 2nd per Wikipedia), Kennedy moved from the old 3rd to the new 4th; Burgess Owens (R) did not run. The Green Papers lists the state results as certified 7 December 2026; KPCW and Utah News Dispatch report the State Board of Canvassers certified on 23 November 2026. Moore won with a plurality (49.72%); minor candidates Bowen (IAP) 3.31%, Moesinger (U) 2.56%, Cottam (L) 1.80%. Moore is vice-chair of the House Republican Conference (KUER). Stated priorities not searched (Tier 2; search budget exhausted). Dec 21 pass: KUTV (Nov. 5) read: no Moore quotes or plans. Official House site also read (stored copy Dec. 10): bills from it; no victory statement there.",
+   "notes": "Utah's map was redrawn by court order before 2026 (Judge Dianna Gibson adopted a map drawn by civil groups on Nov 10, 2025, per Wikipedia). Incumbents were renumbered: Moore moved from the old 1st to the new 2nd, Maloy stayed in the 3rd (formerly 2nd per Wikipedia), Kennedy moved from the old 3rd to the new 4th; Burgess Owens (R) did not run. The Green Papers lists the state results as certified 7 December 2026; KPCW and Utah News Dispatch report the State Board of Canvassers certified on 23 November 2026. Moore won with a plurality (49.72%); minor candidates Bowen (IAP) 3.31%, Moesinger (U) 2.56%, Cottam (L) 1.80%. Moore is vice-chair of the House Republican Conference (KUER). Stated priorities not searched (Tier 2; search budget exhausted). Dec 21 pass: KUTV (Nov. 5) read: no Moore quotes or plans. Official House site also read (stored copy Dec. 10): bills from it; no victory statement there. Official-results pass (Dec 22): Read the Utah Lieutenant Governor's State Board of Canvassers 2026 General Election State Canvass Certification (PDF, dated Nov. 23, 2026). Percentages computed from votes over the district total of 257,814. Winner and figures match the recorded result.",
    "searched": true
   },
   {
@@ -168,7 +169,7 @@
     "runner_up_votes": 93534,
     "status": "certified",
     "as_of": "2026-11-23",
-    "source": "https://www.thegreenpapers.com/G26/UT"
+    "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf"
    },
    "special_circumstances": null,
    "speech": {
@@ -204,16 +205,17 @@
    "firsts": [],
    "tier": 2,
    "profiled_on_site": false,
-   "verification": "reported",
+   "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/UT",
     "https://www.kpcw.org/state-regional/2026-11-24/election-results-certified-for-utah-blue-wave",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Utah",
     "https://www.kuer.org/politics-government/2026-11-03/election-2026-utah-results-3rd-district-celeste-maloy-kent-udell",
     "https://www.ksl.com/article/51643138/celeste-maloy-wins-election-in-3rd-district-ap-projects",
-    "https://maloy.house.gov/"
+    "https://maloy.house.gov/",
+    "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf"
    ],
-   "notes": "Utah's map was redrawn by court order before 2026 (Judge Dianna Gibson adopted a map drawn by civil groups on Nov 10, 2025, per Wikipedia). Incumbents were renumbered: Moore moved from the old 1st to the new 2nd, Maloy stayed in the 3rd (formerly 2nd per Wikipedia), Kennedy moved from the old 3rd to the new 4th; Burgess Owens (R) did not run. The Green Papers lists the state results as certified 7 December 2026; KPCW and Utah News Dispatch report the State Board of Canvassers certified on 23 November 2026. Victory statement and priorities not found (Tier 2; search budget exhausted). Dec 21 pass: KUER (Nov 3, 2026; AP call 10:03 p.m. MST) quotes her watch-party remarks in St. George, a KUER interview, and a Nov 4 X post; the quote is from the X post as quoted by KUER, so kind could also be 'written statement'. She said she had to introduce herself to about 700,000 new constituents in the redrawn 19-county district. KSL (Nov 3) paraphrases her plans. House-site items show no year (likely 2026 for the July ATOMIC Act item; earlier ones may be 2025).",
+   "notes": "Utah's map was redrawn by court order before 2026 (Judge Dianna Gibson adopted a map drawn by civil groups on Nov 10, 2025, per Wikipedia). Incumbents were renumbered: Moore moved from the old 1st to the new 2nd, Maloy stayed in the 3rd (formerly 2nd per Wikipedia), Kennedy moved from the old 3rd to the new 4th; Burgess Owens (R) did not run. The Green Papers lists the state results as certified 7 December 2026; KPCW and Utah News Dispatch report the State Board of Canvassers certified on 23 November 2026. Victory statement and priorities not found (Tier 2; search budget exhausted). Dec 21 pass: KUER (Nov 3, 2026; AP call 10:03 p.m. MST) quotes her watch-party remarks in St. George, a KUER interview, and a Nov 4 X post; the quote is from the X post as quoted by KUER, so kind could also be 'written statement'. She said she had to introduce herself to about 700,000 new constituents in the redrawn 19-county district. KSL (Nov 3) paraphrases her plans. House-site items show no year (likely 2026 for the July ATOMIC Act item; earlier ones may be 2025). Official-results pass (Dec 22): Read the Utah Lieutenant Governor's State Board of Canvassers 2026 General Election State Canvass Certification (PDF, dated Nov. 23, 2026). Percentages computed from votes over the district total of 260,511. Winner and figures match the recorded result.",
    "searched": true
   },
   {
@@ -235,7 +237,7 @@
     "runner_up_votes": 106593,
     "status": "certified",
     "as_of": "2026-11-23",
-    "source": "https://www.thegreenpapers.com/G26/UT"
+    "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf"
    },
    "special_circumstances": "AP called the race Nov 5 at 6:43 p.m. after a slowed count (KUER).",
    "speech": {
@@ -266,15 +268,16 @@
    "firsts": [],
    "tier": 2,
    "profiled_on_site": false,
-   "verification": "reported",
+   "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/UT",
     "https://www.kpcw.org/state-regional/2026-11-24/election-results-certified-for-utah-blue-wave",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Utah",
     "https://www.kuer.org/politics-government/2026-11-04/election-2026-utah-ballot-counting-blake-moore-mike-kennedy",
-    "https://mikekennedy.house.gov/media/press-releases"
+    "https://mikekennedy.house.gov/media/press-releases",
+    "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf"
    ],
-   "notes": "Utah's map was redrawn by court order before 2026 (Judge Dianna Gibson adopted a map drawn by civil groups on Nov 10, 2025, per Wikipedia). Incumbents were renumbered: Moore moved from the old 1st to the new 2nd, Maloy stayed in the 3rd (formerly 2nd per Wikipedia), Kennedy moved from the old 3rd to the new 4th; Burgess Owens (R) did not run. The Green Papers lists the state results as certified 7 December 2026; KPCW and Utah News Dispatch report the State Board of Canvassers certified on 23 November 2026. Green Papers lists CD4 as an open seat because Owens did not run; Kennedy is a sitting member moved by renumbering, so incumbent is set true. Victory statement and priorities not found (Tier 2). Dec 21 pass: KUER (Nov. 4, 2026) reports he gave a brief election-night speech at the Utah GOP watch party but was hesitant to celebrate early; it quotes none of his words. The AP called the race for him at 6:43 p.m. on Nov. 5. His House releases carry no re-election statement. He was elected co-chair of the GOP Doctors Caucus (Nov. 13) and to the House Republican Policy Committee (Nov. 19). License to Drill and Geothermal Royalty Reform provisions not described in the releases.",
+   "notes": "Utah's map was redrawn by court order before 2026 (Judge Dianna Gibson adopted a map drawn by civil groups on Nov 10, 2025, per Wikipedia). Incumbents were renumbered: Moore moved from the old 1st to the new 2nd, Maloy stayed in the 3rd (formerly 2nd per Wikipedia), Kennedy moved from the old 3rd to the new 4th; Burgess Owens (R) did not run. The Green Papers lists the state results as certified 7 December 2026; KPCW and Utah News Dispatch report the State Board of Canvassers certified on 23 November 2026. Green Papers lists CD4 as an open seat because Owens did not run; Kennedy is a sitting member moved by renumbering, so incumbent is set true. Victory statement and priorities not found (Tier 2). Dec 21 pass: KUER (Nov. 4, 2026) reports he gave a brief election-night speech at the Utah GOP watch party but was hesitant to celebrate early; it quotes none of his words. The AP called the race for him at 6:43 p.m. on Nov. 5. His House releases carry no re-election statement. He was elected co-chair of the GOP Doctors Caucus (Nov. 13) and to the House Republican Policy Committee (Nov. 19). License to Drill and Geothermal Royalty Reform provisions not described in the releases. Official-results pass (Dec 22): Read the Utah Lieutenant Governor's State Board of Canvassers 2026 General Election State Canvass Certification (PDF, dated Nov. 23, 2026). Percentages computed from votes over the district total of 271,236. Winner and figures match the recorded result.",
    "searched": true
   },
   {
@@ -319,7 +322,7 @@
     "https://idahocapitalsun.com/2026/11/03/idaho-gov-brad-little-re-elected-state-gop-incumbents-lead-on-election-day/",
     "https://www.spokesman.com/elections/2026/idaho-general-election-nov-3/races/"
    ],
-   "notes": "The Green Papers lists Idaho's returns as certified 3 December 2026; Idaho Capital Sun reports the State Board of Canvassers certified on 24 November 2026. The official page (results.voteidaho.gov) is a script-driven app that could not be read. Others: John Stegner (I) 7.64%, Paul Sand (L) 1.61%, Marvin 'Pro-Life' Richardson (Constitution) 1.32%. Proposals: Idaho Capital Sun reports he named no specific priorities in his remarks; no campaign issues page was fetched (fetch budget). Dec 21 pass: Pass 3: Idaho Capital Sun election-night story re-read for proposals: only general remarks ('Idahoans want to keep moving forward'); no bills, policies or pledges named. Proposals: searched, none found.",
+   "notes": "The Green Papers lists Idaho's returns as certified 3 December 2026; Idaho Capital Sun reports the State Board of Canvassers certified on 24 November 2026. The official page (results.voteidaho.gov) is a script-driven app that could not be read. Others: John Stegner (I) 7.64%, Paul Sand (L) 1.61%, Marvin 'Pro-Life' Richardson (Constitution) 1.32%. Proposals: Idaho Capital Sun reports he named no specific priorities in his remarks; no campaign issues page was fetched (fetch budget). Dec 21 pass: Pass 3: Idaho Capital Sun election-night story re-read for proposals: only general remarks ('Idahoans want to keep moving forward'); no bills, policies or pledges named. Proposals: searched, none found. Official-results pass (Dec 22): Idaho's official statewide figures could not be read: the Secretary of State's results page (sos.idaho.gov/elections-division/idaho-election-results) lists nothing after 2018 in its stored copy, and the state canvass database (canvass.sos.idaho.gov) stops at the 2024 general election; results.voteidaho.gov showed only county results pages. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -384,7 +387,7 @@
     "https://idahocapitalsun.com/2026/11/03/idaho-republican-us-sen-jim-risch-retains-seat-against-independent-challenger-todd-achilles/",
     "https://www.risch.senate.gov/public/index.cfm/pressreleases"
    ],
-   "notes": "The Green Papers lists Idaho's returns as certified 3 December 2026; Idaho Capital Sun reports the State Board of Canvassers certified on 24 November 2026. The official page (results.voteidaho.gov) is a script-driven app that could not be read. Green Papers labels Achilles 'Independent (Democratic)'. Others: Natalie Fleming (I) 7.03%, Matt Loesby (L) 2.91%. Fourth term. A written statement quoted by Idaho Capital Sun: 'Representing Idaho is the honor of my life' (from https://idahocapitalsun.com/2026/11/03/idaho-republican-us-sen-jim-risch-retains-seat-against-independent-challenger-todd-achilles/). Proposals: East Idaho News reports he named no specific policy priorities; no issues page fetched. The 'pattern of independents' clause in fit is an inference from Idaho, Montana and Alaska records in this file; drop it if the site wants only single-source statements. Dec 21 pass: Pass 3: Idaho Capital Sun (Nov. 3, 2026) re-read; Risch's emailed statement names no plans. Proposals from his Senate press-release list (read Dec. 21, 2026), which carries no post-election statement. Existing East Idaho News quote kept.",
+   "notes": "The Green Papers lists Idaho's returns as certified 3 December 2026; Idaho Capital Sun reports the State Board of Canvassers certified on 24 November 2026. The official page (results.voteidaho.gov) is a script-driven app that could not be read. Green Papers labels Achilles 'Independent (Democratic)'. Others: Natalie Fleming (I) 7.03%, Matt Loesby (L) 2.91%. Fourth term. A written statement quoted by Idaho Capital Sun: 'Representing Idaho is the honor of my life' (from https://idahocapitalsun.com/2026/11/03/idaho-republican-us-sen-jim-risch-retains-seat-against-independent-challenger-todd-achilles/). Proposals: East Idaho News reports he named no specific policy priorities; no issues page fetched. The 'pattern of independents' clause in fit is an inference from Idaho, Montana and Alaska records in this file; drop it if the site wants only single-source statements. Dec 21 pass: Pass 3: Idaho Capital Sun (Nov. 3, 2026) re-read; Risch's emailed statement names no plans. Proposals from his Senate press-release list (read Dec. 21, 2026), which carries no post-election statement. Existing East Idaho News quote kept. Official-results pass (Dec 22): Idaho's official statewide figures could not be read: the Secretary of State's results page (sos.idaho.gov/elections-division/idaho-election-results) lists nothing after 2018 in its stored copy, and the state canvass database (canvass.sos.idaho.gov) stops at the 2024 general election; results.voteidaho.gov showed only county results pages. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -437,7 +440,7 @@
     "https://idahonews.com/news/local/idaho-rep-russ-fulcher-wins-reelection",
     "https://fulcher.house.gov/2026/12/10/fulcher-announces-house-passage-of-making-national-parks-safer-act/"
    ],
-   "notes": "The Green Papers lists Idaho's returns as certified 3 December 2026; Idaho Capital Sun reports the State Board of Canvassers certified on 24 November 2026. The official page (results.voteidaho.gov) is a script-driven app that could not be read. Totals match the Spokesman-Review results page. Victory statement and priorities not found (Tier 2). Dec 21 pass: Idaho News 6/KIVI and idahonews.com (Nov 4, 2026) report the win with no Fulcher quote; the KIVI result was a 2020 story. House site shows no post-election statement; December posts mention permitting and cybersecurity but name no bill of his. Only one sponsored bill found.",
+   "notes": "The Green Papers lists Idaho's returns as certified 3 December 2026; Idaho Capital Sun reports the State Board of Canvassers certified on 24 November 2026. The official page (results.voteidaho.gov) is a script-driven app that could not be read. Totals match the Spokesman-Review results page. Victory statement and priorities not found (Tier 2). Dec 21 pass: Idaho News 6/KIVI and idahonews.com (Nov 4, 2026) report the win with no Fulcher quote; the KIVI result was a 2020 story. House site shows no post-election statement; December posts mention permitting and cybersecurity but name no bill of his. Only one sponsored bill found. Official-results pass (Dec 22): Idaho's official statewide figures could not be read: the Secretary of State's results page (sos.idaho.gov/elections-division/idaho-election-results) lists nothing after 2018 in its stored copy, and the state canvass database (canvass.sos.idaho.gov) stops at the 2024 general election; results.voteidaho.gov showed only county results pages. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -493,7 +496,7 @@
     "https://idahocapitalsun.com/2026/11/24/two-thirds-of-idaho-voters-turned-out-for-2026-general-election-final-results-show/",
     "https://simpson.house.gov/"
    ],
-   "notes": "The Green Papers lists Idaho's returns as certified 3 December 2026; Idaho Capital Sun reports the State Board of Canvassers certified on 24 November 2026. The official page (results.voteidaho.gov) is a script-driven app that could not be read. Others: Tripp Hutchinson (I) 3.52%, Emre Houser (I) 2.38%, Will Johanson (L) 2.16%. Victory statement and priorities not found (Tier 2). Dec 21 pass: No victory statement found: his House home page (releases through Nov. 19) has no re-election statement and names no bill he introduced himself. Proposals read from release summaries on that page; individual releases not opened.",
+   "notes": "The Green Papers lists Idaho's returns as certified 3 December 2026; Idaho Capital Sun reports the State Board of Canvassers certified on 24 November 2026. The official page (results.voteidaho.gov) is a script-driven app that could not be read. Others: Tripp Hutchinson (I) 3.52%, Emre Houser (I) 2.38%, Will Johanson (L) 2.16%. Victory statement and priorities not found (Tier 2). Dec 21 pass: No victory statement found: his House home page (releases through Nov. 19) has no re-election statement and names no bill he introduced himself. Proposals read from release summaries on that page; individual releases not opened. Official-results pass (Dec 22): Idaho's official statewide figures could not be read: the Secretary of State's results page (sos.idaho.gov/elections-division/idaho-election-results) lists nothing after 2018 in its stored copy, and the state canvass database (canvass.sos.idaho.gov) stops at the 2024 general election; results.voteidaho.gov showed only county results pages. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -561,7 +564,7 @@
     "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Montana",
     "https://nbcmontana.com/news/local/sen-elect-kurt-alme-outlines-priorities-for-montana"
    ],
-   "notes": "Totals from The Green Papers, which labels them certified returns of the Montana Secretary of State but gives no date; the Secretary of State's results site (electionresults.mt.gov) showed 100% of precincts reported, last updated 10 Dec 2026, but its U.S. House page could not be read. Green Papers labels Bodnar 'Independent (Democratic affiliation)'. Kyle Austin (L) 1.84%. Per Wikipedia (citing NYT, Daily Montanan, CNN): Alme filed at 4:52 p.m. on the March 5, 2026 filing deadline, Daines withdrew three minutes later and endorsed him, and Trump then endorsed Alme; members of both parties criticised the switch. Daines's reason is not stated in the fetched page. Alme is a former U.S. Attorney for the District of Montana (2017-2020 and 2025-2026, per Wikipedia citing The Hill) and won the June 2 primary with about 76%. Proposals not found beyond the affordability line in his victory remarks. Dec 21 pass: Proposals from NBC Montana's post-election interview 'Sen.-elect Kurt Alme outlines priorities for Montana' (Nov 15, 2026). Ballotpedia's page has no campaign site or survey.",
+   "notes": "Totals from The Green Papers, which labels them certified returns of the Montana Secretary of State but gives no date; the Secretary of State's results site (electionresults.mt.gov) showed 100% of precincts reported, last updated 10 Dec 2026, but its U.S. House page could not be read. Green Papers labels Bodnar 'Independent (Democratic affiliation)'. Kyle Austin (L) 1.84%. Per Wikipedia (citing NYT, Daily Montanan, CNN): Alme filed at 4:52 p.m. on the March 5, 2026 filing deadline, Daines withdrew three minutes later and endorsed him, and Trump then endorsed Alme; members of both parties criticised the switch. Daines's reason is not stated in the fetched page. Alme is a former U.S. Attorney for the District of Montana (2017-2020 and 2025-2026, per Wikipedia citing The Hill) and won the June 2 primary with about 76%. Proposals not found beyond the affordability line in his victory remarks. Dec 21 pass: Proposals from NBC Montana's post-election interview 'Sen.-elect Kurt Alme outlines priorities for Montana' (Nov 15, 2026). Ballotpedia's page has no campaign site or survey. Official-results pass (Dec 22): Montana's Secretary of State 'Official Election Results' page (sosmt.gov/elections/results), as fetched, lists no 2026 general election canvass documents (only the 2026 primary), and a search of sosmt.gov found no 2026 general state canvass PDF; the state's results site electionresults.mt.gov is labeled unofficial. No official figures recorded.",
    "searched": true
   },
   {
@@ -613,7 +616,7 @@
     "https://dailymontanan.com/2026/11/04/forstag-rides-a-blue-wave-to-victory-in-house-race/?channel=brytalocals",
     "https://nbcmontana.com/news/local/forstag-declares-early-victory-in-montana-us-house-race"
    ],
-   "notes": "Totals from The Green Papers, which labels them certified returns of the Montana Secretary of State but gives no date; the Secretary of State's results site (electionresults.mt.gov) showed 100% of precincts reported, last updated 10 Dec 2026, but its U.S. House page could not be read. Nick Sheedy (L) 2.88%. Pre-election ratings ranged from Lean R to Toss-up (Ballotpedia). Only one proposal found; the 'cost' theme rests on his 'working people' framing and should be checked. Daily Montanan's line about the first Democratic House member 'since Forstag was born' is garbled in the source, so no first is recorded."
+   "notes": "Totals from The Green Papers, which labels them certified returns of the Montana Secretary of State but gives no date; the Secretary of State's results site (electionresults.mt.gov) showed 100% of precincts reported, last updated 10 Dec 2026, but its U.S. House page could not be read. Nick Sheedy (L) 2.88%. Pre-election ratings ranged from Lean R to Toss-up (Ballotpedia). Only one proposal found; the 'cost' theme rests on his 'working people' framing and should be checked. Daily Montanan's line about the first Democratic House member 'since Forstag was born' is garbled in the source, so no first is recorded. Official-results pass (Dec 22): Montana's Secretary of State 'Official Election Results' page (sosmt.gov/elections/results), as fetched, lists no 2026 general election canvass documents (only the 2026 primary), and a search of sosmt.gov found no 2026 general state canvass PDF; the state's results site electionresults.mt.gov is labeled unofficial. No official figures recorded."
   },
   {
    "id": "house-mt-02",
@@ -662,7 +665,7 @@
     "https://www.thegreenpapers.com/G26/MT",
     "https://nbcmontana.com/news/local/montana-sending-mixed-bag-to-washington"
    ],
-   "notes": "Totals from The Green Papers, which labels them certified returns of the Montana Secretary of State but gives no date; the Secretary of State's results site (electionresults.mt.gov) showed 100% of precincts reported, last updated 10 Dec 2026, but its U.S. House page could not be read. Michael Eisenhauer (I) 7.80%, Patrick McCracken (L) 1.83%. NBC Montana paraphrases Downing; no exact quote copied. Priorities not found (Tier 2). Dec 21 pass: NBC Montana (Nov. 4): Downing told the station he is honored by the vote and that getting a farm bill passed is his top priority; he spoke of rural health care and agriculture and plans to meet Democrat Forstag (the western district winner) at orientation.",
+   "notes": "Totals from The Green Papers, which labels them certified returns of the Montana Secretary of State but gives no date; the Secretary of State's results site (electionresults.mt.gov) showed 100% of precincts reported, last updated 10 Dec 2026, but its U.S. House page could not be read. Michael Eisenhauer (I) 7.80%, Patrick McCracken (L) 1.83%. NBC Montana paraphrases Downing; no exact quote copied. Priorities not found (Tier 2). Dec 21 pass: NBC Montana (Nov. 4): Downing told the station he is honored by the vote and that getting a farm bill passed is his top priority; he spoke of rural health care and agriculture and plans to meet Democrat Forstag (the western district winner) at orientation. Official-results pass (Dec 22): Montana's Secretary of State 'Official Election Results' page (sosmt.gov/elections/results), as fetched, lists no 2026 general election canvass documents (only the 2026 primary), and a search of sosmt.gov found no 2026 general state canvass PDF; the state's results site electionresults.mt.gov is labeled unofficial. No official figures recorded.",
    "searched": true
   },
   {
@@ -683,8 +686,8 @@
     "winner_votes": 128496,
     "runner_up_votes": 31444,
     "status": "certified",
-    "as_of": "2026-11-10",
-    "source": "https://www.thegreenpapers.com/G26/WY"
+    "as_of": "2026-12-22",
+    "source": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Candidates_Summary.pdf"
    },
    "special_circumstances": null,
    "speech": {
@@ -721,7 +724,7 @@
    "firsts": [],
    "tier": 1,
    "profiled_on_site": false,
-   "verification": "reported",
+   "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/WY",
     "https://voz.us/en/politics/260819/38389/mixed-results-for-trump-in-wyoming-barlow-wins-the-gubernatorial-primary-as-hageman-prevails-in-the-senate-race.html",
@@ -729,9 +732,10 @@
     "https://en.wikipedia.org/wiki/2026_Wyoming_gubernatorial_election",
     "https://governor-elect.wyo.gov/",
     "https://barlowforwyo.com/",
-    "https://www.barlowforwyo.com/positions"
+    "https://www.barlowforwyo.com/positions",
+    "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Candidates_Summary.pdf"
    ],
-   "notes": "Totals from The Green Papers, which lists the Wyoming Secretary of State's returns as certified 10 November 2026. Percentages there use all 191,713 ballots cast (undervotes and write-ins included) as the denominator, so they run slightly low. Barlow is a state senator from Gillette, a former Speaker of the Wyoming House (2021-2022), a veterinarian and rancher (Wyoming Tribune Eagle, Aug 2025). Proposals come from his August 2025 campaign announcement, not a post-election statement. Victory remarks NOT FOUND (search budget ran out). The Voz headline is the only source for the primary context (article body not read). Second pass (Dec 21): The statement is posted, undated, on his governor-elect transition site, which says he was elected Nov. 3, 2026; it thanks voters on behalf of him and running mate Kelly and pledges to serve everyone 'no matter where you live, your background, or who you voted for'. No election-night speech found. New proposals come from the Positions page of his campaign site; they replace the earlier list taken from his Aug. 2025 announcement, which also covered property rights, keeping federal government out of state business, gun rights and opposing abortion (the Positions page repeats those). The campaign site also lists housing partnerships and keeping military assets in Wyoming."
+   "notes": "Totals from The Green Papers, which lists the Wyoming Secretary of State's returns as certified 10 November 2026. Percentages there use all 191,713 ballots cast (undervotes and write-ins included) as the denominator, so they run slightly low. Barlow is a state senator from Gillette, a former Speaker of the Wyoming House (2021-2022), a veterinarian and rancher (Wyoming Tribune Eagle, Aug 2025). Proposals come from his August 2025 campaign announcement, not a post-election statement. Victory remarks NOT FOUND (search budget ran out). The Voz headline is the only source for the primary context (article body not read). Second pass (Dec 21): The statement is posted, undated, on his governor-elect transition site, which says he was elected Nov. 3, 2026; it thanks voters on behalf of him and running mate Kelly and pledges to serve everyone 'no matter where you live, your background, or who you voted for'. No election-night speech found. New proposals come from the Positions page of his campaign site; they replace the earlier list taken from his Aug. 2025 announcement, which also covered property rights, keeping federal government out of state business, gun rights and opposing abortion (the Positions page repeats those). The campaign site also lists housing partnerships and keeping military assets in Wyoming. Official-results pass (Dec 22): Read the Wyoming Secretary of State's 'Statewide Candidates Official Summary', General Election November 3, 2026 (PDF, sos.wyo.gov). Votes match the recorded figures. No percentages are printed; computed as shares of all ballots in the race including write-ins, overvotes and undervotes (191,713), the same basis as the recorded figures. No certification date is printed; date given is the day read. Rebecca Bextel (Constitution, 31,444) finished second ahead of Kenneth R. Casner (D, 27,472), as recorded."
   },
   {
    "id": "senate-wy",
@@ -751,8 +755,8 @@
     "winner_votes": 122174,
     "runner_up_votes": 65105,
     "status": "certified",
-    "as_of": "2026-11-10",
-    "source": "https://www.thegreenpapers.com/G26/WY"
+    "as_of": "2026-12-22",
+    "source": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Candidates_Summary.pdf"
    },
    "special_circumstances": null,
    "speech": {
@@ -779,12 +783,13 @@
    "firsts": [],
    "tier": 1,
    "profiled_on_site": false,
-   "verification": "reported",
+   "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/WY",
-    "https://cowboystatedaily.com/2026/11/03/harriet-hageman-wins-wyoming-u-s-senate-seat-over-james-byrd/"
+    "https://cowboystatedaily.com/2026/11/03/harriet-hageman-wins-wyoming-u-s-senate-seat-over-james-byrd/",
+    "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Candidates_Summary.pdf"
    ],
-   "notes": "Totals from The Green Papers, which lists the Wyoming Secretary of State's returns as certified 10 November 2026. Percentages there use all 191,713 ballots cast (undervotes and write-ins included) as the denominator, so they run slightly low. Speech kind: Cowboy State Daily reports these words from her Tuesday-evening victory statement; it does not say whether spoken or written. 'federalism' tag rests on her stated aim to stop opposition blocking access to natural resources (federal land); review before publishing."
+   "notes": "Totals from The Green Papers, which lists the Wyoming Secretary of State's returns as certified 10 November 2026. Percentages there use all 191,713 ballots cast (undervotes and write-ins included) as the denominator, so they run slightly low. Speech kind: Cowboy State Daily reports these words from her Tuesday-evening victory statement; it does not say whether spoken or written. 'federalism' tag rests on her stated aim to stop opposition blocking access to natural resources (federal land); review before publishing. Official-results pass (Dec 22): Read the Wyoming Secretary of State's 'Statewide Candidates Official Summary', General Election November 3, 2026 (PDF, sos.wyo.gov). Votes match the recorded figures. No percentages are printed; computed as shares of all ballots in the race including write-ins, overvotes and undervotes (191,713), the same basis as the recorded figures. No certification date is printed; date given is the day read."
   },
   {
    "id": "house-wy-al",
@@ -804,8 +809,8 @@
     "winner_votes": 99906,
     "runner_up_votes": 61689,
     "status": "certified",
-    "as_of": "2026-11-10",
-    "source": "https://www.thegreenpapers.com/G26/WY"
+    "as_of": "2026-12-22",
+    "source": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Candidates_Summary.pdf"
    },
    "special_circumstances": null,
    "speech": {
@@ -832,15 +837,16 @@
    "firsts": [],
    "tier": 1,
    "profiled_on_site": false,
-   "verification": "reported",
+   "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/WY",
     "https://cowboystatedaily.com/2026/11/03/republican-chuck-gray-wins-wyomings-u-s-house-seat/",
     "https://cowboystatedaily.com/2026/11/04/harshman-gets-most-votes-in-contested-statewide-races-chuck-gray-least/",
     "https://rollcall.com/2026/08/19/wyoming-republican-chuck-gray-poised-to-succeed-hageman-in-house/",
-    "https://www.newsfromthestates.com/node/436556"
+    "https://www.newsfromthestates.com/node/436556",
+    "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Candidates_Summary.pdf"
    ],
-   "notes": "Totals from The Green Papers, which lists the Wyoming Secretary of State's returns as certified 10 November 2026. Percentages there use all 191,713 ballots cast (undervotes and write-ins included) as the denominator, so they run slightly low. Others: Shawn Johnson (L) 7.13%, Jeff Haggit (Constitution) 4.15%. No victory remarks found in Cowboy State Daily's results story; no second search possible (budget). The 'fewest votes' clause comes from a headline only (article body not read). Dec 21 pass: Pass 3: WyoFile via News From The States (Nov 3, 11:48 p.m. ET, 'Voters send Chuck Gray to represent Wyoming in the US House') read: no direct quote from Gray and no plans for Congress. A second WyoFile story found was about the August primary (his primary-night statement only urged Republicans to 'come together' behind President Trump). One targeted search found no post-election statement. Searched, none found; existing proposals kept.",
+   "notes": "Totals from The Green Papers, which lists the Wyoming Secretary of State's returns as certified 10 November 2026. Percentages there use all 191,713 ballots cast (undervotes and write-ins included) as the denominator, so they run slightly low. Others: Shawn Johnson (L) 7.13%, Jeff Haggit (Constitution) 4.15%. No victory remarks found in Cowboy State Daily's results story; no second search possible (budget). The 'fewest votes' clause comes from a headline only (article body not read). Dec 21 pass: Pass 3: WyoFile via News From The States (Nov 3, 11:48 p.m. ET, 'Voters send Chuck Gray to represent Wyoming in the US House') read: no direct quote from Gray and no plans for Congress. A second WyoFile story found was about the August primary (his primary-night statement only urged Republicans to 'come together' behind President Trump). One targeted search found no post-election statement. Searched, none found; existing proposals kept. Official-results pass (Dec 22): Read the Wyoming Secretary of State's 'Statewide Candidates Official Summary', General Election November 3, 2026 (PDF, sos.wyo.gov). Votes match the recorded figures. No percentages are printed; computed as shares of all ballots in the race including write-ins, overvotes and undervotes (191,713), the same basis as the recorded figures. No certification date is printed; date given is the day read.",
    "searched": true
   },
   {
@@ -862,7 +868,7 @@
     "runner_up_votes": 79363,
     "status": "certified",
     "as_of": "2026-11-23",
-    "source": "https://www.thegreenpapers.com/G26/AK"
+    "source": "https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT.pdf"
    },
    "special_circumstances": "Top-four primary and ranked-choice general; won with a first-round majority (51.09%).",
    "speech": {
@@ -911,15 +917,16 @@
    ],
    "tier": 1,
    "profiled_on_site": false,
-   "verification": "reported",
+   "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/AK",
     "https://en.wikipedia.org/wiki/2026_Alaska_gubernatorial_election",
     "https://en.wikipedia.org/wiki/Jonathan_Kreiss-Tomkins",
     "https://www.adn.com/politics/2026/08/28/tom-begich-says-he-will-withdraw-from-alaska-governors-race/",
-    "https://alaskabeacon.com/2026/11/13/jkt-tops-50-of-first-choice-votes-for-alaska-governor-republican-opponents-concede/"
+    "https://alaskabeacon.com/2026/11/13/jkt-tops-50-of-first-choice-votes-for-alaska-governor-republican-opponents-concede/",
+    "https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT.pdf"
    ],
-   "notes": "Totals from The Green Papers, which lists the Alaska Division of Elections returns as certified 23 November 2026. Others: Dave Bronson (R) 13.61%, Treg Taylor (R) 7.15%. Running mate Zac Johnson. Per Wikipedia (citing ADN): he placed first in the August top-four primary with 22.5%, and fellow Democrat Tom Begich (20.8%) then withdrew and endorsed him; Wikipedia also reports most of his money came from out-of-state donors, including people tied to the AI industry. Proposals are as summarised by Wikipedia from ADN and Alaska Beacon (those articles were not fetched directly). Victory remarks not found (search budget ran out). The second 'first' has no independent citation; verify before publishing. Dec 21 pass: Alaska Beacon (13 Nov 2026) reports remarks he made the day the race was called, after his Republican opponents conceded; no formal victory speech is described. He said he would announce a transition team and work on next year's budget, an administration and a governing agenda. The Beacon calls him the first Democrat elected governor since Tony Knowles but gives two conflicting years (1998 and 2002), so that claim is not added.",
+   "notes": "Totals from The Green Papers, which lists the Alaska Division of Elections returns as certified 23 November 2026. Others: Dave Bronson (R) 13.61%, Treg Taylor (R) 7.15%. Running mate Zac Johnson. Per Wikipedia (citing ADN): he placed first in the August top-four primary with 22.5%, and fellow Democrat Tom Begich (20.8%) then withdrew and endorsed him; Wikipedia also reports most of his money came from out-of-state donors, including people tied to the AI industry. Proposals are as summarised by Wikipedia from ADN and Alaska Beacon (those articles were not fetched directly). Victory remarks not found (search budget ran out). The second 'first' has no independent citation; verify before publishing. Dec 21 pass: Alaska Beacon (13 Nov 2026) reports remarks he made the day the race was called, after his Republican opponents conceded; no formal victory speech is described. He said he would announce a transition team and work on next year's budget, an administration and a governing agenda. The Beacon calls him the first Democrat elected governor since Tony Knowles but gives two conflicting years (1998 and 2002), so that claim is not added. Official-results pass (Dec 22): Read the Alaska Division of Elections 2026 General Election Summary Report marked 'OFFICIAL RESULTS' (generated 11/23/2026). First-choice votes and percentages as printed; Kreiss-Tomkins/Johnson passed 50% in round one, so no ranked-choice rounds were needed. Total votes 284,905. Winner and figures match the recorded result.",
    "searched": true
   },
   {
@@ -941,7 +948,7 @@
     "runner_up_votes": 132022,
     "status": "certified",
     "as_of": "2026-11-23",
-    "source": "https://www.thegreenpapers.com/G26/AK"
+    "source": "https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT.pdf"
    },
    "special_circumstances": "Top-four primary and ranked-choice general; won with a first-round majority (50.14%).",
    "speech": {
@@ -959,11 +966,12 @@
    "firsts": [],
    "tier": 1,
    "profiled_on_site": true,
-   "verification": "reported",
+   "verification": "confirmed",
    "sources": [
-    "https://www.thegreenpapers.com/G26/AK"
+    "https://www.thegreenpapers.com/G26/AK",
+    "https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT.pdf"
    ],
-   "notes": "Totals from The Green Papers, which lists the Alaska Division of Elections returns as certified 23 November 2026. Already profiled on site; speech and proposals not re-researched. Others: Jer Heikes (R) 2.12%, Daniel J. 'Dan' Sullivan Jr. (R) 1.65%, placed on the ballot after court rulings and not related to the senator."
+   "notes": "Totals from The Green Papers, which lists the Alaska Division of Elections returns as certified 23 November 2026. Already profiled on site; speech and proposals not re-researched. Others: Jer Heikes (R) 2.12%, Daniel J. 'Dan' Sullivan Jr. (R) 1.65%, placed on the ballot after court rulings and not related to the senator. Official-results pass (Dec 22): Read the Alaska Division of Elections 2026 General Election Summary Report marked 'OFFICIAL RESULTS' (generated 11/23/2026). First-choice votes and percentages as printed; Peltola passed 50% in round one. Total votes 288,365. Winner and figures match the recorded result."
   },
   {
    "id": "house-ak-al",
@@ -984,7 +992,7 @@
     "runner_up_votes": 133044,
     "status": "certified",
     "as_of": "2026-11-23",
-    "source": "https://www.thegreenpapers.com/G26/AK"
+    "source": "https://www.elections.alaska.gov/enr/26GENR/results/RCV-USRep.pdf"
    },
    "special_circumstances": "Ranked choice: won in round 3 after Eric Hafner (D, 7.96% first count) and Jim McDermott (L, 2.66%) were eliminated.",
    "speech": {
@@ -1012,14 +1020,15 @@
    "firsts": [],
    "tier": 2,
    "profiled_on_site": false,
-   "verification": "reported",
+   "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/AK",
     "https://alaskabeacon.com/2026/11/18/alaska-re-elects-republican-nick-begich-to-us-house-showing-limits-of-blue-tsunami/",
     "https://begich.house.gov/media/press-releases/congressman-begich-secures-house-passage-bipartisan-aviation-safety",
-    "https://begich.house.gov/media/press-releases/congressman-begich-marks-historic-freshman-milestone-14th-bill-passed-us-house"
+    "https://begich.house.gov/media/press-releases/congressman-begich-marks-historic-freshman-milestone-14th-bill-passed-us-house",
+    "https://www.elections.alaska.gov/enr/26GENR/results/RCV-USRep.pdf"
    ],
-   "notes": "Totals from The Green Papers, which lists the Alaska Division of Elections returns as certified 23 November 2026. Final-round figures shown. Green Papers labels Bill Hill 'Nonpartisan (Democratic)'; he is a former Bristol Bay Borough school superintendent. Green Papers notes Begich's first-count vote figure is garbled in its source. Victory statement and priorities not found (Tier 2). Dec 21 pass: Victory statement quoted by Alaska Beacon (James Brooks, Nov. 18, 2026), after ranked-choice tabulation. His stated post-election priorities were general (resource development, infrastructure, new industries). Proposals from his House press releases. The Migratory Bird bill release shows conflicting 2025/2026 datelines.",
+   "notes": "Totals from The Green Papers, which lists the Alaska Division of Elections returns as certified 23 November 2026. Final-round figures shown. Green Papers labels Bill Hill 'Nonpartisan (Democratic)'; he is a former Bristol Bay Borough school superintendent. Green Papers notes Begich's first-count vote figure is garbled in its source. Victory statement and priorities not found (Tier 2). Dec 21 pass: Victory statement quoted by Alaska Beacon (James Brooks, Nov. 18, 2026), after ranked-choice tabulation. His stated post-election priorities were general (resource development, infrastructure, new industries). Proposals from his House press releases. The Migratory Bird bill release shows conflicting 2025/2026 datelines. Official-results pass (Dec 22): Read the Alaska Division of Elections RCV Detailed Report for U.S. Representative marked 'Official results' (tabulated 11/23/2026). Figures are the final (third) ranked-choice round, as printed: Begich 140,412 (51.35%), Hill 133,044 (48.65%). First-round figures in that report: Begich 136,723 (47.56%), Hill 120,229 (41.82%); the Election Summary Report's first-choice count is Begich 136,402 (47.52%), Hill 119,899 (41.77%). Winner and final-round figures match the recorded result.",
    "searched": true
   },
   {
@@ -1085,7 +1094,7 @@
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington",
     "https://www.fox13seattle.com/news/rep-suzan-delbene-midterm-success-legislative-priorities"
    ],
-   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. Victory statement and priorities not found (Tier 2; search budget exhausted). Dec 21 pass: Fox 13 Seattle (Nov 16, 2026) reports her Good Day Seattle interview as chair of the Democratic Congressional Campaign Committee; the quote is about the national Democratic win (she named cost of living as the top issue), not her own race, which the article does not mention. A KOMO story ('Rep. DelBene says Democrats will focus on costs, health care after retaking House') could not be fetched because its address is too long. A HeraldNet story with an election-night statement is from 2024 and was not used. 'fit' could note she ran House Democrats' campaign arm in the cycle that won the majority.",
+   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. Victory statement and priorities not found (Tier 2; search budget exhausted). Dec 21 pass: Fox 13 Seattle (Nov 16, 2026) reports her Good Day Seattle interview as chair of the Democratic Congressional Campaign Committee; the quote is about the national Democratic win (she named cost of living as the top issue), not her own race, which the article does not mention. A KOMO story ('Rep. DelBene says Democrats will focus on costs, health care after retaking House') could not be fetched because its address is too long. A HeraldNet story with an election-night statement is from 2024 and was not used. 'fit' could note she ran House Democrats' campaign arm in the cycle that won the majority. Official-results pass (Dec 22): Washington's official sources could not be read: the certified Official Canvass of Returns PDF (Dec 3, 2026) on sos.wa.gov has no machine-readable text, and results.votewa.gov loads its figures by script. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -1140,7 +1149,7 @@
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington",
     "https://larsen.house.gov/news/documentquery.aspx?DocumentTypeID=27"
    ],
-   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. Victory statement and priorities not found (Tier 2; search budget exhausted). Dec 21 pass: No victory statement found: his House press releases (Dec. 10 to Dec. 21, 2026) carry no re-election statement. Proposals from that list; the aviation bill's name is not given there. He also joined colleagues on Dec. 21 demanding the unredacted contract for a $380+ million Tacoma ICE detention center purchase.",
+   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. Victory statement and priorities not found (Tier 2; search budget exhausted). Dec 21 pass: No victory statement found: his House press releases (Dec. 10 to Dec. 21, 2026) carry no re-election statement. Proposals from that list; the aviation bill's name is not given there. He also joined colleagues on Dec. 21 demanding the unredacted contract for a $380+ million Tacoma ICE detention center purchase. Official-results pass (Dec 22): Washington's official sources could not be read: the certified Official Canvass of Returns PDF (Dec 3, 2026) on sos.wa.gov has no machine-readable text, and results.votewa.gov loads its figures by script. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -1196,7 +1205,7 @@
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington",
     "https://gluesenkampperez.house.gov/"
    ],
-   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. Braun's description as a state senator is not in the fetched sources; the site should say only 'John Braun (R)' unless confirmed. Victory statement and priorities not found (Tier 2). Dec 21 pass: No victory statement found: her House home page (stored copy Dec. 20, 2026) shows only December items and no re-election statement; her press-release list failed to load (site error), and item URLs were not available. Proposals rest on home-page headlines.",
+   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. Braun's description as a state senator is not in the fetched sources; the site should say only 'John Braun (R)' unless confirmed. Victory statement and priorities not found (Tier 2). Dec 21 pass: No victory statement found: her House home page (stored copy Dec. 20, 2026) shows only December items and no re-election statement; her press-release list failed to load (site error), and item URLs were not available. Proposals rest on home-page headlines. Official-results pass (Dec 22): Washington's official sources could not be read: the certified Official Canvass of Returns PDF (Dec 3, 2026) on sos.wa.gov has no machine-readable text, and results.votewa.gov loads its figures by script. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -1257,7 +1266,7 @@
     "https://www.yakimaherald.com/elections/amanda-mckinney-wins-central-wa-congressional-seat/article_154d95f4-3c4f-4411-bf85-cbe31d8969c1.html",
     "https://en.wikipedia.org/wiki/Amanda_McKinney"
    ],
-   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. McKinney is a Yakima County commissioner (since 2020) endorsed by Trump and Speaker Mike Johnson; she placed first in the August top-two primary with 34.8% (Wikipedia). Victory statement was posted on social media, quoted by the Yakima Herald-Republic; the quote is 13 words. Proposals are priorities the paper says she stressed, not itemised bills. Date of statement inferred as Thursday Nov 5 (the article says only Thursday)."
+   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. McKinney is a Yakima County commissioner (since 2020) endorsed by Trump and Speaker Mike Johnson; she placed first in the August top-two primary with 34.8% (Wikipedia). Victory statement was posted on social media, quoted by the Yakima Herald-Republic; the quote is 13 words. Proposals are priorities the paper says she stressed, not itemised bills. Date of statement inferred as Thursday Nov 5 (the article says only Thursday). Official-results pass (Dec 22): Washington's official sources could not be read: the certified Official Canvass of Returns PDF (Dec 3, 2026) on sos.wa.gov has no machine-readable text, and results.votewa.gov loads its figures by script. Recorded figures left as they are."
   },
   {
    "id": "house-wa-05",
@@ -1311,7 +1320,7 @@
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington",
     "https://baumgartner.house.gov/2026/11/02/baumgartner-releases-healthy-forests-incentives-act-to-reduce-wildfire-risk/"
    ],
-   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. The 'closer than usual' clause is a judgement; 2024 margin was not fetched. Victory statement and priorities not found (Tier 2). Dec 21 pass: No victory statement found: his House home page (stored copy, newest item Nov. 2, 2026) has none. The forest bill text was 'released'; formal introduction was not confirmed. The tax-credit item is from a truncated release title.",
+   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. The 'closer than usual' clause is a judgement; 2024 margin was not fetched. Victory statement and priorities not found (Tier 2). Dec 21 pass: No victory statement found: his House home page (stored copy, newest item Nov. 2, 2026) has none. The forest bill text was 'released'; formal introduction was not confirmed. The tax-credit item is from a truncated release title. Official-results pass (Dec 22): Washington's official sources could not be read: the certified Official Canvass of Returns PDF (Dec 3, 2026) on sos.wa.gov has no machine-readable text, and results.votewa.gov loads its figures by script. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -1366,7 +1375,7 @@
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington",
     "https://randall.house.gov/"
    ],
-   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. Victory statement and priorities not found (Tier 2; search budget exhausted). Dec 21 pass: One Washington search found no statement from her. Her House home page (stored copy Dec 18, 2026) has no re-election statement and names no bills she sponsored; it also reports a $5.2 million federal grant she helped secure for a Hood Canal substation. Victory statement: searched, none found; proposals are positions, not her own bills.",
+   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. Victory statement and priorities not found (Tier 2; search budget exhausted). Dec 21 pass: One Washington search found no statement from her. Her House home page (stored copy Dec 18, 2026) has no re-election statement and names no bills she sponsored; it also reports a $5.2 million federal grant she helped secure for a Hood Canal substation. Victory statement: searched, none found; proposals are positions, not her own bills. Official-results pass (Dec 22): Washington's official sources could not be read: the certified Official Canvass of Returns PDF (Dec 3, 2026) on sos.wa.gov has no machine-readable text, and results.votewa.gov loads its figures by script. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -1417,7 +1426,7 @@
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington",
     "https://jayapal.house.gov/"
    ],
-   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. Victory statement and priorities not found (Tier 2; search budget exhausted). Dec 21 pass: Official House site read (stored copy Dec. 18). No victory statement found.",
+   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. Victory statement and priorities not found (Tier 2; search budget exhausted). Dec 21 pass: Official House site read (stored copy Dec. 18). No victory statement found. Official-results pass (Dec 22): Washington's official sources could not be read: the certified Official Canvass of Returns PDF (Dec 3, 2026) on sos.wa.gov has no machine-readable text, and results.votewa.gov loads its figures by script. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -1470,7 +1479,7 @@
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington",
     "https://schrier.house.gov/"
    ],
-   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. Victory statement and priorities not found (Tier 2; search budget exhausted). Dec 21 pass: One Washington search. Results were 2024 coverage (HeraldNet) and a DCCC statement on her re-election that is not her own words; no 2026 victory statement from her found. Her House home page (stored copy Dec 20, 2026) has no re-election statement. Victory statement: searched, none found.",
+   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. Victory statement and priorities not found (Tier 2; search budget exhausted). Dec 21 pass: One Washington search. Results were 2024 coverage (HeraldNet) and a DCCC statement on her re-election that is not her own words; no 2026 victory statement from her found. Her House home page (stored copy Dec 20, 2026) has no re-election statement. Victory statement: searched, none found. Official-results pass (Dec 22): Washington's official sources could not be read: the certified Official Canvass of Returns PDF (Dec 3, 2026) on sos.wa.gov has no machine-readable text, and results.votewa.gov loads its figures by script. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -1521,7 +1530,7 @@
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington",
     "https://adamsmith.house.gov/"
    ],
-   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. Victory statement and priorities not found (Tier 2; search budget exhausted). Dec 21 pass: No victory statement found: his House home page (stored copy Dec. 15, 2026) shows no re-election statement and only one recent release; his press-release list failed to load (site error). One bill found.",
+   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. Victory statement and priorities not found (Tier 2; search budget exhausted). Dec 21 pass: No victory statement found: his House home page (stored copy Dec. 15, 2026) shows no re-election statement and only one recent release; his press-release list failed to load (site error). One bill found. Official-results pass (Dec 22): Washington's official sources could not be read: the certified Official Canvass of Returns PDF (Dec 3, 2026) on sos.wa.gov has no machine-readable text, and results.votewa.gov loads its figures by script. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -1581,7 +1590,7 @@
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington",
     "https://strickland.house.gov/category/press_release/"
    ],
-   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. Victory statement and priorities not found (Tier 2; search budget exhausted). Dec 21 pass: No victory statement found: her House press releases (stored copy Nov. 26, 2026; items to Nov. 10) carry no re-election statement. She was elected Vice Chair for Communications of the New Democrat Coalition (Nov. 10, 2026). Proposals from her release list and Rep. Houlahan's release list.",
+   "notes": "Totals from The Green Papers (Washington Secretary of State returns, listed as certified 2 December 2026); they match the Wikipedia article. Washington uses a top-two primary. Write-in votes omitted. Victory statement and priorities not found (Tier 2; search budget exhausted). Dec 21 pass: No victory statement found: her House press releases (stored copy Nov. 26, 2026; items to Nov. 10) carry no re-election statement. She was elected Vice Chair for Communications of the New Democrat Coalition (Nov. 10, 2026). Proposals from her release list and Rep. Houlahan's release list. Official-results pass (Dec 22): Washington's official sources could not be read: the certified Official Canvass of Returns PDF (Dec 3, 2026) on sos.wa.gov has no machine-readable text, and results.votewa.gov loads its figures by script. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -1642,7 +1651,7 @@
     "https://www.opb.org/article/2026/11/03/oregon-state-senate-election-results-merkley-brock/",
     "https://katu.com/news/local/jeff-merkley-wins-fourth-term-in-us-senate-defeating-challenger-david-brock-smith-in-oregon"
    ],
-   "notes": "Percentages from The Green Papers (Oregon Secretary of State returns); the page says 'certified circa 12 December 2026' and is not explicit that certification happened, so status is marked certified with that caveat. House vote counts were not captured (only percentages read before the fetch budget ran out). Others: Chris Henry (Pacific Green/Progressive) 2.27%, Gary Dye (L) 1.03%. Victory remarks and proposals NOT FOUND: the fetch and search budgets for this run ran out before a Merkley-specific page could be read. Dec 21 pass: Remarks at the Democratic Party's election-night event in downtown Portland (OPB, Nov. 3-4, 2026). KATU (Nov. 4) carries a written statement from his office: 'Tonight, we stand together to stop Trump's authoritarian assault on our nation', plus a call to invest in health care, affordable housing, education and good-paying jobs. Fourth term. No specific bill numbers named.",
+   "notes": "Percentages from The Green Papers (Oregon Secretary of State returns); the page says 'certified circa 12 December 2026' and is not explicit that certification happened, so status is marked certified with that caveat. House vote counts were not captured (only percentages read before the fetch budget ran out). Others: Chris Henry (Pacific Green/Progressive) 2.27%, Gary Dye (L) 1.03%. Victory remarks and proposals NOT FOUND: the fetch and search budgets for this run ran out before a Merkley-specific page could be read. Dec 21 pass: Remarks at the Democratic Party's election-night event in downtown Portland (OPB, Nov. 3-4, 2026). KATU (Nov. 4) carries a written statement from his office: 'Tonight, we stand together to stop Trump's authoritarian assault on our nation', plus a call to invest in health care, affordable housing, education and good-paying jobs. Fourth term. No specific bill numbers named. Official-results pass (Dec 22): Oregon's official figures could not be read: the Secretary of State's current-election page says official final results were certified on December 10, 2026 and points to the Historical Election Data page, but that page's stored copy lists no 2026 results file. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -1708,7 +1717,7 @@
     "https://opb.org/article/2026/11/03/oregon-governors-race-election-results-kotek-drazan/",
     "https://newsfromthestates.com/article/oregon-gov-kotek-says-data-center-rules-universal-preschool-among-priorities-next-4-years"
    ],
-   "notes": "Percentages from The Green Papers (Oregon Secretary of State returns); the page says 'certified circa 12 December 2026' and is not explicit that certification happened, so status is marked certified with that caveat. House vote counts were not captured (only percentages read before the fetch budget ran out). Brett Smith (Pacific Green) 2.93%. Wikipedia calls it Oregon's first gubernatorial rematch since 1978. Victory remarks and second-term proposals NOT FOUND: the Wikipedia page fetched was a pre-election copy and the search budget ran out. Dec 21 pass: Speech: remarks at the Democratic Party of Oregon election-night party in Portland, about 9:20 p.m. Nov 3, quoted by OPB (published Nov 4). Proposals from an Oregon Capital Chronicle story via News From The States (Nov 6, 2026). She said she has made no commitments on how to pay for her agenda.",
+   "notes": "Percentages from The Green Papers (Oregon Secretary of State returns); the page says 'certified circa 12 December 2026' and is not explicit that certification happened, so status is marked certified with that caveat. House vote counts were not captured (only percentages read before the fetch budget ran out). Brett Smith (Pacific Green) 2.93%. Wikipedia calls it Oregon's first gubernatorial rematch since 1978. Victory remarks and second-term proposals NOT FOUND: the Wikipedia page fetched was a pre-election copy and the search budget ran out. Dec 21 pass: Speech: remarks at the Democratic Party of Oregon election-night party in Portland, about 9:20 p.m. Nov 3, quoted by OPB (published Nov 4). Proposals from an Oregon Capital Chronicle story via News From The States (Nov 6, 2026). She said she has made no commitments on how to pay for her agenda. Official-results pass (Dec 22): Oregon's official figures could not be read: the Secretary of State's current-election page says official final results were certified on December 10, 2026 and points to the Historical Election Data page, but that page's stored copy lists no 2026 results file. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -1761,7 +1770,7 @@
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Oregon",
     "https://bonamici.house.gov/"
    ],
-   "notes": "Percentages from The Green Papers (Oregon Secretary of State returns); the page says 'certified circa 12 December 2026' and is not explicit that certification happened, so status is marked certified with that caveat. House vote counts were not captured (only percentages read before the fetch budget ran out). Victory statement and priorities not found (Tier 2). Dec 21 pass: Official House site read (stored copy Nov. 26); bill details are from headlines and teasers only. No victory statement found.",
+   "notes": "Percentages from The Green Papers (Oregon Secretary of State returns); the page says 'certified circa 12 December 2026' and is not explicit that certification happened, so status is marked certified with that caveat. House vote counts were not captured (only percentages read before the fetch budget ran out). Victory statement and priorities not found (Tier 2). Dec 21 pass: Official House site read (stored copy Nov. 26); bill details are from headlines and teasers only. No victory statement found. Official-results pass (Dec 22): Oregon's official figures could not be read: the Secretary of State's current-election page says official final results were certified on December 10, 2026 and points to the Historical Election Data page, but that page's stored copy lists no 2026 results file. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -1826,7 +1835,7 @@
     "https://katu.com/news/local/oregon-6-us-house-races-secured-by-incumbent-candidates-democrat-republican-vote-midterm-election-results-2026",
     "https://bentz.house.gov/"
    ],
-   "notes": "Percentages from The Green Papers (Oregon Secretary of State returns); the page says 'certified circa 12 December 2026' and is not explicit that certification happened, so status is marked certified with that caveat. House vote counts were not captured (only percentages read before the fetch budget ran out). Victory statement and priorities not found (Tier 2). Dec 21 pass: One Oregon search. OPB (Nov 3-4, 2026) reports his fourth-term win over Democrat Chris Beck (157,071 votes, 61.3%, to 98,874, 38.6%, as of 9:35 p.m. election night) with no quote; it reports he broke with the president on tariffs, defended Medicaid work requirements in H.R. 1 and supported the attack on Iran. KATU (Nov 4) has no quote. His House home page (stored copy Dec 11, 2026) has no re-election statement; the Dalles and Snake River items are undated. Victory statement: searched, none found.",
+   "notes": "Percentages from The Green Papers (Oregon Secretary of State returns); the page says 'certified circa 12 December 2026' and is not explicit that certification happened, so status is marked certified with that caveat. House vote counts were not captured (only percentages read before the fetch budget ran out). Victory statement and priorities not found (Tier 2). Dec 21 pass: One Oregon search. OPB (Nov 3-4, 2026) reports his fourth-term win over Democrat Chris Beck (157,071 votes, 61.3%, to 98,874, 38.6%, as of 9:35 p.m. election night) with no quote; it reports he broke with the president on tariffs, defended Medicaid work requirements in H.R. 1 and supported the attack on Iran. KATU (Nov 4) has no quote. His House home page (stored copy Dec 11, 2026) has no re-election statement; the Dalles and Snake River items are undated. Victory statement: searched, none found. Official-results pass (Dec 22): Oregon's official figures could not be read: the Secretary of State's current-election page says official final results were certified on December 10, 2026 and points to the Historical Election Data page, but that page's stored copy lists no 2026 results file. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -1878,7 +1887,7 @@
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Oregon",
     "https://dexter.house.gov/media/press-releases"
    ],
-   "notes": "Percentages from The Green Papers (Oregon Secretary of State returns); the page says 'certified circa 12 December 2026' and is not explicit that certification happened, so status is marked certified with that caveat. House vote counts were not captured (only percentages read before the fetch budget ran out). Victory statement and priorities not found (Tier 2). Dec 21 pass: No victory statement found: her House press releases (Nov. 19 to Dec. 17, 2026) carry no re-election statement and name no bill she sponsored. She was elected Vice Chair of the Congressional Progressive Caucus (Dec. 16) and a Vice Chair of the Democratic Women's Caucus (Dec. 1) for the 120th Congress, and questioned Larry Ellison under oath on Dec. 10 about a no-bid VA contract ceiling increase.",
+   "notes": "Percentages from The Green Papers (Oregon Secretary of State returns); the page says 'certified circa 12 December 2026' and is not explicit that certification happened, so status is marked certified with that caveat. House vote counts were not captured (only percentages read before the fetch budget ran out). Victory statement and priorities not found (Tier 2). Dec 21 pass: No victory statement found: her House press releases (Nov. 19 to Dec. 17, 2026) carry no re-election statement and name no bill she sponsored. She was elected Vice Chair of the Congressional Progressive Caucus (Dec. 16) and a Vice Chair of the Democratic Women's Caucus (Dec. 1) for the 120th Congress, and questioned Larry Ellison under oath on Dec. 10 about a no-bid VA contract ceiling increase. Official-results pass (Dec 22): Oregon's official figures could not be read: the Secretary of State's current-election page says official final results were certified on December 10, 2026 and points to the Historical Election Data page, but that page's stored copy lists no 2026 results file. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -1935,7 +1944,7 @@
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Oregon",
     "https://hoyle.house.gov/media/press-releases"
    ],
-   "notes": "Percentages from The Green Papers (Oregon Secretary of State returns); the page says 'certified circa 12 December 2026' and is not explicit that certification happened, so status is marked certified with that caveat. House vote counts were not captured (only percentages read before the fetch budget ran out). Victory statement and priorities not found (Tier 2). Dec 21 pass: No victory statement found: her House press releases (Oct. 7 to Dec. 14, 2026) carry no re-election statement. Proposals from that list and its summaries. She also issued statements on getting money out of politics (Dec. 10) and on holding oil companies accountable for climate harm (Nov. 16), not opened.",
+   "notes": "Percentages from The Green Papers (Oregon Secretary of State returns); the page says 'certified circa 12 December 2026' and is not explicit that certification happened, so status is marked certified with that caveat. House vote counts were not captured (only percentages read before the fetch budget ran out). Victory statement and priorities not found (Tier 2). Dec 21 pass: No victory statement found: her House press releases (Oct. 7 to Dec. 14, 2026) carry no re-election statement. Proposals from that list and its summaries. She also issued statements on getting money out of politics (Dec. 10) and on holding oil companies accountable for climate harm (Nov. 16), not opened. Official-results pass (Dec 22): Oregon's official figures could not be read: the Secretary of State's current-election page says official final results were certified on December 10, 2026 and points to the Historical Election Data page, but that page's stored copy lists no 2026 results file. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -1991,7 +2000,7 @@
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Oregon",
     "https://bynum.house.gov/media/press-releases/bynums-bipartisan-bill-expand-capital-access-rural-job-creators-signed-law"
    ],
-   "notes": "Percentages from The Green Papers (Oregon Secretary of State returns); the page says 'certified circa 12 December 2026' and is not explicit that certification happened, so status is marked certified with that caveat. House vote counts were not captured (only percentages read before the fetch budget ran out). Victory statement and priorities not found (Tier 2). Dec 21 pass: No victory statement found: her House home page has no November 2026 releases or re-election statement. The AI committee item is from a release title; the release itself was not opened.",
+   "notes": "Percentages from The Green Papers (Oregon Secretary of State returns); the page says 'certified circa 12 December 2026' and is not explicit that certification happened, so status is marked certified with that caveat. House vote counts were not captured (only percentages read before the fetch budget ran out). Victory statement and priorities not found (Tier 2). Dec 21 pass: No victory statement found: her House home page has no November 2026 releases or re-election statement. The AI committee item is from a release title; the release itself was not opened. Official-results pass (Dec 22): Oregon's official figures could not be read: the Secretary of State's current-election page says official final results were certified on December 10, 2026 and points to the Historical Election Data page, but that page's stored copy lists no 2026 results file. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -2052,7 +2061,7 @@
     "https://katu.com/news/local/oregon-6-us-house-races-secured-by-incumbent-candidates-democrat-republican-vote-midterm-election-results-2026",
     "https://salinas.house.gov/"
    ],
-   "notes": "Percentages from The Green Papers (Oregon Secretary of State returns); the page says 'certified circa 12 December 2026' and is not explicit that certification happened, so status is marked certified with that caveat. House vote counts were not captured (only percentages read before the fetch budget ran out). Victory statement and priorities not found (Tier 2). Dec 21 pass: One Oregon search. KATU (Nov 4, 2026) reports her third-term win over Republican David Russ with no quote. A Salem Reporter 'declares victory' story surfaced in search but describes her 2024 race, so its quotes were not used. Her House home page (stored copy Nov 26, 2026) has no re-election statement; the Mental Health Caucus item is undated. Victory statement: searched, none found.",
+   "notes": "Percentages from The Green Papers (Oregon Secretary of State returns); the page says 'certified circa 12 December 2026' and is not explicit that certification happened, so status is marked certified with that caveat. House vote counts were not captured (only percentages read before the fetch budget ran out). Victory statement and priorities not found (Tier 2). Dec 21 pass: One Oregon search. KATU (Nov 4, 2026) reports her third-term win over Republican David Russ with no quote. A Salem Reporter 'declares victory' story surfaced in search but describes her 2024 race, so its quotes were not used. Her House home page (stored copy Nov 26, 2026) has no re-election statement; the Mental Health Caucus item is undated. Victory statement: searched, none found. Official-results pass (Dec 22): Oregon's official figures could not be read: the Secretary of State's current-election page says official final results were certified on December 10, 2026 and points to the Historical Election Data page, but that page's stored copy lists no 2026 results file. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -2073,8 +2082,8 @@
     "winner_votes": 279445,
     "runner_up_votes": 105258,
     "status": "certified",
-    "as_of": "2026-11-24",
-    "source": "https://www.thegreenpapers.com/G26/HI"
+    "as_of": "2026-12-21",
+    "source": "https://elections.hawaii.gov/wp-content/results/2026%20General/summary.txt"
    },
    "special_circumstances": null,
    "speech": {
@@ -2105,13 +2114,14 @@
    "firsts": [],
    "tier": 1,
    "profiled_on_site": false,
-   "verification": "reported",
+   "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/HI",
     "https://www.civilbeat.org/2026/11/green-and-kawakami-swamp-opponents-to-win-governor-lt-gov/",
-    "https://www.hawaiipublicradio.org/local-news/2026-12-08/inauguration-green-vows-to-boost-housing-and-lower-costs-of-healthcare-and-energy"
+    "https://www.hawaiipublicradio.org/local-news/2026-12-08/inauguration-green-vows-to-boost-housing-and-lower-costs-of-healthcare-and-energy",
+    "https://elections.hawaii.gov/wp-content/results/2026%20General/summary.txt"
    ],
-   "notes": "Totals from The Green Papers (Hawaii Office of Elections returns, certified 24 November 2026). Percentages there include blank and over votes in the denominator. Hawaii had no U.S. Senate race in 2026. Running mate Derek Kawakami. Victory remarks and second-term proposals NOT FOUND: the fetch and search budgets for this run ran out before a Green-specific page could be read. Second pass (Dec 21): Civil Beat (Nov. 4): Green spoke to Hawaii News Now from the Democratic Party watch party at Aloha Tower, Honolulu, on Nov. 3; the quote is from that interview, not a formal speech. Civil Beat reports about 72% and a margin of nearly 46 points, the largest in a general-election governor's race since statehood (as reported); he declined to debate Cordery. No specific second-term proposals were reported; Civil Beat cites his 2024 income tax cut as a past accomplishment. Wikipedia's Josh Green article was read and has no speech or pledges. Dec 21 pass: Hawaii Public Radio (Dec. 8) on his Dec. 7 inauguration speech, where he said success will be measured by whether a young family can afford to stay in Hawaii. No housing unit targets or named bills were reported. Existing election-night quote kept.",
+   "notes": "Totals from The Green Papers (Hawaii Office of Elections returns, certified 24 November 2026). Percentages there include blank and over votes in the denominator. Hawaii had no U.S. Senate race in 2026. Running mate Derek Kawakami. Victory remarks and second-term proposals NOT FOUND: the fetch and search budgets for this run ran out before a Green-specific page could be read. Second pass (Dec 21): Civil Beat (Nov. 4): Green spoke to Hawaii News Now from the Democratic Party watch party at Aloha Tower, Honolulu, on Nov. 3; the quote is from that interview, not a formal speech. Civil Beat reports about 72% and a margin of nearly 46 points, the largest in a general-election governor's race since statehood (as reported); he declined to debate Cordery. No specific second-term proposals were reported; Civil Beat cites his 2024 income tax cut as a past accomplishment. Wikipedia's Josh Green article was read and has no speech or pledges. Dec 21 pass: Hawaii Public Radio (Dec. 8) on his Dec. 7 inauguration speech, where he said success will be measured by whether a young family can afford to stay in Hawaii. No housing unit targets or named bills were reported. Existing election-night quote kept. Official-results pass (Dec 22): Read the Hawaii Office of Elections statewide summary text file for the 2026 General, which elections.hawaii.gov/election-results/ labels certified (no date printed in the file; date given is when the results page was read). Votes match the recorded figures. Percentages computed from the file as shares of all ballots in the contest including blank and over votes (392,428), Hawaii's usual basis. The file's precinct fields read oddly (about half 'counted'), which looks like a reporting quirk rather than a partial count.",
    "searched": true
   },
   {
@@ -2132,8 +2142,8 @@
     "winner_votes": 126337,
     "runner_up_votes": 40308,
     "status": "certified",
-    "as_of": "2026-11-24",
-    "source": "https://www.thegreenpapers.com/G26/HI"
+    "as_of": "2026-12-21",
+    "source": "https://elections.hawaii.gov/wp-content/results/2026%20General/summary.txt"
    },
    "special_circumstances": null,
    "speech": {
@@ -2158,15 +2168,16 @@
    "firsts": [],
    "tier": 2,
    "profiled_on_site": false,
-   "verification": "reported",
+   "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/HI",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Hawaii",
     "https://www.staradvertiser.com/2026/11/04/hawaii-news/u-s-reps-ed-case-and-jill-tokuda-easily-win-reelection/",
     "https://www.civilbeat.org/2026/11/case-tokuda-win-easily-as-democrats-take-house-senate/",
-    "https://case.house.gov/"
+    "https://case.house.gov/",
+    "https://elections.hawaii.gov/wp-content/results/2026%20General/summary.txt"
    ],
-   "notes": "Totals from The Green Papers (Hawaii Office of Elections returns, certified 24 November 2026). Percentages there include blank and over votes in the denominator. Hawaii had no U.S. Senate race in 2026. Jordan Conley (Green) 3.77%, Nathan Berning (NP) 1.26%. Victory statement and priorities not found (Tier 2). Dec 21 pass: Star-Advertiser (Nov 4, 2026) quotes his election-night remarks: he said the election was run on the cost of living and named a check on the president, corruption, Social Security, Medicare and health care as priorities, with no named bills. Civil Beat (Nov 3) says he calls bringing federal money home a top priority and expected congressional inquiries into the administration; its quote from him was given before the result, so it is not used. His House press releases page failed to load; the home page showed one bill.",
+   "notes": "Totals from The Green Papers (Hawaii Office of Elections returns, certified 24 November 2026). Percentages there include blank and over votes in the denominator. Hawaii had no U.S. Senate race in 2026. Jordan Conley (Green) 3.77%, Nathan Berning (NP) 1.26%. Victory statement and priorities not found (Tier 2). Dec 21 pass: Star-Advertiser (Nov 4, 2026) quotes his election-night remarks: he said the election was run on the cost of living and named a check on the president, corruption, Social Security, Medicare and health care as priorities, with no named bills. Civil Beat (Nov 3) says he calls bringing federal money home a top priority and expected congressional inquiries into the administration; its quote from him was given before the result, so it is not used. His House press releases page failed to load; the home page showed one bill. Official-results pass (Dec 22): Read the Hawaii Office of Elections statewide summary text file for the 2026 General, which elections.hawaii.gov/election-results/ labels certified (no date printed in the file; date given is when the results page was read). Votes match the recorded figures. Percentages computed from the file as shares of all ballots in the contest including blank and over votes (185,940), Hawaii's usual basis. The file's precinct fields read oddly (about half 'counted'), which looks like a reporting quirk rather than a partial count.",
    "searched": true
   },
   {
@@ -2187,8 +2198,8 @@
     "winner_votes": 129931,
     "runner_up_votes": 65441,
     "status": "certified",
-    "as_of": "2026-11-24",
-    "source": "https://www.thegreenpapers.com/G26/HI"
+    "as_of": "2026-12-21",
+    "source": "https://elections.hawaii.gov/wp-content/results/2026%20General/summary.txt"
    },
    "special_circumstances": null,
    "speech": {
@@ -2220,13 +2231,14 @@
    "firsts": [],
    "tier": 2,
    "profiled_on_site": false,
-   "verification": "reported",
+   "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/HI",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Hawaii",
-    "https://tokuda.house.gov/media/press-releases"
+    "https://tokuda.house.gov/media/press-releases",
+    "https://elections.hawaii.gov/wp-content/results/2026%20General/summary.txt"
    ],
-   "notes": "Totals from The Green Papers (Hawaii Office of Elections returns, certified 24 November 2026). Percentages there include blank and over votes in the denominator. Hawaii had no U.S. Senate race in 2026. Victory statement and priorities not found (Tier 2). Dec 21 pass: Searched for a victory statement (House press list Jul-Dec 2026): none found; no Hawaii news search was spent. Ted Lieu's Dec 9, 2026 release says he named Tokuda chair of the House Democratic Caucus Committee on Caucus Rules (https://lieu.house.gov/media-center/press-releases).",
+   "notes": "Totals from The Green Papers (Hawaii Office of Elections returns, certified 24 November 2026). Percentages there include blank and over votes in the denominator. Hawaii had no U.S. Senate race in 2026. Victory statement and priorities not found (Tier 2). Dec 21 pass: Searched for a victory statement (House press list Jul-Dec 2026): none found; no Hawaii news search was spent. Ted Lieu's Dec 9, 2026 release says he named Tokuda chair of the House Democratic Caucus Committee on Caucus Rules (https://lieu.house.gov/media-center/press-releases). Official-results pass (Dec 22): Read the Hawaii Office of Elections statewide summary text file for the 2026 General, which elections.hawaii.gov/election-results/ labels certified (no date printed in the file; date given is when the results page was read). Votes match the recorded figures. Percentages computed from the file as shares of all ballots in the contest including blank and over votes (206,488), Hawaii's usual basis. The file's precinct fields read oddly (about half 'counted'), which looks like a reporting quirk rather than a partial count.",
    "searched": true
   },
   {
@@ -2242,13 +2254,13 @@
    "previous_holder": "James Moylan (R)",
    "runner_up": "James Moylan (R)",
    "result": {
-    "winner_pct": 49.82,
-    "runner_up_pct": 47.67,
+    "winner_pct": 51.02,
+    "runner_up_pct": 48.82,
     "winner_votes": 15792,
     "runner_up_votes": 15110,
     "status": "certified",
-    "as_of": "2026-11-18",
-    "source": "https://www.thegreenpapers.com/G26/GU"
+    "as_of": "2026-11-19",
+    "source": "https://drive.google.com/file/d/11zpfHu5YdG9WMtTiWRTV1cTimD-jQpq-/view?usp=sharing"
    },
    "special_circumstances": null,
    "speech": {
@@ -2285,14 +2297,15 @@
    "firsts": [],
    "tier": 1,
    "profiled_on_site": false,
-   "verification": "reported",
+   "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/GU",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_election_in_Guam",
     "https://newswav.com/article/guam-delegate-elect-praises-filipinos-A2611_cwhelI",
-    "https://pina.com.fj/?p=78582"
+    "https://pina.com.fj/?p=78582",
+    "https://drive.google.com/file/d/11zpfHu5YdG9WMtTiWRTV1cTimD-jQpq-/view?usp=sharing"
    ],
-   "notes": "Totals from The Green Papers (Guam Election Commission returns, certified 18 November 2026). Full name on returns: Alicia Anne Garrido Limtiaco. Background per Wikipedia (citing Guam PDN): former Attorney General of Guam (2007-2010) and U.S. Attorney for Guam and the Northern Mariana Islands (2010-2017); unopposed in the Democratic primary. Guam PDN was blocked to this browser. Victory remarks and proposals NOT FOUND: the fetch and search budgets for this run ran out. Margin under 2.2 points; no recount was found in the fetched page, but none was searched for. Dec 21 pass: Not a victory speech: post-election remarks to The Manila Times (Nov 7, 2026), read on Newswav's republication, in which she also clarified that she is CHamoru, not Filipina. PINA (Nov 5) reports Moylan conceded and congratulated her but quotes her nothing. Guam PDN not tried (blocked in earlier pass).",
+   "notes": "Totals from The Green Papers (Guam Election Commission returns, certified 18 November 2026). Full name on returns: Alicia Anne Garrido Limtiaco. Background per Wikipedia (citing Guam PDN): former Attorney General of Guam (2007-2010) and U.S. Attorney for Guam and the Northern Mariana Islands (2010-2017); unopposed in the Democratic primary. Guam PDN was blocked to this browser. Victory remarks and proposals NOT FOUND: the fetch and search budgets for this run ran out. Margin under 2.2 points; no recount was found in the fetched page, but none was searched for. Dec 21 pass: Not a victory speech: post-election remarks to The Manila Times (Nov 7, 2026), read on Newswav's republication, in which she also clarified that she is CHamoru, not Filipina. PINA (Nov 5) reports Moylan conceded and congratulated her but quotes her nothing. Guam PDN not tried (blocked in earlier pass). Official-results pass (Dec 22): Read the Guam Election Commission '2026 General Election Official Results Summary' (headed 'OFFICIAL RESULTS', Election Summary dated 11/19/2026). The Commission hosts the PDF on Google Drive and links it from its official page gec.guam.gov/2026-general-election-official-results/. Votes and percentages as printed (total votes cast 30,951). Winner and votes match the recorded result, but the recorded percentages (49.82/47.67) differ from the official 51.02/48.82; the official percentages exclude over- and undervotes.",
    "searched": true
   },
   {
@@ -2313,8 +2326,8 @@
     "winner_votes": 13613,
     "runner_up_votes": 3738,
     "status": "certified",
-    "as_of": "2026-11-13",
-    "source": "https://www.thegreenpapers.com/G26/VI"
+    "as_of": "2026-11-03",
+    "source": "https://vivote.gov/wp-content/uploads/2026/11/2026-General-Election-Certification-11.03.2026.pdf"
    },
    "special_circumstances": null,
    "speech": {
@@ -2355,16 +2368,17 @@
    ],
    "tier": 1,
    "profiled_on_site": false,
-   "verification": "reported",
+   "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/VI",
     "https://en.wikipedia.org/wiki/Janelle_Sarauw",
     "https://newsfeed.wtjx.org/2026-03-07/janelle-sarauw-critic-of-the-democratic-party-changes-registration-to-democrat-to-run-for-congress",
     "https://viconsortium.com/vi-election/virgin-islands-janelle-sarauw-elected-delegate-to-congress-in-landslide--succeeding-stacey-plaskett",
     "https://thegrio.com/2026/11/04/trying-to-process-the-magnitude-janelle-sarauw-becomes-first-openly-lgbtq-delegate-to-congress-representing-the-u-s-virgin-islands/",
-    "https://www.lgbtqnation.com/2026/11/us-virgin-islands-sends-out-lawmaker-janelle-sarauw-to-congress/"
+    "https://www.lgbtqnation.com/2026/11/us-virgin-islands-sends-out-lawmaker-janelle-sarauw-to-congress/",
+    "https://vivote.gov/wp-content/uploads/2026/11/2026-General-Election-Certification-11.03.2026.pdf"
    ],
-   "notes": "Totals from The Green Papers (V.I. Election System returns, listed as certified 13 November 2026). Full name on returns: Janelle Karen Sarauw. Per Wikipedia: territorial senator for St. Thomas-St. John 2017-2023, 2022 running mate for lieutenant governor, registered independent 2012-2026 and re-registered as a Democrat in March 2026 to run (citing WTJX). Wikipedia also reports she was the first LGBTQ member and youngest woman to serve in the Virgin Islands legislature (citing Virgin Islands News Online); whether her election makes her the first openly LGBTQ delegate from a territory was NOT established in any fetched source and should be checked before the site says so. Victory remarks and proposals NOT FOUND: the fetch and search budgets for this run ran out. The result of Plaskett's governor race was not checked. Second pass (Dec 21): Proposals are from her campaign platform as summarized by The Virgin Islands Consortium (Nov. 3, 2026); that article has no quotes from her and no election-night remarks, so no speech was found. It reports Sarauw 13,029 (76.93%) to Shelley Moorhead 3,586 (21.17%), unofficial, and that Plaskett won the governorship with Milton Potter. The Consortium says she is the first new delegate since Plaskett took office in January 2015 (a first for the seat's tenure, not a historic first). It also notes a delegate can introduce bills but not cast a final floor vote. Whether she is the first openly LGBTQ territorial delegate was not answered by any page read; Wikipedia only says she was the first LGBTQ member of the territorial legislature. WTJX (Mar. 7) gives no specific pledges. Dec 21 pass: Post-election statement on Facebook, excerpted by TheGrio (Nov. 4, 2026, Kay Wicker); she pledged hard work, honesty and accessibility but named no new specific plans. The 'first openly LGBTQ' claim is TheGrio's own reporting with no source given; LGBTQ Nation also covered her win (not opened). This answers the earlier open question only at the 'as reported' level. Existing proposals kept.",
+   "notes": "Totals from The Green Papers (V.I. Election System returns, listed as certified 13 November 2026). Full name on returns: Janelle Karen Sarauw. Per Wikipedia: territorial senator for St. Thomas-St. John 2017-2023, 2022 running mate for lieutenant governor, registered independent 2012-2026 and re-registered as a Democrat in March 2026 to run (citing WTJX). Wikipedia also reports she was the first LGBTQ member and youngest woman to serve in the Virgin Islands legislature (citing Virgin Islands News Online); whether her election makes her the first openly LGBTQ delegate from a territory was NOT established in any fetched source and should be checked before the site says so. Victory remarks and proposals NOT FOUND: the fetch and search budgets for this run ran out. The result of Plaskett's governor race was not checked. Second pass (Dec 21): Proposals are from her campaign platform as summarized by The Virgin Islands Consortium (Nov. 3, 2026); that article has no quotes from her and no election-night remarks, so no speech was found. It reports Sarauw 13,029 (76.93%) to Shelley Moorhead 3,586 (21.17%), unofficial, and that Plaskett won the governorship with Milton Potter. The Consortium says she is the first new delegate since Plaskett took office in January 2015 (a first for the seat's tenure, not a historic first). It also notes a delegate can introduce bills but not cast a final floor vote. Whether she is the first openly LGBTQ territorial delegate was not answered by any page read; Wikipedia only says she was the first LGBTQ member of the territorial legislature. WTJX (Mar. 7) gives no specific pledges. Dec 21 pass: Post-election statement on Facebook, excerpted by TheGrio (Nov. 4, 2026, Kay Wicker); she pledged hard work, honesty and accessibility but named no new specific plans. The 'first openly LGBTQ' claim is TheGrio's own reporting with no source given; LGBTQ Nation also covered her win (not opened). This answers the earlier open question only at the 'as reported' level. Existing proposals kept. Official-results pass (Dec 22): Read the Elections System of the Virgin Islands' 2026 General Election certification results PDF (vivote.gov), a memo from the Supervisor of Elections to the Board of Elections dated by its header Nov 3, 2026, with no separate certification date printed. Votes match the recorded figures. No percentages printed; computed as shares of all votes including 356 write-ins (17,707).",
    "searched": true
   },
   {
@@ -2412,7 +2426,7 @@
     "https://www.thegreenpapers.com/G26/AS",
     "https://radewagen.house.gov/media/press-releases"
    ],
-   "notes": "Totals from The Green Papers (American Samoa Election Office returns, marked certified with no date). Others: Tuifagaloa Afu Lefaoseu III (I) 4.55%, Fualaau Rosie Tago Lancaster (I) 2.01%, Meleagi Suitonu-Chapman (I) 1.55%. Victory statement and priorities not found (Tier 2). Dec 21 pass: Pass 3: Official press-release list (stored copy Nov 26) read: releases from Nov 6 to Nov 24, 2026 include no re-election statement and name no bills she introduced; it also lists a Nov 24 statement on an urgent Medicare fix for territorial residents (details not read). Victory statement: searched, none found.",
+   "notes": "Totals from The Green Papers (American Samoa Election Office returns, marked certified with no date). Others: Tuifagaloa Afu Lefaoseu III (I) 4.55%, Fualaau Rosie Tago Lancaster (I) 2.01%, Meleagi Suitonu-Chapman (I) 1.55%. Victory statement and priorities not found (Tier 2). Dec 21 pass: Pass 3: Official press-release list (stored copy Nov 26) read: releases from Nov 6 to Nov 24, 2026 include no re-election statement and name no bills she introduced; it also lists a Nov 24 statement on an urgent Medicare fix for territorial residents (details not read). Victory statement: searched, none found. Official-results pass (Dec 22): The American Samoa Election Office's 2026 Election Results page (aselectionoffice.gov/2026-election-results) embeds its result files (territorial_summary_delegate_to_congress.pdf and American_Samoa_2026_Midterm_Election_Results.pdf) from Google Drive without readable links, so the files could not be opened, and the page itself shows no figures, status or date. No official figures recorded.",
    "searched": true
   },
   {
@@ -2426,15 +2440,15 @@
    "change": "hold",
    "new_member": false,
    "previous_holder": "Kimberlyn King-Hinds (R)",
-   "runner_up": "Galvin Deleon Guerrero (I)",
+   "runner_up": "Galvin Deleon Guerrero (D on the Commission’s official page; listed as independent in an earlier source)",
    "result": {
-    "winner_pct": 63.67,
-    "runner_up_pct": 36.33,
+    "winner_pct": 63.7,
+    "runner_up_pct": 36.3,
     "winner_votes": 8194,
     "runner_up_votes": 4675,
     "status": "certified",
     "as_of": "2026-11-06",
-    "source": "https://www.thegreenpapers.com/G26/MP"
+    "source": "https://www.votecnmi.gov.mp/results/general-election-2026.php"
    },
    "special_circumstances": null,
    "speech": {
@@ -2461,13 +2475,14 @@
    "firsts": [],
    "tier": 2,
    "profiled_on_site": false,
-   "verification": "reported",
+   "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/MP",
     "https://king-hinds.house.gov",
-    "https://king-hinds.house.gov/media/press-releases/congresswoman-king-hinds-introduces-veterans-travel-act"
+    "https://king-hinds.house.gov/media/press-releases/congresswoman-king-hinds-introduces-veterans-travel-act",
+    "https://www.votecnmi.gov.mp/results/general-election-2026.php"
    ],
-   "notes": "Totals from The Green Papers (Commonwealth Election Commission returns, certified 6 November 2026). Victory statement and priorities not found (Tier 2). Dec 21 pass: No victory statement found: one targeted search returned 2024 coverage; the Wikipedia article on the 2026 race (stored copy, Dec 7) still had a blank results table and cites no post-election news; her House home page (retrieved Dec 3) has no election statement, only Nov 30, 2026 newsletters on FEMA grants and other topics.",
+   "notes": "Totals from The Green Papers (Commonwealth Election Commission returns, certified 6 November 2026). Victory statement and priorities not found (Tier 2). Dec 21 pass: No victory statement found: one targeted search returned 2024 coverage; the Wikipedia article on the 2026 race (stored copy, Dec 7) still had a blank results table and cites no post-election news; her House home page (retrieved Dec 3) has no election statement, only Nov 30, 2026 newsletters on FEMA grants and other topics. Official-results pass (Dec 22): Read the CNMI Commonwealth Election Commission's 'Official General Election Results' page for the Washington Delegate race, which says the results were certified on Nov 6, 2026. Votes match the recorded figures; percentages are as printed, to one decimal. The page lists the runner-up, Galvin Sablan Deleon Guerrero, as a Democrat, whereas the recorded entry marks him Independent; worth checking.",
    "searched": true
   }
  ],

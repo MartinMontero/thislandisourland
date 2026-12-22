@@ -62,7 +62,7 @@
     out.push('<p class="text-sm text-ink-700"><span class="font-semibold text-ink">Result:</span> ' +
       '<span translate="no">' + esc(nameOf(r)) + '</span> ' + pct(res.w) + (res.wv ? ' (' + votes(res.wv) + ' votes)' : '') +
       (r.ru ? ', <span translate="no">' + esc(r.ru) + '</span> ' + pct(res.ru) + (res.rv ? ' (' + votes(res.rv) + ')' : '') : '') + '. ' +
-      (res.s === 'certified' ? 'Certified count' : 'Unofficial count') + (res.a ? ' as of ' + esc(res.a) : '') +
+      (res.s === 'certified' ? 'Certified count' : res.s === 'official' ? 'Official count (certification date not shown)' : 'Unofficial count') + (res.a ? ' as of ' + esc(res.a) : '') +
       (res.src ? ' · ' + link(res.src, host(res.src)) : '') + '</p>');
     if (r.prev) out.push('<p class="text-xs text-stone-700">Previously held by <span translate="no">' + esc(r.prev) + '</span>.' + (r.inc ? ' Re-elected.' : '') + '</p>');
     if (r.sc) out.push('<p class="text-xs text-stone-700"><span class="font-semibold">Special circumstances:</span> ' + esc(r.sc) + '</p>');

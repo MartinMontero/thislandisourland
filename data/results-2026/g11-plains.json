@@ -30,7 +30,7 @@
     "runner_up_votes": 150720,
     "status": "certified",
     "as_of": "2026-11-24",
-    "source": "https://www.thegreenpapers.com/G26/IA"
+    "source": "https://sos.iowa.gov/sites/default/files/2026-12/1.%20Canvass%20Summary.pdf"
    },
    "special_circumstances": null,
    "speech": {
@@ -66,14 +66,15 @@
    "firsts": [],
    "tier": 1,
    "profiled_on_site": false,
-   "verification": "reported",
+   "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/IA",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Iowa",
     "https://en.wikipedia.org/wiki/Christina_Bohannan",
-    "https://www.newsfromthestates.com/node/436598"
+    "https://www.newsfromthestates.com/node/436598",
+    "https://sos.iowa.gov/sites/default/files/2026-12/1.%20Canvass%20Summary.pdf"
    ],
-   "notes": "Green Papers lists Iowa SOS certified returns dated Nov 24, 2026. Wikipedia (citing Des Moines Register, Nov 15) shows slightly different, earlier figures: 184,144 to 150,926. Michael Bridgford (no party) 12,376 (3.56%). Iowa SOS canvass page itself not read. Proposals read on Wikipedia, citing Des Moines Register Jan 27, 2026 (https://www.desmoinesregister.com/story/news/politics/2026/01/27/democrat-christina-bohannan-wants-medicare-expansion-iowa-first-district/88359872007/) and Radio Iowa Nov 20, 2025 (https://www.radioiowa.com/2025/11/20/first-district-candidate-bohannan-backs-age-limits-ethics-reforms-for-congress/); underlying articles not fetched. Victory speech not found within the fetch budget. Dec 21 pass: Pass 3: Iowa Capital Dispatch (via News From The States, Nov 4, 12:24 a.m. ET, 'Christina Bohannan flips Iowa 1st District seat') quotes her election-night remarks; her only stated next step was to talk with as many Iowans as she can 'to see what they need from me so I am ready.' No new proposals in that story; existing proposals kept.",
+   "notes": "Green Papers lists Iowa SOS certified returns dated Nov 24, 2026. Wikipedia (citing Des Moines Register, Nov 15) shows slightly different, earlier figures: 184,144 to 150,926. Michael Bridgford (no party) 12,376 (3.56%). Iowa SOS canvass page itself not read. Proposals read on Wikipedia, citing Des Moines Register Jan 27, 2026 (https://www.desmoinesregister.com/story/news/politics/2026/01/27/democrat-christina-bohannan-wants-medicare-expansion-iowa-first-district/88359872007/) and Radio Iowa Nov 20, 2025 (https://www.radioiowa.com/2025/11/20/first-district-candidate-bohannan-backs-age-limits-ethics-reforms-for-congress/); underlying articles not fetched. Victory speech not found within the fetch budget. Dec 21 pass: Pass 3: Iowa Capital Dispatch (via News From The States, Nov 4, 12:24 a.m. ET, 'Christina Bohannan flips Iowa 1st District seat') quotes her election-night remarks; her only stated next step was to talk with as many Iowans as she can 'to see what they need from me so I am ready.' No new proposals in that story; existing proposals kept. Official-results pass (Dec 22): Read the Iowa Secretary of State 'State of Iowa Election Canvass Summary' for the Nov. 3, 2026 general (canvass date 11/24/2026; State Board of Canvassers certification). Percentages computed from votes over total candidate votes incl. write-ins (347,394), excluding under- and over-votes. Winner and vote figures match the recorded result.",
    "searched": true
   },
   {
@@ -95,7 +96,7 @@
     "runner_up_votes": 157775,
     "status": "certified",
     "as_of": "2026-11-24",
-    "source": "https://www.thegreenpapers.com/G26/IA"
+    "source": "https://sos.iowa.gov/sites/default/files/2026-12/1.%20Canvass%20Summary.pdf"
    },
    "special_circumstances": null,
    "speech": {
@@ -124,7 +125,7 @@
    "firsts": [],
    "tier": 1,
    "profiled_on_site": false,
-   "verification": "reported",
+   "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/IA",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Iowa",
@@ -132,9 +133,10 @@
     "https://www.newsfromthestates.com/node/436597",
     "https://lindsayforiowa.com/",
     "https://www.lindsayforiowa.com/issues",
-    "https://www.kttc.com/2026/11/04/lindsay-james-takes-iowas-2nd-congressional-district-race/"
+    "https://www.kttc.com/2026/11/04/lindsay-james-takes-iowas-2nd-congressional-district-race/",
+    "https://sos.iowa.gov/sites/default/files/2026-12/1.%20Canvass%20Summary.pdf"
    ],
-   "notes": "Open seat: Hinson ran for Senate. Won with a plurality; Rick Stewart (L) 9,505 and Dave Bushaw (no party) 7,477. Wikipedia shows earlier unofficial 171,604 to 157,773. James is a state representative from Dubuque. Wikipedia lists only focus areas from her Aug 2025 launch (health care costs, housing costs, Iowa's cancer rate), not specific proposals, so proposals are left empty. Victory speech not found within the fetch budget. Dec 21 pass: Pass 3: Iowa Capital Dispatch via News From The States ('Democrat Lindsay James wins Iowa's 2nd Congressional District seat', Nov. 4, 2026, 12:35 a.m. ET) quotes her statement; she closed with 'Let's go fix the road.' KTTC (Nov. 3) has no quotes. Ballotpedia lists no 2026 themes. Her campaign home page has no post-election message; her issues page names goals (cost of living, health care, ending D.C. corruption, getting money out of politics) but few concrete proposals, so the two listed are the most specific found.",
+   "notes": "Open seat: Hinson ran for Senate. Won with a plurality; Rick Stewart (L) 9,505 and Dave Bushaw (no party) 7,477. Wikipedia shows earlier unofficial 171,604 to 157,773. James is a state representative from Dubuque. Wikipedia lists only focus areas from her Aug 2025 launch (health care costs, housing costs, Iowa's cancer rate), not specific proposals, so proposals are left empty. Victory speech not found within the fetch budget. Dec 21 pass: Pass 3: Iowa Capital Dispatch via News From The States ('Democrat Lindsay James wins Iowa's 2nd Congressional District seat', Nov. 4, 2026, 12:35 a.m. ET) quotes her statement; she closed with 'Let's go fix the road.' KTTC (Nov. 3) has no quotes. Ballotpedia lists no 2026 themes. Her campaign home page has no post-election message; her issues page names goals (cost of living, health care, ending D.C. corruption, getting money out of politics) but few concrete proposals, so the two listed are the most specific found. Official-results pass (Dec 22): Read the Iowa Secretary of State 'State of Iowa Election Canvass Summary' for the Nov. 3, 2026 general (canvass date 11/24/2026; State Board of Canvassers certification). Percentages computed from votes over total candidate votes incl. write-ins (346,560), excluding under- and over-votes. Winner and vote figures match the recorded result.",
    "searched": true
   },
   {
@@ -156,7 +158,7 @@
     "runner_up_votes": 163687,
     "status": "certified",
     "as_of": "2026-11-24",
-    "source": "https://www.thegreenpapers.com/G26/IA"
+    "source": "https://sos.iowa.gov/sites/default/files/2026-12/1.%20Canvass%20Summary.pdf"
    },
    "special_circumstances": null,
    "speech": {
@@ -193,15 +195,16 @@
    "firsts": [],
    "tier": 1,
    "profiled_on_site": false,
-   "verification": "reported",
+   "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/IA",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Iowa",
     "https://en.wikipedia.org/wiki/Sarah_Trone_Garriott",
     "https://iowacapitaldispatch.com/2026/11/03/democrat-sarah-trone-garriott-defeats-incumbent-zach-nunn-in-iowas-3rd-district/",
-    "https://iowacapitaldispatch.com/2026/07/07/trone-garriott-calls-for-public-option-restoring-medicaid-funding-at-cancer-event/"
+    "https://iowacapitaldispatch.com/2026/07/07/trone-garriott-calls-for-public-option-restoring-medicaid-funding-at-cancer-event/",
+    "https://sos.iowa.gov/sites/default/files/2026-12/1.%20Canvass%20Summary.pdf"
    ],
-   "notes": "Proposals read on Wikipedia, which cites the Iowa Capital Dispatch and KCRG articles (both Jul 7, 2026) used as sources here; those articles were not fetched directly. Victory speech not found within the fetch budget. Second pass (Dec 21): Victory speech at the Iowa Democrats watch party in Des Moines on Nov. 3 (Iowa Capital Dispatch). In it she also said she would take on corruption and make Washington accountable. Dispatch reports 54% to 46% on unofficial results; she won Polk and Dallas counties while Nunn did better in rural counties; the seat returns to Democrats after Nunn beat Cindy Axne in 2022. The July 7 Dispatch article was now fetched directly and confirms the earlier proposals."
+   "notes": "Proposals read on Wikipedia, which cites the Iowa Capital Dispatch and KCRG articles (both Jul 7, 2026) used as sources here; those articles were not fetched directly. Victory speech not found within the fetch budget. Second pass (Dec 21): Victory speech at the Iowa Democrats watch party in Des Moines on Nov. 3 (Iowa Capital Dispatch). In it she also said she would take on corruption and make Washington accountable. Dispatch reports 54% to 46% on unofficial results; she won Polk and Dallas counties while Nunn did better in rural counties; the seat returns to Democrats after Nunn beat Cindy Axne in 2022. The July 7 Dispatch article was now fetched directly and confirms the earlier proposals. Official-results pass (Dec 22): Read the Iowa Secretary of State 'State of Iowa Election Canvass Summary' for the Nov. 3, 2026 general (canvass date 11/24/2026; State Board of Canvassers certification). Percentages computed from votes over total candidate votes incl. write-ins (353,991), excluding under- and over-votes. Winner and vote figures match the recorded result."
   },
   {
    "id": "house-ia-04",
@@ -222,7 +225,7 @@
     "runner_up_votes": 124128,
     "status": "certified",
     "as_of": "2026-11-24",
-    "source": "https://www.thegreenpapers.com/G26/IA"
+    "source": "https://sos.iowa.gov/sites/default/files/2026-12/1.%20Canvass%20Summary.pdf"
    },
    "special_circumstances": null,
    "speech": {
@@ -238,13 +241,14 @@
    "firsts": [],
    "tier": 1,
    "profiled_on_site": false,
-   "verification": "reported",
+   "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/IA",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Iowa",
-    "https://www.kttc.com/2026/11/04/chris-mcgowan-elected-us-house-iowas-4th-district/"
+    "https://www.kttc.com/2026/11/04/chris-mcgowan-elected-us-house-iowas-4th-district/",
+    "https://sos.iowa.gov/sites/default/files/2026-12/1.%20Canvass%20Summary.pdf"
    ],
-   "notes": "Open seat: Feenstra ran for governor and lost the GOP primary. Victory speech and proposals not found within the fetch budget. Dec 21 pass: Pass 3: one search; read KTTC's election-night story (3 Nov 2026, no quote from him; reports 155,478 to 113,508 for Dave Dawson at the call) and KJAN's June 2026 primary story (he said he would spend the months before November listening to voters; no specific pledges). Searched, no victory statement or proposals found.",
+   "notes": "Open seat: Feenstra ran for governor and lost the GOP primary. Victory speech and proposals not found within the fetch budget. Dec 21 pass: Pass 3: one search; read KTTC's election-night story (3 Nov 2026, no quote from him; reports 155,478 to 113,508 for Dave Dawson at the call) and KJAN's June 2026 primary story (he said he would spend the months before November listening to voters; no specific pledges). Searched, no victory statement or proposals found. Official-results pass (Dec 22): Read the Iowa Secretary of State 'State of Iowa Election Canvass Summary' for the Nov. 3, 2026 general (canvass date 11/24/2026; State Board of Canvassers certification). Percentages computed from votes over total candidate votes incl. write-ins (303,490), excluding under- and over-votes. Winner and vote figures match the recorded result.",
    "searched": true
   },
   {
@@ -266,7 +270,7 @@
     "runner_up_votes": 631276,
     "status": "certified",
     "as_of": "2026-11-24",
-    "source": "https://www.thegreenpapers.com/G26/IA"
+    "source": "https://sos.iowa.gov/sites/default/files/2026-12/1.%20Canvass%20Summary.pdf"
    },
    "special_circumstances": null,
    "speech": {
@@ -307,14 +311,15 @@
    ],
    "tier": 1,
    "profiled_on_site": false,
-   "verification": "reported",
+   "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/IA",
     "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa",
     "https://en.wikipedia.org/wiki/Josh_Turek",
-    "https://www.newsfromthestates.com/node/436551"
+    "https://www.newsfromthestates.com/node/436551",
+    "https://sos.iowa.gov/sites/default/files/2026-12/1.%20Canvass%20Summary.pdf"
    ],
-   "notes": "Open seat: Ernst did not seek a third term. Thomas Laehn (L) 41,829 (3.07%). Proposals read on Wikipedia, which cites Des Moines Register (Mar 10, 2026: https://www.desmoinesregister.com/story/news/politics/elections/2026/03/10/us-senate-candidate-josh-turek-des-moines/88946181007/) and Iowa Starting Line (May 4, 2026: https://iowastartingline.com/news/josh-turek-rebuild-rural-iowa/); those underlying articles were not fetched. Turek is a two-time Paralympic gold medalist in wheelchair basketball; no source read states he is the first Paralympian or wheelchair user elected to the Senate, so no such first is claimed. Victory speech not found within the fetch budget. Dec 21 pass: Victory speech at his election-night party at the Iowa Historical Building, Des Moines, with former Sen. Tom Harkin on stage (Iowa Capital Dispatch via News From The States, Nov. 3, 2026, by Robin Opsahl). He credited Harkin with changing his life as a disabled boy; he named no specific policy plans in the speech. Existing proposals kept.",
+   "notes": "Open seat: Ernst did not seek a third term. Thomas Laehn (L) 41,829 (3.07%). Proposals read on Wikipedia, which cites Des Moines Register (Mar 10, 2026: https://www.desmoinesregister.com/story/news/politics/elections/2026/03/10/us-senate-candidate-josh-turek-des-moines/88946181007/) and Iowa Starting Line (May 4, 2026: https://iowastartingline.com/news/josh-turek-rebuild-rural-iowa/); those underlying articles were not fetched. Turek is a two-time Paralympic gold medalist in wheelchair basketball; no source read states he is the first Paralympian or wheelchair user elected to the Senate, so no such first is claimed. Victory speech not found within the fetch budget. Dec 21 pass: Victory speech at his election-night party at the Iowa Historical Building, Des Moines, with former Sen. Tom Harkin on stage (Iowa Capital Dispatch via News From The States, Nov. 3, 2026, by Robin Opsahl). He credited Harkin with changing his life as a disabled boy; he named no specific policy plans in the speech. Existing proposals kept. Official-results pass (Dec 22): Read the Iowa Secretary of State 'State of Iowa Election Canvass Summary' for the Nov. 3, 2026 general (canvass date 11/24/2026; State Board of Canvassers certification). Percentages computed from votes over total candidate votes incl. write-ins (1,363,371), excluding under- and over-votes. Winner and vote figures match the recorded result.",
    "searched": true
   },
   {
@@ -336,7 +341,7 @@
     "runner_up_votes": 608025,
     "status": "certified",
     "as_of": "2026-11-24",
-    "source": "https://www.thegreenpapers.com/G26/IA"
+    "source": "https://sos.iowa.gov/sites/default/files/2026-12/1.%20Canvass%20Summary.pdf"
    },
    "special_circumstances": null,
    "speech": {
@@ -378,16 +383,17 @@
    ],
    "tier": 1,
    "profiled_on_site": false,
-   "verification": "reported",
+   "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/IA",
     "https://en.wikipedia.org/wiki/2026_Iowa_gubernatorial_election",
     "https://en.wikipedia.org/wiki/Rob_Sand",
     "https://robsand.com/news/rob-sand-full-election-night-remarks",
     "https://robsand.com/priorities",
-    "https://www.c-span.org/program/campaign-2026/candidate-for-governor-rob-sand-delivers-victory-speech-on-election-night/687394"
+    "https://www.c-span.org/program/campaign-2026/candidate-for-governor-rob-sand-delivers-victory-speech-on-election-night/687394",
+    "https://sos.iowa.gov/sites/default/files/2026-12/1.%20Canvass%20Summary.pdf"
    ],
-   "notes": "Open seat: Reynolds did not run. Running mate Dave Muhlbauer. Wikipedia describes campaign themes (a 100-town-hall tour of all 99 counties, \"commonsense\" reform, concern about the economy and young graduates leaving) but no specific proposals; none recorded. Lahn beat Trump-endorsed Randy Feenstra in the GOP primary 37.7% to 36.9%. Victory speech not found within the fetch budget. Second pass (Dec 21): The campaign's press release 'Rob Sand Full Election Night Remarks' (Nov 3, 2026) links a C-SPAN video titled 'Candidate for Governor Rob Sand Delivers Victory Speech on Election Night'; the C-SPAN page could not be fetched and no transcript was found, so no quote. Proposals are from robsand.com/priorities (stored copy Dec 17, 2026). The same page backs a top-four open primary and approval voting as positions, not governor's actions; left out of proposals. Dec 21 pass: Searched again for an exact quote. The campaign release links only to C-SPAN, which refused the fetch. OPB/AP (Nov 4), KUOW/NPR, Scripps and Dakota News Now (first news conference, Nov 9) were read; all paraphrase Sand with no direct post-election quotes. Dakota News Now reports he told Gray Media he wants to expand remote work for state employees, which matches an existing proposal. Quote left null.",
+   "notes": "Open seat: Reynolds did not run. Running mate Dave Muhlbauer. Wikipedia describes campaign themes (a 100-town-hall tour of all 99 counties, \"commonsense\" reform, concern about the economy and young graduates leaving) but no specific proposals; none recorded. Lahn beat Trump-endorsed Randy Feenstra in the GOP primary 37.7% to 36.9%. Victory speech not found within the fetch budget. Second pass (Dec 21): The campaign's press release 'Rob Sand Full Election Night Remarks' (Nov 3, 2026) links a C-SPAN video titled 'Candidate for Governor Rob Sand Delivers Victory Speech on Election Night'; the C-SPAN page could not be fetched and no transcript was found, so no quote. Proposals are from robsand.com/priorities (stored copy Dec 17, 2026). The same page backs a top-four open primary and approval voting as positions, not governor's actions; left out of proposals. Dec 21 pass: Searched again for an exact quote. The campaign release links only to C-SPAN, which refused the fetch. OPB/AP (Nov 4), KUOW/NPR, Scripps and Dakota News Now (first news conference, Nov 9) were read; all paraphrase Sand with no direct post-election quotes. Dakota News Now reports he told Gray Media he wants to expand remote work for state employees, which matches an existing proposal. Quote left null. Official-results pass (Dec 22): Read the Iowa Secretary of State 'State of Iowa Election Canvass Summary' for the Nov. 3, 2026 general (canvass date 11/24/2026; State Board of Canvassers certification). Percentages computed from votes over total candidate votes incl. write-ins (1,369,351), excluding under- and over-votes. Winner and vote figures match the recorded result.",
    "searched": true
   },
   {
@@ -407,9 +413,9 @@
     "runner_up_pct": 13.9,
     "winner_votes": 189957,
     "runner_up_votes": 32386,
-    "status": "certified",
-    "as_of": "2026-12-04",
-    "source": "https://www.thegreenpapers.com/G26/MO"
+    "status": "official",
+    "as_of": "2026-12-21",
+    "source": "https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/ActualResults-November32026.pdf"
    },
    "special_circumstances": "Held under the 2022 district lines after a Sept 25, 2026 U.S. Supreme Court ruling; primaries had used the 2025 map.",
    "speech": {
@@ -441,15 +447,16 @@
    "firsts": [],
    "tier": 2,
    "profiled_on_site": false,
-   "verification": "reported",
+   "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/MO",
     "https://www.newstribune.com/news/2026/nov/03/nov-3-election-results-missouri-state-federal-and-circuit-court-offices/",
     "https://news.ballotpedia.org/2026/09/28/supreme-court-rules-missouri-must-use-old-maps-for-nov-3-elections-not-maps-used-in-congressional-primaries/",
     "https://stlpr.org/government-politics-issues/2026-11-03/missouri-congressional-races",
-    "https://bell.house.gov/media/press-releases"
+    "https://bell.house.gov/media/press-releases",
+    "https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/ActualResults-November32026.pdf"
    ],
-   "notes": "Missouri SOS certified 4 Dec 2026 per Green Papers; News Tribune election-night/SOS feed shows slightly lower, earlier totals. Missouri SOS results page not read directly. Bell beat former Rep. Cori Bush in the Aug 4 primary. Map: the U.S. Supreme Court ruled Sept 25, 2026 that Missouri must use its 2022 districts for the Nov 3 general election, not the 2025 mid-decade map used in the Aug 4 primaries (Ballotpedia News). Missouri Independent reports the GOP effort to redraw the 5th District to flip it was defeated; referendum vote totals not read. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches. Dec 21 pass: St. Louis Public Radio (Nov 3, 2026) quotes his election-night statement, which also accuses the administration of attacking health care and voting rights and enriching itself; no pledges named. Proposals are from his House releases (Nov 13 to Dec 15, 2026).",
+   "notes": "Missouri SOS certified 4 Dec 2026 per Green Papers; News Tribune election-night/SOS feed shows slightly lower, earlier totals. Missouri SOS results page not read directly. Bell beat former Rep. Cori Bush in the Aug 4 primary. Map: the U.S. Supreme Court ruled Sept 25, 2026 that Missouri must use its 2022 districts for the Nov 3 general election, not the 2025 mid-decade map used in the Aug 4 primaries (Ballotpedia News). Missouri Independent reports the GOP effort to redraw the 5th District to flip it was defeated; referendum vote totals not read. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches. Dec 21 pass: St. Louis Public Radio (Nov 3, 2026) quotes his election-night statement, which also accuses the administration of attacking health care and voting rights and enriching itself; no pledges named. Proposals are from his House releases (Nov 13 to Dec 15, 2026). Official-results pass (Dec 22): Read the Missouri Secretary of State 'OFFICIAL RESULTS, General Election - November 3, 2026' results-by-county PDF (district total row). Percentages computed from votes over the district total of 232,999 (all candidates incl. Libertarian and write-ins); the PDF prints no percentages and no certification date, so as_of is the date the page copy was retrieved (Dec 21, 2026). Winner and figures match the recorded result.",
    "searched": true
   },
   {
@@ -469,9 +476,9 @@
     "runner_up_pct": 46.19,
     "winner_votes": 169791,
     "runner_up_votes": 153285,
-    "status": "certified",
-    "as_of": "2026-12-04",
-    "source": "https://www.thegreenpapers.com/G26/MO"
+    "status": "official",
+    "as_of": "2026-12-21",
+    "source": "https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/ActualResults-November32026.pdf"
    },
    "special_circumstances": "Held under the 2022 district lines after a Sept 25, 2026 U.S. Supreme Court ruling; primaries had used the 2025 map.",
    "speech": {
@@ -504,15 +511,16 @@
    "firsts": [],
    "tier": 1,
    "profiled_on_site": false,
-   "verification": "reported",
+   "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/MO",
     "https://www.newstribune.com/news/2026/nov/03/nov-3-election-results-missouri-state-federal-and-circuit-court-offices/",
     "https://news.ballotpedia.org/2026/09/28/supreme-court-rules-missouri-must-use-old-maps-for-nov-3-elections-not-maps-used-in-congressional-primaries/",
     "https://missouriindependent.com/2026/11/03/democrat-fred-wellman-ousts-republican-ann-wagner-in-missouri-congressional-upset/",
-    "https://www.stlpr.org/government-politics-issues/2026-11-03/wellman-topples-wagner-represent-missouris-2nd-congressional-district"
+    "https://www.stlpr.org/government-politics-issues/2026-11-03/wellman-topples-wagner-represent-missouris-2nd-congressional-district",
+    "https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/ActualResults-November32026.pdf"
    ],
-   "notes": "Missouri SOS certified 4 Dec 2026 per Green Papers; News Tribune election-night/SOS feed shows slightly lower, earlier totals. Missouri SOS results page not read directly. Map: the U.S. Supreme Court ruled Sept 25, 2026 that Missouri must use its 2022 districts for the Nov 3 general election, not the 2025 mid-decade map used in the Aug 4 primaries (Ballotpedia News). Missouri Independent reports the GOP effort to redraw the 5th District to flip it was defeated; referendum vote totals not read. Wellman is a retired military officer; Wagner spent nearly $6 million to his $2.2 million (Missouri Independent). That article quotes no victory remarks and lists no proposals; none found within the fetch budget. Dec 21 pass: Pass 3: St. Louis Public Radio (Nov. 3, 2026, 10:16 p.m. CST) quotes Wellman's election-night speech and summarizes his platform; proposals are the article's summary of his positions, in my words.",
+   "notes": "Missouri SOS certified 4 Dec 2026 per Green Papers; News Tribune election-night/SOS feed shows slightly lower, earlier totals. Missouri SOS results page not read directly. Map: the U.S. Supreme Court ruled Sept 25, 2026 that Missouri must use its 2022 districts for the Nov 3 general election, not the 2025 mid-decade map used in the Aug 4 primaries (Ballotpedia News). Missouri Independent reports the GOP effort to redraw the 5th District to flip it was defeated; referendum vote totals not read. Wellman is a retired military officer; Wagner spent nearly $6 million to his $2.2 million (Missouri Independent). That article quotes no victory remarks and lists no proposals; none found within the fetch budget. Dec 21 pass: Pass 3: St. Louis Public Radio (Nov. 3, 2026, 10:16 p.m. CST) quotes Wellman's election-night speech and summarizes his platform; proposals are the article's summary of his positions, in my words. Official-results pass (Dec 22): Read the Missouri Secretary of State 'OFFICIAL RESULTS, General Election - November 3, 2026' results-by-county PDF (district total row). Percentages computed from votes over the district total of 331,872 (all candidates incl. Libertarian and write-ins); the PDF prints no percentages and no certification date, so as_of is the date the page copy was retrieved (Dec 21, 2026). Winner and figures match the recorded result.",
    "searched": true
   },
   {
@@ -532,9 +540,9 @@
     "runner_up_pct": 44.41,
     "winner_votes": 149464,
     "runner_up_votes": 125597,
-    "status": "certified",
-    "as_of": "2026-12-04",
-    "source": "https://www.thegreenpapers.com/G26/MO"
+    "status": "official",
+    "as_of": "2026-12-21",
+    "source": "https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/ActualResults-November32026.pdf"
    },
    "special_circumstances": "Held under the 2022 district lines after a Sept 25, 2026 U.S. Supreme Court ruling; primaries had used the 2025 map.",
    "speech": {
@@ -562,14 +570,15 @@
    "firsts": [],
    "tier": 2,
    "profiled_on_site": false,
-   "verification": "reported",
+   "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/MO",
     "https://www.newstribune.com/news/2026/nov/03/nov-3-election-results-missouri-state-federal-and-circuit-court-offices/",
     "https://news.ballotpedia.org/2026/09/28/supreme-court-rules-missouri-must-use-old-maps-for-nov-3-elections-not-maps-used-in-congressional-primaries/",
-    "https://onder.house.gov/media/press-releases"
+    "https://onder.house.gov/media/press-releases",
+    "https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/ActualResults-November32026.pdf"
    ],
-   "notes": "Missouri SOS certified 4 Dec 2026 per Green Papers; News Tribune election-night/SOS feed shows slightly lower, earlier totals. Missouri SOS results page not read directly. Map: the U.S. Supreme Court ruled Sept 25, 2026 that Missouri must use its 2022 districts for the Nov 3 general election, not the 2025 mid-decade map used in the Aug 4 primaries (Ballotpedia News). Missouri Independent reports the GOP effort to redraw the 5th District to flip it was defeated; referendum vote totals not read. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches. Dec 21 pass: No victory statement found: his House press releases (stored copy dated Nov. 24, 2026; items Sept. 17 to Nov. 20) carry no re-election statement. Student loan bill detail is from the release title and listing only.",
+   "notes": "Missouri SOS certified 4 Dec 2026 per Green Papers; News Tribune election-night/SOS feed shows slightly lower, earlier totals. Missouri SOS results page not read directly. Map: the U.S. Supreme Court ruled Sept 25, 2026 that Missouri must use its 2022 districts for the Nov 3 general election, not the 2025 mid-decade map used in the Aug 4 primaries (Ballotpedia News). Missouri Independent reports the GOP effort to redraw the 5th District to flip it was defeated; referendum vote totals not read. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches. Dec 21 pass: No victory statement found: his House press releases (stored copy dated Nov. 24, 2026; items Sept. 17 to Nov. 20) carry no re-election statement. Student loan bill detail is from the release title and listing only. Official-results pass (Dec 22): Read the Missouri Secretary of State 'OFFICIAL RESULTS, General Election - November 3, 2026' results-by-county PDF (district total row). Percentages computed from votes over the district total of 282,798 (all candidates incl. Libertarian and write-ins); the PDF prints no percentages and no certification date, so as_of is the date the page copy was retrieved (Dec 21, 2026). Winner and figures match the recorded result.",
    "searched": true
   },
   {
@@ -589,9 +598,9 @@
     "runner_up_pct": 35.59,
     "winner_votes": 154419,
     "runner_up_votes": 89413,
-    "status": "certified",
-    "as_of": "2026-12-04",
-    "source": "https://www.thegreenpapers.com/G26/MO"
+    "status": "official",
+    "as_of": "2026-12-21",
+    "source": "https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/ActualResults-November32026.pdf"
    },
    "special_circumstances": "Held under the 2022 district lines after a Sept 25, 2026 U.S. Supreme Court ruling; primaries had used the 2025 map.",
    "speech": {
@@ -622,16 +631,17 @@
    "firsts": [],
    "tier": 2,
    "profiled_on_site": false,
-   "verification": "reported",
+   "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/MO",
     "https://www.newstribune.com/news/2026/nov/03/nov-3-election-results-missouri-state-federal-and-circuit-court-offices/",
     "https://news.ballotpedia.org/2026/09/28/supreme-court-rules-missouri-must-use-old-maps-for-nov-3-elections-not-maps-used-in-congressional-primaries/",
     "https://www.kshb.com/news/local-news/us-rep-mark-alford-to-represent-missouris-4th-district-after-defeating-jordan-herrera",
     "https://alford.house.gov/news/documentsingle.aspx?DocumentID=1965",
-    "https://alford.house.gov/news/documentsingle.aspx?DocumentID=1951"
+    "https://alford.house.gov/news/documentsingle.aspx?DocumentID=1951",
+    "https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/ActualResults-November32026.pdf"
    ],
-   "notes": "Missouri SOS certified 4 Dec 2026 per Green Papers; News Tribune election-night/SOS feed shows slightly lower, earlier totals. Missouri SOS results page not read directly. Map: the U.S. Supreme Court ruled Sept 25, 2026 that Missouri must use its 2022 districts for the Nov 3 general election, not the 2025 mid-decade map used in the Aug 4 primaries (Ballotpedia News). Missouri Independent reports the GOP effort to redraw the 5th District to flip it was defeated; referendum vote totals not read. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches. Dec 21 pass: Searched for a victory statement; KSHB (Nov 3, 2026) reports the win with no Alford quote. No election-night statement on his House site. Elected House Republican Conference Secretary for the 120th Congress (release dated Nov 10, 2026). SBA outreach bill described from its headline only.",
+   "notes": "Missouri SOS certified 4 Dec 2026 per Green Papers; News Tribune election-night/SOS feed shows slightly lower, earlier totals. Missouri SOS results page not read directly. Map: the U.S. Supreme Court ruled Sept 25, 2026 that Missouri must use its 2022 districts for the Nov 3 general election, not the 2025 mid-decade map used in the Aug 4 primaries (Ballotpedia News). Missouri Independent reports the GOP effort to redraw the 5th District to flip it was defeated; referendum vote totals not read. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches. Dec 21 pass: Searched for a victory statement; KSHB (Nov 3, 2026) reports the win with no Alford quote. No election-night statement on his House site. Elected House Republican Conference Secretary for the 120th Congress (release dated Nov 10, 2026). SBA outreach bill described from its headline only. Official-results pass (Dec 22): Read the Missouri Secretary of State 'OFFICIAL RESULTS, General Election - November 3, 2026' results-by-county PDF (district total row). Percentages computed from votes over the district total of 251,206 (all candidates incl. Libertarian and write-ins); the PDF prints no percentages and no certification date, so as_of is the date the page copy was retrieved (Dec 21, 2026). Winner and figures match the recorded result.",
    "searched": true
   },
   {
@@ -651,9 +661,9 @@
     "runner_up_pct": 28.06,
     "winner_votes": 180491,
     "runner_up_votes": 72799,
-    "status": "certified",
-    "as_of": "2026-12-04",
-    "source": "https://www.thegreenpapers.com/G26/MO"
+    "status": "official",
+    "as_of": "2026-12-21",
+    "source": "https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/ActualResults-November32026.pdf"
    },
    "special_circumstances": "Held under the 2022 district lines after a Sept 25, 2026 U.S. Supreme Court ruling; primaries had used the 2025 map.",
    "speech": {
@@ -680,7 +690,7 @@
    "firsts": [],
    "tier": 2,
    "profiled_on_site": false,
-   "verification": "reported",
+   "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/MO",
     "https://www.newstribune.com/news/2026/nov/03/nov-3-election-results-missouri-state-federal-and-circuit-court-offices/",
@@ -688,9 +698,10 @@
     "https://news.ballotpedia.org/2026/09/28/supreme-court-rules-missouri-must-use-old-maps-for-nov-3-elections-not-maps-used-in-congressional-primaries/",
     "https://missouriindependent.com/2026/11/03/democrat-fred-wellman-ousts-republican-ann-wagner-in-missouri-congressional-upset/",
     "https://www.kctv5.com/2026/11/04/emanuel-cleaver-wins-us-house-district-5-race-missouri/",
-    "https://cleaver.house.gov/media-center/press-releases/cleaver-booker-kamlager-dove-reintroduce-bill-package-end-exploitation"
+    "https://cleaver.house.gov/media-center/press-releases/cleaver-booker-kamlager-dove-reintroduce-bill-package-end-exploitation",
+    "https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/ActualResults-November32026.pdf"
    ],
-   "notes": "Missouri SOS certified 4 Dec 2026 per Green Papers; News Tribune election-night/SOS feed shows slightly lower, earlier totals. Missouri SOS results page not read directly. Map: the U.S. Supreme Court ruled Sept 25, 2026 that Missouri must use its 2022 districts for the Nov 3 general election, not the 2025 mid-decade map used in the Aug 4 primaries (Ballotpedia News). Missouri Independent reports the GOP effort to redraw the 5th District to flip it was defeated; referendum vote totals not read. Missouri Independent: the 2025 map had been drawn to flip this seat; under the 2022 lines Cleaver won by more than in 2024, and Brattin made only a token effort. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches. Dec 21 pass: No victory statement found: KSHB and KCTV5 election-night stories carry no quotes from him (KCTV5 paraphrases his campaign focus on grocery and fuel costs and Social Security and Medicare), and his House home page has no re-election statement. Lead House sponsorship of the prison-labor bills and the Quindaro bill was not stated.",
+   "notes": "Missouri SOS certified 4 Dec 2026 per Green Papers; News Tribune election-night/SOS feed shows slightly lower, earlier totals. Missouri SOS results page not read directly. Map: the U.S. Supreme Court ruled Sept 25, 2026 that Missouri must use its 2022 districts for the Nov 3 general election, not the 2025 mid-decade map used in the Aug 4 primaries (Ballotpedia News). Missouri Independent reports the GOP effort to redraw the 5th District to flip it was defeated; referendum vote totals not read. Missouri Independent: the 2025 map had been drawn to flip this seat; under the 2022 lines Cleaver won by more than in 2024, and Brattin made only a token effort. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches. Dec 21 pass: No victory statement found: KSHB and KCTV5 election-night stories carry no quotes from him (KCTV5 paraphrases his campaign focus on grocery and fuel costs and Social Security and Medicare), and his House home page has no re-election statement. Lead House sponsorship of the prison-labor bills and the Quindaro bill was not stated. Official-results pass (Dec 22): Read the Missouri Secretary of State 'OFFICIAL RESULTS, General Election - November 3, 2026' results-by-county PDF (district total row). Percentages computed from votes over the district total of 259,456 (all candidates incl. Libertarian and write-ins); the PDF prints no percentages and no certification date, so as_of is the date the page copy was retrieved (Dec 21, 2026). Winner and figures match the recorded result.",
    "searched": true
   },
   {
@@ -710,9 +721,9 @@
     "runner_up_pct": 39.0,
     "winner_votes": 151461,
     "runner_up_votes": 100731,
-    "status": "certified",
-    "as_of": "2026-12-04",
-    "source": "https://www.thegreenpapers.com/G26/MO"
+    "status": "official",
+    "as_of": "2026-12-21",
+    "source": "https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/ActualResults-November32026.pdf"
    },
    "special_circumstances": "Held under the 2022 district lines after a Sept 25, 2026 U.S. Supreme Court ruling; primaries had used the 2025 map.",
    "speech": {
@@ -735,16 +746,17 @@
    "firsts": [],
    "tier": 1,
    "profiled_on_site": false,
-   "verification": "reported",
+   "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/MO",
     "https://www.newstribune.com/news/2026/nov/03/nov-3-election-results-missouri-state-federal-and-circuit-court-offices/",
     "https://news.ballotpedia.org/2026/09/28/supreme-court-rules-missouri-must-use-old-maps-for-nov-3-elections-not-maps-used-in-congressional-primaries/",
     "https://missouriindependent.com/2026/11/03/democrat-fred-wellman-ousts-republican-ann-wagner-in-missouri-congressional-upset/",
     "https://www.kcur.org/politics-elections-and-government/2026-11-24/chris-stigall-is-missouris-new-6th-district-representative-this-is-what-he-wants-to-focus-on",
-    "https://stlpr.org/government-politics-issues/2026-11-03/missouri-congressional-races"
+    "https://stlpr.org/government-politics-issues/2026-11-03/missouri-congressional-races",
+    "https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/ActualResults-November32026.pdf"
    ],
-   "notes": "Missouri SOS certified 4 Dec 2026 per Green Papers; News Tribune election-night/SOS feed shows slightly lower, earlier totals. Missouri SOS results page not read directly. Open seat: Sam Graves retired. Map: the U.S. Supreme Court ruled Sept 25, 2026 that Missouri must use its 2022 districts for the Nov 3 general election, not the 2025 mid-decade map used in the Aug 4 primaries (Ballotpedia News). Missouri Independent reports the GOP effort to redraw the 5th District to flip it was defeated; referendum vote totals not read. Missouri Independent election-night figure was 66%; certified share is 58.65%. No victory speech or proposals found within the fetch budget. Dec 21 pass: No election-night statement found (St. Louis Public Radio's 3 Nov roundup quotes nothing from him). The quote is from a KCUR post-election interview (24 Nov 2026); it continues '...I don't think that's ever been a winning message', on how Republicans should campaign. He also expects Congress to debate curbing Trump's tariffs but named no bill of his own.",
+   "notes": "Missouri SOS certified 4 Dec 2026 per Green Papers; News Tribune election-night/SOS feed shows slightly lower, earlier totals. Missouri SOS results page not read directly. Open seat: Sam Graves retired. Map: the U.S. Supreme Court ruled Sept 25, 2026 that Missouri must use its 2022 districts for the Nov 3 general election, not the 2025 mid-decade map used in the Aug 4 primaries (Ballotpedia News). Missouri Independent reports the GOP effort to redraw the 5th District to flip it was defeated; referendum vote totals not read. Missouri Independent election-night figure was 66%; certified share is 58.65%. No victory speech or proposals found within the fetch budget. Dec 21 pass: No election-night statement found (St. Louis Public Radio's 3 Nov roundup quotes nothing from him). The quote is from a KCUR post-election interview (24 Nov 2026); it continues '...I don't think that's ever been a winning message', on how Republicans should campaign. He also expects Congress to debate curbing Trump's tariffs but named no bill of his own. Official-results pass (Dec 22): Read the Missouri Secretary of State 'OFFICIAL RESULTS, General Election - November 3, 2026' results-by-county PDF (district total row). Percentages computed from votes over the district total of 258,262 (all candidates incl. Libertarian and write-ins); the PDF prints no percentages and no certification date, so as_of is the date the page copy was retrieved (Dec 21, 2026). Winner and figures match the recorded result.",
    "searched": true
   },
   {
@@ -764,9 +776,9 @@
     "runner_up_pct": 35.41,
     "winner_votes": 158539,
     "runner_up_votes": 90307,
-    "status": "certified",
-    "as_of": "2026-12-04",
-    "source": "https://www.thegreenpapers.com/G26/MO"
+    "status": "official",
+    "as_of": "2026-12-21",
+    "source": "https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/ActualResults-November32026.pdf"
    },
    "special_circumstances": "Held under the 2022 district lines after a Sept 25, 2026 U.S. Supreme Court ruling; primaries had used the 2025 map.",
    "speech": {
@@ -798,15 +810,16 @@
    "firsts": [],
    "tier": 2,
    "profiled_on_site": false,
-   "verification": "reported",
+   "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/MO",
     "https://www.newstribune.com/news/2026/nov/03/nov-3-election-results-missouri-state-federal-and-circuit-court-offices/",
     "https://news.ballotpedia.org/2026/09/28/supreme-court-rules-missouri-must-use-old-maps-for-nov-3-elections-not-maps-used-in-congressional-primaries/",
     "https://www.ky3.com/2026/11/04/ap-call-republican-eric-burlison-wins-reelection-us-house-missouris-7th-congressional-district/",
-    "https://burlison.house.gov/"
+    "https://burlison.house.gov/",
+    "https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/ActualResults-November32026.pdf"
    ],
-   "notes": "Missouri SOS certified 4 Dec 2026 per Green Papers; News Tribune election-night/SOS feed shows slightly lower, earlier totals. Missouri SOS results page not read directly. Map: the U.S. Supreme Court ruled Sept 25, 2026 that Missouri must use its 2022 districts for the Nov 3 general election, not the 2025 mid-decade map used in the Aug 4 primaries (Ballotpedia News). Missouri Independent reports the GOP effort to redraw the 5th District to flip it was defeated; referendum vote totals not read. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches. Dec 21 pass: One Missouri search. KY3's AP-call story (Nov 3, 2026, 9:55 p.m. CST) has no quote from him. His House home page (stored copy Dec 15, 2026) has no re-election statement; proposals come from releases there (bill numbers not given; the healthcare and surveillance-camera releases are undated). Victory statement: searched, none found.",
+   "notes": "Missouri SOS certified 4 Dec 2026 per Green Papers; News Tribune election-night/SOS feed shows slightly lower, earlier totals. Missouri SOS results page not read directly. Map: the U.S. Supreme Court ruled Sept 25, 2026 that Missouri must use its 2022 districts for the Nov 3 general election, not the 2025 mid-decade map used in the Aug 4 primaries (Ballotpedia News). Missouri Independent reports the GOP effort to redraw the 5th District to flip it was defeated; referendum vote totals not read. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches. Dec 21 pass: One Missouri search. KY3's AP-call story (Nov 3, 2026, 9:55 p.m. CST) has no quote from him. His House home page (stored copy Dec 15, 2026) has no re-election statement; proposals come from releases there (bill numbers not given; the healthcare and surveillance-camera releases are undated). Victory statement: searched, none found. Official-results pass (Dec 22): Read the Missouri Secretary of State 'OFFICIAL RESULTS, General Election - November 3, 2026' results-by-county PDF (district total row). Percentages computed from votes over the district total of 255,023 (all candidates incl. Libertarian and write-ins); the PDF prints no percentages and no certification date, so as_of is the date the page copy was retrieved (Dec 21, 2026). Winner and figures match the recorded result.",
    "searched": true
   },
   {
@@ -826,9 +839,9 @@
     "runner_up_pct": 29.24,
     "winner_votes": 151798,
     "runner_up_votes": 65599,
-    "status": "certified",
-    "as_of": "2026-12-04",
-    "source": "https://www.thegreenpapers.com/G26/MO"
+    "status": "official",
+    "as_of": "2026-12-21",
+    "source": "https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/ActualResults-November32026.pdf"
    },
    "special_circumstances": "Held under the 2022 district lines after a Sept 25, 2026 U.S. Supreme Court ruling; primaries had used the 2025 map.",
    "speech": {
@@ -844,13 +857,14 @@
    "firsts": [],
    "tier": 2,
    "profiled_on_site": false,
-   "verification": "reported",
+   "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/MO",
     "https://www.newstribune.com/news/2026/nov/03/nov-3-election-results-missouri-state-federal-and-circuit-court-offices/",
-    "https://news.ballotpedia.org/2026/09/28/supreme-court-rules-missouri-must-use-old-maps-for-nov-3-elections-not-maps-used-in-congressional-primaries/"
+    "https://news.ballotpedia.org/2026/09/28/supreme-court-rules-missouri-must-use-old-maps-for-nov-3-elections-not-maps-used-in-congressional-primaries/",
+    "https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/ActualResults-November32026.pdf"
    ],
-   "notes": "Missouri SOS certified 4 Dec 2026 per Green Papers; News Tribune election-night/SOS feed shows slightly lower, earlier totals. Missouri SOS results page not read directly. Map: the U.S. Supreme Court ruled Sept 25, 2026 that Missouri must use its 2022 districts for the Nov 3 general election, not the 2025 mid-decade map used in the Aug 4 primaries (Ballotpedia News). Missouri Independent reports the GOP effort to redraw the 5th District to flip it was defeated; referendum vote totals not read. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches. Dec 21 pass: Official House site read (stored copy Nov. 24): November items are on rural health funding; no sponsored bills listed and no victory statement.",
+   "notes": "Missouri SOS certified 4 Dec 2026 per Green Papers; News Tribune election-night/SOS feed shows slightly lower, earlier totals. Missouri SOS results page not read directly. Map: the U.S. Supreme Court ruled Sept 25, 2026 that Missouri must use its 2022 districts for the Nov 3 general election, not the 2025 mid-decade map used in the Aug 4 primaries (Ballotpedia News). Missouri Independent reports the GOP effort to redraw the 5th District to flip it was defeated; referendum vote totals not read. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches. Dec 21 pass: Official House site read (stored copy Nov. 24): November items are on rural health funding; no sponsored bills listed and no victory statement. Official-results pass (Dec 22): Read the Missouri Secretary of State 'OFFICIAL RESULTS, General Election - November 3, 2026' results-by-county PDF (district total row). Percentages computed from votes over the district total of 224,364 (all candidates incl. Libertarian and write-ins); the PDF prints no percentages and no certification date, so as_of is the date the page copy was retrieved (Dec 21, 2026). Winner and figures match the recorded result.",
    "searched": true
   },
   {
@@ -1221,8 +1235,8 @@
     "winner_votes": 128955,
     "runner_up_votes": 121416,
     "status": "certified",
-    "as_of": "2026-12-01",
-    "source": "https://www.thegreenpapers.com/G26/NE"
+    "as_of": "2026-12-21",
+    "source": "https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf"
    },
    "special_circumstances": null,
    "speech": {
@@ -1253,14 +1267,15 @@
    "firsts": [],
    "tier": 2,
    "profiled_on_site": false,
-   "verification": "reported",
+   "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/NE",
     "https://www.newsfromthestates.com/node/436817",
     "https://nebraskaexaminer.com/2026/11/04/us-rep-mike-flood-narrowly-wins-reelection-in-1st-district-house-race/",
-    "https://flood.house.gov/media/press-releases/housing-insurance-chairman-flood-new-housing-law-legislation-american-people"
+    "https://flood.house.gov/media/press-releases/housing-insurance-chairman-flood-new-housing-law-legislation-american-people",
+    "https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf"
    ],
-   "notes": "Green Papers lists Nebraska SOS returns certified 1 Dec 2026. Won with a plurality, under 50%. The Nebraska SOS district page did not load for this agent. Nebraska Examiner: Flood attributed the narrower margin to voter frustration over affordability. A Dec 1 WOWT piece asked whether the district is becoming a battleground. Dec 21 pass: Existing election-night quote confirmed on Nebraska Examiner (Nov 4, 2026); he also told opponents' voters 'I'll do my best to earn your trust.' He named no new policies after the result. Proposals are bills from his House site; the housing law release is dated July 11, 2026. Picked by Leader-Elect Jim Jordan to chair the House Republican Conference's Elected Leadership Committee for the 120th Congress (Dec 2, 2026 release).",
+   "notes": "Green Papers lists Nebraska SOS returns certified 1 Dec 2026. Won with a plurality, under 50%. The Nebraska SOS district page did not load for this agent. Nebraska Examiner: Flood attributed the narrower margin to voter frustration over affordability. A Dec 1 WOWT piece asked whether the district is becoming a battleground. Dec 21 pass: Existing election-night quote confirmed on Nebraska Examiner (Nov 4, 2026); he also told opponents' voters 'I'll do my best to earn your trust.' He named no new policies after the result. Proposals are bills from his House site; the housing law release is dated July 11, 2026. Picked by Leader-Elect Jim Jordan to chair the House Republican Conference's Elected Leadership Committee for the 120th Congress (Dec 2, 2026 release). Official-results pass (Dec 22): Read 'The Nebraska Board of State Canvassers Official Report, General Election' (2026 canvass book PDF, sos.nebraska.gov). Votes match the recorded figures. No percentages are printed; computed as shares of all candidate votes (259,637). The certification statement and date were not in the text read; date given is when the stored copy was taken.",
    "searched": true
   },
   {
@@ -1281,8 +1296,8 @@
     "winner_votes": 147699,
     "runner_up_votes": 105417,
     "status": "certified",
-    "as_of": "2026-12-01",
-    "source": "https://www.thegreenpapers.com/G26/NE"
+    "as_of": "2026-12-21",
+    "source": "https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf"
    },
    "special_circumstances": null,
    "speech": {
@@ -1298,12 +1313,13 @@
    "firsts": [],
    "tier": 1,
    "profiled_on_site": true,
-   "verification": "reported",
+   "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/NE",
-    "https://news.ballotpedia.org/2026/11/06/denise-powell-d-defeated-brinker-harding-r-and-eric-michael-foreman-l-in-the-general-election-for-nebraskas-2nd-congressional-district/"
+    "https://news.ballotpedia.org/2026/11/06/denise-powell-d-defeated-brinker-harding-r-and-eric-michael-foreman-l-in-the-general-election-for-nebraskas-2nd-congressional-district/",
+    "https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf"
    ],
-   "notes": "Green Papers lists Nebraska SOS returns certified 1 Dec 2026. Open seat: Bacon did not seek re-election."
+   "notes": "Green Papers lists Nebraska SOS returns certified 1 Dec 2026. Open seat: Bacon did not seek re-election. Official-results pass (Dec 22): Read 'The Nebraska Board of State Canvassers Official Report, General Election' (2026 canvass book PDF, sos.nebraska.gov). Votes match the recorded figures. No percentages are printed; computed as shares of all candidate votes (259,934). The certification statement and date were not in the text read; date given is when the stored copy was taken."
   },
   {
    "id": "house-ne-03",
@@ -1323,8 +1339,8 @@
     "winner_votes": 174552,
     "runner_up_votes": 49109,
     "status": "certified",
-    "as_of": "2026-12-01",
-    "source": "https://www.thegreenpapers.com/G26/NE"
+    "as_of": "2026-12-21",
+    "source": "https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf"
    },
    "special_circumstances": null,
    "speech": {
@@ -1351,12 +1367,13 @@
    "firsts": [],
    "tier": 2,
    "profiled_on_site": false,
-   "verification": "reported",
+   "verification": "confirmed",
    "sources": [
     "https://www.thegreenpapers.com/G26/NE",
-    "https://adriansmith.house.gov/media/press-releases/smith-praises-house-passage-health-care-extenders-and-improvement-act"
+    "https://adriansmith.house.gov/media/press-releases/smith-praises-house-passage-health-care-extenders-and-improvement-act",
+    "https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf"
    ],
-   "notes": "Green Papers lists Nebraska SOS returns certified 1 Dec 2026. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches. Dec 21 pass: No victory statement found: his House home page (December 2026 releases) has none. The EU letter is known from the Estes home page listing (which names 'Estes, DelBene, Smith'); the release itself was not opened.",
+   "notes": "Green Papers lists Nebraska SOS returns certified 1 Dec 2026. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches. Dec 21 pass: No victory statement found: his House home page (December 2026 releases) has none. The EU letter is known from the Estes home page listing (which names 'Estes, DelBene, Smith'); the release itself was not opened. Official-results pass (Dec 22): Read 'The Nebraska Board of State Canvassers Official Report, General Election' (2026 canvass book PDF, sos.nebraska.gov). Votes match the recorded figures. No percentages are printed; computed as shares of all candidate votes (245,833). The certification statement and date were not in the text read; date given is when the stored copy was taken.",
    "searched": true
   },
   {
@@ -1679,7 +1696,7 @@
     "https://www.valleynewslive.com/2026/11/04/rep-julie-fedorchak-reelected-us-house/",
     "https://fedorchak.house.gov/media/press-releases"
    ],
-   "notes": "ND State Canvassing Board certified results Nov 18, 2026 (Valley News Live). North Dakota had no U.S. Senate or governor race in 2026 (Green Papers). The recount-eligible race was a state House seat (District 41), not this one. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches. Dec 21 pass: No victory statement found: Valley News Live (Nov. 3, 2026) reports her win with no words from her, and her House press releases (Oct. 20 to Dec. 3, 2026) carry no re-election statement. One bill found; detail is from the release listing excerpt. She also backed the permitting package signed Dec. 3, 2026, which she did not sponsor.",
+   "notes": "ND State Canvassing Board certified results Nov 18, 2026 (Valley News Live). North Dakota had no U.S. Senate or governor race in 2026 (Green Papers). The recount-eligible race was a state House seat (District 41), not this one. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches. Dec 21 pass: No victory statement found: Valley News Live (Nov. 3, 2026) reports her win with no words from her, and her House press releases (Oct. 20 to Dec. 3, 2026) carry no re-election statement. One bill found; detail is from the release listing excerpt. She also backed the permitting package signed Dec. 3, 2026, which she did not sponsor. Official-results pass (Dec 22): North Dakota's official results could not be read: sos.nd.gov/elections/election-results links the 'General Election Official Results - November 3, 2026' only to resultsnd.sos.nd.gov, which loads its figures by script, and the page links no canvass PDF. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -1732,7 +1749,7 @@
     "https://www.news9.com/oklahoma-politics/oklahoma-election-mazzei-narrow-victory-voter-turnout",
     "https://www.news9.com/national-politics-oklahoma/the-newest-member-of-oklahomas-congressional-delegation-prepares-for-new-challenge"
    ],
-   "notes": "Green Papers cites State Election Board returns certified circa 1 Dec 2026. Oklahoma Election Board results page did not list figures in a readable form. Open seat: Hern ran for Senate. Green Papers says Tedford was sworn in 30 Nov 2026. News 9 (Nov 4, unofficial) had 121,260 to 110,521. No victory remarks or proposals found within the fetch budget. Dec 21 pass: Pass 3: News 9 interview (Nov 12, 'The newest member of Oklahoma's congressional delegation prepares for new challenge') quotes him after the win; he said voters' frustration over cost of living should guide decisions and that he expected to be sworn in Nov 30, the same day Kevin Hern joins the Senate (a target date, not confirmed in the article).",
+   "notes": "Green Papers cites State Election Board returns certified circa 1 Dec 2026. Oklahoma Election Board results page did not list figures in a readable form. Open seat: Hern ran for Senate. Green Papers says Tedford was sworn in 30 Nov 2026. News 9 (Nov 4, unofficial) had 121,260 to 110,521. No victory remarks or proposals found within the fetch budget. Dec 21 pass: Pass 3: News 9 interview (Nov 12, 'The newest member of Oklahoma's congressional delegation prepares for new challenge') quotes him after the win; he said voters' frustration over cost of living should guide decisions and that he expected to be sworn in Nov 30, the same day Kevin Hern joins the Senate (a target date, not confirmed in the article). Official-results pass (Dec 22): Oklahoma's official results could not be read: the State Election Board's November general election page (oklahoma.gov, last modified Nov 13, 2026) links only the interactive results site, which failed to load, and lists no certified PDF or CSV. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -1775,7 +1792,7 @@
     "https://www.thegreenpapers.com/G26/OK",
     "https://brecheen.house.gov/"
    ],
-   "notes": "Green Papers cites State Election Board returns certified circa 1 Dec 2026. Oklahoma Election Board results page did not list figures in a readable form. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches. Dec 21 pass: No victory statement or specific proposals found. His House home page (stored copy Dec. 20, 2026) lists only vote explanations from Dec. 2026 (against FISA, the NDAA, an NIL bill and the Senate farm bill; for permitting reform), a Nov. 18 service academy item and an Aug. 24 town hall schedule; none names a bill he sponsored. His press-release list failed to load (site error).",
+   "notes": "Green Papers cites State Election Board returns certified circa 1 Dec 2026. Oklahoma Election Board results page did not list figures in a readable form. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches. Dec 21 pass: No victory statement or specific proposals found. His House home page (stored copy Dec. 20, 2026) lists only vote explanations from Dec. 2026 (against FISA, the NDAA, an NIL bill and the Senate farm bill; for permitting reform), a Nov. 18 service academy item and an Aug. 24 town hall schedule; none names a bill he sponsored. His press-release list failed to load (site error). Official-results pass (Dec 22): Oklahoma's official results could not be read: the State Election Board's November general election page (oklahoma.gov, last modified Nov 13, 2026) links only the interactive results site, which failed to load, and lists no certified PDF or CSV. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -1823,7 +1840,7 @@
     "https://www.thegreenpapers.com/G26/OK",
     "https://lucas.house.gov/"
    ],
-   "notes": "Green Papers cites State Election Board returns certified circa 1 Dec 2026. Oklahoma Election Board results page did not list figures in a readable form. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches. Dec 21 pass: No victory statement found: his House home page (stored copy Nov. 30, 2026) shows no re-election statement; his press-release list failed to load (site error). The one bill is described only in a truncated home-page summary, with no number or date.",
+   "notes": "Green Papers cites State Election Board returns certified circa 1 Dec 2026. Oklahoma Election Board results page did not list figures in a readable form. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches. Dec 21 pass: No victory statement found: his House home page (stored copy Nov. 30, 2026) shows no re-election statement; his press-release list failed to load (site error). The one bill is described only in a truncated home-page summary, with no number or date. Official-results pass (Dec 22): Oklahoma's official results could not be read: the State Election Board's November general election page (oklahoma.gov, last modified Nov 13, 2026) links only the interactive results site, which failed to load, and lists no certified PDF or CSV. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -1878,7 +1895,7 @@
     "https://www.thegreenpapers.com/G26/OK",
     "https://cole.house.gov/media/press-releases/cole-harder-bill-strengthen-baaja-heads-president-trumps-desk"
    ],
-   "notes": "Green Papers cites State Election Board returns certified circa 1 Dec 2026. Oklahoma Election Board results page did not list figures in a readable form. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches. Dec 21 pass: No victory statement found: his House home page (December 2026 releases) has none and no November items. The second item is from a release title only.",
+   "notes": "Green Papers cites State Election Board returns certified circa 1 Dec 2026. Oklahoma Election Board results page did not list figures in a readable form. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches. Dec 21 pass: No victory statement found: his House home page (December 2026 releases) has none and no November items. The second item is from a release title only. Official-results pass (Dec 22): Oklahoma's official results could not be read: the State Election Board's November general election page (oklahoma.gov, last modified Nov 13, 2026) links only the interactive results site, which failed to load, and lists no certified PDF or CSV. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -1934,7 +1951,7 @@
     "https://www.news9.com/oklahoma-city-news/5-things-to-know-oklahoma-midterm-election-results",
     "https://bice.house.gov/"
    ],
-   "notes": "Green Papers cites State Election Board returns certified circa 1 Dec 2026. Oklahoma Election Board results page did not list figures in a readable form. Margin 3,336 votes; won with a plurality under 50%. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches. Dec 21 pass: One Oklahoma search. OKC Fox 25 (Nov 3, 2026, updated 10:20 p.m.) says she pulled ahead late to win 49% to Democrat Jena Nelson's 48%; News 9 (Nov 4) says she 'narrowly edged out' Nelson. Neither quotes her. Her House home page (stored copy Dec 13, 2026) has no re-election statement and names no bill she led. Victory statement: searched, none found.",
+   "notes": "Green Papers cites State Election Board returns certified circa 1 Dec 2026. Oklahoma Election Board results page did not list figures in a readable form. Margin 3,336 votes; won with a plurality under 50%. Tier 2: no victory statement or stated priorities searched successfully; the shared search budget was exhausted before Tier 2 searches. Dec 21 pass: One Oklahoma search. OKC Fox 25 (Nov 3, 2026, updated 10:20 p.m.) says she pulled ahead late to win 49% to Democrat Jena Nelson's 48%; News 9 (Nov 4) says she 'narrowly edged out' Nelson. Neither quotes her. Her House home page (stored copy Dec 13, 2026) has no re-election statement and names no bill she led. Victory statement: searched, none found. Official-results pass (Dec 22): Oklahoma's official results could not be read: the State Election Board's November general election page (oklahoma.gov, last modified Nov 13, 2026) links only the interactive results site, which failed to load, and lists no certified PDF or CSV. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -1981,7 +1998,7 @@
     "https://en.wikipedia.org/wiki/Kevin_Hern",
     "https://okcfox.com/news/local/kevin-hern-wins-us-senate-seat-vacated-by-markwayne-mullin"
    ],
-   "notes": "Green Papers cites State Election Board returns certified circa 1 Dec 2026. Oklahoma Election Board results page did not list figures in a readable form. Per Green Papers: Mullin confirmed as Homeland Security Secretary 23 Mar 2026; Gov. Stitt appointed Alan Armstrong 24 Mar; Armstrong did not run; Hern sworn into the Senate 30 Nov 2026. Trump endorsed Hern in March 2026. Wikipedia lists no specific proposals and no victory remarks; none found within the fetch budget. No separate senate-ok-special record is written because the regular and special terms were filled by the same election per Wikipedia; whether they were separate ballot lines is not stated. Dec 21 pass: OKC Fox 25 (Nov. 3) carries his statement after the AP call: work with President Trump and Senate colleagues to lower costs, expand energy production and support police and the military. These are general aims, not specific proposals.",
+   "notes": "Green Papers cites State Election Board returns certified circa 1 Dec 2026. Oklahoma Election Board results page did not list figures in a readable form. Per Green Papers: Mullin confirmed as Homeland Security Secretary 23 Mar 2026; Gov. Stitt appointed Alan Armstrong 24 Mar; Armstrong did not run; Hern sworn into the Senate 30 Nov 2026. Trump endorsed Hern in March 2026. Wikipedia lists no specific proposals and no victory remarks; none found within the fetch budget. No separate senate-ok-special record is written because the regular and special terms were filled by the same election per Wikipedia; whether they were separate ballot lines is not stated. Dec 21 pass: OKC Fox 25 (Nov. 3) carries his statement after the AP call: work with President Trump and Senate colleagues to lower costs, expand energy production and support police and the military. These are general aims, not specific proposals. Official-results pass (Dec 22): Oklahoma's official results could not be read: the State Election Board's November general election page (oklahoma.gov, last modified Nov 13, 2026) links only the interactive results site, which failed to load, and lists no certified PDF or CSV. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -2044,7 +2061,7 @@
     "https://www.newsfromthestates.com/node/436567",
     "https://oklahomavoice.com/2026/11/03/mike-mazzei-with-trumps-backing-continues-gop-dominance-in-oklahoma-governor-win/"
    ],
-   "notes": "Green Papers cites State Election Board returns certified circa 1 Dec 2026. Oklahoma Election Board results page did not list figures in a readable form. Open seat: Stitt term-limited. News 9 reports Mazzei had Trump's endorsement from May and became a leading supporter of the Inola aluminum smelter project after earlier opposing it on financial grounds. Wikipedia: Mazzei beat Attorney General Gentner Drummond narrowly in the August 2026 GOP primary runoff. Proposals are Oklahoma Voice paraphrases of his campaign; his issues page was not read. Quote is the first part of a longer sentence ending \"but thank the Lord for Oklahoma.\""
+   "notes": "Green Papers cites State Election Board returns certified circa 1 Dec 2026. Oklahoma Election Board results page did not list figures in a readable form. Open seat: Stitt term-limited. News 9 reports Mazzei had Trump's endorsement from May and became a leading supporter of the Inola aluminum smelter project after earlier opposing it on financial grounds. Wikipedia: Mazzei beat Attorney General Gentner Drummond narrowly in the August 2026 GOP primary runoff. Proposals are Oklahoma Voice paraphrases of his campaign; his issues page was not read. Quote is the first part of a longer sentence ending \"but thank the Lord for Oklahoma.\" Official-results pass (Dec 22): Oklahoma's official results could not be read: the State Election Board's November general election page (oklahoma.gov, last modified Nov 13, 2026) links only the interactive results site, which failed to load, and lists no certified PDF or CSV. Recorded figures left as they are."
   }
  ],
  "gaps": [

@@ -13,10 +13,11 @@ Every 2026 race had been called by December 12, when Republicans won Louisiana's
 - Senate races: 22 D, 13 R; 9 flips to Democrats. New Senate: 56 to 44.
 - Governors' races: 24 D, 12 R; 6 flips to Democrats. Democrats will hold 30 governorships to 20.
 
-## How far each record was checked
-- 141 of 511 results were read on the state's own results page (labelled "Official count read"); the rest come from AP figures, news, The Green Papers or Wikipedia, which cite state counts ("Reported count"). Several state results sites load their numbers by script and could not be read.
-- 346 results are certified totals; the rest are final unofficial counts.
-- Speeches and proposals: about 104 winners have a speech or statement linked and about 82 have sourced proposals. Of 162 statewide winners, flips and new members not already profiled, 84 still have no speech found and 89 no proposals. Most re-elected House members were not searched. The research was cut short by shared web search and fetch limits during the session.
+## How far each record was checked (as of December 22)
+- 204 of 511 results were read on the state's or territory's own results page ("Official count read"), in 24 states and territories. The rest come from AP figures, news, The Green Papers or Wikipedia, which cite state counts ("Reported count"). The remaining states' official sites load their numbers by script, publish scanned PDFs or spreadsheets that could not be read, or had no 2026 file online when checked; `data/results-2026-patches/official/` records why for each state.
+- 363 results are certified totals and 8 (Missouri) are official counts with no certification date shown; the rest are final unofficial counts.
+- Every winner except the withheld Florida governor was searched for a victory speech or statement and for proposals. 200 winners have a speech or statement linked (196 with an exact quote) and 414 have sourced proposals. Of the 162 statewide winners, flips and new members not already profiled, 128 have a speech or statement and 127 have proposals. Re-elected House members rarely post victory statements anywhere a fetch can read (most post on social media), so most of the 288 records without one are incumbents; each says it was searched and none was found.
+- Proposals for incumbents mostly come from bills on their official House or Senate sites, written as "Sponsored the X Act, which would ...".
 
 ## Editorial decisions to confirm
 - Florida governor: the winner's name is withheld under the site's standing order. The record keeps the party, result and sources. Florida Phoenix and other outlets report the winner as Florida's first Black governor; that first is not shown.

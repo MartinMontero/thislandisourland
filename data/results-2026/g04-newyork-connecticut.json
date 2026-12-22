@@ -77,7 +77,7 @@
     "https://news.bgov.com/bloomberg-government-news/hochul-targets-taxes-housing-and-tech-in-sweeping-2027-agenda",
     "https://elections.ny.gov/node/296"
    ],
-   "notes": "City & State reports the State Board of Elections certified the results on Dec. 9, 2026 (6.38 million ballots). Percentages differ by method: 60.2%/39.6% (candidates plus write-ins, as NBC and City & State show), 60.17%/39.62% (State Board method), 59.52%/39.2% (share of all ballots including blanks and voids). Hochul also received 392,470 votes on the Working Families Party line (included in her total). The State Board's certified-results file could not be read (the page served a binary file to the fetch tool and the host is blocked for direct download), so verification is 'reported'. Another reported line from the speech, per Fox 5 NY: 'This is how we take back our country' (https://www.fox5ny.com/news/ny-election-results-2026-new-york). In the speech she also said she would work with President Trump on jobs, affordability and public safety but push back on actions that threaten New Yorkers' rights. Bloomberg Government (Dec 14) also reports 2027 plans to build housing and further regulate new technology, without specifics in the visible text."
+   "notes": "City & State reports the State Board of Elections certified the results on Dec. 9, 2026 (6.38 million ballots). Percentages differ by method: 60.2%/39.6% (candidates plus write-ins, as NBC and City & State show), 60.17%/39.62% (State Board method), 59.52%/39.2% (share of all ballots including blanks and voids). Hochul also received 392,470 votes on the Working Families Party line (included in her total). The State Board's certified-results file could not be read (the page served a binary file to the fetch tool and the host is blocked for direct download), so verification is 'reported'. Another reported line from the speech, per Fox 5 NY: 'This is how we take back our country' (https://www.fox5ny.com/news/ny-election-results-2026-new-york). In the speech she also said she would work with President Trump on jobs, affordability and public safety but push back on actions that threaten New Yorkers' rights. Bloomberg Government (Dec 14) also reports 2027 plans to build housing and further regulate new technology, without specifics in the visible text. Official-results pass (Dec 22): New York's official figures could not be read: the State Board of Elections' certified results workbook (2026 GE Accessible Results CERTIFIED 12092026.xlsx, elections.ny.gov) came back as unreadable binary, and the results.elections.ny.gov pages load their figures by script. The workbook's name shows certification on Dec 9, 2026. Recorded figures left as they are."
   },
   {
    "id": "governor-ct",
@@ -144,7 +144,7 @@
     "https://www.wfsb.com/2026/11/04/lamont-wins-historic-third-term-connecticut-governor/",
     "https://www.nbcconnecticut.com/news/local/gov-lamont-other-state-democrats-hold-post-election-news-conference-at-state-capitol/3792439/"
    ],
-   "notes": "Vote totals are from the NBC New York results page (AP data, 100% of expected vote). I could not find or read the Connecticut Secretary of the State's certified 2026 results. Proposals are from WFSB's Nov 4 report of his remarks ('Build on what we got. Early childhood education and bring down the cost of healthcare.'); they are broad aims, not detailed plans. WFSB also reports he wants to fight the Trump administration's war and tariffs. CT Mirror reports he has all but ruled out a fourth term in 2030. WFSB's caption calls it a 'historic third term' without explaining why; CT Mirror's longest-serving-governor point is the basis given in firsts."
+   "notes": "Vote totals are from the NBC New York results page (AP data, 100% of expected vote). I could not find or read the Connecticut Secretary of the State's certified 2026 results. Proposals are from WFSB's Nov 4 report of his remarks ('Build on what we got. Early childhood education and bring down the cost of healthcare.'); they are broad aims, not detailed plans. WFSB also reports he wants to fight the Trump administration's war and tariffs. CT Mirror reports he has all but ruled out a fourth term in 2030. WFSB's caption calls it a 'historic third term' without explaining why; CT Mirror's longest-serving-governor point is the basis given in firsts. Official-results pass (Dec 22): No official Connecticut results document for Nov. 3, 2026 was found on portal.ct.gov (search returned only sample ballots), and the state's election history site (electionhistory.ct.gov) failed to load. No official figures recorded."
   },
   {
    "id": "house-ny-01",
@@ -186,7 +186,7 @@
     "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_York"
    ],
-   "notes": "Winner listed on NBC as Nicholas LaLota. Close margin on the AP figures shown by NBC; no recount reported in the sources I read. Gallant won the Democratic primary 62.9%-37.0% (Wikipedia). Victory statement and priorities not found: the search budget ran out before Tier 2 searches. Dec 21 pass: Official House site read (stored copy Dec. 10, latest item Aug. 25): lists bills he voted for, not ones he sponsored. No victory statement found.",
+   "notes": "Winner listed on NBC as Nicholas LaLota. Close margin on the AP figures shown by NBC; no recount reported in the sources I read. Gallant won the Democratic primary 62.9%-37.0% (Wikipedia). Victory statement and priorities not found: the search budget ran out before Tier 2 searches. Dec 21 pass: Official House site read (stored copy Dec. 10, latest item Aug. 25): lists bills he voted for, not ones he sponsored. No victory statement found. Official-results pass (Dec 22): New York's official figures could not be read: the State Board of Elections' certified results workbook (2026 GE Accessible Results CERTIFIED 12092026.xlsx, elections.ny.gov) came back as unreadable binary, and the results.elections.ny.gov pages load their figures by script. The workbook's name shows certification on Dec 9, 2026. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -245,7 +245,7 @@
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_York",
     "https://garbarino.house.gov/"
    ],
-   "notes": "Close margin on the AP figures shown by NBC; no recount reported in the sources I read. Victory statement and priorities not found: search budget ran out. Dec 21 pass: One New York-wide search; amNY's results story does not mention him. His House home page (late Dec 2026) has no re-election statement and names no bill he introduced. Victory statement: searched, none found. The record's note about a close margin stands; no recount found.",
+   "notes": "Close margin on the AP figures shown by NBC; no recount reported in the sources I read. Victory statement and priorities not found: search budget ran out. Dec 21 pass: One New York-wide search; amNY's results story does not mention him. His House home page (late Dec 2026) has no re-election statement and names no bill he introduced. Victory statement: searched, none found. The record's note about a close margin stands; no recount found. Official-results pass (Dec 22): New York's official figures could not be read: the State Board of Elections' certified results workbook (2026 GE Accessible Results CERTIFIED 12092026.xlsx, elections.ny.gov) came back as unreadable binary, and the results.elections.ny.gov pages load their figures by script. The workbook's name shows certification on Dec 9, 2026. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -305,7 +305,7 @@
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_York",
     "https://suozzi.house.gov/media/press-releases"
    ],
-   "notes": "Winner listed on NBC as Thomas Suozzi. Victory statement and priorities not found: search budget ran out. Dec 21 pass: No victory statement found: his House press releases (Oct. 5 to Nov. 12, 2026; stored copy Dec. 21) carry no re-election statement. Proposals from that list; the H.R. 9500 and health-fraud bill releases were described in the list and not opened individually.",
+   "notes": "Winner listed on NBC as Thomas Suozzi. Victory statement and priorities not found: search budget ran out. Dec 21 pass: No victory statement found: his House press releases (Oct. 5 to Nov. 12, 2026; stored copy Dec. 21) carry no re-election statement. Proposals from that list; the H.R. 9500 and health-fraud bill releases were described in the list and not opened individually. Official-results pass (Dec 22): New York's official figures could not be read: the State Board of Elections' certified results workbook (2026 GE Accessible Results CERTIFIED 12092026.xlsx, elections.ny.gov) came back as unreadable binary, and the results.elections.ny.gov pages load their figures by script. The workbook's name shows certification on Dec 9, 2026. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -361,7 +361,7 @@
     "https://gillen.house.gov/media/press-releases",
     "https://gillen.house.gov/media/press-releases/rep-gillen-reflects-her-first-term-congress-delivering-long-islanders-and"
    ],
-   "notes": "Victory statement and priorities not found: search budget ran out. Dec 21 pass: No victory statement found: her House press releases (Nov. 19 to Dec. 16, 2026) carry no re-election statement. Her Dec. 16 end-of-first-term release looks ahead to a new Congress only in general terms (no election reference, no pledges), so it is not recorded as a victory statement. She also pressed the FAA over the relocation of Long Island air traffic controllers (Nov. 19 and Dec. 2).",
+   "notes": "Victory statement and priorities not found: search budget ran out. Dec 21 pass: No victory statement found: her House press releases (Nov. 19 to Dec. 16, 2026) carry no re-election statement. Her Dec. 16 end-of-first-term release looks ahead to a new Congress only in general terms (no election reference, no pledges), so it is not recorded as a victory statement. She also pressed the FAA over the relocation of Long Island air traffic controllers (Nov. 19 and Dec. 2). Official-results pass (Dec 22): New York's official figures could not be read: the State Board of Elections' certified results workbook (2026 GE Accessible Results CERTIFIED 12092026.xlsx, elections.ny.gov) came back as unreadable binary, and the results.elections.ny.gov pages load their figures by script. The workbook's name shows certification on Dec 9, 2026. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -413,7 +413,7 @@
     "https://meeks.house.gov/media/press-releases/house-foreign-affairs-ranking-member-meeks-and-members-introduce-amendment-end",
     "https://qns.com/2026/11/queens-dems-romp-in-u-s-house-races/"
    ],
-   "notes": "Victory statement and priorities not found: search budget ran out. Dec 21 pass: No victory statement found: one New York search, QNS's Nov. 4, 2026 roundup (no quotes; reports a 14th term with 80.5% over George Marsh (R)) and his House press-release list (Dec. 1-16, 2026) checked. No 2026 bill he introduced was found; the one item is an amendment.",
+   "notes": "Victory statement and priorities not found: search budget ran out. Dec 21 pass: No victory statement found: one New York search, QNS's Nov. 4, 2026 roundup (no quotes; reports a 14th term with 80.5% over George Marsh (R)) and his House press-release list (Dec. 1-16, 2026) checked. No 2026 bill he introduced was found; the one item is an amendment. Official-results pass (Dec 22): New York's official figures could not be read: the State Board of Elections' certified results workbook (2026 GE Accessible Results CERTIFIED 12092026.xlsx, elections.ny.gov) came back as unreadable binary, and the results.elections.ny.gov pages load their figures by script. The workbook's name shows certification on Dec 9, 2026. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -478,7 +478,7 @@
     "https://www.amny.com/politics/nyc-midterm-election-results-governor-house-11032026/",
     "https://meng.house.gov/media-center/press-releases"
    ],
-   "notes": "Victory statement and priorities not found: search budget ran out. Dec 21 pass: One New York-wide search. amNY's results story (Nov 3-4, 2026) lists her as a projected winner with no quotes. Her House press list (Jul 23 to Dec 9, 2026; page 1 only) has no election statement. As ranking member of the Appropriations CJS subcommittee she questioned the Commerce Department's handling of AI chip diversion cases (Nov 13). The Pray Safe Act's provisions are not described on that page. Victory statement: searched, none found.",
+   "notes": "Victory statement and priorities not found: search budget ran out. Dec 21 pass: One New York-wide search. amNY's results story (Nov 3-4, 2026) lists her as a projected winner with no quotes. Her House press list (Jul 23 to Dec 9, 2026; page 1 only) has no election statement. As ranking member of the Appropriations CJS subcommittee she questioned the Commerce Department's handling of AI chip diversion cases (Nov 13). The Pray Safe Act's provisions are not described on that page. Victory statement: searched, none found. Official-results pass (Dec 22): New York's official figures could not be read: the State Board of Elections' certified results workbook (2026 GE Accessible Results CERTIFIED 12092026.xlsx, elections.ny.gov) came back as unreadable binary, and the results.elections.ny.gov pages load their figures by script. The workbook's name shows certification on Dec 9, 2026. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -525,7 +525,7 @@
     "https://www.amny.com/news/manhattan-election-results-congress-state/",
     "https://abc7ny.com/amp/post/new-york-state-primary-day-2026-key-congressional-races-ballot-polls-open/19361090/"
    ],
-   "notes": "Already profiled on site; speech and proposals not re-researched. Primary: Valdez 56.1% (37,531), Reynoso 35.8%, Won 6.3%, Kumar 1.7% (Wikipedia)."
+   "notes": "Already profiled on site; speech and proposals not re-researched. Primary: Valdez 56.1% (37,531), Reynoso 35.8%, Won 6.3%, Kumar 1.7% (Wikipedia). Official-results pass (Dec 22): New York's official figures could not be read: the State Board of Elections' certified results workbook (2026 GE Accessible Results CERTIFIED 12092026.xlsx, elections.ny.gov) came back as unreadable binary, and the results.elections.ny.gov pages load their figures by script. The workbook's name shows certification on Dec 9, 2026. Recorded figures left as they are."
   },
   {
    "id": "house-ny-08",
@@ -572,7 +572,7 @@
     "https://www.fox5ny.com/news/nyc-election-results-2026-new-york-city",
     "https://www.kuow.org/npr-news/2026-11-03/house-democratic-leader-hakeem-jeffries-declares-america-is-back"
    ],
-   "notes": "Speaker election is a January 2027 event and was not checked. Victory statement and priorities not found: search budget ran out. Dec 21 pass: NPR (Nov. 3, carried by KUOW and other stations): election-night remarks to supporters in Washington, where he declared 'America is back', made affordability the main focus and pledged accountability for corruption. NPR lists housing, education, health care and retirement as aims but no named bills. Official House site read (stored copy Dec. 20): no sponsored bills named and no post-election statement.",
+   "notes": "Speaker election is a January 2027 event and was not checked. Victory statement and priorities not found: search budget ran out. Dec 21 pass: NPR (Nov. 3, carried by KUOW and other stations): election-night remarks to supporters in Washington, where he declared 'America is back', made affordability the main focus and pledged accountability for corruption. NPR lists housing, education, health care and retirement as aims but no named bills. Official House site read (stored copy Dec. 20): no sponsored bills named and no post-election statement. Official-results pass (Dec 22): New York's official figures could not be read: the State Board of Elections' certified results workbook (2026 GE Accessible Results CERTIFIED 12092026.xlsx, elections.ny.gov) came back as unreadable binary, and the results.elections.ny.gov pages load their figures by script. The workbook's name shows certification on Dec 9, 2026. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -628,7 +628,7 @@
     "https://www.amny.com/politics/nyc-midterm-election-results-governor-house-11032026/",
     "https://clarke.house.gov/"
    ],
-   "notes": "NBC lists the runner-up as Joel Azumah; Wikipedia as Joel Anabilah-Azumah. Victory statement and priorities not found: search budget ran out. Dec 21 pass: One New York-wide search. amNY (Nov 3-4, 2026) lists her as a projected winner with no quote. Her House home page (Dec 2026) has no re-election statement and lists no sponsored bills; the two items above come from social posts shown there, undated. Victory statement: searched, none found; proposals are thin.",
+   "notes": "NBC lists the runner-up as Joel Azumah; Wikipedia as Joel Anabilah-Azumah. Victory statement and priorities not found: search budget ran out. Dec 21 pass: One New York-wide search. amNY (Nov 3-4, 2026) lists her as a projected winner with no quote. Her House home page (Dec 2026) has no re-election statement and lists no sponsored bills; the two items above come from social posts shown there, undated. Victory statement: searched, none found; proposals are thin. Official-results pass (Dec 22): New York's official figures could not be read: the State Board of Elections' certified results workbook (2026 GE Accessible Results CERTIFIED 12092026.xlsx, elections.ny.gov) came back as unreadable binary, and the results.elections.ny.gov pages load their figures by script. The workbook's name shows certification on Dec 9, 2026. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -696,7 +696,7 @@
     "https://abc7ny.com/amp/post/new-york-state-primary-day-2026-key-congressional-races-ballot-polls-open/19361090/",
     "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_York"
    ],
-   "notes": "Remarks quoted are from a WNYC radio interview the day after the election (Nov 4), as reported by amNY; no separate election-night speech found. In his June 23 primary victory speech he said: 'We cannot keep paying for Netanyahu's wars with our tax dollars.' (JTA). Earlier vote count in amNY (Nov 4): 167,343 (83.21%) to 31,912; the NBC figure is later. Wikipedia gives the primary date both as June 23 and June 24; JTA and the NY State Board use June 23."
+   "notes": "Remarks quoted are from a WNYC radio interview the day after the election (Nov 4), as reported by amNY; no separate election-night speech found. In his June 23 primary victory speech he said: 'We cannot keep paying for Netanyahu's wars with our tax dollars.' (JTA). Earlier vote count in amNY (Nov 4): 167,343 (83.21%) to 31,912; the NBC figure is later. Wikipedia gives the primary date both as June 23 and June 24; JTA and the NY State Board use June 23. Official-results pass (Dec 22): New York's official figures could not be read: the State Board of Elections' certified results workbook (2026 GE Accessible Results CERTIFIED 12092026.xlsx, elections.ny.gov) came back as unreadable binary, and the results.elections.ny.gov pages load their figures by script. The workbook's name shows certification on Dec 9, 2026. Recorded figures left as they are."
   },
   {
    "id": "house-ny-11",
@@ -751,7 +751,7 @@
     "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
     "https://malliotakis.house.gov/media/press-releases"
    ],
-   "notes": "Runner-up's party not shown on the NBC page and not checked elsewhere. Victory statement and priorities not found: search budget ran out. Dec 21 pass: No victory statement found: her House press releases (Dec. 2 to Dec. 20, 2026) carry no re-election statement. Bill details are from release titles; the releases do not describe provisions. Runner-up party still unchecked.",
+   "notes": "Runner-up's party not shown on the NBC page and not checked elsewhere. Victory statement and priorities not found: search budget ran out. Dec 21 pass: No victory statement found: her House press releases (Dec. 2 to Dec. 20, 2026) carry no re-election statement. Bill details are from release titles; the releases do not describe provisions. Runner-up party still unchecked. Official-results pass (Dec 22): New York's official figures could not be read: the State Board of Elections' certified results workbook (2026 GE Accessible Results CERTIFIED 12092026.xlsx, elections.ny.gov) came back as unreadable binary, and the results.elections.ny.gov pages load their figures by script. The workbook's name shows certification on Dec 9, 2026. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -821,7 +821,7 @@
     "https://ballotpedia.org/Micah_Lasher",
     "https://micahlasher.com/"
    ],
-   "notes": "No election-night remarks found in amNY, Fox 5 NY or NY1 coverage I read. Proposals not found: Ballotpedia's NY-12 page I could fetch was an out-of-date copy with no positions, and the shared search and fetch budgets ran out before I could reach his campaign site. The 'oligarchy' tag rests only on the reported Bloomberg spending in the primary. amNY's Nov 4 count was 193,614 (77.2%) to 50,212; NBC's figure is later. Ballotpedia listed three independent candidates (Robb Huhn, Wilneida Negron, Karen Ortiz). Dec 21 pass: No general-election victory remarks found: a search turned up only June primary coverage, and his campaign home page (micahlasher.com, last modified Oct. 8, 2026) has no post-election message. Proposals are from his campaign website's 'In Congress, Micah will' text as summarized on Ballotpedia (cited as dated April 2, 2026, before the primary); he also backs abolishing ICE and the PRO Act.",
+   "notes": "No election-night remarks found in amNY, Fox 5 NY or NY1 coverage I read. Proposals not found: Ballotpedia's NY-12 page I could fetch was an out-of-date copy with no positions, and the shared search and fetch budgets ran out before I could reach his campaign site. The 'oligarchy' tag rests only on the reported Bloomberg spending in the primary. amNY's Nov 4 count was 193,614 (77.2%) to 50,212; NBC's figure is later. Ballotpedia listed three independent candidates (Robb Huhn, Wilneida Negron, Karen Ortiz). Dec 21 pass: No general-election victory remarks found: a search turned up only June primary coverage, and his campaign home page (micahlasher.com, last modified Oct. 8, 2026) has no post-election message. Proposals are from his campaign website's 'In Congress, Micah will' text as summarized on Ballotpedia (cited as dated April 2, 2026, before the primary); he also backs abolishing ICE and the PRO Act. Official-results pass (Dec 22): New York's official figures could not be read: the State Board of Elections' certified results workbook (2026 GE Accessible Results CERTIFIED 12092026.xlsx, elections.ny.gov) came back as unreadable binary, and the results.elections.ny.gov pages load their figures by script. The workbook's name shows certification on Dec 9, 2026. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -891,7 +891,7 @@
     "https://latination.com/afro-latina-congresswoman-took-on-political-veteran/",
     "https://ny1.com/nyc/all-boroughs/inside-city-hall/2026/06/25/darializa-avila-chevalier-shares-her-priorities-for-congress"
    ],
-   "notes": "No election-night remarks found in the coverage I read. amNY quotes a pre-election photo caption in which she called her campaign 'a movement' rather than 'a machine'. amNY reports Mamdani hopes to work with her on his affordability agenda but quotes no proposal from her. Proposals and any reported 'first' not found: shared search and fetch budgets ran out before a second search. The site may want to check whether outlets reported a first (none of amNY, NY1 or ABC 7 did). amNY's Nov 4 count was 141,014 (87.52%); NBC's figure is later. Dec 21 pass: No post-election quote found: Latination (Nov 5, 2026) quotes only Mamdani and her opponent; NY1's June 25 interview names no specific proposals. Proposals are Latination's summary of her platform, not her own words; a small outlet, so worth confirming against her campaign site. The 'first' claim is Latination's and was not confirmed elsewhere. Semafor (Aug 2026) reported she plans to join the Congressional Black Caucus (headline only, not read).",
+   "notes": "No election-night remarks found in the coverage I read. amNY quotes a pre-election photo caption in which she called her campaign 'a movement' rather than 'a machine'. amNY reports Mamdani hopes to work with her on his affordability agenda but quotes no proposal from her. Proposals and any reported 'first' not found: shared search and fetch budgets ran out before a second search. The site may want to check whether outlets reported a first (none of amNY, NY1 or ABC 7 did). amNY's Nov 4 count was 141,014 (87.52%); NBC's figure is later. Dec 21 pass: No post-election quote found: Latination (Nov 5, 2026) quotes only Mamdani and her opponent; NY1's June 25 interview names no specific proposals. Proposals are Latination's summary of her platform, not her own words; a small outlet, so worth confirming against her campaign site. The 'first' claim is Latination's and was not confirmed elsewhere. Semafor (Aug 2026) reported she plans to join the Congressional Black Caucus (headline only, not read). Official-results pass (Dec 22): New York's official figures could not be read: the State Board of Elections' certified results workbook (2026 GE Accessible Results CERTIFIED 12092026.xlsx, elections.ny.gov) came back as unreadable binary, and the results.elections.ny.gov pages load their figures by script. The workbook's name shows certification on Dec 9, 2026. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -957,7 +957,7 @@
     "https://ocasio-cortez.house.gov/media/press-releases",
     "https://aljazeera.com/economy/2026/11/4/democrats-dominate-nyc-races-hochul-re-elected-new-york-governor"
    ],
-   "notes": "Victory statement and priorities not found: search budget ran out. City & State carried a headline 'DSA eyes replacement for AOC in Congress' (not read). Dec 21 pass: No victory statement found: one search returned only 2020, 2024 and 2025 coverage (the AOL handmaiden-to-billionaires story is about the 2025 elections); Al Jazeera (Nov. 4, 2026) reports her win without quoting her; her House press releases (Nov. 27 to Dec. 16, 2026) carry no re-election statement. Proposals from those releases. The City & State headline about DSA eyeing a replacement was not read.",
+   "notes": "Victory statement and priorities not found: search budget ran out. City & State carried a headline 'DSA eyes replacement for AOC in Congress' (not read). Dec 21 pass: No victory statement found: one search returned only 2020, 2024 and 2025 coverage (the AOL handmaiden-to-billionaires story is about the 2025 elections); Al Jazeera (Nov. 4, 2026) reports her win without quoting her; her House press releases (Nov. 27 to Dec. 16, 2026) carry no re-election statement. Proposals from those releases. The City & State headline about DSA eyeing a replacement was not read. Official-results pass (Dec 22): New York's official figures could not be read: the State Board of Elections' certified results workbook (2026 GE Accessible Results CERTIFIED 12092026.xlsx, elections.ny.gov) came back as unreadable binary, and the results.elections.ny.gov pages load their figures by script. The workbook's name shows certification on Dec 9, 2026. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -1013,7 +1013,7 @@
     "https://ritchietorres.house.gov/",
     "https://www.bxtimes.com/ritchie-torres-celebrates-re-election-to-ny-15/"
    ],
-   "notes": "Torres 76.7% and Sapaskis 10.6% leave about 12.7% for other candidates not shown in the NBC summary; check the full results. Victory statement and priorities not found: search budget ran out. Dec 21 pass: No general-election victory statement found: the Bronx Times piece quoting 'Tonight, the people of the Bronx have spoken' is dated June 24, 2026 (primary night), so it was not used; Advocate's midterm article has no post-election quote. Proposals from his House home page summaries (individual releases not linked there).",
+   "notes": "Torres 76.7% and Sapaskis 10.6% leave about 12.7% for other candidates not shown in the NBC summary; check the full results. Victory statement and priorities not found: search budget ran out. Dec 21 pass: No general-election victory statement found: the Bronx Times piece quoting 'Tonight, the people of the Bronx have spoken' is dated June 24, 2026 (primary night), so it was not used; Advocate's midterm article has no post-election quote. Proposals from his House home page summaries (individual releases not linked there). Official-results pass (Dec 22): New York's official figures could not be read: the State Board of Elections' certified results workbook (2026 GE Accessible Results CERTIFIED 12092026.xlsx, elections.ny.gov) came back as unreadable binary, and the results.elections.ny.gov pages load their figures by script. The workbook's name shows certification on Dec 9, 2026. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -1078,7 +1078,7 @@
     "https://latimer.house.gov/media/press-releases",
     "https://latimer.house.gov/"
    ],
-   "notes": "Westchester voting machines failed to scan ballots on Election Day (programming error; ballots held in emergency bags and counted from Nov 4, per ABC 7), which affected counting in this district too. Victory statement and priorities not found: search budget ran out. Dec 21 pass: One New York-wide search; amNY's results story has no quotes from him. His House site (home page stored Dec 10, press list stored Dec 9, 2026) has no victory statement. The home page lists a Nov 13, 2026 NY1 'Power & Politics' interview that quotes him saying 'if I do have a second term', which reads as pre-election and was not used. Victory statement: searched, none found.",
+   "notes": "Westchester voting machines failed to scan ballots on Election Day (programming error; ballots held in emergency bags and counted from Nov 4, per ABC 7), which affected counting in this district too. Victory statement and priorities not found: search budget ran out. Dec 21 pass: One New York-wide search; amNY's results story has no quotes from him. His House site (home page stored Dec 10, press list stored Dec 9, 2026) has no victory statement. The home page lists a Nov 13, 2026 NY1 'Power & Politics' interview that quotes him saying 'if I do have a second term', which reads as pre-election and was not used. Victory statement: searched, none found. Official-results pass (Dec 22): New York's official figures could not be read: the State Board of Elections' certified results workbook (2026 GE Accessible Results CERTIFIED 12092026.xlsx, elections.ny.gov) came back as unreadable binary, and the results.elections.ny.gov pages load their figures by script. The workbook's name shows certification on Dec 9, 2026. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -1148,7 +1148,7 @@
     "https://caitconley.com/policy/",
     "https://www.fox5ny.com/news/ny-17-cait-conley-mike-lawler-politics-election-new-york"
    ],
-   "notes": "Ballotpedia lists her lines as Democratic and Working Families Party. In a News 12 interview the next day she said: 'What I took away from last night was that Democratic voters were craving a fighter.' (https://bronx.news12.com/voters-were-craving-a-fighter-cait-conley-speaks-with-news-12s-tara-rosenblum-about-landslide-district-17-win). Other policy items on her site: cap federal student loan interest rates, fully fund school lunch for all who qualify, expand federal BRIC grants for Hudson Valley infrastructure, universal background checks."
+   "notes": "Ballotpedia lists her lines as Democratic and Working Families Party. In a News 12 interview the next day she said: 'What I took away from last night was that Democratic voters were craving a fighter.' (https://bronx.news12.com/voters-were-craving-a-fighter-cait-conley-speaks-with-news-12s-tara-rosenblum-about-landslide-district-17-win). Other policy items on her site: cap federal student loan interest rates, fully fund school lunch for all who qualify, expand federal BRIC grants for Hudson Valley infrastructure, universal background checks. Official-results pass (Dec 22): New York's official figures could not be read: the State Board of Elections' certified results workbook (2026 GE Accessible Results CERTIFIED 12092026.xlsx, elections.ny.gov) came back as unreadable binary, and the results.elections.ny.gov pages load their figures by script. The workbook's name shows certification on Dec 9, 2026. Recorded figures left as they are."
   },
   {
    "id": "house-ny-18",
@@ -1198,7 +1198,7 @@
     "https://patryan.house.gov/",
     "https://harrigan.house.gov/media/press-releases/congressman-pat-harrigan-co-leads-bipartisan-bill-bolster-american-ai-security"
    ],
-   "notes": "Victory statement and priorities not found: search budget ran out. Dec 21 pass: Proposal from Rep. Harrigan's official House site press release (Dec. 18). Ryan's own House site also read (stored copy Dec. 18): recent releases on World Cup paywall-free access, the Epstein Files Transparency Act veto override and his Farm Bill vote; no bills listed by name and no victory statement.",
+   "notes": "Victory statement and priorities not found: search budget ran out. Dec 21 pass: Proposal from Rep. Harrigan's official House site press release (Dec. 18). Ryan's own House site also read (stored copy Dec. 18): recent releases on World Cup paywall-free access, the Epstein Files Transparency Act veto override and his Farm Bill vote; no bills listed by name and no victory statement. Official-results pass (Dec 22): New York's official figures could not be read: the State Board of Elections' certified results workbook (2026 GE Accessible Results CERTIFIED 12092026.xlsx, elections.ny.gov) came back as unreadable binary, and the results.elections.ny.gov pages load their figures by script. The workbook's name shows certification on Dec 9, 2026. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -1254,7 +1254,7 @@
     "https://spectrumlocalnews.com/central-ny/news/2026/11/04/josh-riley-ny19-reelection",
     "https://www.wamc.org/news/2026-11-03/election-2026-new-york-josh-riley-wins-reelectino-congress"
    ],
-   "notes": "Victory statement and priorities not found: search budget ran out. Dec 21 pass: Victory statement quoted by Spectrum News (published Nov 4, 2026, 3:26 a.m.); the article does not say whether it was spoken or written, so kind is a guess. Quote is an exact excerpt of: 'This has always been about bringing people together, rolling up our sleeves and getting stuff done for upstate New Yorkers.' WAMC (Nov 3) has only pre-election interview quotes. A DCCC statement on his victory exists but is not his own words.",
+   "notes": "Victory statement and priorities not found: search budget ran out. Dec 21 pass: Victory statement quoted by Spectrum News (published Nov 4, 2026, 3:26 a.m.); the article does not say whether it was spoken or written, so kind is a guess. Quote is an exact excerpt of: 'This has always been about bringing people together, rolling up our sleeves and getting stuff done for upstate New Yorkers.' WAMC (Nov 3) has only pre-election interview quotes. A DCCC statement on his victory exists but is not his own words. Official-results pass (Dec 22): New York's official figures could not be read: the State Board of Elections' certified results workbook (2026 GE Accessible Results CERTIFIED 12092026.xlsx, elections.ny.gov) came back as unreadable binary, and the results.elections.ny.gov pages load their figures by script. The workbook's name shows certification on Dec 9, 2026. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -1312,7 +1312,7 @@
     "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
     "https://tonko.house.gov/news/documentquery.aspx?DocumentTypeID=27"
    ],
-   "notes": "Victory statement and priorities not found: search budget ran out. Dec 21 pass: No victory statement found: his House press releases (Oct. 30 to Dec. 6, 2026) carry no re-election statement. Proposals from that list; bill details from release summaries.",
+   "notes": "Victory statement and priorities not found: search budget ran out. Dec 21 pass: No victory statement found: his House press releases (Oct. 30 to Dec. 6, 2026) carry no re-election statement. Proposals from that list; bill details from release summaries. Official-results pass (Dec 22): New York's official figures could not be read: the State Board of Elections' certified results workbook (2026 GE Accessible Results CERTIFIED 12092026.xlsx, elections.ny.gov) came back as unreadable binary, and the results.elections.ny.gov pages load their figures by script. The workbook's name shows certification on Dec 9, 2026. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -1375,7 +1375,7 @@
     "https://www.wamc.org/news/2026-10-06/ny-21-interview-republican-anthony-constantino",
     "https://www.wcax.com/2026/12/08/congressman-elect-constantino-resigns-ceo-position-focus-representing-north-country/"
    ],
-   "notes": "Stefanik left the seat after a brief run for governor (WAMC). The opening of his victory remarks, per City & State, told Gendebien voters they 'made a big mistake'. Margin sources differ slightly: City & State cited preliminary state data of 51% to 48.8%; WAMC said nearly 2 points; NBC shows 50.6% to 49.2%. WCAX reports (Dec 8) that he resigned as Sticker Mule CEO to focus on the seat; that article was not read. The 'tech' tag rests on the broadband/cell-service proposal."
+   "notes": "Stefanik left the seat after a brief run for governor (WAMC). The opening of his victory remarks, per City & State, told Gendebien voters they 'made a big mistake'. Margin sources differ slightly: City & State cited preliminary state data of 51% to 48.8%; WAMC said nearly 2 points; NBC shows 50.6% to 49.2%. WCAX reports (Dec 8) that he resigned as Sticker Mule CEO to focus on the seat; that article was not read. The 'tech' tag rests on the broadband/cell-service proposal. Official-results pass (Dec 22): New York's official figures could not be read: the State Board of Elections' certified results workbook (2026 GE Accessible Results CERTIFIED 12092026.xlsx, elections.ny.gov) came back as unreadable binary, and the results.elections.ny.gov pages load their figures by script. The workbook's name shows certification on Dec 9, 2026. Recorded figures left as they are."
   },
   {
    "id": "house-ny-22",
@@ -1426,7 +1426,7 @@
     "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
     "https://mannion.house.gov/media/press-releases"
    ],
-   "notes": "Victory statement and priorities not found: search budget ran out. Dec 21 pass: No victory statement found: his House press releases (Oct. 27 to Dec. 17, 2026) carry no re-election statement. He was elected a Regional Whip for the 120th Congress (Nov. 18). The only bill he sponsored in that window renames a Syracuse post office; the proposals are a cosponsorship and a trade letter, marked as such. Candle letter details are from the list summary.",
+   "notes": "Victory statement and priorities not found: search budget ran out. Dec 21 pass: No victory statement found: his House press releases (Oct. 27 to Dec. 17, 2026) carry no re-election statement. He was elected a Regional Whip for the 120th Congress (Nov. 18). The only bill he sponsored in that window renames a Syracuse post office; the proposals are a cosponsorship and a trade letter, marked as such. Candle letter details are from the list summary. Official-results pass (Dec 22): New York's official figures could not be read: the State Board of Elections' certified results workbook (2026 GE Accessible Results CERTIFIED 12092026.xlsx, elections.ny.gov) came back as unreadable binary, and the results.elections.ny.gov pages load their figures by script. The workbook's name shows certification on Dec 9, 2026. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -1491,7 +1491,7 @@
     "https://langworthy.house.gov/media/press-releases/congressman-langworthy-applauds-house-passage-health-care-package-highlights",
     "https://langworthy.house.gov/media/press-releases/congressman-langworthy-appointed-top-republican-house-rules-committee"
    ],
-   "notes": "Victory statement and priorities not found: search budget ran out. Dec 21 pass: No victory statement found: one New York search and his House home page (December 2026 releases, none in November) checked. He was appointed top Republican on the House Rules Committee (Dec. 16, 2026 release). The Energy Choice Act release is dated Oct. 26, 2023.",
+   "notes": "Victory statement and priorities not found: search budget ran out. Dec 21 pass: No victory statement found: one New York search and his House home page (December 2026 releases, none in November) checked. He was appointed top Republican on the House Rules Committee (Dec. 16, 2026 release). The Energy Choice Act release is dated Oct. 26, 2023. Official-results pass (Dec 22): New York's official figures could not be read: the State Board of Elections' certified results workbook (2026 GE Accessible Results CERTIFIED 12092026.xlsx, elections.ny.gov) came back as unreadable binary, and the results.elections.ny.gov pages load their figures by script. The workbook's name shows certification on Dec 9, 2026. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -1549,7 +1549,7 @@
     "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
     "https://tenney.house.gov/"
    ],
-   "notes": "Victory statement and priorities not found: search budget ran out. Dec 21 pass: Two New York searches found no 2026 victory statement from her; results that surfaced (AP race-call copies, WKBW, Spectrum) were from 2022 or 2024 and were not used. Her House home page (stored copy Dec 10, 2026) has no re-election statement. The release titles call the hostage-tax and Fort Ontario bills 'Congresswoman Tenney's', but the page does not say outright that she was lead sponsor. Victory statement: searched, none found.",
+   "notes": "Victory statement and priorities not found: search budget ran out. Dec 21 pass: Two New York searches found no 2026 victory statement from her; results that surfaced (AP race-call copies, WKBW, Spectrum) were from 2022 or 2024 and were not used. Her House home page (stored copy Dec 10, 2026) has no re-election statement. The release titles call the hostage-tax and Fort Ontario bills 'Congresswoman Tenney's', but the page does not say outright that she was lead sponsor. Victory statement: searched, none found. Official-results pass (Dec 22): New York's official figures could not be read: the State Board of Elections' certified results workbook (2026 GE Accessible Results CERTIFIED 12092026.xlsx, elections.ny.gov) came back as unreadable binary, and the results.elections.ny.gov pages load their figures by script. The workbook's name shows certification on Dec 9, 2026. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -1601,7 +1601,7 @@
     "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
     "https://morelle.house.gov/"
    ],
-   "notes": "Victory statement and priorities not found: search budget ran out. Dec 21 pass: Official House site read (stored copy Dec. 12). No victory statement found.",
+   "notes": "Victory statement and priorities not found: search budget ran out. Dec 21 pass: Official House site read (stored copy Dec. 12). No victory statement found. Official-results pass (Dec 22): New York's official figures could not be read: the State Board of Elections' certified results workbook (2026 GE Accessible Results CERTIFIED 12092026.xlsx, elections.ny.gov) came back as unreadable binary, and the results.elections.ny.gov pages load their figures by script. The workbook's name shows certification on Dec 9, 2026. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -1660,7 +1660,7 @@
     "https://www.nbcnewyork.com/elections/live-results-2026-ny-nj-ct-midterm-elections/6563336/",
     "https://kennedy.house.gov/"
    ],
-   "notes": "Victory statement and priorities not found: search budget ran out. Dec 21 pass: Two searches (one New York-wide, one on his race) turned up only coverage of his 2024 special election and an AP race-call copy; no 2026 victory statement found. His House home page (stored copy Dec 3, 2026) has no re-election statement and shows no years on its items, so the locomotive bill is assumed to be from Nov 2026 (it sits next to a Dec 1, 2026 App Challenge item). He also warned with 1199SEIU and Western New York health leaders about Medicaid work requirements. Victory statement: searched, none found.",
+   "notes": "Victory statement and priorities not found: search budget ran out. Dec 21 pass: Two searches (one New York-wide, one on his race) turned up only coverage of his 2024 special election and an AP race-call copy; no 2026 victory statement found. His House home page (stored copy Dec 3, 2026) has no re-election statement and shows no years on its items, so the locomotive bill is assumed to be from Nov 2026 (it sits next to a Dec 1, 2026 App Challenge item). He also warned with 1199SEIU and Western New York health leaders about Medicaid work requirements. Victory statement: searched, none found. Official-results pass (Dec 22): New York's official figures could not be read: the State Board of Elections' certified results workbook (2026 GE Accessible Results CERTIFIED 12092026.xlsx, elections.ny.gov) came back as unreadable binary, and the results.elections.ny.gov pages load their figures by script. The workbook's name shows certification on Dec 9, 2026. Recorded figures left as they are.",
    "searched": true
   },
   {
@@ -1710,7 +1710,7 @@
     "https://ctmirror.org/2026/08/11/john-larson-luke-bronin-primary-election-results/",
     "https://news.ballotpedia.org/2026/08/13/luke-bronin-d-defeated-incumbent-john-larson-d-ruth-fortune-d-and-jillian-gilchrest-d-in-the-democratic-primary-for-connecticuts-1st-congressional-district-on-august-11-2026/"
    ],
-   "notes": "Full quote per CT Public: 'Donald Trump's entire presidency has been a con, and today, we can say the American people have stopped falling for it.' Green Party nominee Mary Sanders also ran. Specific proposals not found. CT Mirror's primary-night story (https://ctmirror.org/2026/08/11/john-larson-luke-bronin-primary-election-results/) lists his themes as sensible regulation of artificial intelligence, affordability, expanding renewable energy, and generational change in Democratic leadership, but names no concrete bill or action, so none are entered as proposals; theme tags rest on that story. Primary result per that story (AP, about 51% counted): Bronin 53.5%, Larson 34.7%, Gilchrest and Fortune about 11.8% combined. Primary opponents also included Ruth Fortune and Jillian Gilchrest (Ballotpedia headline). Dec 21 pass: Pass 3: read CT Mirror's victory-night story (3 Nov 2026); it repeats the same quote already on record and names no specific bills or plans. No specific proposals found; campaign site address not found without spending a search.",
+   "notes": "Full quote per CT Public: 'Donald Trump's entire presidency has been a con, and today, we can say the American people have stopped falling for it.' Green Party nominee Mary Sanders also ran. Specific proposals not found. CT Mirror's primary-night story (https://ctmirror.org/2026/08/11/john-larson-luke-bronin-primary-election-results/) lists his themes as sensible regulation of artificial intelligence, affordability, expanding renewable energy, and generational change in Democratic leadership, but names no concrete bill or action, so none are entered as proposals; theme tags rest on that story. Primary result per that story (AP, about 51% counted): Bronin 53.5%, Larson 34.7%, Gilchrest and Fortune about 11.8% combined. Primary opponents also included Ruth Fortune and Jillian Gilchrest (Ballotpedia headline). Dec 21 pass: Pass 3: read CT Mirror's victory-night story (3 Nov 2026); it repeats the same quote already on record and names no specific bills or plans. No specific proposals found; campaign site address not found without spending a search. Official-results pass (Dec 22): No official Connecticut results document for Nov. 3, 2026 was found on portal.ct.gov (search returned only sample ballots), and the state's election history site (electionhistory.ct.gov) failed to load. No official figures recorded.",
    "searched": true
   },
   {
@@ -1763,7 +1763,7 @@
     "https://courtney.house.gov/media-center/press-releases",
     "https://courtney.house.gov/media-center/press-releases/house-passes-courtneys-bipartisan-bill-improve-health-care-access"
    ],
-   "notes": "No direct quote from Courtney in CT Mirror's election-night story. Priorities not searched: budget ran out. Dec 21 pass: No victory statement found: CT Mirror's election-night story (read in an earlier pass) has no Courtney quote, and his House press list (Nov 30-Dec 18, 2026) has none. His December releases cover submarine funding and farm bill items he backed but did not sponsor.",
+   "notes": "No direct quote from Courtney in CT Mirror's election-night story. Priorities not searched: budget ran out. Dec 21 pass: No victory statement found: CT Mirror's election-night story (read in an earlier pass) has no Courtney quote, and his House press list (Nov 30-Dec 18, 2026) has none. His December releases cover submarine funding and farm bill items he backed but did not sponsor. Official-results pass (Dec 22): No official Connecticut results document for Nov. 3, 2026 was found on portal.ct.gov (search returned only sample ballots), and the state's election history site (electionhistory.ct.gov) failed to load. No official figures recorded.",
    "searched": true
   },
   {
@@ -1812,7 +1812,7 @@
     "https://ctmirror.org/2026/11/03/luke-bronin-declares-victory-as-ct-democrats-anticipate-sweep-in-u-s-house-races/",
     "https://www.ctpublic.org/news/2026-11-03/luke-bronin-congress-ct-election-results"
    ],
-   "notes": "Independent Thomas Egan also ran. Her stated aim, per CT Mirror, is to 'restore the power of the purse to the Congress' as Appropriations chair."
+   "notes": "Independent Thomas Egan also ran. Her stated aim, per CT Mirror, is to 'restore the power of the purse to the Congress' as Appropriations chair. Official-results pass (Dec 22): No official Connecticut results document for Nov. 3, 2026 was found on portal.ct.gov (search returned only sample ballots), and the state's election history site (electionhistory.ct.gov) failed to load. No official figures recorded."
   },
   {
    "id": "house-ct-04",
@@ -1869,7 +1869,7 @@
     "https://www.ctpublic.org/news/2026-11-03/luke-bronin-congress-ct-election-results",
     "https://himes.house.gov/press-releases"
    ],
-   "notes": "Independent Benjamin Wesley also ran. Priorities not searched: budget ran out. Dec 21 pass: Pass 3: Official press-release list read; no re-election statement (releases include Nov 5 and Nov 18 statements on other subjects). Existing election-night quote kept. The first name of co-sponsor Pappas (Chris) was not on the page.",
+   "notes": "Independent Benjamin Wesley also ran. Priorities not searched: budget ran out. Dec 21 pass: Pass 3: Official press-release list read; no re-election statement (releases include Nov 5 and Nov 18 statements on other subjects). Existing election-night quote kept. The first name of co-sponsor Pappas (Chris) was not on the page. Official-results pass (Dec 22): No official Connecticut results document for Nov. 3, 2026 was found on portal.ct.gov (search returned only sample ballots), and the state's election history site (electionhistory.ct.gov) failed to load. No official figures recorded.",
    "searched": true
   },
   {
@@ -1914,7 +1914,7 @@
     "https://www.ctpublic.org/news/2026-11-03/luke-bronin-congress-ct-election-results",
     "https://hayes.house.gov/press-releases?id=913930F0-11A4-484A-A5D8-989F360A6FAB"
    ],
-   "notes": "Hayes described the race as nastier than before (CT Mirror). Priorities not searched: budget ran out. Dec 21 pass: Existing election-night quote (CT Mirror) kept. No specific proposals found: her House home page names no bills (it shows only totals of 34 bills introduced in the 119th Congress). A Dec. 10, 2026 House release says she was elected Chair of the House Committee on Education and Labor for the new Congress; it lists no specific plans and does not call her a first.",
+   "notes": "Hayes described the race as nastier than before (CT Mirror). Priorities not searched: budget ran out. Dec 21 pass: Existing election-night quote (CT Mirror) kept. No specific proposals found: her House home page names no bills (it shows only totals of 34 bills introduced in the 119th Congress). A Dec. 10, 2026 House release says she was elected Chair of the House Committee on Education and Labor for the new Congress; it lists no specific plans and does not call her a first. Official-results pass (Dec 22): No official Connecticut results document for Nov. 3, 2026 was found on portal.ct.gov (search returned only sample ballots), and the state's election history site (electionhistory.ct.gov) failed to load. No official figures recorded.",
    "searched": true
   }
  ],

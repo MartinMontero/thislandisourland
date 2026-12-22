@@ -62,7 +62,7 @@ export function compact(r) {
     ru: clean(r.runner_up),
     r: {
       w: num(res.winner_pct), ru: num(res.runner_up_pct), wv: num(res.winner_votes), rv: num(res.runner_up_votes),
-      s: res.status === 'certified' ? 'certified' : 'unofficial', a: clean(res.as_of), src: httpsOnly(res.source)
+      s: ['certified', 'official'].includes(res.status) ? res.status : 'unofficial', a: clean(res.as_of), src: httpsOnly(res.source)
     },
     sc: clean(r.special_circumstances),
     sp: speechKind === 'none found' && !httpsOnly(sp.url) ? null : {
