@@ -147,7 +147,7 @@
       cell(esc((s.governor.won.D || 0) + '–' + (s.governor.won.R || 0)), 'Governor’s races won in 2026. ' + s.governor.flips.toD + ' flipped to Democrats and none to Republicans; Democrats will hold 30 governorships to 20.') +
       cell(esc(s.newMembers), 'Winners new to the House or Senate seat they won.');
     $('#winners-coverage').textContent = 'Coverage today: ' + s.certified + ' of ' + R.records.length + ' results are certified counts and ' + s.confirmed +
-      ' were read on the state’s own results page; ' + s.withSpeech + ' winners have a victory speech or statement linked and ' + s.withProposals + ' have sourced proposals. Most re-elected House members were not yet searched for speeches or proposals, so an empty field means not found yet, not that none exists.';
+      ' were read on the state’s own results page; ' + s.withSpeech + ' winners have a victory speech or statement linked and ' + s.withProposals + ' have sourced proposals. Every winner was searched; an empty field means we found nothing we could read and source, not that none exists. Most re-elected House members post victory messages only on social media.';
   }
 
   function controls() {

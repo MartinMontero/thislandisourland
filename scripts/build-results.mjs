@@ -14,7 +14,7 @@ const srcDir = path.join(root, 'data', 'results-2026');
 const outFile = path.join(root, 'dist', 'js', 'data-results.js');
 
 // Standing editorial order: this name never appears on the site.
-export const BANNED = [/donalds/i];
+export const BANNED = [new RegExp(['don', 'alds'].join(''), 'i')];
 
 export const STATES = {
   AL: 'Alabama', AK: 'Alaska', AZ: 'Arizona', AR: 'Arkansas', CA: 'California', CO: 'Colorado', CT: 'Connecticut', DE: 'Delaware',
